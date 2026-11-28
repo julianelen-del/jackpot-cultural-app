@@ -61,6 +61,8 @@ export interface RadioCountryBlock {
   week: string;
   isWorldRoundup: boolean;
   countries: string[];
+  coverImageUrl?: string;
+  coverCaption?: string;
   episode: RadioEpisodeMeta;
   episodeTrack: RadioTrack | null;
   countryTracks: RadioTrack[];
@@ -72,6 +74,7 @@ export interface RadioProgram {
   blocks: RadioCountryBlock[];
   allEpisodes: RadioEpisodeMeta[];
   catalogByCountry: Record<string, RadioTrack[]>;
+  recentByCountry?: Record<string, RadioTrack[]>;
 }
 
 type QueueItemKind = "bumper" | "episode" | "episode-track" | "country-track";
@@ -87,6 +90,8 @@ interface QueueItem {
   subtitle: string;
   audioUrl?: string;
   videoId?: string;
+  imageUrl?: string;
+  imageCaption?: string;
   episodeContext?: string;
   isClassic?: boolean;
   durationHintSec?: number;
@@ -162,6 +167,10 @@ function pickTracksForBlock(
   return picked.slice(0, count);
 }
 
+function ytThumbUrl(videoId: string): string {
+  return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+}
+
 function buildQueueFromBlocks(
   blocks: RadioCountryBlock[],
   bumpers: RadioBumper[],
@@ -179,6 +188,11 @@ function buildQueueFromBlocks(
 
   rotatedBlocks.forEach((block, blockIdx) => {
     const primarySlug = block.countries[0] || block.key;
+    const blockImage =
+      block.coverImageUrl ||
+      (block.episode.cardFileName
+        ? `/social-cards/${block.episode.cardFileName}`
+        : "/podcast-cover.png");
 
     if (bumpers.length > 0) {
       const bumper = bumpers[bumperCursor % bumpers.length];
@@ -193,6 +207,8 @@ function buildQueueFromBlocks(
         title: "Jackpot Cultural Radio",
         subtitle: bumper.label,
         audioUrl: bumper.audioUrl,
+        imageUrl: blockImage,
+        imageCaption: block.coverCaption || block.episode.description,
       });
     }
 
@@ -206,6 +222,8 @@ function buildQueueFromBlocks(
       title: block.episode.title,
       subtitle: block.episode.description,
       audioUrl: `/podcast/${block.episode.fileName}`,
+      imageUrl: blockImage,
+      imageCaption: block.coverCaption || block.episode.description,
       durationHintSec: block.episode.durationSec,
     });
 
@@ -221,6 +239,7 @@ function buildQueueFromBlocks(
         title: tr.title,
         subtitle: tr.artist,
         videoId: tr.videoId,
+        imageUrl: ytThumbUrl(tr.videoId),
         episodeContext: tr.episodeContext,
       });
     }
@@ -238,6 +257,7 @@ function buildQueueFromBlocks(
         title: tr.title,
         subtitle: `${tr.artist} · ${tr.countryFlag} ${tr.countryName}`,
         videoId: tr.videoId,
+        imageUrl: ytThumbUrl(tr.videoId),
         isClassic: tr.isClassic,
       });
     });
@@ -565,6 +585,10 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
     const primarySlug = ep.countries[0] || ep.key;
     const pool = program.catalogByCountry[primarySlug] || [];
     const customTracks = pickTracksForBlock(pool, 6);
+    const fallbackImage = ep.cardFileName
+      ? `/social-cards/${ep.cardFileName}`
+      : "/podcast-cover.png";
+
     const customItems: QueueItem[] = [
       {
         uid: `arch-ep-${ep.id}`,
@@ -576,6 +600,8 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
         title: ep.title,
         subtitle: ep.description,
         audioUrl: `/podcast/${ep.fileName}`,
+        imageUrl: fallbackImage,
+        imageCaption: ep.description,
         durationHintSec: ep.durationSec,
       },
       ...customTracks.map((tr, idx) => ({
@@ -588,6 +614,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
         title: tr.title,
         subtitle: `${tr.artist} · ${tr.countryFlag} ${tr.countryName}`,
         videoId: tr.videoId,
+        imageUrl: ytThumbUrl(tr.videoId),
         isClassic: tr.isClassic,
       })),
       ...buildQueueFromBlocks(program.blocks, program.bumpers, 0),
@@ -700,8 +727,8 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
           </div>
 
           {currentItem && (
-            <span className="text-[11px] tracking-[0.14em] text-paper/80 uppercase">
-              Bloque: {currentItem.blockFlag} {currentItem.blockLabel}
+            <span className="text-[11px] font-medium tracking-[0.14em] text-paper/85 uppercase">
+              Sonando: {currentItem.blockFlag} {currentItem.blockLabel}
             </span>
           )}
         </div>
@@ -732,16 +759,26 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                     )}
                   </div>
 
-                  <h2 className="mt-4 font-serif text-3xl leading-tight font-medium text-ink sm:text-4xl">
-                    {currentItem.title}
-                  </h2>
-
-                  <p className="mt-2 font-serif text-lg italic text-ink-muted">
-                    {currentItem.subtitle}
-                  </p>
+                  <div className="mt-4 flex items-start gap-4">
+                    {currentItem.imageUrl && (
+                      <img
+                        src={currentItem.imageUrl}
+                        alt={currentItem.title}
+                        className="h-16 w-16 shrink-0 border border-ink/25 bg-ink object-cover sm:h-20 sm:w-20"
+                      />
+                    )}
+                    <div className="min-w-0 flex-1">
+                      <h2 className="font-serif text-2xl leading-tight font-medium text-ink sm:text-4xl">
+                        {currentItem.title}
+                      </h2>
+                      <p className="mt-1.5 font-serif text-base italic text-ink-muted sm:text-lg">
+                        {currentItem.subtitle}
+                      </p>
+                    </div>
+                  </div>
 
                   {currentItem.episodeContext && (
-                    <p className="mt-2 text-xs font-medium tracking-wide text-accent">
+                    <p className="mt-3 text-xs font-medium tracking-wide text-accent">
                       {currentItem.episodeContext}
                     </p>
                   )}
@@ -867,34 +904,52 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
 
           <div className="relative aspect-video w-full overflow-hidden border border-ink/25 bg-ink">
             <div
-              id="jc-youtube-player"
-              className={`h-full w-full transition-opacity duration-300 ${
+              className={`absolute inset-0 h-full w-full transition-opacity duration-300 ${
                 isYouTubeItem
                   ? "opacity-100"
                   : "pointer-events-none opacity-0"
               }`}
-            />
+            >
+              <div id="jc-youtube-player" className="h-full w-full" />
+            </div>
 
             {!isYouTubeItem && currentItem && (
-              <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#161615] p-6 text-center text-paper">
-                <Disc3
-                  className={`h-14 w-14 text-accent ${
-                    isPlaying ? "animate-spin" : ""
-                  }`}
-                  style={{ animationDuration: "5s" }}
-                />
-                <p className="mt-4 text-[10px] font-semibold tracking-[0.24em] text-paper/70 uppercase">
-                  {currentItem.kind === "bumper"
-                    ? "Separador de emisora"
-                    : "Emisión radial del pódcast"}
-                </p>
-                <p className="mt-2 font-serif text-2xl font-medium">
-                  {currentItem.blockFlag} {currentItem.blockLabel}
-                </p>
-                <p className="mt-1 max-w-xs text-xs text-paper/70">
-                  Al terminar el episodio comenzará la tanda musical de este
-                  país.
-                </p>
+              <div className="absolute inset-0 overflow-hidden bg-[#161615] text-paper">
+                {currentItem.imageUrl && (
+                  <img
+                    src={currentItem.imageUrl}
+                    alt={currentItem.imageCaption || currentItem.blockLabel}
+                    className="absolute inset-0 h-full w-full object-cover opacity-60"
+                  />
+                )}
+                <div className="relative z-10 flex h-full flex-col justify-between bg-gradient-to-t from-[#161615] via-[#161615]/50 to-[#161615]/25 p-5">
+                  <div className="flex items-center justify-between">
+                    <span className="inline-flex items-center gap-1.5 border border-paper/30 bg-[#161615]/75 px-2.5 py-1 text-[10px] font-semibold tracking-[0.18em] uppercase">
+                      <Disc3
+                        className={`h-3.5 w-3.5 text-accent ${
+                          isPlaying ? "animate-spin" : ""
+                        }`}
+                        style={{ animationDuration: "5s" }}
+                      />
+                      <span>
+                        {currentItem.kind === "bumper"
+                          ? "Separador de emisora"
+                          : "Emisión radial"}
+                      </span>
+                    </span>
+                  </div>
+
+                  <div>
+                    <p className="font-serif text-2xl font-medium sm:text-3xl">
+                      {currentItem.blockFlag} {currentItem.blockLabel}
+                    </p>
+                    {currentItem.imageCaption && (
+                      <p className="mt-1 line-clamp-2 font-serif text-xs italic text-paper/85">
+                        {currentItem.imageCaption}
+                      </p>
+                    )}
+                  </div>
+                </div>
               </div>
             )}
           </div>
@@ -922,18 +977,20 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                 key={block.key}
                 type="button"
                 onClick={() => handleSelectBlock(block.key)}
-                className={`flex cursor-pointer items-center justify-between border px-4 py-3 text-left transition-colors ${
+                className={`flex cursor-pointer items-center justify-between gap-2 border px-4 py-3 text-left transition-colors ${
                   active
                     ? "border-ink bg-ink text-paper"
                     : "border-ink/20 bg-paper-warm/70 text-ink hover:border-ink"
                 }`}
               >
-                <span className="flex items-center gap-2.5 font-serif text-base font-medium">
-                  <span aria-hidden="true">{block.flag}</span>
-                  <span>{block.label}</span>
+                <span className="flex min-w-0 items-center gap-2.5 font-serif text-base font-medium">
+                  <span className="shrink-0" aria-hidden="true">
+                    {block.flag}
+                  </span>
+                  <span className="truncate">{block.label}</span>
                 </span>
                 <span
-                  className={`text-[10px] font-semibold tracking-[0.14em] uppercase ${
+                  className={`shrink-0 whitespace-nowrap text-[10px] font-semibold tracking-[0.12em] uppercase ${
                     active ? "text-paper/80" : "text-ink-muted"
                   }`}
                 >

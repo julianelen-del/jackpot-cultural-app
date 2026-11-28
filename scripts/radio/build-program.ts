@@ -68,6 +68,8 @@ export interface RadioCountryBlock {
   week: string;
   isWorldRoundup: boolean;
   countries: string[];
+  coverImageUrl?: string;
+  coverCaption?: string;
   episode: EpisodeMeta;
   episodeTrack: RadioTrack | null;
   countryTracks: RadioTrack[];
@@ -576,16 +578,17 @@ async function main() {
     );
   }
 
-  // Extraer novedades musicales semanales de las ediciones vigentes de los países
   const recentByCountry: Record<string, RadioTrack[]> = {
     ...(previousProgram?.recentByCountry || {}),
   };
   const episodeTrackBySlug = new Map<string, RadioTrack | null>();
+  const editionBySlug = new Map<string, CountryEdition>();
 
   console.log("\n=== Extrayendo novedades musicales de las notas semanales ===");
   for (const cfg of configs) {
     const edition = loadCountryEdition(cfg.slug);
     if (!edition) continue;
+    editionBySlug.set(cfg.slug, edition);
     const { episodeTrack, updatedRecent } = await resolveWeeklyEditionMusic(
       edition,
       recentByCountry[cfg.slug] || []
@@ -617,6 +620,7 @@ async function main() {
   for (const [key, ep] of latestByKey.entries()) {
     const primarySlug = ep.countries[0] || key;
     const primaryCfg = configMap.get(primarySlug);
+    const primaryEdition = editionBySlug.get(primarySlug);
     const isWorldRoundup = ep.countries.length > 1 || key === "resto-del-mundo";
 
     let episodeTrack = episodeTrackBySlug.get(primarySlug) || null;
@@ -647,6 +651,17 @@ async function main() {
       }
     }
 
+    const coverImageUrl =
+      primaryEdition?.cover_image?.url ||
+      (primaryEdition?.closing_media?.type === "image"
+        ? primaryEdition.closing_media.url
+        : undefined) ||
+      (ep.cardFileName ? `/social-cards/${ep.cardFileName}` : undefined) ||
+      "/podcast-cover.png";
+
+    const coverCaption =
+      primaryEdition?.cover_image?.caption || ep.description;
+
     blocks.push({
       key,
       label: ep.subtitle || primaryCfg?.country || key,
@@ -654,6 +669,8 @@ async function main() {
       week: ep.week,
       isWorldRoundup,
       countries: ep.countries,
+      coverImageUrl,
+      coverCaption,
       episode: ep,
       episodeTrack,
       countryTracks,
