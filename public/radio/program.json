@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:20:54.931Z",
+  "generatedAt": "2026-11-28T19:39:26.036Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -55,6 +55,7 @@
           "Cine — Cinco proyecciones para diseccionar The Journey, de Peter Watkins"
         ]
       },
+      "musicBumper": null,
       "episodeTrack": {
         "id": "rec-reino-unido-2026-W48-0",
         "videoId": "Nztxj2LHA9k",
@@ -245,6 +246,7 @@
           "Cine y Series — Adiós a un maestro de la DEFA"
         ]
       },
+      "musicBumper": null,
       "episodeTrack": {
         "id": "rec-alemania-2026-W48-0",
         "videoId": "Xu8rPou7aKg",
@@ -424,6 +426,7 @@
           "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
         ]
       },
+      "musicBumper": null,
       "episodeTrack": {
         "id": "rec-francia-2026-W48-1",
         "videoId": "rfSdBo6p3yI",
@@ -603,6 +606,11 @@
           "Libros — Annie Proulx vuelve al relato corto"
         ]
       },
+      "musicBumper": {
+        "id": "sep-musica-estados-unidos",
+        "label": "Presentación musical · Estados Unidos",
+        "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
+      },
       "episodeTrack": {
         "id": "rec-estados-unidos-2026-W47-0",
         "videoId": "rn7Kx92UAnc",
@@ -781,6 +789,11 @@
           "Libros — La biografía de Tuca y la prehistoria según Jeovanna Vieira",
           "Cine — \"Jim Queen\" en Mix Brasil, 20.º FOR RAINBOW y García-Pelayo en Porto Alegre"
         ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-brasil",
+        "label": "Presentación musical · Brasil",
+        "audioUrl": "/audio/sep-musica-brasil.mp3"
       },
       "episodeTrack": {
         "id": "rec-brasil-2026-W48-0",
@@ -972,6 +985,11 @@
           "Cine y Series — Borges y la adolescencia en la pantalla",
           "Libros — Ivana Costa y las raíces del concepto de ficción"
         ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-argentina",
+        "label": "Presentación musical · Argentina",
+        "audioUrl": "/audio/sep-musica-argentina.mp3"
       },
       "episodeTrack": {
         "id": "rec-argentina-2026-W48-0",
@@ -1168,6 +1186,7 @@
           "Japón: El regreso de Tetsuya Tsutsui con Ortrans"
         ]
       },
+      "musicBumper": null,
       "episodeTrack": {
         "id": "rec-polonia-2026-W48-0",
         "videoId": "i_DgiU2JdqQ",
