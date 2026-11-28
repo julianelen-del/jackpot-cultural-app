@@ -1,0 +1,63 @@
+name: Configurar y Actualizar Radio
+
+on:
+  workflow_dispatch:
+    inputs:
+      generar_separadores:
+        description: "Generar separadores radiales faltantes en voz femenina (gasta 4 pedidos una sola vez)"
+        required: false
+        type: boolean
+        default: true
+      refrescar_catalogo:
+        description: "Volver a buscar y verificar desde cero todas las canciones del catálogo"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-radio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar FFmpeg
+        if: ${{ inputs.generar_separadores == true }}
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Generar separadores radiales cortitos (una sola vez)
+        if: ${{ inputs.generar_separadores == true }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run radio:bumpers
+
+      - name: Construir programación y verificar videos de YouTube
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.refrescar_catalogo }}" = "true" ]; then
+            EXTRA="--refresh-catalog"
+          fi
+          npm run radio:build -- $EXTRA
+
+      - name: Guardar separadores y programación radial
+        run: |
+          git config user.name "Jackpot Cultural Bot"
+          git config user.email "bot@jackpot-cultural.local"
+          git add public/audio/ public/radio/
+          if git diff --staged --quiet; then
+            echo "Sin cambios nuevos en la radio."
+          else
+            git commit -m "chore: programación Jackpot Cultural Radio $(date -u +'%Y-%m-%d')"
+            git push
+          fi

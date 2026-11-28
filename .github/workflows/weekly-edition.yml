@@ -50,11 +50,16 @@ jobs:
       - name: Generar placas visuales para redes
         run: npm run social:cards
 
+      - name: Actualizar programación de Jackpot Cultural Radio
+        if: ${{ inputs.solo_placas != true }}
+        continue-on-error: true
+        run: npm run radio:build
+
       - name: Guardar cambios en el repositorio
         run: |
           git config user.name "Jackpot Cultural Bot"
           git config user.email "bot@jackpot-cultural.local"
-          git add content/countries/ public/social-cards/
+          git add content/countries/ public/social-cards/ public/radio/
           if git diff --staged --quiet; then
             echo "Sin cambios nuevos esta semana."
           else

@@ -1,0 +1,643 @@
+import fs from "node:fs";
+import path from "node:path";
+import "dotenv/config";
+import {
+  CountryEditionSchema,
+  type CountryEdition,
+  type CountrySourceConfig,
+} from "../../src/lib/schema";
+
+const SOURCES_PATH = path.join(process.cwd(), "content", "sources.json");
+const COUNTRIES_DIR = path.join(process.cwd(), "content", "countries");
+const CATALOG_PATH = path.join(process.cwd(), "content", "radio-catalog.json");
+const EPISODES_PATH = path.join(process.cwd(), "public", "podcast", "episodes.json");
+const AUDIO_DIR = path.join(process.cwd(), "public", "audio");
+const RADIO_DIR = path.join(process.cwd(), "public", "radio");
+const PROGRAM_PATH = path.join(RADIO_DIR, "program.json");
+
+const USER_AGENT =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+interface CatalogEntry {
+  artist: string;
+  title: string;
+}
+
+interface EpisodeMeta {
+  id: string;
+  key: string;
+  week: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  pubDate: string;
+  fileName: string;
+  cardFileName?: string;
+  bytes: number;
+  durationSec: number;
+  countries: string[];
+  headlines?: string[];
+}
+
+export interface RadioTrack {
+  id: string;
+  videoId: string;
+  artist: string;
+  title: string;
+  youtubeTitle: string;
+  channelName: string;
+  countrySlug: string;
+  countryName: string;
+  countryFlag: string;
+  isClassic?: boolean;
+  episodeContext?: string;
+}
+
+export interface RadioBumper {
+  id: string;
+  label: string;
+  audioUrl: string;
+}
+
+export interface RadioCountryBlock {
+  key: string;
+  label: string;
+  flag: string;
+  week: string;
+  isWorldRoundup: boolean;
+  countries: string[];
+  episode: EpisodeMeta;
+  episodeTrack: RadioTrack | null;
+  countryTracks: RadioTrack[];
+}
+
+export interface RadioProgram {
+  generatedAt: string;
+  bumpers: RadioBumper[];
+  blocks: RadioCountryBlock[];
+  allEpisodes: EpisodeMeta[];
+  catalogByCountry: Record<string, RadioTrack[]>;
+}
+
+const BUMPER_DEFS: RadioBumper[] = [
+  {
+    id: "sep-revista",
+    label: "Separador · Edición escrita",
+    audioUrl: "/audio/sep-revista.mp3",
+  },
+  {
+    id: "sep-ruleta",
+    label: "Separador · Girar la ruleta",
+    audioUrl: "/audio/sep-ruleta.mp3",
+  },
+  {
+    id: "sep-spotify",
+    label: "Separador · Pódcast en Spotify",
+    audioUrl: "/audio/sep-spotify.mp3",
+  },
+  {
+    id: "sep-redes",
+    label: "Separador · Redes sociales",
+    audioUrl: "/audio/sep-redes.mp3",
+  },
+];
+
+const BAD_VIDEO_TERMS = [
+  "reaction",
+  "karaoke",
+  "guitar lesson",
+  "piano tutorial",
+  "drum cover",
+  "bass cover",
+  "full album",
+  "unboxing",
+  "podcast",
+  "interview",
+  "entrevista",
+  "noticias",
+  "resumen",
+  "teaser",
+  "#shorts",
+];
+
+function sleep(ms: number) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function normalizeKey(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function extractVideoIdFromUrl(rawUrl: string): string | null {
+  try {
+    const parsed = new URL(rawUrl);
+    if (parsed.hostname.includes("youtu.be")) {
+      const id = parsed.pathname.slice(1).split("/")[0];
+      return /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : null;
+    }
+    if (parsed.hostname.includes("youtube")) {
+      if (parsed.pathname === "/watch") {
+        const id = parsed.searchParams.get("v") || "";
+        return /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : null;
+      }
+      if (parsed.pathname.startsWith("/embed/")) {
+        const id = parsed.pathname.split("/")[2] || "";
+        return /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : null;
+      }
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+async function verifyYouTubeOEmbed(
+  videoId: string
+): Promise<{ title: string; authorName: string } | null> {
+  const watchUrl = `https://www.youtube.com/watch?v=${videoId}`;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 5000);
+  try {
+    const res = await fetch(
+      `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(watchUrl)}`,
+      { signal: controller.signal }
+    );
+    if (!res.ok) return null;
+    const data = (await res.json()) as {
+      title?: string;
+      author_name?: string;
+    };
+    if (!data.title) return null;
+    return {
+      title: data.title.trim(),
+      authorName: (data.author_name || "YouTube").trim(),
+    };
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function parseDurationToSeconds(label: string): number {
+  const parts = label
+    .trim()
+    .split(":")
+    .map((n) => Number.parseInt(n, 10));
+  if (parts.some((n) => Number.isNaN(n))) return 0;
+  if (parts.length === 2) return parts[0] * 60 + parts[1];
+  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+  return 0;
+}
+
+async function searchYouTubeHtml(
+  query: string
+): Promise<Array<{ videoId: string; title: string; seconds: number }>> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+    const res = await fetch(searchUrl, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": USER_AGENT,
+        "Accept-Language": "es-419,es;q=0.9,en;q=0.8",
+        Cookie: "CONSENT=YES+cb.20210328-17-p0.en+FX+999",
+      },
+    });
+    if (!res.ok) return [];
+    const html = await res.text();
+    const candidates: Array<{ videoId: string; title: string; seconds: number }> = [];
+    const seen = new Set<string>();
+    const matches = html.matchAll(/"videoRenderer":\{"videoId":"([a-zA-Z0-9_-]{11})"/g);
+
+    for (const m of matches) {
+      const videoId = m[1];
+      if (seen.has(videoId)) continue;
+      seen.add(videoId);
+
+      const start = m.index ?? 0;
+      const chunk = html.slice(start, start + 1800);
+      const titleMatch = chunk.match(/"title":\{"runs":\[\{"text":"([^"]+)"/);
+      const lengthMatch = chunk.match(/"lengthText":\{[^}]*"simpleText":"([^"]+)"/);
+      const title = titleMatch ? titleMatch[1] : "";
+      const seconds = lengthMatch ? parseDurationToSeconds(lengthMatch[1]) : 0;
+
+      if (seconds < 55 || seconds > 780) continue;
+      const titleLower = title.toLowerCase();
+      if (BAD_VIDEO_TERMS.some((term) => titleLower.includes(term))) continue;
+
+      candidates.push({ videoId, title, seconds });
+      if (candidates.length >= 6) break;
+    }
+
+    return candidates;
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function searchPipedFallback(
+  query: string
+): Promise<Array<{ videoId: string; title: string; seconds: number }>> {
+  const instances = [
+    "https://pipedapi.kavin.rocks",
+    "https://api.piped.private.coffee",
+  ];
+  for (const base of instances) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 5000);
+    try {
+      const res = await fetch(
+        `${base}/search?q=${encodeURIComponent(query)}&filter=videos`,
+        { signal: controller.signal }
+      );
+      if (!res.ok) continue;
+      const data = (await res.json()) as {
+        items?: Array<{ url?: string; title?: string; duration?: number }>;
+      };
+      const out: Array<{ videoId: string; title: string; seconds: number }> = [];
+      for (const item of data.items || []) {
+        const idMatch = (item.url || "").match(/v=([a-zA-Z0-9_-]{11})/);
+        if (!idMatch) continue;
+        const sec = item.duration || 0;
+        if (sec < 55 || sec > 780) continue;
+        const titleLower = (item.title || "").toLowerCase();
+        if (BAD_VIDEO_TERMS.some((term) => titleLower.includes(term))) continue;
+        out.push({
+          videoId: idMatch[1],
+          title: item.title || "",
+          seconds: sec,
+        });
+        if (out.length >= 5) break;
+      }
+      if (out.length > 0) return out;
+    } catch {
+      // Probar siguiente instancia
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  return [];
+}
+
+async function resolveVerifiedYouTubeTrack(
+  query: string,
+  expectedArtist: string
+): Promise<{ videoId: string; youtubeTitle: string; channelName: string } | null> {
+  let candidates = await searchYouTubeHtml(query);
+  if (candidates.length === 0) {
+    candidates = await searchPipedFallback(query);
+  }
+  if (candidates.length === 0) return null;
+
+  const artistTokens = normalizeKey(expectedArtist)
+    .split(" ")
+    .filter((t) => t.length >= 3);
+
+  const sorted = [...candidates].sort((a, b) => {
+    const aNorm = normalizeKey(a.title);
+    const bNorm = normalizeKey(b.title);
+    const aMatch = artistTokens.some((tok) => aNorm.includes(tok)) ? 1 : 0;
+    const bMatch = artistTokens.some((tok) => bNorm.includes(tok)) ? 1 : 0;
+    return bMatch - aMatch;
+  });
+
+  for (const cand of sorted.slice(0, 4)) {
+    const oembed = await verifyYouTubeOEmbed(cand.videoId);
+    if (oembed) {
+      return {
+        videoId: cand.videoId,
+        youtubeTitle: oembed.title,
+        channelName: oembed.authorName,
+      };
+    }
+  }
+
+  return null;
+}
+
+function loadCountriesConfig(): CountrySourceConfig[] {
+  return JSON.parse(fs.readFileSync(SOURCES_PATH, "utf-8")) as CountrySourceConfig[];
+}
+
+function loadCountryEdition(slug: string): CountryEdition | null {
+  const filePath = path.join(COUNTRIES_DIR, `${slug}.json`);
+  if (!fs.existsSync(filePath)) return null;
+  try {
+    const parsed = CountryEditionSchema.safeParse(
+      JSON.parse(fs.readFileSync(filePath, "utf-8"))
+    );
+    return parsed.success ? parsed.data : null;
+  } catch {
+    return null;
+  }
+}
+
+function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
+  const candidates: string[] = [];
+  const sourceNames = new Set(
+    edition.sources.map((s) => normalizeKey(s.name))
+  );
+  const countryNorm = normalizeKey(edition.country);
+
+  if (
+    edition.recommendation.type === "Álbum" ||
+    edition.recommendation.type === "Artista"
+  ) {
+    candidates.push(
+      `${edition.recommendation.creator} ${edition.recommendation.title}`
+    );
+  }
+
+  const musicTopic = edition.topics.find((t) =>
+    /(music|músic|rock|indie|electrón|hip hop|jazz|festival)/i.test(t.category)
+  );
+
+  const boldMatches = Array.from(
+    edition.cultural_pulse.matchAll(/\*\*([^*\n]{2,55})\*\*/g)
+  ).map((m) => m[1].trim());
+
+  const musicTopicText = musicTopic
+    ? `${musicTopic.title} ${musicTopic.summary}`
+    : "";
+
+  for (const bold of boldMatches) {
+    const norm = normalizeKey(bold);
+    if (!norm || norm === countryNorm || sourceNames.has(norm)) continue;
+    if (/(gallery|academy|museo|teatro|editorial|festival|prensa)/i.test(norm)) {
+      continue;
+    }
+    if (musicTopicText && normalizeKey(musicTopicText).includes(norm)) {
+      candidates.push(bold);
+    }
+  }
+
+  if (musicTopic) {
+    const plain = musicTopic.summary.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+    const capMatches =
+      plain.match(/\b[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9'’.-]{2,}(?:\s+[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9'’.-]{1,}){0,2}/g) ||
+      [];
+    for (const cap of capMatches) {
+      const norm = normalizeKey(cap);
+      if (
+        norm.length < 3 ||
+        norm === countryNorm ||
+        sourceNames.has(norm) ||
+        /^(el|la|los|las|en|ademas|nme|bbc|mubi|front row)$/i.test(norm)
+      ) {
+        continue;
+      }
+      candidates.push(cap);
+    }
+  }
+
+  return Array.from(new Set(candidates)).slice(0, 5);
+}
+
+async function resolveEpisodeTrack(
+  edition: CountryEdition,
+  countryCfg: CountrySourceConfig,
+  cachedTrack?: RadioTrack | null
+): Promise<RadioTrack | null> {
+  if (
+    cachedTrack &&
+    cachedTrack.episodeContext?.includes(edition.edition_week)
+  ) {
+    const stillOk = await verifyYouTubeOEmbed(cachedTrack.videoId);
+    if (stillOk) return cachedTrack;
+  }
+
+  if (edition.closing_media?.type === "video") {
+    const vid = extractVideoIdFromUrl(edition.closing_media.url);
+    if (vid) {
+      const oembed = await verifyYouTubeOEmbed(vid);
+      if (oembed) {
+        return {
+          id: `ep-${edition.slug}-${edition.edition_week}`,
+          videoId: vid,
+          artist: oembed.authorName,
+          title: oembed.title,
+          youtubeTitle: oembed.title,
+          channelName: oembed.authorName,
+          countrySlug: edition.slug,
+          countryName: edition.country,
+          countryFlag: edition.flag,
+          episodeContext: `${edition.edition_week} · ${edition.closing_media.caption}`,
+        };
+      }
+    }
+  }
+
+  const queries = extractMusicCandidatesFromEdition(edition);
+  for (const q of queries) {
+    const resolved = await resolveVerifiedYouTubeTrack(
+      `${q} official video OR official audio`,
+      q
+    );
+    if (resolved) {
+      return {
+        id: `ep-${edition.slug}-${edition.edition_week}`,
+        videoId: resolved.videoId,
+        artist: q,
+        title: resolved.youtubeTitle,
+        youtubeTitle: resolved.youtubeTitle,
+        channelName: resolved.channelName,
+        countrySlug: edition.slug,
+        countryName: edition.country,
+        countryFlag: edition.flag,
+        episodeContext: `${edition.edition_week} · Referencia del episodio: ${q}`,
+      };
+    }
+    await sleep(350);
+  }
+
+  // Último respaldo: usar el país sin dejar vacío
+  void countryCfg;
+  return null;
+}
+
+async function main() {
+  const refreshAll = process.argv.includes("--refresh-catalog");
+
+  const configs = loadCountriesConfig();
+  const configMap = new Map(configs.map((c) => [c.slug, c]));
+  const catalogRaw = JSON.parse(
+    fs.readFileSync(CATALOG_PATH, "utf-8")
+  ) as Record<string, CatalogEntry[]>;
+
+  let previousProgram: RadioProgram | null = null;
+  if (fs.existsSync(PROGRAM_PATH)) {
+    try {
+      previousProgram = JSON.parse(
+        fs.readFileSync(PROGRAM_PATH, "utf-8")
+      ) as RadioProgram;
+    } catch {
+      previousProgram = null;
+    }
+  }
+
+  const prevTracksIndex = new Map<string, RadioTrack>();
+  if (!refreshAll && previousProgram?.catalogByCountry) {
+    for (const [slug, list] of Object.entries(previousProgram.catalogByCountry)) {
+      for (const tr of list) {
+        prevTracksIndex.set(
+          `${slug}::${normalizeKey(tr.artist)}::${normalizeKey(tr.title)}`,
+          tr
+        );
+      }
+    }
+  }
+
+  const catalogByCountry: Record<string, RadioTrack[]> = {};
+  console.log("=== Verificando catálogo curado para Jackpot Cultural Radio ===");
+
+  for (const cfg of configs) {
+    const entries = catalogRaw[cfg.slug] || [];
+    const verifiedList: RadioTrack[] = [];
+
+    for (let i = 0; i < entries.length; i++) {
+      const entry = entries[i];
+      const cacheKey = `${cfg.slug}::${normalizeKey(entry.artist)}::${normalizeKey(entry.title)}`;
+      const cached = prevTracksIndex.get(cacheKey);
+      const isClassic = i === 0;
+
+      if (cached) {
+        verifiedList.push({ ...cached, isClassic });
+        continue;
+      }
+
+      console.log(`  [${cfg.country}] Buscando: ${entry.artist} — ${entry.title}`);
+      const found = await resolveVerifiedYouTubeTrack(
+        `${entry.artist} ${entry.title} official`,
+        entry.artist
+      );
+      if (found) {
+        verifiedList.push({
+          id: `cat-${cfg.slug}-${i}`,
+          videoId: found.videoId,
+          artist: entry.artist,
+          title: entry.title,
+          youtubeTitle: found.youtubeTitle,
+          channelName: found.channelName,
+          countrySlug: cfg.slug,
+          countryName: cfg.country,
+          countryFlag: cfg.flag,
+          isClassic,
+        });
+      } else {
+        console.warn(`    ✗ No se encontró video incrustable para ${entry.artist} — ${entry.title}`);
+      }
+      await sleep(300);
+    }
+
+    catalogByCountry[cfg.slug] = verifiedList;
+    console.log(`  ✓ ${cfg.flag} ${cfg.country}: ${verifiedList.length}/${entries.length} temas listos`);
+  }
+
+  const allEpisodes: EpisodeMeta[] = fs.existsSync(EPISODES_PATH)
+    ? (JSON.parse(fs.readFileSync(EPISODES_PATH, "utf-8")) as EpisodeMeta[])
+    : [];
+
+  // Quedarse con el episodio más reciente por cada key (país/edición)
+  const latestByKey = new Map<string, EpisodeMeta>();
+  for (const ep of allEpisodes) {
+    const key = ep.key || ep.countries[0] || ep.id;
+    if (!latestByKey.has(key)) {
+      latestByKey.set(key, ep);
+    }
+  }
+
+  const prevBlockByKey = new Map(
+    (previousProgram?.blocks || []).map((b) => [b.key, b])
+  );
+
+  const blocks: RadioCountryBlock[] = [];
+  console.log("\n=== Armado de bloques por episodio vigente ===");
+
+  for (const [key, ep] of latestByKey.entries()) {
+    const primarySlug = ep.countries[0] || key;
+    const primaryCfg = configMap.get(primarySlug);
+    const isWorldRoundup = ep.countries.length > 1 || key === "resto-del-mundo";
+    const primaryEdition = loadCountryEdition(primarySlug);
+
+    const prevBlock = prevBlockByKey.get(key);
+    let episodeTrack: RadioTrack | null = null;
+
+    if (primaryEdition && primaryCfg) {
+      episodeTrack = await resolveEpisodeTrack(
+        primaryEdition,
+        primaryCfg,
+        prevBlock?.episodeTrack
+      );
+    }
+
+    // Fallback al primer tema del catálogo si el episodio no trajo mención musical verificable
+    if (!episodeTrack) {
+      const pool = catalogByCountry[primarySlug] || [];
+      const nonClassic = pool.find((t) => !t.isClassic) || pool[0];
+      if (nonClassic) {
+        episodeTrack = {
+          ...nonClassic,
+          id: `ep-fallback-${ep.id}`,
+          episodeContext: `${ep.week} · Selección de escena para ${ep.subtitle}`,
+        };
+      }
+    }
+
+    const countryTracks: RadioTrack[] = [];
+    const epVid = episodeTrack?.videoId;
+    for (const slug of ep.countries) {
+      const pool = catalogByCountry[slug] || [];
+      for (const tr of pool) {
+        if (tr.videoId !== epVid) {
+          countryTracks.push(tr);
+        }
+      }
+    }
+
+    blocks.push({
+      key,
+      label: ep.subtitle || primaryCfg?.country || key,
+      flag: isWorldRoundup ? "🌍" : primaryCfg?.flag || "🎙️",
+      week: ep.week,
+      isWorldRoundup,
+      countries: ep.countries,
+      episode: ep,
+      episodeTrack,
+      countryTracks,
+    });
+
+    console.log(
+      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones en reserva`
+    );
+  }
+
+  const availableBumpers = BUMPER_DEFS.filter((b) =>
+    fs.existsSync(path.join(AUDIO_DIR, path.basename(b.audioUrl)))
+  );
+
+  fs.mkdirSync(RADIO_DIR, { recursive: true });
+  const program: RadioProgram = {
+    generatedAt: new Date().toISOString(),
+    bumpers: availableBumpers,
+    blocks,
+    allEpisodes,
+    catalogByCountry,
+  };
+
+  fs.writeFileSync(PROGRAM_PATH, `${JSON.stringify(program, null, 2)}\n`, "utf-8");
+  console.log(`\n✓ Programación radial guardada en public/radio/program.json (${blocks.length} bloques, ${availableBumpers.length} separadores).`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

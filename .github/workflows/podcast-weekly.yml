@@ -66,11 +66,16 @@ jobs:
           fi
           npm run podcast:generate -- --edition=${{ inputs.edicion || 'automatica_hoy' }} $EXTRA
 
-      - name: Guardar episodio, placa y canal XML en el repositorio
+      - name: Actualizar programación de Jackpot Cultural Radio
+        if: ${{ inputs.solo_placa != true }}
+        continue-on-error: true
+        run: npm run radio:build
+
+      - name: Guardar episodio, placa, radio y canal XML en el repositorio
         run: |
           git config user.name "Jackpot Cultural Bot"
           git config user.email "bot@jackpot-cultural.local"
-          git add public/podcast/ public/podcast.xml public/podcast-cover.png public/social-cards/ public/audio/
+          git add public/podcast/ public/podcast.xml public/podcast-cover.png public/social-cards/ public/audio/ public/radio/
           if git diff --staged --quiet; then
             echo "Sin cambios nuevos en el pódcast."
           else

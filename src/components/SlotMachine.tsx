@@ -1,9 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
-import { Volume2, VolumeX } from "lucide-react";
+import { Radio, Volume2, VolumeX } from "lucide-react";
 import type { Continent } from "@/lib/schema";
 import type { CountrySummary } from "@/lib/countries";
 import { CountrySelectorModal } from "./CountrySelectorModal";
@@ -410,7 +411,7 @@ export function SlotMachine({
         </div>
       </section>
 
-      <div className="mt-10 flex items-center gap-6 sm:mt-12">
+      <div className="mt-10 flex flex-wrap items-center justify-center gap-6 sm:mt-12">
         <button
           type="button"
           onClick={() => setSelectorOpen(true)}
@@ -419,6 +420,14 @@ export function SlotMachine({
         >
           Elegir país
         </button>
+
+        <Link
+          href="/radio"
+          className="inline-flex items-center gap-1.5 border border-ink/30 bg-paper-warm px-4 py-1.5 text-xs font-semibold tracking-[0.15em] text-ink uppercase transition-colors hover:border-ink hover:bg-ink hover:text-paper"
+        >
+          <Radio className="h-3.5 w-3.5 text-accent" />
+          <span>Jackpot Cultural Radio</span>
+        </Link>
 
         <button
           type="button"
@@ -439,6 +448,13 @@ export function SlotMachine({
       </div>
 
       <footer className="mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] font-medium tracking-[0.15em] text-ink-muted uppercase sm:text-[11px]">
+        <Link
+          href="/radio"
+          className="transition-colors hover:text-ink"
+        >
+          Radio
+        </Link>
+        <span aria-hidden="true">·</span>
         <a
           href="https://open.spotify.com/show/3IZq9eN3261zhdNGyCRE79"
           target="_blank"

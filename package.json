@@ -11,7 +11,9 @@
     "social:publish": "tsx scripts/social/publish.ts",
     "social:logo": "tsx scripts/social/generate-logo.ts",
     "podcast:generate": "tsx scripts/podcast/generate-episode.ts",
-    "podcast:promote": "tsx scripts/podcast/promote-episode.ts"
+    "podcast:promote": "tsx scripts/podcast/promote-episode.ts",
+    "radio:build": "tsx scripts/radio/build-program.ts",
+    "radio:bumpers": "tsx scripts/radio/generate-bumpers.ts"
   },
   "dependencies": {
     "@google/genai": "^1.30.0",
