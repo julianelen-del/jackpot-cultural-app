@@ -18,6 +18,8 @@ const PROGRAM_PATH = path.join(RADIO_DIR, "program.json");
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 
+const MAX_RECENT_PER_COUNTRY = 12;
+
 interface CatalogEntry {
   artist: string;
   title: string;
@@ -77,6 +79,7 @@ export interface RadioProgram {
   blocks: RadioCountryBlock[];
   allEpisodes: EpisodeMeta[];
   catalogByCountry: Record<string, RadioTrack[]>;
+  recentByCountry?: Record<string, RadioTrack[]>;
 }
 
 const BUMPER_DEFS: RadioBumper[] = [
@@ -161,7 +164,7 @@ async function verifyYouTubeOEmbed(
 ): Promise<{ title: string; authorName: string } | null> {
   const watchUrl = `https://www.youtube.com/watch?v=${videoId}`;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 5000);
+  const timer = setTimeout(() => controller.abort(), 4500);
   try {
     const res = await fetch(
       `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(watchUrl)}`,
@@ -199,7 +202,7 @@ async function searchYouTubeHtml(
   query: string
 ): Promise<Array<{ videoId: string; title: string; seconds: number }>> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 8000);
+  const timer = setTimeout(() => controller.abort(), 7000);
   try {
     const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
     const res = await fetch(searchUrl, {
@@ -253,7 +256,7 @@ async function searchPipedFallback(
   ];
   for (const base of instances) {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 5000);
+    const timer = setTimeout(() => controller.abort(), 3000);
     try {
       const res = await fetch(
         `${base}/search?q=${encodeURIComponent(query)}&filter=videos`,
@@ -276,7 +279,7 @@ async function searchPipedFallback(
           title: item.title || "",
           seconds: sec,
         });
-        if (out.length >= 5) break;
+        if (out.length >= 4) break;
       }
       if (out.length > 0) return out;
     } catch {
@@ -310,7 +313,7 @@ async function resolveVerifiedYouTubeTrack(
     return bMatch - aMatch;
   });
 
-  for (const cand of sorted.slice(0, 4)) {
+  for (const cand of sorted.slice(0, 3)) {
     const oembed = await verifyYouTubeOEmbed(cand.videoId);
     if (oembed) {
       return {
@@ -343,9 +346,7 @@ function loadCountryEdition(slug: string): CountryEdition | null {
 
 function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
   const candidates: string[] = [];
-  const sourceNames = new Set(
-    edition.sources.map((s) => normalizeKey(s.name))
-  );
+  const sourceNames = new Set(edition.sources.map((s) => normalizeKey(s.name)));
   const countryNorm = normalizeKey(edition.country);
 
   if (
@@ -357,17 +358,16 @@ function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
     );
   }
 
-  const musicTopic = edition.topics.find((t) =>
+  const musicTopics = edition.topics.filter((t) =>
     /(music|músic|rock|indie|electrón|hip hop|jazz|festival)/i.test(t.category)
   );
+  const musicTopicText = musicTopics
+    .map((t) => `${t.title} ${t.summary}`)
+    .join(" ");
 
   const boldMatches = Array.from(
     edition.cultural_pulse.matchAll(/\*\*([^*\n]{2,55})\*\*/g)
   ).map((m) => m[1].trim());
-
-  const musicTopicText = musicTopic
-    ? `${musicTopic.title} ${musicTopic.summary}`
-    : "";
 
   for (const bold of boldMatches) {
     const norm = normalizeKey(bold);
@@ -380,11 +380,12 @@ function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
     }
   }
 
-  if (musicTopic) {
-    const plain = musicTopic.summary.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+  for (const topic of musicTopics) {
+    const plain = topic.summary.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
     const capMatches =
-      plain.match(/\b[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9'’.-]{2,}(?:\s+[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9'’.-]{1,}){0,2}/g) ||
-      [];
+      plain.match(
+        /\b[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9'’.-]{2,}(?:\s+[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9'’.-]{1,}){0,2}/g
+      ) || [];
     for (const cap of capMatches) {
       const norm = normalizeKey(cap);
       if (
@@ -399,29 +400,32 @@ function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
     }
   }
 
-  return Array.from(new Set(candidates)).slice(0, 5);
+  return Array.from(new Set(candidates)).slice(0, 6);
 }
 
-async function resolveEpisodeTrack(
+async function resolveWeeklyEditionMusic(
   edition: CountryEdition,
-  countryCfg: CountrySourceConfig,
-  cachedTrack?: RadioTrack | null
-): Promise<RadioTrack | null> {
-  if (
-    cachedTrack &&
-    cachedTrack.episodeContext?.includes(edition.edition_week)
-  ) {
-    const stillOk = await verifyYouTubeOEmbed(cachedTrack.videoId);
-    if (stillOk) return cachedTrack;
+  existingRecent: RadioTrack[]
+): Promise<{ episodeTrack: RadioTrack | null; updatedRecent: RadioTrack[] }> {
+  const alreadyThisWeek = existingRecent.filter((t) =>
+    t.episodeContext?.startsWith(edition.edition_week)
+  );
+  if (alreadyThisWeek.length > 0) {
+    return {
+      episodeTrack: alreadyThisWeek[0],
+      updatedRecent: existingRecent,
+    };
   }
+
+  const discovered: RadioTrack[] = [];
 
   if (edition.closing_media?.type === "video") {
     const vid = extractVideoIdFromUrl(edition.closing_media.url);
     if (vid) {
       const oembed = await verifyYouTubeOEmbed(vid);
       if (oembed) {
-        return {
-          id: `ep-${edition.slug}-${edition.edition_week}`,
+        discovered.push({
+          id: `ep-${edition.slug}-${edition.edition_week}-0`,
           videoId: vid,
           artist: oembed.authorName,
           title: oembed.title,
@@ -431,37 +435,55 @@ async function resolveEpisodeTrack(
           countryName: edition.country,
           countryFlag: edition.flag,
           episodeContext: `${edition.edition_week} · ${edition.closing_media.caption}`,
-        };
+        });
       }
     }
   }
 
   const queries = extractMusicCandidatesFromEdition(edition);
-  for (const q of queries) {
-    const resolved = await resolveVerifiedYouTubeTrack(
-      `${q} official video OR official audio`,
-      q
-    );
-    if (resolved) {
+  const resolvedChunk = await Promise.all(
+    queries.slice(0, 4).map(async (q, idx) => {
+      const found = await resolveVerifiedYouTubeTrack(
+        `${q} official video OR official audio`,
+        q
+      );
+      if (!found) return null;
       return {
-        id: `ep-${edition.slug}-${edition.edition_week}`,
-        videoId: resolved.videoId,
+        id: `rec-${edition.slug}-${edition.edition_week}-${idx}`,
+        videoId: found.videoId,
         artist: q,
-        title: resolved.youtubeTitle,
-        youtubeTitle: resolved.youtubeTitle,
-        channelName: resolved.channelName,
+        title: found.youtubeTitle,
+        youtubeTitle: found.youtubeTitle,
+        channelName: found.channelName,
         countrySlug: edition.slug,
         countryName: edition.country,
         countryFlag: edition.flag,
-        episodeContext: `${edition.edition_week} · Referencia del episodio: ${q}`,
-      };
+        episodeContext: `${edition.edition_week} · En la edición: ${q}`,
+      } satisfies RadioTrack;
+    })
+  );
+
+  for (const item of resolvedChunk) {
+    if (!item) continue;
+    if (!discovered.some((d) => d.videoId === item.videoId)) {
+      discovered.push(item);
     }
-    await sleep(350);
+    if (discovered.length >= 3) break;
   }
 
-  // Último respaldo: usar el país sin dejar vacío
-  void countryCfg;
-  return null;
+  const seenVideo = new Set<string>();
+  const mergedRecent: RadioTrack[] = [];
+  for (const tr of [...discovered, ...existingRecent]) {
+    if (seenVideo.has(tr.videoId)) continue;
+    seenVideo.add(tr.videoId);
+    mergedRecent.push(tr);
+    if (mergedRecent.length >= MAX_RECENT_PER_COUNTRY) break;
+  }
+
+  return {
+    episodeTrack: discovered[0] || null,
+    updatedRecent: mergedRecent,
+  };
 }
 
 async function main() {
@@ -497,56 +519,90 @@ async function main() {
   }
 
   const catalogByCountry: Record<string, RadioTrack[]> = {};
-  console.log("=== Verificando catálogo curado para Jackpot Cultural Radio ===");
+  console.log("=== Verificando catálogo curado para Jackpot Cultural Radio (lotes en paralelo) ===");
+
+  const BATCH_SIZE = 4;
 
   for (const cfg of configs) {
     const entries = catalogRaw[cfg.slug] || [];
     const verifiedList: RadioTrack[] = [];
 
-    for (let i = 0; i < entries.length; i++) {
-      const entry = entries[i];
-      const cacheKey = `${cfg.slug}::${normalizeKey(entry.artist)}::${normalizeKey(entry.title)}`;
-      const cached = prevTracksIndex.get(cacheKey);
-      const isClassic = i === 0;
+    for (let start = 0; start < entries.length; start += BATCH_SIZE) {
+      const chunk = entries.slice(start, start + BATCH_SIZE);
+      const chunkResults = await Promise.all(
+        chunk.map(async (entry, offset) => {
+          const idx = start + offset;
+          const isClassic = idx === 0;
+          const cacheKey = `${cfg.slug}::${normalizeKey(entry.artist)}::${normalizeKey(entry.title)}`;
+          const cached = prevTracksIndex.get(cacheKey);
+          if (cached) {
+            return { ...cached, isClassic };
+          }
 
-      if (cached) {
-        verifiedList.push({ ...cached, isClassic });
-        continue;
-      }
-
-      console.log(`  [${cfg.country}] Buscando: ${entry.artist} — ${entry.title}`);
-      const found = await resolveVerifiedYouTubeTrack(
-        `${entry.artist} ${entry.title} official`,
-        entry.artist
+          const found = await resolveVerifiedYouTubeTrack(
+            `${entry.artist} ${entry.title} official`,
+            entry.artist
+          );
+          if (!found) {
+            console.warn(
+              `    ✗ [${cfg.country}] Sin video incrustable: ${entry.artist} — ${entry.title}`
+            );
+            return null;
+          }
+          return {
+            id: `cat-${cfg.slug}-${idx}`,
+            videoId: found.videoId,
+            artist: entry.artist,
+            title: entry.title,
+            youtubeTitle: found.youtubeTitle,
+            channelName: found.channelName,
+            countrySlug: cfg.slug,
+            countryName: cfg.country,
+            countryFlag: cfg.flag,
+            isClassic,
+          } satisfies RadioTrack;
+        })
       );
-      if (found) {
-        verifiedList.push({
-          id: `cat-${cfg.slug}-${i}`,
-          videoId: found.videoId,
-          artist: entry.artist,
-          title: entry.title,
-          youtubeTitle: found.youtubeTitle,
-          channelName: found.channelName,
-          countrySlug: cfg.slug,
-          countryName: cfg.country,
-          countryFlag: cfg.flag,
-          isClassic,
-        });
-      } else {
-        console.warn(`    ✗ No se encontró video incrustable para ${entry.artist} — ${entry.title}`);
+
+      for (const item of chunkResults) {
+        if (item) verifiedList.push(item);
       }
-      await sleep(300);
+      await sleep(250);
     }
 
     catalogByCountry[cfg.slug] = verifiedList;
-    console.log(`  ✓ ${cfg.flag} ${cfg.country}: ${verifiedList.length}/${entries.length} temas listos`);
+    console.log(
+      `  ✓ ${cfg.flag} ${cfg.country}: ${verifiedList.length}/${entries.length} temas listos`
+    );
+  }
+
+  // Extraer novedades musicales semanales de las ediciones vigentes de los países
+  const recentByCountry: Record<string, RadioTrack[]> = {
+    ...(previousProgram?.recentByCountry || {}),
+  };
+  const episodeTrackBySlug = new Map<string, RadioTrack | null>();
+
+  console.log("\n=== Extrayendo novedades musicales de las notas semanales ===");
+  for (const cfg of configs) {
+    const edition = loadCountryEdition(cfg.slug);
+    if (!edition) continue;
+    const { episodeTrack, updatedRecent } = await resolveWeeklyEditionMusic(
+      edition,
+      recentByCountry[cfg.slug] || []
+    );
+    recentByCountry[cfg.slug] = updatedRecent;
+    episodeTrackBySlug.set(cfg.slug, episodeTrack);
+    if (episodeTrack) {
+      console.log(
+        `  ♪ ${cfg.flag} ${cfg.country}: tema semanal → ${episodeTrack.artist} (${episodeTrack.title})`
+      );
+    }
   }
 
   const allEpisodes: EpisodeMeta[] = fs.existsSync(EPISODES_PATH)
     ? (JSON.parse(fs.readFileSync(EPISODES_PATH, "utf-8")) as EpisodeMeta[])
     : [];
 
-  // Quedarse con el episodio más reciente por cada key (país/edición)
   const latestByKey = new Map<string, EpisodeMeta>();
   for (const ep of allEpisodes) {
     const key = ep.key || ep.countries[0] || ep.id;
@@ -555,10 +611,6 @@ async function main() {
     }
   }
 
-  const prevBlockByKey = new Map(
-    (previousProgram?.blocks || []).map((b) => [b.key, b])
-  );
-
   const blocks: RadioCountryBlock[] = [];
   console.log("\n=== Armado de bloques por episodio vigente ===");
 
@@ -566,20 +618,8 @@ async function main() {
     const primarySlug = ep.countries[0] || key;
     const primaryCfg = configMap.get(primarySlug);
     const isWorldRoundup = ep.countries.length > 1 || key === "resto-del-mundo";
-    const primaryEdition = loadCountryEdition(primarySlug);
 
-    const prevBlock = prevBlockByKey.get(key);
-    let episodeTrack: RadioTrack | null = null;
-
-    if (primaryEdition && primaryCfg) {
-      episodeTrack = await resolveEpisodeTrack(
-        primaryEdition,
-        primaryCfg,
-        prevBlock?.episodeTrack
-      );
-    }
-
-    // Fallback al primer tema del catálogo si el episodio no trajo mención musical verificable
+    let episodeTrack = episodeTrackBySlug.get(primarySlug) || null;
     if (!episodeTrack) {
       const pool = catalogByCountry[primarySlug] || [];
       const nonClassic = pool.find((t) => !t.isClassic) || pool[0];
@@ -593,13 +633,17 @@ async function main() {
     }
 
     const countryTracks: RadioTrack[] = [];
-    const epVid = episodeTrack?.videoId;
+    const seenVid = new Set<string>(
+      episodeTrack ? [episodeTrack.videoId] : []
+    );
+
     for (const slug of ep.countries) {
-      const pool = catalogByCountry[slug] || [];
-      for (const tr of pool) {
-        if (tr.videoId !== epVid) {
-          countryTracks.push(tr);
-        }
+      const recentPool = recentByCountry[slug] || [];
+      const catPool = catalogByCountry[slug] || [];
+      for (const tr of [...recentPool.slice(0, 6), ...catPool]) {
+        if (seenVid.has(tr.videoId)) continue;
+        seenVid.add(tr.videoId);
+        countryTracks.push(tr);
       }
     }
 
@@ -631,10 +675,13 @@ async function main() {
     blocks,
     allEpisodes,
     catalogByCountry,
+    recentByCountry,
   };
 
   fs.writeFileSync(PROGRAM_PATH, `${JSON.stringify(program, null, 2)}\n`, "utf-8");
-  console.log(`\n✓ Programación radial guardada en public/radio/program.json (${blocks.length} bloques, ${availableBumpers.length} separadores).`);
+  console.log(
+    `\n✓ Programación radial guardada en public/radio/program.json (${blocks.length} bloques, ${availableBumpers.length} separadores).`
+  );
 }
 
 main().catch((err) => {

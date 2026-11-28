@@ -20,7 +20,7 @@ permissions:
 jobs:
   build-radio:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
 
     steps:
       - uses: actions/checkout@v4
@@ -55,9 +55,8 @@ jobs:
           git config user.name "Jackpot Cultural Bot"
           git config user.email "bot@jackpot-cultural.local"
           git add public/audio/ public/radio/
-          if git diff --staged --quiet; then
-            echo "Sin cambios nuevos en la radio."
-          else
+          if ! git diff --staged --quiet; then
             git commit -m "chore: programación Jackpot Cultural Radio $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
             git push
           fi
