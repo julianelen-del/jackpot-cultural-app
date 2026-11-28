@@ -40,6 +40,7 @@ jobs:
             git add public/logo.png
             if ! git diff --staged --quiet; then
               git commit -m "chore: generar logo 1024x1024"
+              git pull --rebase --autostash origin main
               git push
             fi
           fi
@@ -74,5 +75,6 @@ jobs:
           git add content/social-state.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: registro publicación en redes"
+            git pull --rebase --autostash origin main
             git push
           fi
