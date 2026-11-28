@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:27:38.539Z",
+  "generatedAt": "2026-11-28T19:07:08.765Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -32,6 +32,8 @@
       "countries": [
         "reino-unido"
       ],
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/National_Gallery_London_2013_March_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "La National Gallery de Londres exhibe por primera vez juntos los diez retratos de Jan van Eyck y sus reversos.",
       "episode": {
         "id": "jackpot-2026-W48-reino-unido",
         "key": "reino-unido",
@@ -221,6 +223,8 @@
       "countries": [
         "alemania"
       ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Madden_Brothers_2011.jpg/1280px-Madden_Brothers_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Fachada del recinto musical Huxleys Neue Welt en el distrito de Neukölln, Berlín.",
       "episode": {
         "id": "jackpot-2026-W48-alemania",
         "key": "alemania",
@@ -397,6 +401,8 @@
       "countries": [
         "francia"
       ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_Comedie-Francaise.jpg/1280px-Paris_Comedie-Francaise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Sede de la Comédie-Française en París, donde Julie Duclos estrena su puesta en escena de *Ruy Blas*.",
       "episode": {
         "id": "jackpot-2026-W48-francia",
         "key": "francia",
@@ -574,6 +580,8 @@
       "countries": [
         "estados-unidos"
       ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The_Whitney_Museum%2C_New_York_City_in_2015.JPG/1280px-The_Whitney_Museum%2C_New_York_City_in_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Sede del Whitney Museum en Nueva York, centro del debate tras desprenderse del lienzo *Yellow River* de Willem de Kooning.",
       "episode": {
         "id": "jackpot-2026-W48-estados-unidos",
         "key": "estados-unidos",
@@ -751,6 +759,8 @@
       "countries": [
         "brasil"
       ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cine-theatro-capit%C3%B3lio.jpg/1280px-Cine-theatro-capit%C3%B3lio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "La Cinemateca Capitólio de Porto Alegre, sede esta semana de un ciclo dedicado al cine de Gonzalo García-Pelayo.",
       "episode": {
         "id": "jackpot-2026-W48-brasil",
         "key": "brasil",
@@ -940,6 +950,8 @@
       "countries": [
         "argentina"
       ],
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Buenos_Aires_-_Gaumont_Theater_381.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "Fachada del Cine Gaumont en Buenos Aires, sede de la extensión del Festival Internacional de Cine de Mar del Plata.",
       "episode": {
         "id": "jackpot-2026-W48-argentina",
         "key": "argentina",
@@ -1131,6 +1143,8 @@
         "islandia",
         "japon"
       ],
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/TomaszStanko20090628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "El trompetista de jazz polaco Tomasz Stańko, nominado a los Premios Grammy por sus grabaciones inéditas.",
       "episode": {
         "id": "jackpot-2026-W47-resto-del-mundo",
         "key": "resto-del-mundo",
