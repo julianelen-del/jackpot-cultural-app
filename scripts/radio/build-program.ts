@@ -71,6 +71,7 @@ export interface RadioCountryBlock {
   coverImageUrl?: string;
   coverCaption?: string;
   episode: EpisodeMeta;
+  musicBumper?: RadioBumper | null;
   episodeTrack: RadioTrack | null;
   countryTracks: RadioTrack[];
 }
@@ -656,11 +657,21 @@ async function main() {
       (primaryEdition?.closing_media?.type === "image"
         ? primaryEdition.closing_media.url
         : undefined) ||
-      (ep.cardFileName ? `/social-cards/${ep.cardFileName}` : undefined) ||
       "/podcast-cover.png";
 
     const coverCaption =
       primaryEdition?.cover_image?.caption || ep.description;
+
+    const musicBumperFile = `sep-musica-${key}.mp3`;
+    const musicBumper: RadioBumper | null = fs.existsSync(
+      path.join(AUDIO_DIR, musicBumperFile)
+    )
+      ? {
+          id: `sep-musica-${key}`,
+          label: `Presentación musical · ${ep.subtitle || primaryCfg?.country || key}`,
+          audioUrl: `/audio/${musicBumperFile}`,
+        }
+      : null;
 
     blocks.push({
       key,
@@ -672,12 +683,13 @@ async function main() {
       coverImageUrl,
       coverCaption,
       episode: ep,
+      musicBumper,
       episodeTrack,
       countryTracks,
     });
 
     console.log(
-      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones en reserva`
+      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones en reserva${musicBumper ? " + separador musical" : ""}`
     );
   }
 
@@ -697,7 +709,7 @@ async function main() {
 
   fs.writeFileSync(PROGRAM_PATH, `${JSON.stringify(program, null, 2)}\n`, "utf-8");
   console.log(
-    `\n✓ Programación radial guardada en public/radio/program.json (${blocks.length} bloques, ${availableBumpers.length} separadores).`
+    `\n✓ Programación radial guardada en public/radio/program.json (${blocks.length} bloques, ${availableBumpers.length} separadores generales).`
   );
 }
 

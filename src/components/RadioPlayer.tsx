@@ -64,6 +64,7 @@ export interface RadioCountryBlock {
   coverImageUrl?: string;
   coverCaption?: string;
   episode: RadioEpisodeMeta;
+  musicBumper?: RadioBumper | null;
   episodeTrack: RadioTrack | null;
   countryTracks: RadioTrack[];
 }
@@ -188,11 +189,7 @@ function buildQueueFromBlocks(
 
   rotatedBlocks.forEach((block, blockIdx) => {
     const primarySlug = block.countries[0] || block.key;
-    const blockImage =
-      block.coverImageUrl ||
-      (block.episode.cardFileName
-        ? `/social-cards/${block.episode.cardFileName}`
-        : "/podcast-cover.png");
+    const blockImage = block.coverImageUrl || "/podcast-cover.png";
 
     if (bumpers.length > 0) {
       const bumper = bumpers[bumperCursor % bumpers.length];
@@ -226,6 +223,22 @@ function buildQueueFromBlocks(
       imageCaption: block.coverCaption || block.episode.description,
       durationHintSec: block.episode.durationSec,
     });
+
+    if (block.musicBumper) {
+      queue.push({
+        uid: `mb-${block.key}-${blockIdx}-${block.musicBumper.id}`,
+        kind: "bumper",
+        blockKey: block.key,
+        blockLabel: block.label,
+        blockFlag: block.flag,
+        countrySlug: primarySlug,
+        title: `Música de ${block.label}`,
+        subtitle: block.musicBumper.label,
+        audioUrl: block.musicBumper.audioUrl,
+        imageUrl: blockImage,
+        imageCaption: block.coverCaption || block.episode.description,
+      });
+    }
 
     if (block.episodeTrack) {
       const tr = block.episodeTrack;
@@ -585,9 +598,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
     const primarySlug = ep.countries[0] || ep.key;
     const pool = program.catalogByCountry[primarySlug] || [];
     const customTracks = pickTracksForBlock(pool, 6);
-    const fallbackImage = ep.cardFileName
-      ? `/social-cards/${ep.cardFileName}`
-      : "/podcast-cover.png";
+    const fallbackImage = existingBlock?.coverImageUrl || "/podcast-cover.png";
 
     const customItems: QueueItem[] = [
       {
@@ -595,7 +606,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
         kind: "episode",
         blockKey: ep.key,
         blockLabel: ep.subtitle || ep.title,
-        blockFlag: "🎙️",
+        blockFlag: existingBlock?.flag || "🎙️",
         countrySlug: primarySlug,
         title: ep.title,
         subtitle: ep.description,
@@ -919,7 +930,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                   <img
                     src={currentItem.imageUrl}
                     alt={currentItem.imageCaption || currentItem.blockLabel}
-                    className="absolute inset-0 h-full w-full object-cover opacity-60"
+                    className="absolute inset-0 h-full w-full object-cover opacity-65"
                   />
                 )}
                 <div className="relative z-10 flex h-full flex-col justify-between bg-gradient-to-t from-[#161615] via-[#161615]/50 to-[#161615]/25 p-5">
