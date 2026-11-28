@@ -154,7 +154,6 @@ function pickTracksForBlock(
 
   const picked: RadioTrack[] = modern.slice(0, count);
   if (classics.length > 0 && picked.length >= 3) {
-    // Intercalar como máximo 1 clásico en el medio de la tanda
     const replaceIdx = Math.min(2, picked.length - 1);
     picked.splice(replaceIdx, picked.length >= count ? 1 : 0, classics[0]);
   } else if (picked.length < count && classics.length > 0) {
@@ -324,7 +323,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
     setStatusNotice(null);
 
     if (nextIdx >= q.length) {
-      // Vuelve al inicio con nueva mezcla musical para rotación continua
       const rebuilt = buildQueueFromBlocks(program.blocks, program.bumpers, 0);
       setQueue(rebuilt);
       setCurrentIndex(0);
@@ -342,7 +340,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
   const advanceRef = useRef(advanceNext);
   advanceRef.current = advanceNext;
 
-  // Cargar YouTube IFrame API una sola vez
   useEffect(() => {
     if (typeof window === "undefined") return;
 
@@ -369,7 +366,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
             }
           },
           onStateChange: (event) => {
-            // 0 === YT.PlayerState.ENDED
             if (event.data === 0 && isPlayingRef.current) {
               advanceRef.current();
             }
@@ -416,7 +412,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
     };
   }, []);
 
-  // Sincronizar cambio de pista o estado de reproducción
   useEffect(() => {
     const audio = audioRef.current;
     const yt = ytPlayerRef.current;
@@ -470,7 +465,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
     }
   }, [currentItem, isPlaying, isMuted, ytReady]);
 
-  // Actualizar tiempo para YouTube
   useEffect(() => {
     if (!isPlaying || !isYouTubeItem || !ytReady) return;
     const timer = window.setInterval(() => {
@@ -689,7 +683,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
         }}
       />
 
-      {/* Consola principal de la radio */}
       <section
         aria-label="Reproductor de Jackpot Cultural Radio"
         className="border-2 border-ink bg-paper-warm shadow-[0_14px_38px_-20px_rgba(22,22,21,0.28)]"
@@ -714,7 +707,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
         </div>
 
         <div className="grid gap-6 p-5 sm:p-8 lg:grid-cols-[1.25fr_0.95fr]">
-          {/* Columna izquierda: información al aire + controles */}
           <div className="flex flex-col justify-between gap-6">
             <div>
               {currentItem && (
@@ -777,7 +769,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
               )}
             </div>
 
-            {/* Barra de progreso y botonera */}
             <div className="space-y-4 border-t border-hairline pt-5">
               <div className="space-y-1.5">
                 <input
@@ -874,5 +865,231 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
             </div>
           </div>
 
-          {/* Columna derecha: pantalla de YouTube / portada de locución */}
-          <div className="relative aspect-video w-full overflow-hidde
+          <div className="relative aspect-video w-full overflow-hidden border border-ink/25 bg-ink">
+            <div
+              id="jc-youtube-player"
+              className={`h-full w-full transition-opacity duration-300 ${
+                isYouTubeItem
+                  ? "opacity-100"
+                  : "pointer-events-none opacity-0"
+              }`}
+            />
+
+            {!isYouTubeItem && currentItem && (
+              <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#161615] p-6 text-center text-paper">
+                <Disc3
+                  className={`h-14 w-14 text-accent ${
+                    isPlaying ? "animate-spin" : ""
+                  }`}
+                  style={{ animationDuration: "5s" }}
+                />
+                <p className="mt-4 text-[10px] font-semibold tracking-[0.24em] text-paper/70 uppercase">
+                  {currentItem.kind === "bumper"
+                    ? "Separador de emisora"
+                    : "Emisión radial del pódcast"}
+                </p>
+                <p className="mt-2 font-serif text-2xl font-medium">
+                  {currentItem.blockFlag} {currentItem.blockLabel}
+                </p>
+                <p className="mt-1 max-w-xs text-xs text-paper/70">
+                  Al terminar el episodio comenzará la tanda musical de este
+                  país.
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="dial-heading">
+        <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-2">
+          <h2
+            id="dial-heading"
+            className="text-[11px] font-semibold tracking-[0.2em] text-accent uppercase"
+          >
+            Sintonizar un país
+          </h2>
+          <span className="font-serif text-xs italic text-ink-muted">
+            Elegí con qué episodio empezar la rotación
+          </span>
+        </div>
+
+        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+          {program.blocks.map((block) => {
+            const active = selectedBlockKey === block.key;
+            return (
+              <button
+                key={block.key}
+                type="button"
+                onClick={() => handleSelectBlock(block.key)}
+                className={`flex cursor-pointer items-center justify-between border px-4 py-3 text-left transition-colors ${
+                  active
+                    ? "border-ink bg-ink text-paper"
+                    : "border-ink/20 bg-paper-warm/70 text-ink hover:border-ink"
+                }`}
+              >
+                <span className="flex items-center gap-2.5 font-serif text-base font-medium">
+                  <span aria-hidden="true">{block.flag}</span>
+                  <span>{block.label}</span>
+                </span>
+                <span
+                  className={`text-[10px] font-semibold tracking-[0.14em] uppercase ${
+                    active ? "text-paper/80" : "text-ink-muted"
+                  }`}
+                >
+                  {block.week}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      {currentBlockQueue.length > 0 && (
+        <section aria-labelledby="queue-heading">
+          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-2">
+            <h2
+              id="queue-heading"
+              className="text-[11px] font-semibold tracking-[0.2em] text-ink uppercase"
+            >
+              En este bloque · {currentItem?.blockFlag} {currentItem?.blockLabel}
+            </h2>
+            <span className="font-serif text-xs italic text-ink-muted">
+              Episodio + tema de la edición + escena musical del país
+            </span>
+          </div>
+
+          <ol className="divide-y divide-hairline border border-ink/15 bg-paper-warm/40">
+            {currentBlockQueue.map((item) => {
+              const globalIdx = queue.findIndex((q) => q.uid === item.uid);
+              const isCurrent = globalIdx === currentIndex;
+              return (
+                <li key={item.uid}>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (globalIdx !== -1) {
+                        setCurrentTime(0);
+                        setDuration(0);
+                        setStatusNotice(null);
+                        setCurrentIndex(globalIdx);
+                        setIsPlaying(true);
+                      }
+                    }}
+                    className={`flex w-full cursor-pointer items-center justify-between gap-4 px-4 py-3 text-left transition-colors ${
+                      isCurrent
+                        ? "bg-ink text-paper"
+                        : "hover:bg-paper-warm"
+                    }`}
+                  >
+                    <div className="min-w-0">
+                      <p className="text-[10px] font-semibold tracking-[0.16em] text-accent uppercase">
+                        {kindBadgeLabel(item.kind)}
+                      </p>
+                      <p className="truncate font-serif text-base font-medium">
+                        {item.title}
+                      </p>
+                      <p
+                        className={`truncate text-xs ${
+                          isCurrent ? "text-paper/75" : "text-ink-muted"
+                        }`}
+                      >
+                        {item.subtitle}
+                      </p>
+                    </div>
+
+                    <span
+                      className={`shrink-0 text-[10px] font-semibold tracking-[0.14em] uppercase ${
+                        isCurrent ? "text-paper" : "text-ink-muted"
+                      }`}
+                    >
+                      {isCurrent ? "Sonando" : "Escuchar"}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
+
+      {program.allEpisodes.length > 0 && (
+        <section
+          aria-labelledby="archive-heading"
+          className="border-t-2 border-ink pt-8"
+        >
+          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+            <div>
+              <h2
+                id="archive-heading"
+                className="text-[11px] font-semibold tracking-[0.2em] text-ink uppercase"
+              >
+                Archivo reciente del pódcast
+              </h2>
+              <p className="mt-1 font-serif text-sm italic text-ink-muted">
+                Últimos {program.allEpisodes.length} episodios publicados
+              </p>
+            </div>
+
+            <a
+              href="https://open.spotify.com/show/3IZq9eN3261zhdNGyCRE79"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 border border-ink bg-paper px-4 py-2 text-[11px] font-semibold tracking-[0.14em] text-accent uppercase transition-colors hover:bg-ink hover:text-paper"
+            >
+              <Headphones className="h-3.5 w-3.5" />
+              <span>Suscribirse en Spotify</span>
+            </a>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            {program.allEpisodes.map((ep) => (
+              <article
+                key={ep.id}
+                className="flex flex-col justify-between border border-ink/15 bg-paper-warm/50 p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-[10px] font-semibold tracking-[0.16em] text-ink-muted uppercase">
+                    <span className="text-accent">{ep.week}</span>
+                    <span>
+                      {formatShortDate(ep.pubDate)} ·{" "}
+                      {formatClock(ep.durationSec)}
+                    </span>
+                  </div>
+                  <h3 className="mt-2 font-serif text-xl font-medium text-ink">
+                    {ep.title}
+                  </h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
+                    {ep.description}
+                  </p>
+                </div>
+
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3">
+                  <button
+                    type="button"
+                    onClick={() => handlePlayArchiveEpisode(ep)}
+                    className="inline-flex cursor-pointer items-center gap-1.5 text-[11px] font-semibold tracking-[0.15em] text-accent uppercase transition-opacity hover:opacity-75"
+                  >
+                    <Play className="h-3.5 w-3.5" />
+                    <span>Reproducir aquí</span>
+                  </button>
+
+                  {ep.countries[0] && (
+                    <Link
+                      href={`/pais/${ep.countries[0]}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11px] font-medium tracking-[0.12em] text-ink-muted uppercase transition-colors hover:text-ink"
+                    >
+                      Leer nota
+                    </Link>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}
