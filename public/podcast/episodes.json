@@ -1,5 +1,28 @@
 [
   {
+    "id": "jackpot-2026-W48-resto-del-mundo",
+    "key": "resto-del-mundo",
+    "week": "2026-W48",
+    "title": "Jackpot Cultural · Resto del mundo (2026-W48)",
+    "subtitle": "Resto del mundo",
+    "description": "Lo más destacado de la semana en Suecia, Países Bajos, Portugal.",
+    "pubDate": "2026-11-29T14:06:17.655Z",
+    "fileName": "episodio-2026-W48-resto-del-mundo.mp3",
+    "cardFileName": "podcast-resto-del-mundo.jpg",
+    "bytes": 8167383,
+    "durationSec": 510.398753,
+    "countries": [
+      "suecia",
+      "paises-bajos",
+      "portugal"
+    ],
+    "headlines": [
+      "Suecia: Roxette en Pekín 1995: la crónica de Per Gessle",
+      "Países Bajos: El retorno de la mega-rave a Rotterdam y el sonido local en GTA VI",
+      "Portugal: Salas llenas entre Cartaxo, Olaias y memoria indie"
+    ]
+  },
+  {
     "id": "jackpot-2026-W48-reino-unido",
     "key": "reino-unido",
     "week": "2026-W48",
