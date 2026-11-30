@@ -3,63 +3,74 @@
   "country": "Brasil",
   "continent": "América",
   "flag": "🇧🇷",
-  "updated_at": "2026-11-23T10:01:22.782Z",
-  "edition_week": "2026-W48",
-  "intro": "La biografía de Tuca por Renato Gonçalves, el sencillo \"Mulher de Areia\" con Vânia Bastos y el paso de \"Jim Queen\" por Mix Brasil marcan la agenda.",
+  "updated_at": "2026-11-30T10:05:26.693Z",
+  "edition_week": "2026-W49",
+  "intro": "El pulso cultural brasileño de la semana cruza aniversarios discográficos, lazos con la literatura infantil y muestras itinerantes.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cine-theatro-capit%C3%B3lio.jpg/1280px-Cine-theatro-capit%C3%B3lio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "La Cinemateca Capitólio de Porto Alegre, sede esta semana de un ciclo dedicado al cine de Gonzalo García-Pelayo.",
-    "credit": "Foto: User:Tetraktys · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Guilherme_Gaensly_-_Panorama_de_S%C3%A3o_Paulo_I%2C_Acervo_do_Museu_Paulista_da_USP.jpg/1280px-Guilherme_Gaensly_-_Panorama_de_S%C3%A3o_Paulo_I%2C_Acervo_do_Museu_Paulista_da_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Vista panorámica de São Paulo, epicentro de la agenda artística y literaria brasileña.",
+    "credit": "Foto: Guilherme Gaensly · Public domain"
   },
-  "cultural_pulse": "En el cruce entre memoria musical y nuevos lanzamientos, el investigador y escritor **Renato Gonçalves** repasó en el podcast [451 MHz](https://quatrocincoum.com.br/transcricao/podcast/transcricao-renato-goncalves-no-451-mhz/) las claves de su libro *Tuca: a cantora lésbica exilada da história*, publicado por O Sexo da Palavra. La biografía rescata la trayectoria de Tuca, cantautora que emergió en los festivales brasileños de los años sesenta, sufrió la censura de la dictadura militar y falleció a los 33 años. En el terreno de las grabaciones recientes, *Revista Cult* destacó en el artículo [Azeviche: a nova antropofagia musical](https://revistacult.uol.com.br/home/azeviche-a-nova-antropofagia-musical/) el estreno del sencillo *\"Mulher de Areia\"*, con participación de **Vânia Bastos** como anticipo del álbum *Zangão*.\n\nSobre los escenarios paulistanos, la edición 2026 del **Best of Blues & Rock Festival** recibió a [Chris Isaak](https://es.wikipedia.org/wiki/Chris_Isaak) en una noche que, según reseñó [Scream & Yell](https://screamyell.com.br/site/2026/11/22/chris-isaak-distribui-cancoes-tristes-e-rocks-em-noite-bonita-de-sabadao-sertanejo-em-sao-paulo/), trascendió el peso de *\"Wicked Game\"* —impulsada en 1990 por *Corazón salvaje* de David Lynch— para reivindicar su veta de rock cincuentón y baladas melancólicas. En el ámbito editorial, **Jeovanna Vieira** publicó [Quem sumiu com o Sol do céu?](https://quatrocincoum.com.br/entrevistas/literatura/literatura-infantojuvenil/era-uma-vez-o-fim-do-mundo/) bajo el sello Carambaia, un libro infantojuvenil que retrocede hasta el impacto del asteroide en Yucatán y la extinción de los dinosaurios no avianos, y *Revista Cult* difundió el ensayo *Um caracol como refúgio para uma mulher preta marajoara*, centrado en el territorio íntimo frente al racismo.\n\nLas salas y festivales independientes concentraron buena parte de la programación cinematográfica de la semana. El [Festival Mix Brasil](https://screamyell.com.br/site/2026/11/21/entrevista-marco-nguyen-e-simon-balteaux-de-jim-queen-a-animacao-onde-um-virus-faz-gays-virarem-heterossexuais/) agotó las entradas de *Jim Queen*, la animación de Marco Nguyen y Simon Balteaux sobre un virus que vuelve heterosexuales a los hombres gais, respaldada en la producción por Moby tras su paso por Cannes 2026. En Fortaleza, el **Cinema do Dragão** albergó la 20.ª edición de FOR RAINBOW junto al ciclo *Cinemas Negros em Perspectivas*, y en Porto Alegre la Cinemateca Capitólio inauguró una retrospectiva dedicada al cineasta español **Gonzalo García-Pelayo**.",
+  "cultural_pulse": "El reciente balance sobre los **mejores discos brasileños** desde la década de 1980, impulsado por votaciones de apasionados y reseñado en [TMDQA!](https://www.tenhomaisdiscosqueamigos.com/2026/11/29/melhores-discos-brasileiro-segundo-fas/), vuelve a poner sobre la mesa la persistencia de las corrientes sonoras que van desde el metal independiente hasta la renovación del rap urbano en los centros culturales del país. Esta cartografía sonora dialoga de manera directa con cruces internacionales singulares, tal como se aprecia en el acercamiento de la cantautora francesa Pomme a la bossa nova y al universo visual del Studio Ghibli durante la gestación de su álbum [La Forteresse](https://screamyell.com.br/site/2026/11/30/entrevista-um-papo-com-pomme-sobre-bossa-nova-studio-ghibli-e-seu-novo-album-la-forteresse/).\n\nEl sector editorial y las políticas públicas del libro atraviesan un periodo de debate legislativo y expansión territorial. Mientras la Comisión de Ciencia y Tecnología del Senado aprobó la prohibición de envoltorios plásticos en las publicaciones impresas según detalla el [Senado Federal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW9LUlNRZHBXOTh0REM1bkx2RGYzZDVRYXZyRDlkS1pwSkNTbC1TZkVkbXh5a2xNQ3h2enMxZFdNdDJVUTcxU0RnVlZ3SjY4MHNWcEl5VmoyUVByRG5CWHlGbFExU3JpOFB4RW5hdVpIZkZKNWFPdURaVUIxVUVFdGZZLWFCam11ZXlybWNXaGZaYXpwZllQWmRYbV9yUlEyV19hTGR4NWhPWXNPSWZId3hicUh6V3VWZllsaVhPWkp0YmxadHc?oc=5), las iniciativas comunitarias ganan terreno con ferias literarias como la LiterAna en Anápolis y el proyecto de la Secretaría de Hacienda de São Paulo, que distribuye **libros y cómics gratuitos** sobre fiscalidad y gestión pública [agenciasp.sp.gov.br](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTY1OGpfcXdhdHV3T3g0MjhoRFJBQkdYTkhPMGlDcVFpNkxFSHp5SDVpd1lnbW1oSDdqQ2NPVkNyME5MWmtMc3JUTTAzemd5QVotZUZTREZsX0lsa2h3cDVQUDNWWDU3Q2I0eEhKXzFYRzBLd0g4NmNUR25yb3JDQmw1cw?oc=5). Estas acciones reconfiguran el acceso cotidiano al texto más allá de los circuitos comerciales tradicionales.",
   "topics": [
     {
       "category": "Música",
-      "title": "Chris Isaak en São Paulo y Vânia Bastos en \"Mulher de Areia\"",
-      "summary": "En el Best of Blues & Rock Festival de São Paulo, Chris Isaak repasó su catálogo rockabilly y baladas más allá de \"Wicked Game\", según reseñó [Scream & Yell](https://screamyell.com.br/site/2026/11/22/chris-isaak-distribui-cancoes-tristes-e-rocks-em-noite-bonita-de-sabadao-sertanejo-em-sao-paulo/). En paralelo, la vocalista Vânia Bastos se sumó al sencillo \"Mulher de Areia\", adelanto del álbum Zangão."
+      "title": "Diálogos transatlánticos y bossa nova",
+      "summary": "La compositora francesa Pomme detalla su inmersión en la bossa nova y en la estética de Hayao Miyazaki, vinculando su reciente trabajo [La Forteresse](https://screamyell.com.br/site/2026/11/30/entrevista-um-papo-com-pomme-sobre-bossa-nova-studio-ghibli-e-seu-novo-album-la-forteresse/) con su paso por el circuito cultural paulista."
     },
     {
-      "category": "Libros",
-      "title": "La biografía de Tuca y la prehistoria según Jeovanna Vieira",
-      "summary": "En diálogo con [451 MHz](https://quatrocincoum.com.br/transcricao/podcast/transcricao-renato-goncalves-no-451-mhz/), Renato Gonçalves analizó Tuca: a cantora lésbica exilada da história (O Sexo da Palavra), sobre la compositora censurada por la dictadura. En narrativa infantojuvenil, Jeovanna Vieira lanzó Quem sumiu com o Sol do céu? por Carambaia."
+      "category": "Literatura",
+      "title": "Nuevos premios y ferias de letras",
+      "summary": "El escritor mineiro Túlio Pires Bragança se consagró ganador del Prêmio Caminhos de Literatura [Agência Brasil](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSnBTS2xFbXVINDFoWXNvUTl2d19URlRudWF4OHpqQXJ1MG93dWh0b19RWUpqZnVMaThyT0lubU1PTDAwdFZwWllDQkVyYXZJd2RSOVZaVDFMZkIwa3ZDcm5Bd1cwYWhudWMwU3EwLTdUSTB1TEdtVlhlaXZ5eTVkS2tnalFnNWFTVUw2TkQ5R1pJQlV2ZkUzTDdXdE01ZEFjVnJBNGtqNFR5SHN5UzhxWFFJNDRLLWlFWGlqc1dn?oc=5), reafirmando el dinamismo de la producción narrativa contemporánea fuera de los ejes axiales tradicionales."
     },
     {
       "category": "Cine",
-      "title": "\"Jim Queen\" en Mix Brasil, 20.º FOR RAINBOW y García-Pelayo en Porto Alegre",
-      "summary": "La animación Jim Queen, de Marco Nguyen y Simon Balteaux, agotó sus funciones en el [Festival Mix Brasil](https://screamyell.com.br/site/2026/11/21/entrevista-marco-nguyen-e-simon-balteaux-de-jim-queen-a-animacao-onde-um-virus-faz-gays-virarem-heterossexuais/). Además, el Cinema do Dragão de Fortaleza recibió el 20.º FOR RAINBOW y la Cinemateca Capitólio dedicó un ciclo a Gonzalo García-Pelayo."
+      "title": "Exhibiciones itinerantes y memoria",
+      "summary": "El IX Colóquio Internacional de Cinema e História en la Universidade Federal do Paraná [Universidade Federal do Paraná](https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXlLdmJEOWRCdkI3WWNUTFFsT3BCUTd3aVNfajgyVVRJM2Raa1VfYnI1eXJsaXZHTXdlTE5laDRRUEdPNVJpSC1MVThpNmRKR2hjdVFCOEhlXzNLRS0zam9raWRTYVBsMTFEUlhQS3pCRU8walN1UlJERnl0VkdQZ0x3WEVGb3Nmd2JqMHc4RHl4eU9FU3R1YVJ3OWlSTGhmMndWejhHZ2JQT0J6LTlmakNqTQ?oc=5) promueve debates académicos y proyecciones de realizadores locales centrados en la memoria regional."
     }
   ],
   "recommendation": {
-    "type": "Libro",
-    "title": "Tuca: a cantora lésbica exilada da história",
-    "creator": "Renato Gonçalves",
-    "context": "Rescata la obra y el exilio de Tuca, cantautora de los festivales de los sesenta censurada por la dictadura y borrada de la historia musical.",
-    "url": "https://quatrocincoum.com.br/transcricao/podcast/transcricao-renato-goncalves-no-451-mhz/"
+    "type": "Álbum",
+    "title": "La Forteresse",
+    "creator": "Pomme",
+    "context": "Un quinto disco de estudio marcado por la residencia japonesa de la artista y su descubrimiento de la bossa nova.",
+    "url": "https://screamyell.com.br/site/2026/11/30/entrevista-um-papo-com-pomme-sobre-bossa-nova-studio-ghibli-e-seu-novo-album-la-forteresse/"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2024-06-16_Spectacle_de_Pomme_aux_Francos_de_Montr%C3%A9al_18.jpg/960px-2024-06-16_Spectacle_de_Pomme_aux_Francos_de_Montr%C3%A9al_18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de la cantante y compositora francesa Pomme, cuyo quinto álbum refleja su reciente contacto con la bossa nova.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Scream & Yell",
-      "url": "https://screamyell.com.br/site/2026/11/22/chris-isaak-distribui-cancoes-tristes-e-rocks-em-noite-bonita-de-sabadao-sertanejo-em-sao-paulo/",
+      "name": "SCREAM & YELL",
+      "url": "https://screamyell.com.br/site/2026/11/30/entrevista-um-papo-com-pomme-sobre-bossa-nova-studio-ghibli-e-seu-novo-album-la-forteresse/",
       "paywalled": false
     },
     {
-      "name": "Revista Cult",
-      "url": "https://revistacult.uol.com.br/home/azeviche-a-nova-antropofagia-musical/",
+      "name": "TMDQA!",
+      "url": "https://www.tenhomaisdiscosqueamigos.com/2026/11/29/melhores-discos-brasileiro-segundo-fas/",
       "paywalled": false
     },
     {
-      "name": "Quatro cinco um",
-      "url": "https://quatrocincoum.com.br/transcricao/podcast/transcricao-renato-goncalves-no-451-mhz/",
+      "name": "Universidade Federal do Paraná",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXlLdmJEOWRCdkI3WWNUTFFsT3BCUTd3aVNfajgyVVRJM2Raa1VfYnI1eXJsaXZHTXdlTE5laDRRUEdPNVJpSC1MVThpNmRKR2hjdVFCOEhlXzNLRS0zam9raWRTYVBsMTFEUlhQS3pCRU8walN1UlJERnl0VkdQZ0x3WEVGb3Nmd2JqMHc4RHl4eU9FU3R1YVJ3OWlSTGhmMndWejhHZ2JQT0J6LTlmakNqTQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "Governo do Estado do Ceará",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVG9CMkhKOEUwRjVhOXJxY0psZFpzeGRCU2hwUmc5azBLSnRPdmEyWlJ1STBmOE9wT0ZIaktmMVJtUkVvYlNLdWNYS1o2aURRbUpsRDRJUXVZRi1Jdzd3dHNJaXFDUzBTS054Q3BUbGIwc2xiNWtDcHVwRDlIU0FENVMxd09IbXFrVmtBWVlLeDYwZmtEYkJ2dmpWYkYxNG9iNXRHQVp2UWdBYzBOUVJxeFRIdFNzN0tvbXZYR0t1eHRKR1JLQmJ5YWlQcktNdGJkM1hj?oc=5",
+      "name": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW9LUlNRZHBXOTh0REM1bkx2RGYzZDVRYXZyRDlkS1pwSkNTbC1TZkVkbXh5a2xNQ3h2enMxZFdNdDJVUTcxU0RnVlZ3SjY4MHNWcEl5VmoyUVByRG5CWHlGbFExU3JpOFB4RW5hdVpIZkZKNWFPdURaVUIxVUVFdGZZLWFCam11ZXlybWNXaGZaYXpwZllQWmRYbV9yUlEyV19hTGR4NWhPWXNPSWZId3hicUh6V3VWZllsaVhPWkp0YmxadHc?oc=5",
       "paywalled": false
     },
     {
-      "name": "Prefeitura de Porto Alegre",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMGNmOE85OEhKVzI2NFhqT1ctaFpDUFB5NzZlcFY4X2lzQjhjT2ZqZ0tuVTZkTjU2RXFZYzIxcld5QVBFdmt2X2J0N3JJNGV3dmY1S0xIaHJsaUQ3SFlBM1hLNUNpV19LQmYya0s5S1NsVnF1SENwdGpPQ1B5UTV4WkRSVHVBZm5JU0twY0RJc1dQQ1lRNlUydWRoaU9IZzRtSUdYNXVQMlhnSDFqR1pXNFV4bmhyZERyLVVSSWVNaUs?oc=5",
+      "name": "agenciasp.sp.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTY1OGpfcXdhdHV3T3g0MjhoRFJBQkdYTkhPMGlDcVFpNkxFSHp5SDVpd1lnbW1oSDdqQ2NPVkNyME5MWmtMc3JUTTAzemd5QVotZUZTREZsX0lsa2h3cDVQUDNWWDU3Q2I0eEhKXzFYRzBLd0g4NmNUR25yb3JDQmw1cw?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSnBTS2xFbXVINDFoWXNvUTl2d19URlRudWF4OHpqQXJ1MG93dWh0b19RWUpqZnVMaThyT0lubU1PTDAwdFZwWllDQkVyYXZJd2RSOVZaVDFMZkIwa3ZDcm5Bd1cwYWhudWMwU3EwLTdUSTB1TEdtVlhlaXZ5eTVkS2tnalFnNWFTVUw2TkQ5R1pJQlV2ZkUzTDdXdE01ZEFjVnJBNGtqNFR5SHN5UzhxWFFJNDRLLWlFWGlqc1dn?oc=5",
       "paywalled": false
     }
   ]

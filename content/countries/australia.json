@@ -3,58 +3,59 @@
   "country": "Australia",
   "continent": "Oceanía",
   "flag": "🇦🇺",
-  "updated_at": "2026-11-23T10:33:30.972Z",
-  "edition_week": "2026-W48",
-  "intro": "El adiós al icono musical **Molly Meldrum**, la emisión del drama televisivo *Shakedown* y los debates críticos de la revista *Overland* marcan la agenda cultural australiana.",
-  "cultural_pulse": "La escena musical de Australia despide a [Molly Meldrum](https://www.theguardian.com/music/2026/nov/23/molly-meldrum-music-industry-tributes), histórico presentador del mítico programa *[Countdown](https://es.wikipedia.org/wiki/Kate_Fischer))* de la cadena ABC, fallecido a los 83 años. Figura indiscutible en la promoción del rock y el pop australiano, su partida motivó tributos de artistas como Kate Ceberano e Ian Thorpe. A la vez, el sector discográfico nacional mantiene un firme **frente gremial** al rechazar las propuestas de exención parcial para el raspado de datos por parte de plataformas de inteligencia artificial.\n\nEn la pantalla chica, el estreno del drama **Shakedown** lleva a la ficción el impacto social del escándalo político Robodebt. La televisión australiana sufre también la muerte de la pionera [Henrietta Clark](https://www.screenhub.com.au/news/industry-news/vale-henrietta-clark-pioneering-play-school-producer-2711032/), productora histórica del programa infantil *Play School*. En contraste con el drama institucional, estudios locales como Ludo Studio, bajo la dirección creativa de [Daley Pearson](https://www.theguardian.com/tv-and-radio/2026/nov/20/how-australian-tv-took-over-the-world), celebran la proyección global del fenómeno animado *Bluey*.\n\nEl pensamiento y las letras independientes se articulan en el número 260 de la revista [Overland](https://overland.org.au/2026/11/a-natives-title/). Destaca el ensayo de la pensadora Hana Pera Aoake sobre las fricciones económicas del arte de las **Primeras Naciones**, además de la reflexión del poeta John Kinsella sobre la reapropiación estética como método de resistencia política.",
+  "updated_at": "2026-11-30T10:55:15.295Z",
+  "edition_week": "2026-W49",
+  "intro": "El debate sobre la economía del arte indígena, el impacto de Marvel Stadium y las nuevas políticas de programación en la televisión pública marcan la agenda cultural australiana.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Melbourne_yarra_twilight.jpg/1280px-Melbourne_yarra_twilight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Panorámica de Melbourne, epicentro de la escena musical y cultural en Australia.",
+    "credit": "Foto: Diliff · CC BY-SA 3.0"
+  },
+  "cultural_pulse": "La discusión en torno a la economía de la creación de las **Primeras Naciones** sacude el panorama literario y ensayístico australiano. En la más reciente edición de la revista **[Overland](https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/)**, voces como la de **Hana Pera Aoake** cuestionan las estructuras de un mercado desregulado que prioriza el individualismo por encima de la colectividad comunitaria, mientras que **John Kinsella** propone la desoriginalidad como un método poético de resistencia política. Este análisis crítico sobre las formas de producción artística resuena en un momento en que las instituciones culturales del país reconfiguran sus prioridades de contenido.\n\nEn el terreno audiovisual, los cambios estructurales en los medios públicos cobran fuerza tras el anuncio de la dirección de la **[ABC](https://www.screenhub.com.au/news/article/abc-to-close-abc-entertains-and-boost-drama-comedy-and-kids-content-2711220/)** de cerrar el sello ABC Entertains para duplicar su apuesta por la ficción dramática, la comedia y los contenidos infantiles originales. Esta reasignación de recursos busca blindar la producción local frente a la homogenización de las plataformas de streaming y revitalizar el tejido narrativo australiano.\n\nLa música en vivo y los grandes recintos vuelven a estar bajo escrutinio tras el incidente registrado en el Marvel Stadium de Melbourne durante el concierto de **[Harry Styles](https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium)**. El hecho reabre debates sobre la seguridad en las estructuras arquitectónicas de los estadios masivos y la gestión de grandes multitudes en los circuitos de giras internacionales que visitan Oceanía cada temporada.",
   "topics": [
     {
       "category": "Música",
-      "title": "Legado y despedida de Ian 'Molly' Meldrum",
-      "summary": "El fallecimiento del carismático presentador de *Countdown* conmueve a la escena musical australiana, recordando su papel central en la difusión de la cultura rock del país a través de [Molly Meldrum](https://www.theguardian.com/music/2026/nov/23/molly-meldrum-music-industry-tributes)."
+      "title": "La infraestructura del directo y los recintos masivos",
+      "summary": "El accidente ocurrido en el concierto de **[Harry Styles](https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium)** en el Marvel Stadium de Melbourne expone los riesgos de seguridad en las estructuras de los grandes estadios durante las visitas de estrellas internacionales a Australia."
     },
     {
-      "category": "Cine y Series",
-      "title": "El drama político de Robodebt llega a la pantalla con 'Shakedown'",
-      "summary": "La miniserie [Shakedown](https://www.screenhub.com.au/news/reviews/robodebt-drama-shakedown-captures-the-grief-and-anger-but-not-much-else-2711009/) aborda las consecuencias del escándalo administrativo australiano, mientras la industria reflexiona sobre la memoria televisiva del país."
+      "category": "Televisión",
+      "title": "Reestructuración en la televisión pública australiana",
+      "summary": "La directiva de la **[ABC](https://www.screenhub.com.au/news/article/abc-to-close-abc-entertains-and-boost-drama-comedy-and-kids-content-2711220/)** implementa un giro estratégico con el cierre de ABC Entertains para destinar mayores presupuestos a la producción propia de dramas, comedias y contenidos infantiles de calidad."
     },
     {
-      "category": "Libros",
-      "title": "Crítica cultural y poética en la edición 260 de Overland",
-      "summary": "La histórica revista [Overland](https://overland.org.au/2026/11/a-natives-title/) reúne reflexiones de Hana Pera Aoake y John Kinsella sobre la economía del arte indígena y las metodologías poéticas contemporáneas."
+      "category": "Literatura",
+      "title": "Debates sobre economía y creación indígena",
+      "summary": "El número 260 de la revista **[Overland](https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/)** publica ensayos incisivos que cuestionan el individualismo en el mercado del arte de las Primeras Naciones y plantean nuevas vías de resistencia poética."
     }
   ],
   "recommendation": {
-    "type": "Libro",
-    "title": "Overland #260",
+    "type": "Movimiento",
+    "title": "Overland Issue 260",
     "creator": "Varios autores",
-    "context": "Una entrega sustancial que explora la poesía contemporánea y el análisis crítico de la economía del arte indígena.",
-    "url": "https://overland.org.au/2026/11/a-natives-title/"
+    "context": "Una inmersión fundamental en los debates poéticos, políticos y económicos del arte indígena actual en Australia.",
+    "url": "https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/HarryStylesWembley170623_%2814_of_93%29_%2852982076132%29_%28cropped%29.jpg/960px-HarryStylesWembley170623_%2814_of_93%29_%2852982076132%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Harry Styles en directo, cuyo concierto reciente en Melbourne generó un intenso debate sobre seguridad en estadios.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
   },
   "sources": [
     {
-      "name": "Culture | The Guardian",
-      "url": "https://www.theguardian.com/music/2026/nov/23/molly-meldrum-music-industry-tributes",
+      "name": "Overland literary journal",
+      "url": "https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/",
       "paywalled": false
     },
     {
       "name": "ScreenHub Australia",
-      "url": "https://www.screenhub.com.au/news/reviews/robodebt-drama-shakedown-captures-the-grief-and-anger-but-not-much-else-2711009/",
+      "url": "https://www.screenhub.com.au/news/article/abc-to-close-abc-entertains-and-boost-drama-comedy-and-kids-content-2711220/",
       "paywalled": false
     },
     {
-      "name": "Overland literary journal",
-      "url": "https://overland.org.au/2026/11/a-natives-title/",
-      "paywalled": false
-    },
-    {
-      "name": "Culture | The Guardian",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/20/how-australian-tv-took-over-the-world",
-      "paywalled": false
-    },
-    {
-      "name": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDNMLUN5M3NYNnRvR0k0cVY2WGpVQWtuZm43NmlSU0tVYkxTLTU5QlVRSzJGYk1WWm1ZbHlvelh0UjZyZkZ2RUZTYkFaTFYyY0NrMmtYMnRiYjh4TlNKSV80Q3hhR2Q5LW5udkMyUDFfNHoxYzdTWlFnZFdiQTZ1eFhaYWVLU1ZFTkRfUWxDdTdGM3hySXhHUWZDNVVDdWZQRW1NMGJIa0Q3YURDU2JYWUVPaTk0NzNjdHhtZUx1ZTIxQlkzZXgyYWpUUFJ4OGEydUZr?oc=5",
+      "name": "The Guardian Australia Culture",
+      "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
       "paywalled": false
     }
   ]

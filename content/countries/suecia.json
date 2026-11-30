@@ -3,59 +3,64 @@
   "country": "Suecia",
   "continent": "Europa",
   "flag": "🇸🇪",
-  "updated_at": "2026-11-23T10:20:13.599Z",
-  "edition_week": "2026-W48",
-  "intro": "Per Gessle revive el histórico show de Roxette en Pekín, la serie Maffia con Peshang Rad llega al país y Suzanne Reuter canta junto a cinco clones de Ingmar Bergman.",
+  "updated_at": "2026-11-30T10:51:30.075Z",
+  "edition_week": "2026-W49",
+  "intro": "Gustaf Hammarsten encabezará la tradición de fin de año en Skansen mientras Pustervik lidera el debate sobre la supervivencia de los clubes de música en Suecia.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Per_Gessle%2C_Bokm%C3%A4ssan_2014_1.jpg/1280px-Per_Gessle%2C_Bokm%C3%A4ssan_2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Per Gessle recuerda el concierto de Roxette en Pekín de 1995 en la nueva serie documental de SVT.",
-    "credit": "Foto: Albin Olsson · CC BY-SA 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Skansen%2C_Stockholm_%28by_Pudelek%29_1.JPG/1280px-Skansen%2C_Stockholm_%28by_Pudelek%29_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "El parque histórico de Skansen en Estocolmo, escenario del tradicional recital de fin de año.",
+    "credit": "Foto: Pudelek · CC BY-SA 4.0"
   },
-  "cultural_pulse": "**Per Gessle** reconstruye en [Per och Marie: historien om Roxette](https://www.svt.se/kultur/per-gessle-om-historiska-konserten-i-peking-marklig-upplevelse) el concierto que [Roxette](https://es.wikipedia.org/wiki/Roxette) dio en Pekín en 1995. Como segunda banda occidental en tocar en China, enfrentaron guardias en primera fila y la orden de que nadie bailara, hasta que la reacción del público desbordó las restricciones. En la ficción televisiva, tras año y medio de espera desde su estreno internacional por la quiebra financiera de Viaplay, debuta en Suecia la serie policial [Maffia](https://www.svt.se/kultur/recension-maffia) con **Peshang Rad** al frente del reparto.\n\n**Suzanne Reuter** protagoniza la puesta sueca del musical [Sommarnattens leende](http://api.sr.se/api/radio/radio.aspx?type=db&id=10357750&codingformat=.m4a&metafile=m3u), adaptación de Stephen Sondheim sobre la película de Ingmar Bergman, escoltada por un coro insólito: cinco copias del propio cineasta en escena. Con otro registro físico y dramático, la compañía nacional **Riksteatern** gira por el país con [Marklyft](http://api.sr.se/api/radio/radio.aspx?type=db&id=10358098&codingformat=.m4a&metafile=m3u), un montaje que la crítica de Kulturnytt destaca por la fuerza con la que interpela al espectador.\n\nLa memoria literaria pasa por **Isabella Nilsson**, quien ganó en 2009 el certamen juvenil [Lilla Augustpriset](http://api.sr.se/api/radio/radio.aspx?type=db&id=10358914&codingformat=.m4a&metafile=m3u) y recuerda cómo aquel reconocimiento le abrió puertas inmediatas —«tenía todo un fajo de tarjetas de visita»— antes de consolidar su trayectoria. Junto al repunte en la venta de libros en Suecia, investigadores de la **Universidad de Estocolmo** examinan cómo los lectores abordan e interpretan hoy la literatura electrónica.",
+  "cultural_pulse": "La encrucijada financiera de las salas de conciertos independientes en Suecia reabre el debate sobre la sostenibilidad del circuito musical alternativo. Valter Nilsson, desde el histórico escenario de [Pustervik](http://api.sr.se/api/radio/radio.aspx?type=db&id=10363006&codingformat=.m4a&metafile=m3u) en Gotemburgo, advierte sobre la **concentración de audiencias** en estadios masivos y macroeventos, una dinámica que estrangula los pequeños clubes de música en vivo. Al mismo tiempo, la organización de derechos de autor [STIM](https://www.svt.se/kultur/nu-kommer-alla-jullatar-stims-lista-pa-de-mest-populara) publicó su balance festivo anual, ratificando el alcance internacional del pop nórdico gracias al éxito del productor **Ilya Salmanzadeh**, coautor de *Santa Tell Me*.\n\nEn el terreno de las artes escénicas y la tradición nacional, el actor [Gustaf Hammarsten](https://es.wikipedia.org/wiki/Gustaf_Hammarsten) —reconocido por su trayectoria en largometrajes como *Tillsammans* de Lukas Moodysson y producciones como *Våra vänners liv*— ha sido confirmado por la cadena pública [SVT Nyheter](https://www.svt.se/kultur/han-ringer-in-nyaret-pa-skansen) para dar lectura al poema clásico *Nyårsklockan* en el parque histórico de [Skansen](https://es.wikipedia.org/wiki/Skansen). En las artes visuales, la fotógrafa [Julia Fullerton-Batten](http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u) contrapone su célebre obra *Cadillac* a la automatización digital, defendiendo la **narrativa visual compleja** y la escenografía física construida a lo largo de meses.",
   "topics": [
     {
       "category": "Música",
-      "title": "Roxette en Pekín 1995: la crónica de Per Gessle",
-      "summary": "En la serie documental [Per och Marie: historien om Roxette](https://www.svt.se/kultur/per-gessle-om-historiska-konserten-i-peking-marklig-upplevelse), Per Gessle repasa el recital que el dúo sueco ofreció en China en 1995 bajo estricta vigilancia y prohibición de bailar, hasta que la respuesta del público desbordó el protocolo."
+      "title": "La encrucijada del circuito en vivo",
+      "summary": "El programador Valter Nilsson del club [Pustervik](http://api.sr.se/api/radio/radio.aspx?type=db&id=10363006&codingformat=.m4a&metafile=m3u) plantea soluciones urgentes ante la migración masiva de público hacia grandes estadios."
+    },
+    {
+      "category": "Exhibiciones",
+      "title": "Fotografía escenificada vs. IA",
+      "summary": "La fotógrafa [Julia Fullerton-Batten](http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u) expone el proceso artesanal tras obras como 'Cadillac' frente a la inmediatez algorítmica."
     },
     {
       "category": "Cine y Series",
-      "title": "El esperado desembarco sueco de Maffia",
-      "summary": "Protagonizada por Peshang Rad, la serie policial [Maffia](https://www.svt.se/kultur/recension-maffia) logra finalmente emitirse en Suecia dieciocho meses después de su estreno internacional, tras superar los retrasos provocados por el colapso financiero de Viaplay."
-    },
-    {
-      "category": "Teatro",
-      "title": "Cinco Ingmar Bergman para Suzanne Reuter",
-      "summary": "La actriz Suzanne Reuter lidera el montaje sueco de [Sommarnattens leende](http://api.sr.se/api/radio/radio.aspx?type=db&id=10357750&codingformat=.m4a&metafile=m3u), musical de Stephen Sondheim basado en el filme de Ingmar Bergman, con un coro formado por cinco réplicas del director, y Riksteatern gira con Marklyft."
+      "title": "El catálogo sonoro de 007",
+      "summary": "La publicación cultural [GAFFA](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzNqZ0tNXzZ2YnI5Z25tVnNjU2NvUFRqZkVmZFhXUk9jNk1TOUVkZW1NSU1aNTRhSW1oRVp3QTFHYWRtdU5IWWNtLTZvcXlMb0FTb3ltYklEZFlmdEdIZmhxaGJNbXB6b054RGpqVjNDa1AwWldWd1dsUkVxYndkNjN1Q1dtOFFNRVJmVzlMSmI0a0p5Z1hLRE0wMTc?oc=5) clasifica y analiza de la peor a la mejor las 25 canciones originales de la saga cinematográfica de James Bond."
     }
   ],
   "recommendation": {
-    "type": "Obra teatral",
-    "title": "Sommarnattens leende",
-    "creator": "Stephen Sondheim",
-    "context": "La versión sueca del musical inspirado en Bergman suma a Suzanne Reuter y un coro de cinco clones del cineasta.",
-    "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10357750&codingformat=.m4a&metafile=m3u"
+    "type": "Exposición",
+    "title": "Cadillac",
+    "creator": "Julia Fullerton-Batten",
+    "context": "Una ambiciosa composición fotográfica que reivindica la producción escénica física y minuciosa.",
+    "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Reuters.london.arp.jpg/960px-Reuters.london.arp.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La actriz Suzanne Reuter protagoniza el montaje sueco del musical Sommarnattens leende junto a cinco copias de Ingmar Bergman.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Gustaf_Hammarsten_in_Aug_2014-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El actor sueco Gustaf Hammarsten, seleccionado para recitar el tradicional poema Nyårsklockan en Skansen.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "SVT Kultur",
-      "url": "https://www.svt.se/kultur/per-gessle-om-historiska-konserten-i-peking-marklig-upplevelse",
+      "name": "Kultur | SVT Nyheter",
+      "url": "https://www.svt.se/kultur/han-ringer-in-nyaret-pa-skansen",
+      "paywalled": false
+    },
+    {
+      "name": "GAFFA Sverige",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzNqZ0tNXzZ2YnI5Z25tVnNjU2NvUFRqZkVmZFhXUk9jNk1TOUVkZW1NSU1aNTRhSW1oRVp3QTFHYWRtdU5IWWNtLTZvcXlMb0FTb3ltYklEZFlmdEdIZmhxaGJNbXB6b054RGpqVjNDa1AwWldWd1dsUkVxYndkNjN1Q1dtOFFNRVJmVzlMSmI0a0p5Z1hLRE0wMTc?oc=5",
       "paywalled": false
     },
     {
       "name": "Sveriges Radio Kulturnytt",
-      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10357750&codingformat=.m4a&metafile=m3u",
+      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u",
       "paywalled": false
     },
     {
-      "name": "Stockholms universitet",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd2RxMUt3UHNyTWdWQWZEUzktZGxCNXBBTWp4Vm1aQnJyQW1abWZ0RXNfQUxhWnFxTGNZbUZaMkVQZ2Q3QTA0d3RXRU1yX25QU3RERUM1SUJvdFJ4RWhsWjRVSTRybVlMNktoMlMyNmVOMTYzZjhyNU81dGRPMTFVYkR4WVVPalpNZHNFZnQ0ZU9KMVVIbXhVVHFsekhCbHVRMVpuMG5wTlNhMkRCV2hGWjUyWlVzN2pSLU9YVFVoYXh0aWxuZTltQV95TzExRXZkRE9UUGhncm8xNjVEeUQ0?oc=5",
+      "name": "Sveriges Radio Kulturnytt",
+      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10363006&codingformat=.m4a&metafile=m3u",
       "paywalled": false
     }
   ]
