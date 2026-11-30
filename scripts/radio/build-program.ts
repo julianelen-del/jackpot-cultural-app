@@ -126,6 +126,136 @@ const BAD_VIDEO_TERMS = [
   "#shorts",
 ];
 
+const NON_MUSIC_ENTITIES = new Set([
+  "berlin",
+  "londres",
+  "london",
+  "paris",
+  "nueva york",
+  "new york",
+  "los angeles",
+  "chicago",
+  "buenos aires",
+  "cordoba",
+  "rosario",
+  "la plata",
+  "sao paulo",
+  "rio de janeiro",
+  "porto alegre",
+  "madrid",
+  "barcelona",
+  "sevilla",
+  "bilbao",
+  "roma",
+  "rome",
+  "milan",
+  "milano",
+  "napoles",
+  "tokio",
+  "tokyo",
+  "kioto",
+  "kyoto",
+  "seul",
+  "seoul",
+  "mumbai",
+  "bombay",
+  "delhi",
+  "nueva delhi",
+  "lagos",
+  "johannesburgo",
+  "johannesburg",
+  "ciudad del cabo",
+  "cape town",
+  "sidney",
+  "sydney",
+  "melbourne",
+  "auckland",
+  "wellington",
+  "dublin",
+  "lisboa",
+  "lisbon",
+  "bruselas",
+  "brussels",
+  "amberes",
+  "antwerp",
+  "amsterdam",
+  "rotterdam",
+  "varsovia",
+  "warsaw",
+  "cracovia",
+  "reikiavik",
+  "reykjavik",
+  "santiago",
+  "valparaiso",
+  "bogota",
+  "medellin",
+  "montevideo",
+  "estocolmo",
+  "stockholm",
+  "gotemburgo",
+  "toronto",
+  "montreal",
+  "vancouver",
+  "guadalajara",
+  "monterrey",
+  "tijuana",
+  "munich",
+  "hamburgo",
+  "hamburg",
+  "colonia",
+  "stuttgart",
+  "manchester",
+  "liverpool",
+  "bristol",
+  "glasgow",
+  "edimburgo",
+  "edinburgh",
+  "blackpool",
+  "mayfair",
+  "escocia",
+  "scotland",
+  "inglaterra",
+  "england",
+  "europa",
+  "america",
+  "asia",
+  "africa",
+  "oceania",
+  "national gallery",
+  "royal academy",
+  "berlinale",
+  "defa",
+  "bbc",
+  "bbc radio",
+  "nme",
+  "mubi",
+  "front row",
+  "pitchfork",
+  "rolling stone",
+  "the guardian",
+  "new yorker",
+  "le monde",
+  "pagina 12",
+  "clarin",
+  "folha",
+  "spotify",
+  "youtube",
+  "netflix",
+  "musica",
+  "cine",
+  "series",
+  "libros",
+  "teatro",
+  "exhibiciones",
+  "festivales",
+  "el",
+  "la",
+  "los",
+  "las",
+  "en",
+  "ademas",
+]);
+
 function sleep(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -137,6 +267,44 @@ function normalizeKey(text: string): string {
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
+}
+
+function isBlockedMusicEntity(name: string): boolean {
+  const norm = normalizeKey(name);
+  if (!norm || norm.length < 2) return true;
+  if (NON_MUSIC_ENTITIES.has(norm)) return true;
+  if (/^(el|la|los|las|de|del|the|a|an)\s+/i.test(norm) && norm.length < 7) {
+    return true;
+  }
+  return false;
+}
+
+function matchesExpectedMetadata(
+  youtubeTitle: string,
+  channelName: string,
+  expectedArtist: string,
+  expectedTitle?: string
+): boolean {
+  const hay = normalizeKey(`${youtubeTitle} ${channelName}`);
+  const artistTokens = normalizeKey(expectedArtist)
+    .split(" ")
+    .filter((t) => t.length >= 3);
+  const titleTokens = expectedTitle
+    ? normalizeKey(expectedTitle)
+        .split(" ")
+        .filter((t) => t.length >= 3)
+    : [];
+
+  const artistHit =
+    artistTokens.length === 0 ||
+    artistTokens.some((tok) => hay.includes(tok));
+  const titleHit =
+    titleTokens.length === 0 || titleTokens.some((tok) => hay.includes(tok));
+
+  if (expectedTitle) {
+    return artistHit && titleHit;
+  }
+  return artistHit;
 }
 
 function extractVideoIdFromUrl(rawUrl: string): string | null {
@@ -296,7 +464,8 @@ async function searchPipedFallback(
 
 async function resolveVerifiedYouTubeTrack(
   query: string,
-  expectedArtist: string
+  expectedArtist: string,
+  expectedTitle?: string
 ): Promise<{ videoId: string; youtubeTitle: string; channelName: string } | null> {
   let candidates = await searchYouTubeHtml(query);
   if (candidates.length === 0) {
@@ -316,15 +485,24 @@ async function resolveVerifiedYouTubeTrack(
     return bMatch - aMatch;
   });
 
-  for (const cand of sorted.slice(0, 3)) {
+  for (const cand of sorted.slice(0, 4)) {
     const oembed = await verifyYouTubeOEmbed(cand.videoId);
-    if (oembed) {
-      return {
-        videoId: cand.videoId,
-        youtubeTitle: oembed.title,
-        channelName: oembed.authorName,
-      };
+    if (!oembed) continue;
+    if (
+      !matchesExpectedMetadata(
+        oembed.title,
+        oembed.authorName,
+        expectedArtist,
+        expectedTitle
+      )
+    ) {
+      continue;
     }
+    return {
+      videoId: cand.videoId,
+      youtubeTitle: oembed.title,
+      channelName: oembed.authorName,
+    };
   }
 
   return null;
@@ -356,9 +534,11 @@ function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
     edition.recommendation.type === "Álbum" ||
     edition.recommendation.type === "Artista"
   ) {
-    candidates.push(
-      `${edition.recommendation.creator} ${edition.recommendation.title}`
-    );
+    if (!isBlockedMusicEntity(edition.recommendation.creator)) {
+      candidates.push(
+        `${edition.recommendation.creator} ${edition.recommendation.title}`
+      );
+    }
   }
 
   const musicTopics = edition.topics.filter((t) =>
@@ -374,7 +554,14 @@ function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
 
   for (const bold of boldMatches) {
     const norm = normalizeKey(bold);
-    if (!norm || norm === countryNorm || sourceNames.has(norm)) continue;
+    if (
+      !norm ||
+      norm === countryNorm ||
+      sourceNames.has(norm) ||
+      isBlockedMusicEntity(bold)
+    ) {
+      continue;
+    }
     if (/(gallery|academy|museo|teatro|editorial|festival|prensa)/i.test(norm)) {
       continue;
     }
@@ -395,7 +582,7 @@ function extractMusicCandidatesFromEdition(edition: CountryEdition): string[] {
         norm.length < 3 ||
         norm === countryNorm ||
         sourceNames.has(norm) ||
-        /^(el|la|los|las|en|ademas|nme|bbc|mubi|front row)$/i.test(norm)
+        isBlockedMusicEntity(cap)
       ) {
         continue;
       }
@@ -410,13 +597,19 @@ async function resolveWeeklyEditionMusic(
   edition: CountryEdition,
   existingRecent: RadioTrack[]
 ): Promise<{ episodeTrack: RadioTrack | null; updatedRecent: RadioTrack[] }> {
-  const alreadyThisWeek = existingRecent.filter((t) =>
+  const sanitizedRecent = existingRecent.filter(
+    (t) =>
+      !isBlockedMusicEntity(t.artist) &&
+      !normalizeKey(t.youtubeTitle).includes("take my breath away")
+  );
+
+  const alreadyThisWeek = sanitizedRecent.filter((t) =>
     t.episodeContext?.startsWith(edition.edition_week)
   );
   if (alreadyThisWeek.length > 0) {
     return {
       episodeTrack: alreadyThisWeek[0],
-      updatedRecent: existingRecent,
+      updatedRecent: sanitizedRecent,
     };
   }
 
@@ -446,10 +639,10 @@ async function resolveWeeklyEditionMusic(
   const queries = extractMusicCandidatesFromEdition(edition);
   const resolvedChunk = await Promise.all(
     queries.slice(0, 4).map(async (q, idx) => {
-      const found = await resolveVerifiedYouTubeTrack(
-        `${q} official video OR official audio`,
-        q
-      );
+      const searchTerms = q.includes(" ")
+        ? `${q} official video OR official audio`
+        : `${q} ${edition.country} music official`;
+      const found = await resolveVerifiedYouTubeTrack(searchTerms, q);
       if (!found) return null;
       return {
         id: `rec-${edition.slug}-${edition.edition_week}-${idx}`,
@@ -476,7 +669,7 @@ async function resolveWeeklyEditionMusic(
 
   const seenVideo = new Set<string>();
   const mergedRecent: RadioTrack[] = [];
-  for (const tr of [...discovered, ...existingRecent]) {
+  for (const tr of [...discovered, ...sanitizedRecent]) {
     if (seenVideo.has(tr.videoId)) continue;
     seenVideo.add(tr.videoId);
     mergedRecent.push(tr);
@@ -513,10 +706,19 @@ async function main() {
   if (!refreshAll && previousProgram?.catalogByCountry) {
     for (const [slug, list] of Object.entries(previousProgram.catalogByCountry)) {
       for (const tr of list) {
-        prevTracksIndex.set(
-          `${slug}::${normalizeKey(tr.artist)}::${normalizeKey(tr.title)}`,
-          tr
-        );
+        if (
+          matchesExpectedMetadata(
+            tr.youtubeTitle,
+            tr.channelName,
+            tr.artist,
+            tr.title
+          )
+        ) {
+          prevTracksIndex.set(
+            `${slug}::${normalizeKey(tr.artist)}::${normalizeKey(tr.title)}`,
+            tr
+          );
+        }
       }
     }
   }
@@ -544,11 +746,12 @@ async function main() {
 
           const found = await resolveVerifiedYouTubeTrack(
             `${entry.artist} ${entry.title} official`,
-            entry.artist
+            entry.artist,
+            entry.title
           );
           if (!found) {
             console.warn(
-              `    ✗ [${cfg.country}] Sin video incrustable: ${entry.artist} — ${entry.title}`
+              `    ✗ [${cfg.country}] Sin video válido: ${entry.artist} — ${entry.title}`
             );
             return null;
           }
@@ -668,7 +871,7 @@ async function main() {
     )
       ? {
           id: `sep-musica-${key}`,
-          label: `Presentación musical · ${ep.subtitle || primaryCfg?.country || key}`,
+          label: `Jackpot Cultural · Música de ${ep.subtitle || primaryCfg?.country || key}`,
           audioUrl: `/audio/${musicBumperFile}`,
         }
       : null;
@@ -689,7 +892,7 @@ async function main() {
     });
 
     console.log(
-      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones en reserva${musicBumper ? " + separador musical" : ""}`
+      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones en reserva${musicBumper ? " + separador de país" : ""}`
     );
   }
 

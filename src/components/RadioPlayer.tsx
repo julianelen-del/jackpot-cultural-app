@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import {
   Disc3,
@@ -17,267 +17,7 @@ import {
   Volume2,
   VolumeX,
 } from "lucide-react";
-
-export interface RadioEpisodeMeta {
-  id: string;
-  key: string;
-  week: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  pubDate: string;
-  fileName: string;
-  cardFileName?: string;
-  bytes: number;
-  durationSec: number;
-  countries: string[];
-  headlines?: string[];
-}
-
-export interface RadioTrack {
-  id: string;
-  videoId: string;
-  artist: string;
-  title: string;
-  youtubeTitle: string;
-  channelName: string;
-  countrySlug: string;
-  countryName: string;
-  countryFlag: string;
-  isClassic?: boolean;
-  episodeContext?: string;
-}
-
-export interface RadioBumper {
-  id: string;
-  label: string;
-  audioUrl: string;
-}
-
-export interface RadioCountryBlock {
-  key: string;
-  label: string;
-  flag: string;
-  week: string;
-  isWorldRoundup: boolean;
-  countries: string[];
-  coverImageUrl?: string;
-  coverCaption?: string;
-  episode: RadioEpisodeMeta;
-  musicBumper?: RadioBumper | null;
-  episodeTrack: RadioTrack | null;
-  countryTracks: RadioTrack[];
-}
-
-export interface RadioProgram {
-  generatedAt: string;
-  bumpers: RadioBumper[];
-  blocks: RadioCountryBlock[];
-  allEpisodes: RadioEpisodeMeta[];
-  catalogByCountry: Record<string, RadioTrack[]>;
-  recentByCountry?: Record<string, RadioTrack[]>;
-}
-
-type QueueItemKind = "bumper" | "episode" | "episode-track" | "country-track";
-
-interface QueueItem {
-  uid: string;
-  kind: QueueItemKind;
-  blockKey: string;
-  blockLabel: string;
-  blockFlag: string;
-  countrySlug: string;
-  title: string;
-  subtitle: string;
-  audioUrl?: string;
-  videoId?: string;
-  imageUrl?: string;
-  imageCaption?: string;
-  episodeContext?: string;
-  isClassic?: boolean;
-  durationHintSec?: number;
-}
-
-interface YTPlayerInstance {
-  loadVideoById: (videoId: string) => void;
-  cueVideoById: (videoId: string) => void;
-  playVideo: () => void;
-  pauseVideo: () => void;
-  stopVideo: () => void;
-  seekTo: (seconds: number, allowSeekAhead: boolean) => void;
-  getCurrentTime: () => number;
-  getDuration: () => number;
-  mute: () => void;
-  unMute: () => void;
-  destroy: () => void;
-}
-
-interface YTGlobal {
-  Player: new (
-    elementId: string,
-    options: {
-      height?: string | number;
-      width?: string | number;
-      videoId?: string;
-      playerVars?: Record<string, number | string>;
-      events?: {
-        onReady?: () => void;
-        onStateChange?: (event: { data: number }) => void;
-        onError?: (event: { data: number }) => void;
-      };
-    }
-  ) => YTPlayerInstance;
-  PlayerState?: {
-    ENDED: number;
-    PLAYING: number;
-    PAUSED: number;
-  };
-}
-
-declare global {
-  interface Window {
-    YT?: YTGlobal;
-    onYouTubeIframeAPIReady?: () => void;
-  }
-}
-
-function shuffleCopy<T>(items: T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
-function pickTracksForBlock(
-  pool: RadioTrack[],
-  count: number
-): RadioTrack[] {
-  if (pool.length === 0) return [];
-  const modern = shuffleCopy(pool.filter((t) => !t.isClassic));
-  const classics = shuffleCopy(pool.filter((t) => t.isClassic));
-
-  const picked: RadioTrack[] = modern.slice(0, count);
-  if (classics.length > 0 && picked.length >= 3) {
-    const replaceIdx = Math.min(2, picked.length - 1);
-    picked.splice(replaceIdx, picked.length >= count ? 1 : 0, classics[0]);
-  } else if (picked.length < count && classics.length > 0) {
-    picked.push(classics[0]);
-  }
-  return picked.slice(0, count);
-}
-
-function ytThumbUrl(videoId: string): string {
-  return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
-}
-
-function buildQueueFromBlocks(
-  blocks: RadioCountryBlock[],
-  bumpers: RadioBumper[],
-  startBlockIndex: number
-): QueueItem[] {
-  if (blocks.length === 0) return [];
-
-  const rotatedBlocks = [
-    ...blocks.slice(startBlockIndex),
-    ...blocks.slice(0, startBlockIndex),
-  ];
-
-  const queue: QueueItem[] = [];
-  let bumperCursor = 0;
-
-  rotatedBlocks.forEach((block, blockIdx) => {
-    const primarySlug = block.countries[0] || block.key;
-    const blockImage = block.coverImageUrl || "/podcast-cover.png";
-
-    if (bumpers.length > 0) {
-      const bumper = bumpers[bumperCursor % bumpers.length];
-      bumperCursor++;
-      queue.push({
-        uid: `b-${block.key}-${blockIdx}-${bumper.id}`,
-        kind: "bumper",
-        blockKey: block.key,
-        blockLabel: block.label,
-        blockFlag: block.flag,
-        countrySlug: primarySlug,
-        title: "Jackpot Cultural Radio",
-        subtitle: bumper.label,
-        audioUrl: bumper.audioUrl,
-        imageUrl: blockImage,
-        imageCaption: block.coverCaption || block.episode.description,
-      });
-    }
-
-    queue.push({
-      uid: `ep-${block.key}-${blockIdx}-${block.episode.id}`,
-      kind: "episode",
-      blockKey: block.key,
-      blockLabel: block.label,
-      blockFlag: block.flag,
-      countrySlug: primarySlug,
-      title: block.episode.title,
-      subtitle: block.episode.description,
-      audioUrl: `/podcast/${block.episode.fileName}`,
-      imageUrl: blockImage,
-      imageCaption: block.coverCaption || block.episode.description,
-      durationHintSec: block.episode.durationSec,
-    });
-
-    if (block.musicBumper) {
-      queue.push({
-        uid: `mb-${block.key}-${blockIdx}-${block.musicBumper.id}`,
-        kind: "bumper",
-        blockKey: block.key,
-        blockLabel: block.label,
-        blockFlag: block.flag,
-        countrySlug: primarySlug,
-        title: `Música de ${block.label}`,
-        subtitle: block.musicBumper.label,
-        audioUrl: block.musicBumper.audioUrl,
-        imageUrl: blockImage,
-        imageCaption: block.coverCaption || block.episode.description,
-      });
-    }
-
-    if (block.episodeTrack) {
-      const tr = block.episodeTrack;
-      queue.push({
-        uid: `eptr-${block.key}-${blockIdx}-${tr.videoId}`,
-        kind: "episode-track",
-        blockKey: block.key,
-        blockLabel: block.label,
-        blockFlag: block.flag,
-        countrySlug: tr.countrySlug || primarySlug,
-        title: tr.title,
-        subtitle: tr.artist,
-        videoId: tr.videoId,
-        imageUrl: ytThumbUrl(tr.videoId),
-        episodeContext: tr.episodeContext,
-      });
-    }
-
-    const desiredTracks = blockIdx % 2 === 0 ? 6 : 5;
-    const picked = pickTracksForBlock(block.countryTracks, desiredTracks);
-    picked.forEach((tr, idx) => {
-      queue.push({
-        uid: `cat-${block.key}-${blockIdx}-${idx}-${tr.videoId}`,
-        kind: "country-track",
-        blockKey: block.key,
-        blockLabel: block.label,
-        blockFlag: block.flag,
-        countrySlug: tr.countrySlug || primarySlug,
-        title: tr.title,
-        subtitle: `${tr.artist} · ${tr.countryFlag} ${tr.countryName}`,
-        videoId: tr.videoId,
-        imageUrl: ytThumbUrl(tr.videoId),
-        isClassic: tr.isClassic,
-      });
-    });
-  });
-
-  return queue;
-}
+import { useRadio, type QueueItemKind } from "./RadioProvider";
 
 function formatClock(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds < 0) return "00:00";
@@ -311,370 +51,38 @@ function kindBadgeLabel(kind: QueueItemKind): string {
   }
 }
 
-interface RadioPlayerProps {
-  program: RadioProgram;
-}
+export function RadioPlayer() {
+  const {
+    program,
+    queue,
+    currentIndex,
+    currentItem,
+    currentBlockQueue,
+    selectedBlockKey,
+    isPlaying,
+    isMuted,
+    isYouTubeItem,
+    currentTime,
+    duration,
+    statusNotice,
+    togglePlay,
+    prevTrack,
+    advanceNext,
+    nextCountry,
+    selectBlock,
+    playArchiveEpisode,
+    playQueueIndex,
+    seek,
+    toggleMute,
+    registerVideoSlot,
+  } = useRadio();
 
-export function RadioPlayer({ program }: RadioPlayerProps) {
-  const [selectedBlockKey, setSelectedBlockKey] = useState<string>(
-    program.blocks[0]?.key || ""
-  );
-  const [queue, setQueue] = useState<QueueItem[]>(() =>
-    buildQueueFromBlocks(program.blocks, program.bumpers, 0)
-  );
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(false);
-  const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(0);
-  const [ytReady, setYtReady] = useState(false);
-  const [statusNotice, setStatusNotice] = useState<string | null>(null);
-
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const ytPlayerRef = useRef<YTPlayerInstance | null>(null);
-  const currentIndexRef = useRef(currentIndex);
-  const queueRef = useRef(queue);
-  const isPlayingRef = useRef(isPlaying);
-  const isMutedRef = useRef(isMuted);
-
-  currentIndexRef.current = currentIndex;
-  queueRef.current = queue;
-  isPlayingRef.current = isPlaying;
-  isMutedRef.current = isMuted;
-
-  const currentItem = queue[currentIndex] || null;
-  const isYouTubeItem =
-    currentItem?.kind === "episode-track" ||
-    currentItem?.kind === "country-track";
-
-  const advanceNext = useCallback(() => {
-    const q = queueRef.current;
-    if (q.length === 0) return;
-    const nextIdx = currentIndexRef.current + 1;
-    setCurrentTime(0);
-    setDuration(0);
-    setStatusNotice(null);
-
-    if (nextIdx >= q.length) {
-      const rebuilt = buildQueueFromBlocks(program.blocks, program.bumpers, 0);
-      setQueue(rebuilt);
-      setCurrentIndex(0);
-      setSelectedBlockKey(rebuilt[0]?.blockKey || "");
-      return;
-    }
-
-    setCurrentIndex(nextIdx);
-    const nextItem = q[nextIdx];
-    if (nextItem) {
-      setSelectedBlockKey(nextItem.blockKey);
-    }
-  }, [program.blocks, program.bumpers]);
-
-  const advanceRef = useRef(advanceNext);
-  advanceRef.current = advanceNext;
+  const slotRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    if (typeof window === "undefined") return;
-
-    const initPlayer = () => {
-      if (ytPlayerRef.current || !window.YT?.Player) return;
-      const el = document.getElementById("jc-youtube-player");
-      if (!el) return;
-
-      ytPlayerRef.current = new window.YT.Player("jc-youtube-player", {
-        width: "100%",
-        height: "100%",
-        playerVars: {
-          autoplay: 0,
-          controls: 1,
-          modestbranding: 1,
-          rel: 0,
-          playsinline: 1,
-        },
-        events: {
-          onReady: () => {
-            setYtReady(true);
-            if (isMutedRef.current) {
-              ytPlayerRef.current?.mute();
-            }
-          },
-          onStateChange: (event) => {
-            if (event.data === 0 && isPlayingRef.current) {
-              advanceRef.current();
-            }
-          },
-          onError: () => {
-            if (isPlayingRef.current) {
-              setStatusNotice(
-                "Video no disponible en tu región; pasando al siguiente tema..."
-              );
-              window.setTimeout(() => {
-                advanceRef.current();
-              }, 1200);
-            }
-          },
-        },
-      });
-    };
-
-    if (window.YT?.Player) {
-      initPlayer();
-    } else {
-      const prevCallback = window.onYouTubeIframeAPIReady;
-      window.onYouTubeIframeAPIReady = () => {
-        if (prevCallback) prevCallback();
-        initPlayer();
-      };
-      if (!document.getElementById("jc-yt-iframe-api")) {
-        const tag = document.createElement("script");
-        tag.id = "jc-yt-iframe-api";
-        tag.src = "https://www.youtube.com/iframe_api";
-        document.body.appendChild(tag);
-      }
-    }
-
-    return () => {
-      if (ytPlayerRef.current) {
-        try {
-          ytPlayerRef.current.destroy();
-        } catch {
-          // Ignorar
-        }
-        ytPlayerRef.current = null;
-      }
-    };
-  }, []);
-
-  useEffect(() => {
-    const audio = audioRef.current;
-    const yt = ytPlayerRef.current;
-    if (!currentItem) return;
-
-    if (currentItem.kind === "bumper" || currentItem.kind === "episode") {
-      if (yt && ytReady) {
-        try {
-          yt.pauseVideo();
-        } catch {
-          // Ignorar
-        }
-      }
-      if (audio && currentItem.audioUrl) {
-        const targetSrc = new URL(
-          currentItem.audioUrl,
-          window.location.origin
-        ).href;
-        if (audio.src !== targetSrc) {
-          audio.src = currentItem.audioUrl;
-          audio.load();
-        }
-        audio.muted = isMuted;
-        if (isPlaying) {
-          void audio.play().catch(() => {
-            setStatusNotice("Tocá Reproducir para iniciar el audio.");
-            setIsPlaying(false);
-          });
-        } else {
-          audio.pause();
-        }
-      }
-    } else if (currentItem.videoId) {
-      if (audio) {
-        audio.pause();
-      }
-      if (yt && ytReady) {
-        try {
-          if (isMuted) yt.mute();
-          else yt.unMute();
-
-          if (isPlaying) {
-            yt.loadVideoById(currentItem.videoId);
-          } else {
-            yt.cueVideoById(currentItem.videoId);
-          }
-        } catch {
-          // Ignorar si aún está inicializando
-        }
-      }
-    }
-  }, [currentItem, isPlaying, isMuted, ytReady]);
-
-  useEffect(() => {
-    if (!isPlaying || !isYouTubeItem || !ytReady) return;
-    const timer = window.setInterval(() => {
-      const yt = ytPlayerRef.current;
-      if (!yt) return;
-      try {
-        const t = yt.getCurrentTime();
-        const d = yt.getDuration();
-        if (Number.isFinite(t)) setCurrentTime(t);
-        if (Number.isFinite(d) && d > 0) setDuration(d);
-      } catch {
-        // Ignorar
-      }
-    }, 500);
-    return () => window.clearInterval(timer);
-  }, [isPlaying, isYouTubeItem, ytReady]);
-
-  const handleTogglePlay = () => {
-    setStatusNotice(null);
-    setIsPlaying((prev) => {
-      const next = !prev;
-      if (!next && isYouTubeItem && ytPlayerRef.current && ytReady) {
-        try {
-          ytPlayerRef.current.pauseVideo();
-        } catch {
-          // Ignorar
-        }
-      } else if (next && isYouTubeItem && ytPlayerRef.current && ytReady) {
-        try {
-          ytPlayerRef.current.playVideo();
-        } catch {
-          // Ignorar
-        }
-      }
-      return next;
-    });
-  };
-
-  const handlePrev = () => {
-    if (queue.length === 0) return;
-    setStatusNotice(null);
-    const prevIdx = Math.max(0, currentIndex - 1);
-    setCurrentTime(0);
-    setDuration(0);
-    setCurrentIndex(prevIdx);
-    if (queue[prevIdx]) setSelectedBlockKey(queue[prevIdx].blockKey);
-  };
-
-  const handleNext = () => {
-    advanceNext();
-  };
-
-  const handleNextCountry = () => {
-    if (queue.length === 0) return;
-    setStatusNotice(null);
-    const currentKey = currentItem?.blockKey;
-    const nextCountryIdx = queue.findIndex(
-      (item, idx) => idx > currentIndex && item.blockKey !== currentKey
-    );
-    setCurrentTime(0);
-    setDuration(0);
-
-    if (nextCountryIdx !== -1) {
-      setCurrentIndex(nextCountryIdx);
-      setSelectedBlockKey(queue[nextCountryIdx].blockKey);
-    } else {
-      const rebuilt = buildQueueFromBlocks(program.blocks, program.bumpers, 0);
-      setQueue(rebuilt);
-      setCurrentIndex(0);
-      setSelectedBlockKey(rebuilt[0]?.blockKey || "");
-    }
-  };
-
-  const handleSelectBlock = (blockKey: string) => {
-    const blockIdx = program.blocks.findIndex((b) => b.key === blockKey);
-    if (blockIdx === -1) return;
-    const rebuilt = buildQueueFromBlocks(
-      program.blocks,
-      program.bumpers,
-      blockIdx
-    );
-    setQueue(rebuilt);
-    setCurrentIndex(0);
-    setSelectedBlockKey(blockKey);
-    setCurrentTime(0);
-    setDuration(0);
-    setStatusNotice(null);
-    setIsPlaying(true);
-  };
-
-  const handlePlayArchiveEpisode = (ep: RadioEpisodeMeta) => {
-    const existingBlock = program.blocks.find((b) => b.key === ep.key);
-    if (existingBlock && existingBlock.episode.id === ep.id) {
-      handleSelectBlock(existingBlock.key);
-      return;
-    }
-
-    const primarySlug = ep.countries[0] || ep.key;
-    const pool = program.catalogByCountry[primarySlug] || [];
-    const customTracks = pickTracksForBlock(pool, 6);
-    const fallbackImage = existingBlock?.coverImageUrl || "/podcast-cover.png";
-
-    const customItems: QueueItem[] = [
-      {
-        uid: `arch-ep-${ep.id}`,
-        kind: "episode",
-        blockKey: ep.key,
-        blockLabel: ep.subtitle || ep.title,
-        blockFlag: existingBlock?.flag || "🎙️",
-        countrySlug: primarySlug,
-        title: ep.title,
-        subtitle: ep.description,
-        audioUrl: `/podcast/${ep.fileName}`,
-        imageUrl: fallbackImage,
-        imageCaption: ep.description,
-        durationHintSec: ep.durationSec,
-      },
-      ...customTracks.map((tr, idx) => ({
-        uid: `arch-tr-${ep.id}-${idx}`,
-        kind: "country-track" as const,
-        blockKey: ep.key,
-        blockLabel: ep.subtitle || ep.title,
-        blockFlag: tr.countryFlag,
-        countrySlug: tr.countrySlug,
-        title: tr.title,
-        subtitle: `${tr.artist} · ${tr.countryFlag} ${tr.countryName}`,
-        videoId: tr.videoId,
-        imageUrl: ytThumbUrl(tr.videoId),
-        isClassic: tr.isClassic,
-      })),
-      ...buildQueueFromBlocks(program.blocks, program.bumpers, 0),
-    ];
-
-    setQueue(customItems);
-    setCurrentIndex(0);
-    setSelectedBlockKey(ep.key);
-    setCurrentTime(0);
-    setDuration(0);
-    setStatusNotice(null);
-    setIsPlaying(true);
-  };
-
-  const handleSeek = (newTime: number) => {
-    setCurrentTime(newTime);
-    if (isYouTubeItem && ytPlayerRef.current && ytReady) {
-      ytPlayerRef.current.seekTo(newTime, true);
-    } else if (audioRef.current) {
-      audioRef.current.currentTime = newTime;
-    }
-  };
-
-  const toggleMute = () => {
-    setIsMuted((prev) => {
-      const next = !prev;
-      if (audioRef.current) audioRef.current.muted = next;
-      if (ytPlayerRef.current && ytReady) {
-        if (next) ytPlayerRef.current.mute();
-        else ytPlayerRef.current.unMute();
-      }
-      return next;
-    });
-  };
-
-  const currentBlockQueue = useMemo(() => {
-    if (!currentItem) return [];
-    const start = queue.findIndex(
-      (q, idx) =>
-        idx <= currentIndex &&
-        q.blockKey === currentItem.blockKey &&
-        (idx === 0 || queue[idx - 1].blockKey !== currentItem.blockKey)
-    );
-    const from = start >= 0 ? start : currentIndex;
-    const endIdx = queue.findIndex(
-      (q, idx) => idx > from && q.blockKey !== currentItem.blockKey
-    );
-    return queue.slice(from, endIdx === -1 ? queue.length : endIdx);
-  }, [currentIndex, currentItem, queue]);
+    registerVideoSlot(slotRef.current);
+    return () => registerVideoSlot(null);
+  }, [registerVideoSlot]);
 
   if (program.blocks.length === 0) {
     return (
@@ -697,30 +105,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
 
   return (
     <div className="space-y-12">
-      <audio
-        ref={audioRef}
-        preload="metadata"
-        onTimeUpdate={() => {
-          if (audioRef.current && !isYouTubeItem) {
-            setCurrentTime(audioRef.current.currentTime);
-          }
-        }}
-        onLoadedMetadata={() => {
-          if (audioRef.current && !isYouTubeItem) {
-            setDuration(audioRef.current.duration || 0);
-          }
-        }}
-        onEnded={() => {
-          if (isPlayingRef.current) advanceNext();
-        }}
-        onError={() => {
-          if (isPlayingRef.current) {
-            setStatusNotice("Audio no disponible; pasando al siguiente tramo...");
-            window.setTimeout(() => advanceRef.current(), 1000);
-          }
-        }}
-      />
-
       <section
         aria-label="Reproductor de Jackpot Cultural Radio"
         className="border-2 border-ink bg-paper-warm shadow-[0_14px_38px_-20px_rgba(22,22,21,0.28)]"
@@ -738,8 +122,8 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
           </div>
 
           {currentItem && (
-            <span className="text-[11px] font-medium tracking-[0.14em] text-paper/85 uppercase">
-              Sonando: {currentItem.blockFlag} {currentItem.blockLabel}
+            <span className="text-[11px] font-medium tracking-[0.14em] text-paper/90 uppercase">
+              País en emisión: {currentItem.blockLabel}
             </span>
           )}
         </div>
@@ -798,11 +182,9 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                     <div className="mt-4">
                       <Link
                         href={`/pais/${currentItem.countrySlug}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 border-b border-ink/40 pb-0.5 text-[11px] font-semibold tracking-[0.15em] text-ink uppercase transition-colors hover:border-accent hover:text-accent"
                       >
-                        <span>Leer edición completa de este país</span>
+                        <span>Leer edición completa sin cortar la radio</span>
                         <ExternalLink className="h-3 w-3" />
                       </Link>
                     </div>
@@ -828,7 +210,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                     effectiveDuration > 0 ? effectiveDuration : 100
                   )}
                   disabled={effectiveDuration <= 0}
-                  onChange={(e) => handleSeek(Number(e.target.value))}
+                  onChange={(e) => seek(Number(e.target.value))}
                   aria-label="Progreso de reproducción"
                   className="h-1.5 w-full cursor-pointer accent-[#b83b2b]"
                 />
@@ -846,7 +228,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                 <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
-                    onClick={handleTogglePlay}
+                    onClick={togglePlay}
                     className="inline-flex cursor-pointer items-center gap-2 border border-ink bg-accent px-5 py-3 text-xs font-semibold tracking-[0.18em] text-paper uppercase transition-colors hover:bg-[#9E2E20]"
                   >
                     {isPlaying ? (
@@ -864,7 +246,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
 
                   <button
                     type="button"
-                    onClick={handlePrev}
+                    onClick={prevTrack}
                     disabled={currentIndex === 0}
                     title="Anterior"
                     aria-label="Anterior"
@@ -875,7 +257,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
 
                   <button
                     type="button"
-                    onClick={handleNext}
+                    onClick={advanceNext}
                     title="Siguiente tema"
                     aria-label="Siguiente tema"
                     className="inline-flex cursor-pointer items-center justify-center border border-ink/30 bg-paper p-3 text-ink transition-colors hover:border-ink"
@@ -885,7 +267,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
 
                   <button
                     type="button"
-                    onClick={handleNextCountry}
+                    onClick={nextCountry}
                     className="inline-flex cursor-pointer items-center gap-1.5 border border-ink/30 bg-paper px-3.5 py-3 text-[11px] font-semibold tracking-[0.14em] text-ink uppercase transition-colors hover:border-ink"
                   >
                     <FastForward className="h-3.5 w-3.5" />
@@ -913,27 +295,21 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
             </div>
           </div>
 
-          <div className="relative aspect-video w-full overflow-hidden border border-ink/25 bg-ink">
-            <div
-              className={`absolute inset-0 h-full w-full transition-opacity duration-300 ${
-                isYouTubeItem
-                  ? "opacity-100"
-                  : "pointer-events-none opacity-0"
-              }`}
-            >
-              <div id="jc-youtube-player" className="h-full w-full" />
-            </div>
-
+          {/* Marco destino donde se posiciona YouTube o la foto del país */}
+          <div
+            ref={slotRef}
+            className="relative aspect-video w-full overflow-hidden border border-ink/25 bg-ink"
+          >
             {!isYouTubeItem && currentItem && (
               <div className="absolute inset-0 overflow-hidden bg-[#161615] text-paper">
                 {currentItem.imageUrl && (
                   <img
                     src={currentItem.imageUrl}
                     alt={currentItem.imageCaption || currentItem.blockLabel}
-                    className="absolute inset-0 h-full w-full object-cover opacity-65"
+                    className="absolute inset-0 h-full w-full object-cover opacity-70"
                   />
                 )}
-                <div className="relative z-10 flex h-full flex-col justify-between bg-gradient-to-t from-[#161615] via-[#161615]/50 to-[#161615]/25 p-5">
+                <div className="relative z-10 flex h-full flex-col justify-between bg-gradient-to-t from-[#161615] via-[#161615]/45 to-[#161615]/20 p-5">
                   <div className="flex items-center justify-between">
                     <span className="inline-flex items-center gap-1.5 border border-paper/30 bg-[#161615]/75 px-2.5 py-1 text-[10px] font-semibold tracking-[0.18em] uppercase">
                       <Disc3
@@ -952,7 +328,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
 
                   <div>
                     <p className="font-serif text-2xl font-medium sm:text-3xl">
-                      {currentItem.blockFlag} {currentItem.blockLabel}
+                      {currentItem.blockLabel}
                     </p>
                     {currentItem.imageCaption && (
                       <p className="mt-1 line-clamp-2 font-serif text-xs italic text-paper/85">
@@ -987,18 +363,15 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
               <button
                 key={block.key}
                 type="button"
-                onClick={() => handleSelectBlock(block.key)}
+                onClick={() => selectBlock(block.key)}
                 className={`flex cursor-pointer items-center justify-between gap-2 border px-4 py-3 text-left transition-colors ${
                   active
                     ? "border-ink bg-ink text-paper"
                     : "border-ink/20 bg-paper-warm/70 text-ink hover:border-ink"
                 }`}
               >
-                <span className="flex min-w-0 items-center gap-2.5 font-serif text-base font-medium">
-                  <span className="shrink-0" aria-hidden="true">
-                    {block.flag}
-                  </span>
-                  <span className="truncate">{block.label}</span>
+                <span className="truncate font-serif text-base font-medium">
+                  {block.label}
                 </span>
                 <span
                   className={`shrink-0 whitespace-nowrap text-[10px] font-semibold tracking-[0.12em] uppercase ${
@@ -1020,7 +393,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
               id="queue-heading"
               className="text-[11px] font-semibold tracking-[0.2em] text-ink uppercase"
             >
-              En este bloque · {currentItem?.blockFlag} {currentItem?.blockLabel}
+              En este bloque · {currentItem?.blockLabel}
             </h2>
             <span className="font-serif text-xs italic text-ink-muted">
               Episodio + tema de la edición + escena musical del país
@@ -1036,18 +409,10 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                   <button
                     type="button"
                     onClick={() => {
-                      if (globalIdx !== -1) {
-                        setCurrentTime(0);
-                        setDuration(0);
-                        setStatusNotice(null);
-                        setCurrentIndex(globalIdx);
-                        setIsPlaying(true);
-                      }
+                      if (globalIdx !== -1) playQueueIndex(globalIdx);
                     }}
                     className={`flex w-full cursor-pointer items-center justify-between gap-4 px-4 py-3 text-left transition-colors ${
-                      isCurrent
-                        ? "bg-ink text-paper"
-                        : "hover:bg-paper-warm"
+                      isCurrent ? "bg-ink text-paper" : "hover:bg-paper-warm"
                     }`}
                   >
                     <div className="min-w-0">
@@ -1135,7 +500,7 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3">
                   <button
                     type="button"
-                    onClick={() => handlePlayArchiveEpisode(ep)}
+                    onClick={() => playArchiveEpisode(ep)}
                     className="inline-flex cursor-pointer items-center gap-1.5 text-[11px] font-semibold tracking-[0.15em] text-accent uppercase transition-opacity hover:opacity-75"
                   >
                     <Play className="h-3.5 w-3.5" />
@@ -1145,8 +510,6 @@ export function RadioPlayer({ program }: RadioPlayerProps) {
                   {ep.countries[0] && (
                     <Link
                       href={`/pais/${ep.countries[0]}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
                       className="text-[11px] font-medium tracking-[0.12em] text-ink-muted uppercase transition-colors hover:text-ink"
                     >
                       Leer nota

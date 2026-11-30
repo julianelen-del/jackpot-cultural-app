@@ -1,5 +1,12 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { Metadata } from "next";
 import { Inter, Newsreader } from "next/font/google";
+import {
+  RadioProvider,
+  type RadioEpisodeMeta,
+  type RadioProgram,
+} from "@/components/RadioProvider";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -59,15 +66,46 @@ export const metadata: Metadata = {
   },
 };
 
+function loadRadioProgram(): RadioProgram {
+  const programPath = path.join(process.cwd(), "public", "radio", "program.json");
+  if (fs.existsSync(programPath)) {
+    try {
+      return JSON.parse(fs.readFileSync(programPath, "utf-8")) as RadioProgram;
+    } catch {
+      // Seguir con respaldo
+    }
+  }
+
+  const episodesPath = path.join(
+    process.cwd(),
+    "public",
+    "podcast",
+    "episodes.json"
+  );
+  const allEpisodes: RadioEpisodeMeta[] = fs.existsSync(episodesPath)
+    ? (JSON.parse(fs.readFileSync(episodesPath, "utf-8")) as RadioEpisodeMeta[])
+    : [];
+
+  return {
+    generatedAt: new Date().toISOString(),
+    bumpers: [],
+    blocks: [],
+    allEpisodes,
+    catalogByCountry: {},
+  };
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const program = loadRadioProgram();
+
   return (
     <html lang="es" className={`${newsreader.variable} ${inter.variable}`}>
       <body className="min-h-dvh bg-paper text-ink antialiased">
-        {children}
+        <RadioProvider program={program}>{children}</RadioProvider>
       </body>
     </html>
   );

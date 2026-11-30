@@ -13,12 +13,12 @@ const FEMALE_VOICE_NAME = process.env.PODCAST_FEMALE_VOICE || "Aoede";
 const DEFAULT_MAX_PER_RUN = 6;
 
 const FEATURED_ORDER = [
-  "argentina",
-  "brasil",
-  "estados-unidos",
-  "francia",
   "reino-unido",
   "alemania",
+  "francia",
+  "estados-unidos",
+  "brasil",
+  "argentina",
 ];
 
 interface BumperSpec {
@@ -49,13 +49,8 @@ const GENERAL_BUMPERS: BumperSpec[] = [
   },
 ];
 
-function buildMusicIntroScript(countryName: string, idx: number): string {
-  const templates = [
-    `Hasta aquí las crónicas de ${countryName}. Ahora seguimos con una selección musical actual de su escena.`,
-    `Escuchaste el panorama cultural de ${countryName}. Pasamos a la música contemporánea y un tema ligado al episodio.`,
-    `De las noticias de ${countryName} vamos directo a su sonido. Seguís escuchando Jackpot Cultural Radio.`,
-  ];
-  return templates[idx % templates.length];
+function buildMusicIdScript(countryName: string): string {
+  return `Jackpot Cultural. Estás escuchando música de ${countryName}.`;
 }
 
 function buildAllBumpers(): BumperSpec[] {
@@ -66,33 +61,32 @@ function buildAllBumpers(): BumperSpec[] {
   const bySlug = new Map(configs.map((c) => [c.slug, c]));
   const featuredBumpers: BumperSpec[] = [];
 
-  FEATURED_ORDER.forEach((slug, idx) => {
+  for (const slug of FEATURED_ORDER) {
     const cfg = bySlug.get(slug);
     if (cfg) {
       featuredBumpers.push({
         fileName: `sep-musica-${cfg.slug}.mp3`,
-        script: buildMusicIntroScript(cfg.country, idx),
+        script: buildMusicIdScript(cfg.country),
       });
     }
-  });
+  }
 
   featuredBumpers.push({
     fileName: "sep-musica-resto-del-mundo.mp3",
     script:
-      "Hasta aquí el recorrido internacional de hoy. Ahora seguimos con música actual de los países protagonistas del episodio.",
+      "Jackpot Cultural. Estás escuchando música internacional de nuestra edición de hoy.",
   });
 
   const restBumpers: BumperSpec[] = [];
-  let restIdx = 0;
   for (const cfg of configs) {
     if (FEATURED_ORDER.includes(cfg.slug)) continue;
     restBumpers.push({
       fileName: `sep-musica-${cfg.slug}.mp3`,
-      script: buildMusicIntroScript(cfg.country, restIdx++),
+      script: buildMusicIdScript(cfg.country),
     });
   }
 
-  return [...GENERAL_BUMPERS, ...featuredBumpers, ...restBumpers];
+  return [...featuredBumpers, ...GENERAL_BUMPERS, ...restBumpers];
 }
 
 function runFfmpeg(args: string[]) {
@@ -120,13 +114,13 @@ function createBumperChimeWav(outPath: string, tmpDir: string) {
     "-f",
     "lavfi",
     "-i",
-    "sine=frequency=440:duration=0.16",
+    "sine=frequency=440:duration=0.14",
     "-f",
     "lavfi",
     "-i",
-    "sine=frequency=880:duration=0.16",
+    "sine=frequency=880:duration=0.14",
     "-filter_complex",
-    "[0:a][1:a]amix=inputs=2:weights=1 0.65:duration=longest:normalize=0,afade=t=in:st=0:d=0.015,afade=t=out:st=0.05:d=0.11,aecho=0.8:0.65:60:0.25,volume=0.72",
+    "[0:a][1:a]amix=inputs=2:weights=1 0.65:duration=longest:normalize=0,afade=t=in:st=0:d=0.015,afade=t=out:st=0.04:d=0.1,aecho=0.8:0.65:60:0.25,volume=0.72",
     "-ar",
     "44100",
     "-ac",
@@ -139,13 +133,13 @@ function createBumperChimeWav(outPath: string, tmpDir: string) {
     "-f",
     "lavfi",
     "-i",
-    "sine=frequency=587.33:duration=0.55",
+    "sine=frequency=587.33:duration=0.45",
     "-f",
     "lavfi",
     "-i",
-    "sine=frequency=1174.66:duration=0.55",
+    "sine=frequency=1174.66:duration=0.45",
     "-filter_complex",
-    "[0:a][1:a]amix=inputs=2:weights=1 0.55:duration=longest:normalize=0,afade=t=in:st=0:d=0.02,afade=t=out:st=0.18:d=0.37,lowpass=f=3200,aecho=0.8:0.68:80:0.28,volume=0.68",
+    "[0:a][1:a]amix=inputs=2:weights=1 0.55:duration=longest:normalize=0,afade=t=in:st=0:d=0.02,afade=t=out:st=0.15:d=0.3,lowpass=f=3200,aecho=0.8:0.68:80:0.28,volume=0.68",
     "-ar",
     "44100",
     "-ac",
@@ -202,7 +196,7 @@ async function main() {
     const chimeWav = path.join(tmpDir, "chime.wav");
     createBumperChimeWav(chimeWav, tmpDir);
     const silWav = path.join(tmpDir, "sil.wav");
-    createSilenceWav(silWav, 0.28);
+    createSilenceWav(silWav, 0.3);
 
     for (let i = 0; i < batch.length; i++) {
       const item = batch[i];
@@ -238,9 +232,9 @@ async function main() {
 
         const voiceWav = path.join(tmpDir, `voice-${i}.wav`);
         const filterChain = [
-          "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-48dB:stop_periods=-1:stop_duration=0.75:stop_threshold=-48dB",
+          "silenceremove=start_periods=1:start_duration=0:start_threshold=-60dB:stop_periods=-1:stop_duration=1.0:stop_threshold=-58dB",
           "areverse",
-          "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-48dB",
+          "silenceremove=start_periods=1:start_duration=0:start_threshold=-60dB",
           "areverse",
           "loudnorm=I=-16:TP=-1.5:LRA=11",
         ].join(",");

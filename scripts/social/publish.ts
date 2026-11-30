@@ -18,6 +18,8 @@ const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://jackpot-cultural-app.vercel.app"
 ).replace(/\/+$/, "");
 
+const RADIO_PROMO_EVERY_N_POSTS = 10;
+
 interface SocialPostRecord {
   publishedAt: string;
   facebookPostId?: string;
@@ -30,6 +32,7 @@ interface SocialPostRecord {
 interface SocialState {
   week: string;
   published: Record<string, SocialPostRecord>;
+  countryPostsSinceRadio?: number;
 }
 
 function stripMarkdown(text: string): string {
@@ -43,16 +46,24 @@ function stripMarkdown(text: string): string {
 
 function loadState(targetWeek: string): SocialState {
   if (!fs.existsSync(STATE_PATH)) {
-    return { week: targetWeek, published: {} };
+    return { week: targetWeek, published: {}, countryPostsSinceRadio: 0 };
   }
   try {
     const raw = JSON.parse(fs.readFileSync(STATE_PATH, "utf-8")) as SocialState;
     if (raw.week !== targetWeek) {
-      return { week: targetWeek, published: {} };
+      return {
+        week: targetWeek,
+        published: {},
+        countryPostsSinceRadio: raw.countryPostsSinceRadio || 0,
+      };
     }
-    return { week: raw.week, published: raw.published || {} };
+    return {
+      week: raw.week,
+      published: raw.published || {},
+      countryPostsSinceRadio: raw.countryPostsSinceRadio || 0,
+    };
   } catch {
-    return { week: targetWeek, published: {} };
+    return { week: targetWeek, published: {}, countryPostsSinceRadio: 0 };
   }
 }
 
@@ -136,7 +147,9 @@ async function isPublicJpeg(url: string): Promise<boolean> {
   }
 }
 
-async function resolvePublicJpegUrl(edition: CountryEdition): Promise<string | null> {
+async function resolvePublicJpegUrl(
+  edition: CountryEdition
+): Promise<string | null> {
   const cardUrl = `${SITE_URL}/social-cards/${edition.slug}.jpg`;
   if (await isPublicJpeg(cardUrl)) return cardUrl;
 
@@ -199,7 +212,9 @@ function buildInstagramCaption(
     `${edition.flag} ${edition.country.toUpperCase()} · ${edition.edition_week}`,
     "",
     intro,
-    ...(isCarousel ? ["", "Deslizá las placas para ver el panorama completo →"] : []),
+    ...(isCarousel
+      ? ["", "Deslizá las placas para ver el panorama completo →"]
+      : []),
     "",
     "En esta edición:",
     bullets,
@@ -275,7 +290,10 @@ async function publishToFacebook(
     method: "POST",
     body,
   });
-  const data = (await res.json()) as { id?: string; error?: { message: string } };
+  const data = (await res.json()) as {
+    id?: string;
+    error?: { message: string };
+  };
   if (!res.ok || data.error) {
     throw new Error(data.error?.message || `HTTP ${res.status}`);
   }
@@ -554,9 +572,132 @@ async function publishToX(text: string): Promise<string> {
   return data.data.id;
 }
 
+async function publishRadioPromo(
+  radioCardUrl: string,
+  dryRun: boolean,
+  state: SocialState
+) {
+  const radioUrl = `${SITE_URL}/radio`;
+  const fbMessage = [
+    "📻 Escuchá JACKPOT CULTURAL RADIO gratis y sin algoritmos",
+    "",
+    "Cada país abre con nuestro episodio semanal (música, cine, series y libros), suma un tema ligado a la edición y sigue con rock alternativo, indie, hip hop, electrónica y sonidos locales contemporáneos.",
+    "",
+    `Sintonizá ahora en la web: ${radioUrl}`,
+  ].join("\n");
+
+  const igCaption = [
+    "📻 JACKPOT CULTURAL RADIO · Al aire las 24 horas",
+    "",
+    "Episodios culturales por país + temas conectados con las noticias de la semana + música alternativa, indie, hip hop, electrónica y escena local de 27 países.",
+    "",
+    `Escuchala gratis en nuestra web (enlace en la bio: ${radioUrl.replace(/^https?:\/\//, "")}).`,
+    "",
+    "#JackpotCultural #JackpotCulturalRadio #RadioOnline #MusicaIndie #RockAlternativo #Cultura",
+  ].join("\n");
+
+  const threadsText = `📻 ¿Ya probaste Jackpot Cultural Radio?\n\nEpisodios semanales por país + música alternativa, indie, hip hop, electrónica y escena local de 27 territorios.\n\nEscuchala gratis en: ${radioUrl}`;
+  const xText = `📻 Jackpot Cultural Radio: episodios culturales por país + rock alternativo, indie, hip hop y electrónica de 27 países.\n\nEscuchá gratis en: ${radioUrl}`;
+
+  if (dryRun) {
+    console.log("\n--- [DRY RUN RADIO] Facebook ---\n" + fbMessage);
+    console.log("\n--- [DRY RUN RADIO] Instagram ---\n" + igCaption);
+    console.log("\n--- [DRY RUN RADIO] Threads ---\n" + threadsText);
+    console.log("\n--- [DRY RUN RADIO] X ---\n" + xText);
+    return;
+  }
+
+  const metaToken = process.env.META_ACCESS_TOKEN;
+  const metaPageId = process.env.META_PAGE_ID;
+  const metaIgId = process.env.META_IG_USER_ID;
+  const threadsToken = process.env.THREADS_ACCESS_TOKEN;
+  const threadsUserId = process.env.THREADS_USER_ID;
+
+  let anyPublished = false;
+
+  if (metaToken && metaPageId) {
+    try {
+      const fbId = await publishToFacebook(
+        metaPageId,
+        metaToken,
+        radioCardUrl,
+        fbMessage,
+        radioUrl
+      );
+      anyPublished = true;
+      console.log(`  ✓ Facebook Radio publicado (ID: ${fbId})`);
+    } catch (err) {
+      console.error(
+        `  ✗ Error Facebook Radio: ${err instanceof Error ? err.message : String(err)}`
+      );
+    }
+  }
+
+  if (metaToken && metaIgId) {
+    try {
+      const igId = await publishToInstagramSingle(
+        metaIgId,
+        metaToken,
+        radioCardUrl,
+        igCaption
+      );
+      anyPublished = true;
+      console.log(`  ✓ Instagram Radio publicado (ID: ${igId})`);
+    } catch (err) {
+      console.error(
+        `  ✗ Error Instagram Radio: ${err instanceof Error ? err.message : String(err)}`
+      );
+    }
+  }
+
+  if (threadsToken && threadsUserId) {
+    try {
+      const thId = await publishToThreads(
+        threadsUserId,
+        threadsToken,
+        radioCardUrl,
+        threadsText
+      );
+      anyPublished = true;
+      console.log(`  ✓ Threads Radio publicado (ID: ${thId})`);
+    } catch (err) {
+      console.error(
+        `  ✗ Error Threads Radio: ${err instanceof Error ? err.message : String(err)}`
+      );
+    }
+  }
+
+  if (
+    process.env.X_API_KEY &&
+    process.env.X_API_SECRET &&
+    process.env.X_ACCESS_TOKEN &&
+    process.env.X_ACCESS_SECRET
+  ) {
+    try {
+      const xId = await publishToX(xText);
+      anyPublished = true;
+      console.log(`  ✓ X Radio publicado (ID: ${xId})`);
+    } catch (err) {
+      console.error(
+        `  ✗ Error X Radio: ${err instanceof Error ? err.message : String(err)}`
+      );
+    }
+  }
+
+  if (anyPublished) {
+    state.countryPostsSinceRadio = 0;
+    saveState(state);
+    console.log("  ✓ Contador de promo de radio reiniciado en social-state.json");
+  } else {
+    console.error("  ✗ No se pudo publicar la placa de la radio en ninguna red.");
+    process.exit(1);
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes("--dry-run");
+  const forceRadio = args.includes("--radio");
   const countryArg = args.find((a) => a.startsWith("--country="))?.split("=")[1];
 
   const editions = loadEditions();
@@ -567,6 +708,24 @@ async function main() {
 
   const latestWeek = pickLatestWeek(editions);
   const state = loadState(latestWeek);
+  const radioCardUrl = `${SITE_URL}/social-cards/radio-promo.jpg`;
+
+  if (
+    !countryArg &&
+    (forceRadio || (state.countryPostsSinceRadio || 0) >= RADIO_PROMO_EVERY_N_POSTS)
+  ) {
+    const radioReady = await isPublicJpeg(radioCardUrl);
+    if (radioReady) {
+      console.log("=== Publicando placa promocional de Jackpot Cultural Radio ===");
+      await publishRadioPromo(radioCardUrl, dryRun, state);
+      return;
+    }
+    if (forceRadio) {
+      console.error(`No se encontró ${radioCardUrl} publicada aún.`);
+      process.exit(1);
+    }
+  }
+
   const interleaved = interleaveByContinent(editions, latestWeek);
 
   const target = countryArg
@@ -729,6 +888,7 @@ async function main() {
     record.xTweetId
   ) {
     state.published[target.slug] = record;
+    state.countryPostsSinceRadio = (state.countryPostsSinceRadio || 0) + 1;
     saveState(state);
     console.log(`  ✓ Estado guardado en content/social-state.json`);
   } else {

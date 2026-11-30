@@ -199,9 +199,10 @@ function selectEditionCountries(editions: CountryEdition[], latestWeek: string, 
 }
 
 async function synthesizeSegmentToWav(ai: GoogleGenAI, speechText: string, voiceName: string, styleRole: "female-host" | "male-host", outWavPath: string, tmpDir: string, idx: number) {
+  const pronunciationRule = "Pronuncia siempre las siglas, bandas, medios, discos y títulos en inglés u otros idiomas en su idioma original de forma natural y consistente de principio a fin (por ejemplo: NME como 'en-em-i', BBC como 'bi-bi-ci', Magic como 'mayic'), manteniendo el resto de la narración en español rioplatense neutro.";
   const styleLine = styleRole === "female-host"
-    ? "Lee el siguiente guion en voz alta en español rioplatense neutro, con voz femenina cálida, clara y elegante de locutora de radio cultural:"
-    : "Lee el siguiente guion en voz alta en español rioplatense neutro, con voz masculina sobria, cálida y periodística de conductor de radio cultural:";
+    ? `Lee el siguiente guion en voz alta en español rioplatense neutro, con voz femenina cálida, clara y elegante de locutora de radio cultural. ${pronunciationRule}`
+    : `Lee el siguiente guion en voz alta en español rioplatense neutro, con voz masculina sobria, cálida y periodística de conductor de radio cultural. ${pronunciationRule}`;
   const response = await ai.models.generateContent({
     model: TTS_MODEL,
     contents: [{ parts: [{ text: `${styleLine}\n\n${speechText}` }] }],
@@ -213,9 +214,9 @@ async function synthesizeSegmentToWav(ai: GoogleGenAI, speechText: string, voice
   fs.writeFileSync(pcmPath, Buffer.from(b64, "base64"));
 
   const filterChain = [
-    "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-48dB:stop_periods=-1:stop_duration=0.85:stop_threshold=-48dB",
+    "silenceremove=start_periods=1:start_duration=0:start_threshold=-60dB:stop_periods=-1:stop_duration=1.1:stop_threshold=-58dB",
     "areverse",
-    "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-48dB",
+    "silenceremove=start_periods=1:start_duration=0:start_threshold=-60dB",
     "areverse",
     "loudnorm=I=-16:TP=-1.5:LRA=11",
   ].join(",");
