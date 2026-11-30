@@ -175,6 +175,14 @@
       "instagramMediaId": "18121636600787604",
       "instagramMode": "carousel",
       "threadsPostId": "18426337525158582"
+    },
+    "corea-del-sur": {
+      "publishedAt": "2026-11-30T09:17:00.750Z",
+      "facebookPostId": "1398558576677562_122114351991544924",
+      "instagramMediaId": "18130869820662368",
+      "instagramMode": "carousel",
+      "threadsPostId": "18076183073787433"
     }
-  }
+  },
+  "countryPostsSinceRadio": 1
 }
