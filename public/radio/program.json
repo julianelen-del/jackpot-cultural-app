@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:07:04.932Z",
+  "generatedAt": "2026-11-30T05:16:30.497Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -59,7 +59,11 @@
           "Portugal: Salas llenas entre Cartaxo, Olaias y memoria indie"
         ]
       },
-      "musicBumper": null,
+      "musicBumper": {
+        "id": "sep-musica-resto-del-mundo",
+        "label": "Jackpot Cultural · Música de Resto del mundo",
+        "audioUrl": "/audio/sep-musica-resto-del-mundo.mp3"
+      },
       "episodeTrack": {
         "id": "rec-suecia-2026-W48-0",
         "videoId": "yUfFihCrg24",
@@ -230,18 +234,6 @@
           "episodeContext": "2026-W48 · En la edición: Abstract Concrete Guilty Buildings"
         },
         {
-          "id": "rec-paises-bajos-2026-W48-1",
-          "videoId": "NhkVM3385LM",
-          "artist": "Rotterdam",
-          "title": "Chuck Ragan - Rotterdam (Official Audio)",
-          "youtubeTitle": "Chuck Ragan - Rotterdam (Official Audio)",
-          "channelName": "SideOneDummy",
-          "countrySlug": "paises-bajos",
-          "countryName": "Países Bajos",
-          "countryFlag": "🇳🇱",
-          "episodeContext": "2026-W48 · En la edición: Rotterdam"
-        },
-        {
           "id": "rec-paises-bajos-2026-W48-2",
           "videoId": "C6MOKXm8x50",
           "artist": "Dance Parade Dance",
@@ -271,18 +263,6 @@
           "artist": "Altin Gün",
           "title": "Goca Dünya",
           "youtubeTitle": "Altın Gün - Goca Dünya (Live on KEXP)",
-          "channelName": "KEXP",
-          "countrySlug": "paises-bajos",
-          "countryName": "Países Bajos",
-          "countryFlag": "🇳🇱",
-          "isClassic": false
-        },
-        {
-          "id": "cat-paises-bajos-2",
-          "videoId": "qZlAQOux0WM",
-          "artist": "Yīn Yīn",
-          "title": "Dionysus",
-          "youtubeTitle": "YĪN YĪN - One Inch Punch (Live on KEXP)",
           "channelName": "KEXP",
           "countrySlug": "paises-bajos",
           "countryName": "Países Bajos",
@@ -344,18 +324,6 @@
           "title": "The Lazer",
           "youtubeTitle": "Personal Trainer - The Lazer (official video)",
           "channelName": "Personal Trainer",
-          "countrySlug": "paises-bajos",
-          "countryName": "Países Bajos",
-          "countryFlag": "🇳🇱",
-          "isClassic": false
-        },
-        {
-          "id": "cat-paises-bajos-8",
-          "videoId": "3uTXyYcjyRw",
-          "artist": "Spinvis",
-          "title": "Tingeling",
-          "youtubeTitle": "Zangeres zonder Naam - Mexico • Op Volle Toeren // Sterren NL",
-          "channelName": "Sterren NL",
           "countrySlug": "paises-bajos",
           "countryName": "Países Bajos",
           "countryFlag": "🇳🇱",
@@ -563,7 +531,11 @@
           "Cine — Cinco proyecciones para diseccionar The Journey, de Peter Watkins"
         ]
       },
-      "musicBumper": null,
+      "musicBumper": {
+        "id": "sep-musica-reino-unido",
+        "label": "Jackpot Cultural · Música de Reino Unido",
+        "audioUrl": "/audio/sep-musica-reino-unido.mp3"
+      },
       "episodeTrack": {
         "id": "rec-reino-unido-2026-W48-0",
         "videoId": "Nztxj2LHA9k",
@@ -754,7 +726,11 @@
           "Cine y Series — Adiós a un maestro de la DEFA"
         ]
       },
-      "musicBumper": null,
+      "musicBumper": {
+        "id": "sep-musica-alemania",
+        "label": "Jackpot Cultural · Música de Alemania",
+        "audioUrl": "/audio/sep-musica-alemania.mp3"
+      },
       "episodeTrack": {
         "id": "rec-alemania-2026-W48-0",
         "videoId": "Xu8rPou7aKg",
@@ -768,18 +744,6 @@
         "episodeContext": "2026-W48 · En la edición: SQF2000"
       },
       "countryTracks": [
-        {
-          "id": "rec-alemania-2026-W48-1",
-          "videoId": "Bx51eegLTY8",
-          "artist": "Berlín",
-          "title": "Berlin - Take My Breath Away (Official Video - Top Gun)",
-          "youtubeTitle": "Berlin - Take My Breath Away (Official Video - Top Gun)",
-          "channelName": "BerlinVEVO",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "episodeContext": "2026-W48 · En la edición: Berlín"
-        },
         {
           "id": "cat-alemania-0",
           "videoId": "GEnx9xS79Lc",
@@ -934,7 +898,11 @@
           "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
         ]
       },
-      "musicBumper": null,
+      "musicBumper": {
+        "id": "sep-musica-francia",
+        "label": "Jackpot Cultural · Música de Francia",
+        "audioUrl": "/audio/sep-musica-francia.mp3"
+      },
       "episodeTrack": {
         "id": "rec-francia-2026-W48-1",
         "videoId": "rfSdBo6p3yI",
@@ -1116,7 +1084,7 @@
       },
       "musicBumper": {
         "id": "sep-musica-estados-unidos",
-        "label": "Presentación musical · Estados Unidos",
+        "label": "Jackpot Cultural · Música de Estados Unidos",
         "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
       },
       "episodeTrack": {
@@ -1300,7 +1268,7 @@
       },
       "musicBumper": {
         "id": "sep-musica-brasil",
-        "label": "Presentación musical · Brasil",
+        "label": "Jackpot Cultural · Música de Brasil",
         "audioUrl": "/audio/sep-musica-brasil.mp3"
       },
       "episodeTrack": {
@@ -1354,11 +1322,11 @@
         },
         {
           "id": "cat-brasil-1",
-          "videoId": "zVnX4_XLFQI",
+          "videoId": "qnlrw6FqFZs",
           "artist": "Boogarins",
           "title": "Foimal",
-          "youtubeTitle": "BOOGARINS - \"Foi Mal\" (Live at JITV HQ in Los Angeles, CA 2018) #JAMINTHEVAN",
-          "channelName": "Jam In The Van",
+          "youtubeTitle": "Foimal - DUDA BEAT, Boogarins (VISUALIZER)",
+          "channelName": "Duda Beat",
           "countrySlug": "brasil",
           "countryName": "Brasil",
           "countryFlag": "🇧🇷",
@@ -1496,7 +1464,7 @@
       },
       "musicBumper": {
         "id": "sep-musica-argentina",
-        "label": "Presentación musical · Argentina",
+        "label": "Jackpot Cultural · Música de Argentina",
         "audioUrl": "/audio/sep-musica-argentina.mp3"
       },
       "episodeTrack": {
@@ -2004,11 +1972,11 @@
       },
       {
         "id": "cat-brasil-1",
-        "videoId": "zVnX4_XLFQI",
+        "videoId": "qnlrw6FqFZs",
         "artist": "Boogarins",
         "title": "Foimal",
-        "youtubeTitle": "BOOGARINS - \"Foi Mal\" (Live at JITV HQ in Los Angeles, CA 2018) #JAMINTHEVAN",
-        "channelName": "Jam In The Van",
+        "youtubeTitle": "Foimal - DUDA BEAT, Boogarins (VISUALIZER)",
+        "channelName": "Duda Beat",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
@@ -2492,11 +2460,11 @@
       },
       {
         "id": "cat-chile-2",
-        "videoId": "yJPQQJd1ixw",
+        "videoId": "dTGboC3a9JI",
         "artist": "Chini.png",
         "title": "El día libre de Polux",
-        "youtubeTitle": "Chini.png - Lava ᨒ",
-        "channelName": "chinipngVEVO",
+        "youtubeTitle": "CHV SHOW | El universo sónico de Chini.png y su nuevo disco, \"El Día libre de Polux\"",
+        "channelName": "CHV Noticias",
         "countrySlug": "chile",
         "countryName": "Chile",
         "countryFlag": "🇨🇱",
@@ -2649,18 +2617,6 @@
         "isClassic": false
       },
       {
-        "id": "cat-colombia-6",
-        "videoId": "sJh_D3Ky1BI",
-        "artist": "Diamante Eléctrico",
-        "title": "Suzy",
-        "youtubeTitle": "Susy Gonzalez | Otra Vez | Video Oficial",
-        "channelName": "Susy Gonzalez",
-        "countrySlug": "colombia",
-        "countryName": "Colombia",
-        "countryFlag": "🇨🇴",
-        "isClassic": false
-      },
-      {
         "id": "cat-colombia-7",
         "videoId": "M35HLWF6PeA",
         "artist": "Ela Minus",
@@ -2674,11 +2630,11 @@
       },
       {
         "id": "cat-colombia-8",
-        "videoId": "UVGuUS-XktM",
+        "videoId": "wyiJQGCVPks",
         "artist": "Margarita Siempre Viva",
         "title": "Lágrimas de miel",
-        "youtubeTitle": "Los Tigres Del Norte - Pan Y Miel",
-        "channelName": "LosTigresNorteVEVO",
+        "youtubeTitle": "Margarita Siempre Viva - Mi Corazón de Miel (Video Oficial)",
+        "channelName": "Margarita Siempre Viva",
         "countrySlug": "colombia",
         "countryName": "Colombia",
         "countryFlag": "🇨🇴",
@@ -2711,18 +2667,6 @@
         "isClassic": true
       },
       {
-        "id": "cat-uruguay-1",
-        "videoId": "ecTdqkkCwEw",
-        "artist": "Niña Lobo",
-        "title": "Lo que me cuesta",
-        "youtubeTitle": "¡Heidi se TRANSFORMA en una NIÑA LOBO! | Capítulo 15 Pt 2",
-        "channelName": "El 5",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "isClassic": false
-      },
-      {
         "id": "cat-uruguay-2",
         "videoId": "o97pd6eamJk",
         "artist": "Eté & Los Problems",
@@ -2747,18 +2691,6 @@
         "isClassic": false
       },
       {
-        "id": "cat-uruguay-4",
-        "videoId": "3kaZLV1DlcY",
-        "artist": "Arquero",
-        "title": "Cuentas claras",
-        "youtubeTitle": "Kevin Johansen - Cuentas Claras (Official Video)",
-        "channelName": "KevinJohansenVEVO",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "isClassic": false
-      },
-      {
         "id": "cat-uruguay-5",
         "videoId": "9VnGIPPmZZU",
         "artist": "Campo",
@@ -2777,30 +2709,6 @@
         "title": "El hijo del hombre",
         "youtubeTitle": "Padre e Hijo",
         "channelName": "Supervielle - Topic",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "isClassic": false
-      },
-      {
-        "id": "cat-uruguay-7",
-        "videoId": "VIvQKHePJF4",
-        "artist": "Buenos Muchachos",
-        "title": "Sin aliento",
-        "youtubeTitle": "Buenos muchachos la trastienda",
-        "channelName": "gonzalouy1973",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "isClassic": false
-      },
-      {
-        "id": "cat-uruguay-9",
-        "videoId": "s_oNwP66ddw",
-        "artist": "Julen y la Gente Sola",
-        "title": "Los niños",
-        "youtubeTitle": "Julen y la gente sola - Alquimista",
-        "channelName": "RuidoFilms",
         "countrySlug": "uruguay",
         "countryName": "Uruguay",
         "countryFlag": "🇺🇾",
@@ -3675,18 +3583,6 @@
         "isClassic": false
       },
       {
-        "id": "cat-paises-bajos-2",
-        "videoId": "qZlAQOux0WM",
-        "artist": "Yīn Yīn",
-        "title": "Dionysus",
-        "youtubeTitle": "YĪN YĪN - One Inch Punch (Live on KEXP)",
-        "channelName": "KEXP",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "isClassic": false
-      },
-      {
         "id": "cat-paises-bajos-3",
         "videoId": "y2w1Kyt8Wcw",
         "artist": "Pip Blom",
@@ -3741,18 +3637,6 @@
         "title": "The Lazer",
         "youtubeTitle": "Personal Trainer - The Lazer (official video)",
         "channelName": "Personal Trainer",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "isClassic": false
-      },
-      {
-        "id": "cat-paises-bajos-8",
-        "videoId": "3uTXyYcjyRw",
-        "artist": "Spinvis",
-        "title": "Tingeling",
-        "youtubeTitle": "Zangeres zonder Naam - Mexico • Op Volle Toeren // Sterren NL",
-        "channelName": "Sterren NL",
         "countrySlug": "paises-bajos",
         "countryName": "Países Bajos",
         "countryFlag": "🇳🇱",
@@ -4113,18 +3997,6 @@
         "isClassic": false
       },
       {
-        "id": "cat-polonia-8",
-        "videoId": "5CaW7vf-tj0",
-        "artist": "Kapela ze Wsi Warszawa",
-        "title": "Chłopacy",
-        "youtubeTitle": "Kapela ze Wsi Warszawa/Warsaw Village Band&Bassałyki - Siwa Zezulejko/Oh, grey-feathered cuckooling",
-        "channelName": "karrotkommando",
-        "countrySlug": "polonia",
-        "countryName": "Polonia",
-        "countryFlag": "🇵🇱",
-        "isClassic": false
-      },
-      {
         "id": "cat-polonia-9",
         "videoId": "IhZ8N1mTChE",
         "artist": "Coals",
@@ -4245,18 +4117,6 @@
         "countryName": "Islandia",
         "countryFlag": "🇮🇸",
         "isClassic": false
-      },
-      {
-        "id": "cat-islandia-9",
-        "videoId": "o_GPgWkhmRI",
-        "artist": "Moses Hightower",
-        "title": "Búum til betri heim",
-        "youtubeTitle": "Moses Hightower - Underwear (FM Belfast cover)",
-        "channelName": "andribajo",
-        "countrySlug": "islandia",
-        "countryName": "Islandia",
-        "countryFlag": "🇮🇸",
-        "isClassic": false
       }
     ],
     "japon": [
@@ -4339,18 +4199,6 @@
         "title": "GILA GILA",
         "youtubeTitle": "Awich - GILA GILA feat. JP THE WAVY, YZERR (Prod. Chaki Zulu)",
         "channelName": "Awich",
-        "countrySlug": "japon",
-        "countryName": "Japón",
-        "countryFlag": "🇯🇵",
-        "isClassic": false
-      },
-      {
-        "id": "cat-japon-8",
-        "videoId": "K_xTet06SUo",
-        "artist": "WagakkiBand",
-        "title": "Senbonzakura",
-        "youtubeTitle": "和楽器バンド / 千本桜",
-        "channelName": "avex",
         "countrySlug": "japon",
         "countryName": "Japón",
         "countryFlag": "🇯🇵",
@@ -4640,11 +4488,11 @@
       },
       {
         "id": "cat-sudafrica-3",
-        "videoId": "buKNNrWcMDw",
+        "videoId": "3uwAPu2QUlo",
         "artist": "Bongeziwe Mabandla",
         "title": "Ndanele",
-        "youtubeTitle": "Bongeziwe Mabandla - Soze",
-        "channelName": "Bongeziwe Mabandla",
+        "youtubeTitle": "ndanele",
+        "channelName": "Bongeziwe Mabandla - Topic",
         "countrySlug": "sudafrica",
         "countryName": "Sudáfrica",
         "countryFlag": "🇿🇦",
@@ -4705,18 +4553,6 @@
         "title": "Drive",
         "youtubeTitle": "Black Coffee & David Guetta - Drive feat. Delilah Montagu (Official Video) [Ultra Music]",
         "channelName": "Ultra Records",
-        "countrySlug": "sudafrica",
-        "countryName": "Sudáfrica",
-        "countryFlag": "🇿🇦",
-        "isClassic": false
-      },
-      {
-        "id": "cat-sudafrica-9",
-        "videoId": "28hl1Ug88yI",
-        "artist": "Yugen Blakrok",
-        "title": "Opium",
-        "youtubeTitle": "Yugen Blakrok - Gorgon Madonna (Official Video)",
-        "channelName": "Yugen Blakrok",
         "countrySlug": "sudafrica",
         "countryName": "Sudáfrica",
         "countryFlag": "🇿🇦",
@@ -5458,18 +5294,6 @@
         "countryName": "España",
         "countryFlag": "🇪🇸",
         "episodeContext": "2026-W48 · En la edición: Vetusta Morla"
-      },
-      {
-        "id": "rec-espana-2026-W48-2",
-        "videoId": "_kPNhjqXftI",
-        "artist": "Madrid",
-        "title": "Ρεάλ Μαδρίτης // Real Madrid (Official Audio)",
-        "youtubeTitle": "Ρεάλ Μαδρίτης // Real Madrid (Official Audio)",
-        "channelName": "G.M.G. label",
-        "countrySlug": "espana",
-        "countryName": "España",
-        "countryFlag": "🇪🇸",
-        "episodeContext": "2026-W48 · En la edición: Madrid"
       }
     ],
     "francia": [
@@ -5522,18 +5346,6 @@
         "countryName": "Alemania",
         "countryFlag": "🇩🇪",
         "episodeContext": "2026-W48 · En la edición: SQF2000"
-      },
-      {
-        "id": "rec-alemania-2026-W48-1",
-        "videoId": "Bx51eegLTY8",
-        "artist": "Berlín",
-        "title": "Berlin - Take My Breath Away (Official Video - Top Gun)",
-        "youtubeTitle": "Berlin - Take My Breath Away (Official Video - Top Gun)",
-        "channelName": "BerlinVEVO",
-        "countrySlug": "alemania",
-        "countryName": "Alemania",
-        "countryFlag": "🇩🇪",
-        "episodeContext": "2026-W48 · En la edición: Berlín"
       }
     ],
     "italia": [
@@ -5612,18 +5424,6 @@
         "countryName": "Países Bajos",
         "countryFlag": "🇳🇱",
         "episodeContext": "2026-W48 · En la edición: Abstract Concrete Guilty Buildings"
-      },
-      {
-        "id": "rec-paises-bajos-2026-W48-1",
-        "videoId": "NhkVM3385LM",
-        "artist": "Rotterdam",
-        "title": "Chuck Ragan - Rotterdam (Official Audio)",
-        "youtubeTitle": "Chuck Ragan - Rotterdam (Official Audio)",
-        "channelName": "SideOneDummy",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "episodeContext": "2026-W48 · En la edición: Rotterdam"
       },
       {
         "id": "rec-paises-bajos-2026-W48-2",
@@ -5753,18 +5553,6 @@
       }
     ],
     "islandia": [
-      {
-        "id": "rec-islandia-2026-W48-0",
-        "videoId": "6ut-flqSbfU",
-        "artist": "Reikiavik",
-        "title": "Teen Daze - Reykjavik, January 2015 (Official Audio)",
-        "youtubeTitle": "Teen Daze - Reykjavik, January 2015 (Official Audio)",
-        "channelName": "Teen Daze",
-        "countrySlug": "islandia",
-        "countryName": "Islandia",
-        "countryFlag": "🇮🇸",
-        "episodeContext": "2026-W48 · En la edición: Reikiavik"
-      },
       {
         "id": "rec-islandia-2026-W48-1",
         "videoId": "4lI-nJqrvsI",
