@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:59:14.202Z",
+  "generatedAt": "2026-11-30T11:34:14.072Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,238 @@
     }
   ],
   "blocks": [
+    {
+      "key": "argentina",
+      "label": "Argentina",
+      "flag": "🇦🇷",
+      "week": "2026-W49",
+      "isWorldRoundup": false,
+      "countries": [
+        "argentina"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Club_Ciudad_De_Buenos_Aires.jpg/1280px-Club_Ciudad_De_Buenos_Aires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El Club Ciudad de Buenos Aires durante la primera jornada del festival Primavera Sound 2026.",
+      "episode": {
+        "id": "jackpot-2026-W49-argentina",
+        "key": "argentina",
+        "week": "2026-W49",
+        "title": "Jackpot Cultural · Argentina (2026-W49)",
+        "subtitle": "Argentina",
+        "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
+        "pubDate": "2026-11-30T11:32:47.226Z",
+        "fileName": "episodio-2026-W49-argentina.mp3",
+        "cardFileName": "podcast-argentina.jpg",
+        "bytes": 2744363,
+        "durationSec": 171.467007,
+        "countries": [
+          "argentina"
+        ],
+        "headlines": [
+          "Música — Cincuenta años de pulso instrumental",
+          "Cine — Series y tensiones en el streaming",
+          "Libros — Contra la literatura blanda"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-argentina",
+        "label": "Jackpot Cultural · Música de Argentina",
+        "audioUrl": "/audio/sep-musica-argentina.mp3"
+      },
+      "episodeTrack": {
+        "id": "ep-argentina-2026-W49-0",
+        "videoId": "BWs_qLVSNMo",
+        "artist": "Netflix Latinoamérica",
+        "title": "Gordon | Tráiler oficial | Netflix",
+        "youtubeTitle": "Gordon | Tráiler oficial | Netflix",
+        "channelName": "Netflix Latinoamérica",
+        "countrySlug": "argentina",
+        "countryName": "Argentina",
+        "countryFlag": "🇦🇷",
+        "episodeContext": "2026-W49 · Registro audiovisual vinculado con la serie Gordon y su paso por la plataforma de streaming."
+      },
+      "countryTracks": [
+        {
+          "id": "rec-argentina-2026-W49-0",
+          "videoId": "b1oU1Cit5RU",
+          "artist": "Alejandro Terán Hola dulce viento",
+          "title": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
+          "youtubeTitle": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
+          "channelName": "Letra de Canciones",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
+        },
+        {
+          "id": "rec-argentina-2026-W49-1",
+          "videoId": "jMsT5M4yF-I",
+          "artist": "Alejandro Terán",
+          "title": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
+          "youtubeTitle": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
+          "channelName": "Mana Maymanda Oficial",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "episodeContext": "2026-W49 · En la edición: Alejandro Terán"
+        },
+        {
+          "id": "rec-argentina-2026-W48-0",
+          "videoId": "lux4FIoaRq0",
+          "artist": "Argies",
+          "title": "ARGIES- Guns of Brixton",
+          "youtubeTitle": "ARGIES- Guns of Brixton",
+          "channelName": "Argies Official",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "episodeContext": "2026-W48 · En la edición: Argies"
+        },
+        {
+          "id": "rec-argentina-2026-W48-1",
+          "videoId": "kzeABOE3HtM",
+          "artist": "Internacional",
+          "title": "Mandi - Internacional (Official Audio)",
+          "youtubeTitle": "Mandi - Internacional (Official Audio)",
+          "channelName": "Mandi Mustafa Production",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "episodeContext": "2026-W48 · En la edición: Internacional"
+        },
+        {
+          "id": "rec-argentina-2026-W48-2",
+          "videoId": "nN6yZpVqRE4",
+          "artist": "Ilan Amores",
+          "title": "Ilan Amores - Tiro Tiro (feat. Damas Gratis) (Video Oficial)",
+          "youtubeTitle": "Ilan Amores - Tiro Tiro (feat. Damas Gratis) (Video Oficial)",
+          "channelName": "Ilan Amores",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "episodeContext": "2026-W48 · En la edición: Ilan Amores"
+        },
+        {
+          "id": "cat-argentina-0",
+          "videoId": "mCEbVR7VZxc",
+          "artist": "Virus",
+          "title": "Imágenes paganas",
+          "youtubeTitle": "Virus - Imágenes Paganas (Official Video)",
+          "channelName": "VIRUSOFICIALVEVO",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": true
+        },
+        {
+          "id": "cat-argentina-1",
+          "videoId": "ACQ4KEcIRL4",
+          "artist": "Fin del Mundo",
+          "title": "El próximo verano",
+          "youtubeTitle": "Fin del Mundo - El próximo verano [Video Oficial]",
+          "channelName": "Fin del Mundo",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-2",
+          "videoId": "TL13-B-mMjI",
+          "artist": "Dillom",
+          "title": "OPA",
+          "youtubeTitle": "DILLOM - OPA (Videoclip Oficial)",
+          "channelName": "DILLOM",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-3",
+          "videoId": "iwsW0xR3yeI",
+          "artist": "Ca7riel & Paco Amoroso",
+          "title": "Dumbai",
+          "youtubeTitle": "CA7RIEL & Paco Amoroso - DUMBAI (Official Loop)",
+          "channelName": "ca7rielypacoVEVO",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-4",
+          "videoId": "ueeFA99YnkU",
+          "artist": "Marilina Bertoldi",
+          "title": "Fumar de día",
+          "youtubeTitle": "fumar de día - marilina bertoldi",
+          "channelName": "Marilina Bertoldi",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-5",
+          "videoId": "2YD2keMBTto",
+          "artist": "Peces Raros",
+          "title": "Cicuta",
+          "youtubeTitle": "Peces Raros & @TruenoOficial | Cicuta (Remix)",
+          "channelName": "Peces Raros",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-6",
+          "videoId": "9OTa2N9OXwM",
+          "artist": "Juana Molina",
+          "title": "Cosoco",
+          "youtubeTitle": "Juana Molina  - Cosoco (official music video)",
+          "channelName": "Juana Molina",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-7",
+          "videoId": "V5PCuUQYKfw",
+          "artist": "Chancha Vía Circuito",
+          "title": "Sueño en Paraguay",
+          "youtubeTitle": "Chancha Via Circuito - Sueno en Paraguay (El Buho Remix)",
+          "channelName": "V for vibes",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-8",
+          "videoId": "PzS-tVjSMoI",
+          "artist": "Bandalos Chinos",
+          "title": "Departamento",
+          "youtubeTitle": "Bandalos Chinos - Departamento (Video Oficial) ft. Adan Jodorowsky",
+          "channelName": "BANDALOS CHINOS",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        },
+        {
+          "id": "cat-argentina-9",
+          "videoId": "XzxN55XwhdU",
+          "artist": "WOS",
+          "title": "Culpa",
+          "youtubeTitle": "WOS ft Ricardo Mollo - CULPA (Video Oficial)",
+          "channelName": "WOS DS3",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "isClassic": false
+        }
+      ]
+    },
     {
       "key": "resto-del-mundo",
       "label": "Resto del mundo",
@@ -1561,241 +1793,30 @@
           "isClassic": false
         }
       ]
-    },
-    {
-      "key": "argentina",
-      "label": "Argentina",
-      "flag": "🇦🇷",
-      "week": "2026-W48",
-      "isWorldRoundup": false,
-      "countries": [
-        "argentina"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Club_Ciudad_De_Buenos_Aires.jpg/1280px-Club_Ciudad_De_Buenos_Aires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Club Ciudad de Buenos Aires durante la primera jornada del festival Primavera Sound 2026.",
-      "episode": {
-        "id": "jackpot-2026-W48-argentina",
-        "key": "argentina",
-        "week": "2026-W48",
-        "title": "Jackpot Cultural · Argentina (2026-W48)",
-        "subtitle": "Argentina",
-        "description": "Ilan Amores presenta 'El Internacional', Mariano Llinás aborda a Borges en el cine y la danza revive a Spinoza.",
-        "pubDate": "2026-11-23T11:28:23.883Z",
-        "fileName": "episodio-2026-W48-argentina.mp3",
-        "cardFileName": "podcast-argentina.jpg",
-        "bytes": 2584284,
-        "durationSec": 161.453923,
-        "countries": [
-          "argentina"
-        ],
-        "headlines": [
-          "Música — Cumbia y travesía underground en lo nuevo de Ilan Amores",
-          "Cine y Series — Borges y la adolescencia en la pantalla",
-          "Libros — Ivana Costa y las raíces del concepto de ficción"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-argentina",
-        "label": "Jackpot Cultural · Música de Argentina",
-        "audioUrl": "/audio/sep-musica-argentina.mp3"
-      },
-      "episodeTrack": {
-        "id": "ep-argentina-2026-W49-0",
-        "videoId": "BWs_qLVSNMo",
-        "artist": "Netflix Latinoamérica",
-        "title": "Gordon | Tráiler oficial | Netflix",
-        "youtubeTitle": "Gordon | Tráiler oficial | Netflix",
-        "channelName": "Netflix Latinoamérica",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "episodeContext": "2026-W49 · Registro audiovisual vinculado con la serie Gordon y su paso por la plataforma de streaming."
-      },
-      "countryTracks": [
-        {
-          "id": "rec-argentina-2026-W49-0",
-          "videoId": "b1oU1Cit5RU",
-          "artist": "Alejandro Terán Hola dulce viento",
-          "title": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
-          "youtubeTitle": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
-          "channelName": "Letra de Canciones",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
-        },
-        {
-          "id": "rec-argentina-2026-W49-1",
-          "videoId": "jMsT5M4yF-I",
-          "artist": "Alejandro Terán",
-          "title": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
-          "youtubeTitle": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
-          "channelName": "Mana Maymanda Oficial",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W49 · En la edición: Alejandro Terán"
-        },
-        {
-          "id": "rec-argentina-2026-W48-0",
-          "videoId": "lux4FIoaRq0",
-          "artist": "Argies",
-          "title": "ARGIES- Guns of Brixton",
-          "youtubeTitle": "ARGIES- Guns of Brixton",
-          "channelName": "Argies Official",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W48 · En la edición: Argies"
-        },
-        {
-          "id": "rec-argentina-2026-W48-1",
-          "videoId": "kzeABOE3HtM",
-          "artist": "Internacional",
-          "title": "Mandi - Internacional (Official Audio)",
-          "youtubeTitle": "Mandi - Internacional (Official Audio)",
-          "channelName": "Mandi Mustafa Production",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W48 · En la edición: Internacional"
-        },
-        {
-          "id": "rec-argentina-2026-W48-2",
-          "videoId": "nN6yZpVqRE4",
-          "artist": "Ilan Amores",
-          "title": "Ilan Amores - Tiro Tiro (feat. Damas Gratis) (Video Oficial)",
-          "youtubeTitle": "Ilan Amores - Tiro Tiro (feat. Damas Gratis) (Video Oficial)",
-          "channelName": "Ilan Amores",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W48 · En la edición: Ilan Amores"
-        },
-        {
-          "id": "cat-argentina-0",
-          "videoId": "mCEbVR7VZxc",
-          "artist": "Virus",
-          "title": "Imágenes paganas",
-          "youtubeTitle": "Virus - Imágenes Paganas (Official Video)",
-          "channelName": "VIRUSOFICIALVEVO",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": true
-        },
-        {
-          "id": "cat-argentina-1",
-          "videoId": "ACQ4KEcIRL4",
-          "artist": "Fin del Mundo",
-          "title": "El próximo verano",
-          "youtubeTitle": "Fin del Mundo - El próximo verano [Video Oficial]",
-          "channelName": "Fin del Mundo",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-2",
-          "videoId": "TL13-B-mMjI",
-          "artist": "Dillom",
-          "title": "OPA",
-          "youtubeTitle": "DILLOM - OPA (Videoclip Oficial)",
-          "channelName": "DILLOM",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-3",
-          "videoId": "iwsW0xR3yeI",
-          "artist": "Ca7riel & Paco Amoroso",
-          "title": "Dumbai",
-          "youtubeTitle": "CA7RIEL & Paco Amoroso - DUMBAI (Official Loop)",
-          "channelName": "ca7rielypacoVEVO",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-4",
-          "videoId": "ueeFA99YnkU",
-          "artist": "Marilina Bertoldi",
-          "title": "Fumar de día",
-          "youtubeTitle": "fumar de día - marilina bertoldi",
-          "channelName": "Marilina Bertoldi",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-5",
-          "videoId": "2YD2keMBTto",
-          "artist": "Peces Raros",
-          "title": "Cicuta",
-          "youtubeTitle": "Peces Raros & @TruenoOficial | Cicuta (Remix)",
-          "channelName": "Peces Raros",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-6",
-          "videoId": "9OTa2N9OXwM",
-          "artist": "Juana Molina",
-          "title": "Cosoco",
-          "youtubeTitle": "Juana Molina  - Cosoco (official music video)",
-          "channelName": "Juana Molina",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-7",
-          "videoId": "V5PCuUQYKfw",
-          "artist": "Chancha Vía Circuito",
-          "title": "Sueño en Paraguay",
-          "youtubeTitle": "Chancha Via Circuito - Sueno en Paraguay (El Buho Remix)",
-          "channelName": "V for vibes",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-8",
-          "videoId": "PzS-tVjSMoI",
-          "artist": "Bandalos Chinos",
-          "title": "Departamento",
-          "youtubeTitle": "Bandalos Chinos - Departamento (Video Oficial) ft. Adan Jodorowsky",
-          "channelName": "BANDALOS CHINOS",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        },
-        {
-          "id": "cat-argentina-9",
-          "videoId": "XzxN55XwhdU",
-          "artist": "WOS",
-          "title": "Culpa",
-          "youtubeTitle": "WOS ft Ricardo Mollo - CULPA (Video Oficial)",
-          "channelName": "WOS DS3",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "isClassic": false
-        }
-      ]
     }
   ],
   "allEpisodes": [
+    {
+      "id": "jackpot-2026-W49-argentina",
+      "key": "argentina",
+      "week": "2026-W49",
+      "title": "Jackpot Cultural · Argentina (2026-W49)",
+      "subtitle": "Argentina",
+      "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
+      "pubDate": "2026-11-30T11:32:47.226Z",
+      "fileName": "episodio-2026-W49-argentina.mp3",
+      "cardFileName": "podcast-argentina.jpg",
+      "bytes": 2744363,
+      "durationSec": 171.467007,
+      "countries": [
+        "argentina"
+      ],
+      "headlines": [
+        "Música — Cincuenta años de pulso instrumental",
+        "Cine — Series y tensiones en el streaming",
+        "Libros — Contra la literatura blanda"
+      ]
+    },
     {
       "id": "jackpot-2026-W48-resto-del-mundo",
       "key": "resto-del-mundo",
