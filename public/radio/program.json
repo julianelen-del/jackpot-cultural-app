@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:34:14.072Z",
+  "generatedAt": "2026-11-30T21:02:46.253Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -61,42 +61,18 @@
         "audioUrl": "/audio/sep-musica-argentina.mp3"
       },
       "episodeTrack": {
-        "id": "ep-argentina-2026-W49-0",
-        "videoId": "BWs_qLVSNMo",
-        "artist": "Netflix Latinoamérica",
-        "title": "Gordon | Tráiler oficial | Netflix",
-        "youtubeTitle": "Gordon | Tráiler oficial | Netflix",
-        "channelName": "Netflix Latinoamérica",
+        "id": "rec-argentina-2026-W49-1",
+        "videoId": "jMsT5M4yF-I",
+        "artist": "Alejandro Terán",
+        "title": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
+        "youtubeTitle": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
+        "channelName": "Mana Maymanda Oficial",
         "countrySlug": "argentina",
         "countryName": "Argentina",
         "countryFlag": "🇦🇷",
-        "episodeContext": "2026-W49 · Registro audiovisual vinculado con la serie Gordon y su paso por la plataforma de streaming."
+        "episodeContext": "2026-W49 · En la edición: Alejandro Terán"
       },
       "countryTracks": [
-        {
-          "id": "rec-argentina-2026-W49-0",
-          "videoId": "b1oU1Cit5RU",
-          "artist": "Alejandro Terán Hola dulce viento",
-          "title": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
-          "youtubeTitle": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
-          "channelName": "Letra de Canciones",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
-        },
-        {
-          "id": "rec-argentina-2026-W49-1",
-          "videoId": "jMsT5M4yF-I",
-          "artist": "Alejandro Terán",
-          "title": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
-          "youtubeTitle": "Mana Maymanda & Alejandro Terán - Chuchaqui (Video Oficial)",
-          "channelName": "Mana Maymanda Oficial",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W49 · En la edición: Alejandro Terán"
-        },
         {
           "id": "rec-argentina-2026-W48-0",
           "videoId": "lux4FIoaRq0",
@@ -108,18 +84,6 @@
           "countryName": "Argentina",
           "countryFlag": "🇦🇷",
           "episodeContext": "2026-W48 · En la edición: Argies"
-        },
-        {
-          "id": "rec-argentina-2026-W48-1",
-          "videoId": "kzeABOE3HtM",
-          "artist": "Internacional",
-          "title": "Mandi - Internacional (Official Audio)",
-          "youtubeTitle": "Mandi - Internacional (Official Audio)",
-          "channelName": "Mandi Mustafa Production",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "episodeContext": "2026-W48 · En la edición: Internacional"
         },
         {
           "id": "rec-argentina-2026-W48-2",
@@ -310,18 +274,6 @@
       },
       "countryTracks": [
         {
-          "id": "rec-suecia-2026-W49-1",
-          "videoId": "QXCMLUXm8ME",
-          "artist": "Pustervik",
-          "title": "EAGLES OF DEATH METAL - Pustervik, Gothenburg, Sweden Novemver 2026 #2 (Cell Phone)",
-          "youtubeTitle": "EAGLES OF DEATH METAL - Pustervik, Gothenburg, Sweden Novemver 2026 #2 (Cell Phone)",
-          "channelName": "The Golden Dust Archive",
-          "countrySlug": "suecia",
-          "countryName": "Suecia",
-          "countryFlag": "🇸🇪",
-          "episodeContext": "2026-W49 · En la edición: Pustervik"
-        },
-        {
           "id": "rec-suecia-2026-W48-0",
           "videoId": "yUfFihCrg24",
           "artist": "Per Gessle",
@@ -332,30 +284,6 @@
           "countryName": "Suecia",
           "countryFlag": "🇸🇪",
           "episodeContext": "2026-W48 · En la edición: Per Gessle"
-        },
-        {
-          "id": "rec-suecia-2026-W48-1",
-          "videoId": "fsbktAQoUXg",
-          "artist": "Per",
-          "title": "per(version) - (Official Audio)",
-          "youtubeTitle": "per(version) - (Official Audio)",
-          "channelName": "Time EX",
-          "countrySlug": "suecia",
-          "countryName": "Suecia",
-          "countryFlag": "🇸🇪",
-          "episodeContext": "2026-W48 · En la edición: Per"
-        },
-        {
-          "id": "rec-suecia-2026-W48-2",
-          "videoId": "TX-z7k-sDL8",
-          "artist": "Marie",
-          "title": "lovehead - marie (official video)",
-          "youtubeTitle": "lovehead - marie (official video)",
-          "channelName": "lovehead",
-          "countrySlug": "suecia",
-          "countryName": "Suecia",
-          "countryFlag": "🇸🇪",
-          "episodeContext": "2026-W48 · En la edición: Marie"
         },
         {
           "id": "cat-suecia-0",
@@ -478,42 +406,6 @@
           "isClassic": false
         },
         {
-          "id": "rec-paises-bajos-2026-W49-0",
-          "videoId": "V0VsxsugdUo",
-          "artist": "Inter-City",
-          "title": "Tracks Disintegrated Under Intercity Train At 115 mph | Plainly Difficult",
-          "youtubeTitle": "Tracks Disintegrated Under Intercity Train At 115 mph | Plainly Difficult",
-          "channelName": "Plainly Difficult",
-          "countrySlug": "paises-bajos",
-          "countryName": "Países Bajos",
-          "countryFlag": "🇳🇱",
-          "episodeContext": "2026-W49 · En la edición: Inter-City"
-        },
-        {
-          "id": "rec-paises-bajos-2026-W48-0",
-          "videoId": "WA4DUtrCaN4",
-          "artist": "Abstract Concrete Guilty Buildings",
-          "title": "Triangular Staircase Raindrops HD ColorsFX Stress Relief Iridescent Relaxing",
-          "youtubeTitle": "Triangular Staircase Raindrops HD ColorsFX Stress Relief Iridescent Relaxing",
-          "channelName": "HD ColorsFX VisualFX",
-          "countrySlug": "paises-bajos",
-          "countryName": "Países Bajos",
-          "countryFlag": "🇳🇱",
-          "episodeContext": "2026-W48 · En la edición: Abstract Concrete Guilty Buildings"
-        },
-        {
-          "id": "rec-paises-bajos-2026-W48-2",
-          "videoId": "C6MOKXm8x50",
-          "artist": "Dance Parade Dance",
-          "title": "Fall Out Boy - Dance, Dance (Official Music Video)",
-          "youtubeTitle": "Fall Out Boy - Dance, Dance (Official Music Video)",
-          "channelName": "FallOutBoyVEVO",
-          "countrySlug": "paises-bajos",
-          "countryName": "Países Bajos",
-          "countryFlag": "🇳🇱",
-          "episodeContext": "2026-W48 · En la edición: Dance Parade Dance"
-        },
-        {
           "id": "cat-paises-bajos-0",
           "videoId": "y-eWMYe-ss8",
           "artist": "Shocking Blue",
@@ -611,63 +503,15 @@
         },
         {
           "id": "rec-portugal-2026-W49-0",
-          "videoId": "mCzCi6gaVB4",
-          "artist": "Queens of the Stone Age Perfecth",
-          "title": "Queens of the Stone Age - From the Cliff (Official Music Video)",
-          "youtubeTitle": "Queens of the Stone Age - From the Cliff (Official Music Video)",
-          "channelName": "Queens Of The Stone Age",
+          "videoId": "MXnBegElebk",
+          "artist": "Queens of the Stone Age",
+          "title": "Did Queens of the Stone Age Make the Wrong Call on Perfecth?",
+          "youtubeTitle": "Did Queens of the Stone Age Make the Wrong Call on Perfecth?",
+          "channelName": "Album Review Roundup",
           "countrySlug": "portugal",
           "countryName": "Portugal",
           "countryFlag": "🇵🇹",
-          "episodeContext": "2026-W49 · En la edición: Queens of the Stone Age Perfecth"
-        },
-        {
-          "id": "rec-portugal-2026-W49-2",
-          "videoId": "uxSIk7CmRxY",
-          "artist": "Marv",
-          "title": "Criimson, Marvi - Pluviophile (Official Music Video)",
-          "youtubeTitle": "Criimson, Marvi - Pluviophile (Official Music Video)",
-          "channelName": "CriimsonVEVO",
-          "countrySlug": "portugal",
-          "countryName": "Portugal",
-          "countryFlag": "🇵🇹",
-          "episodeContext": "2026-W49 · En la edición: Marv"
-        },
-        {
-          "id": "rec-portugal-2026-W48-0",
-          "videoId": "FHsip5xOenQ",
-          "artist": "The Sundays Reading, Writing and Arithmetic",
-          "title": "The Sundays - Here's Where The Story Ends",
-          "youtubeTitle": "The Sundays - Here's Where The Story Ends",
-          "channelName": "TheSundaysVEVO",
-          "countrySlug": "portugal",
-          "countryName": "Portugal",
-          "countryFlag": "🇵🇹",
-          "episodeContext": "2026-W48 · En la edición: The Sundays Reading, Writing and Arithmetic"
-        },
-        {
-          "id": "rec-portugal-2026-W48-1",
-          "videoId": "ETGc7XNYTN4",
-          "artist": "Cartaxo Sessions",
-          "title": "Summer of Hate ~ Love @ Cartaxo Sessions 17. 2 . 2018",
-          "youtubeTitle": "Summer of Hate ~ Love @ Cartaxo Sessions 17. 2 . 2018",
-          "channelName": "Summer of Hate",
-          "countrySlug": "portugal",
-          "countryName": "Portugal",
-          "countryFlag": "🇵🇹",
-          "episodeContext": "2026-W48 · En la edición: Cartaxo Sessions"
-        },
-        {
-          "id": "rec-portugal-2026-W48-2",
-          "videoId": "ZlJicpK7VA8",
-          "artist": "Utopium",
-          "title": "Utopium -  Deliberate Disunion",
-          "youtubeTitle": "Utopium -  Deliberate Disunion",
-          "channelName": "001bsc",
-          "countrySlug": "portugal",
-          "countryName": "Portugal",
-          "countryFlag": "🇵🇹",
-          "episodeContext": "2026-W48 · En la edición: Utopium"
+          "episodeContext": "2026-W49 · En la edición: Queens of the Stone Age"
         },
         {
           "id": "cat-portugal-0",
@@ -731,11 +575,11 @@
         },
         {
           "id": "cat-portugal-5",
-          "videoId": "eQul-rkcGPQ",
+          "videoId": "o_T7irLRaQI",
           "artist": "Maro",
           "title": "Saudade, Saudade",
-          "youtubeTitle": "MARO - Saudade Saudade - Portugal 🇵🇹 - Official Music Video - Eurovision 2022",
-          "channelName": "Eurovision Song Contest",
+          "youtubeTitle": "MARO - saudade, saudade (Live in Avinyó)",
+          "channelName": "MARO",
           "countrySlug": "portugal",
           "countryName": "Portugal",
           "countryFlag": "🇵🇹",
@@ -1209,30 +1053,6 @@
       },
       "countryTracks": [
         {
-          "id": "rec-francia-2026-W48-2",
-          "videoId": "0ehuEWZ1MZw",
-          "artist": "Phosphene Island",
-          "title": "Ducerey Ada Nexino - School Phosphene (Original Mix) [GENESA RECORDS]",
-          "youtubeTitle": "Ducerey Ada Nexino - School Phosphene (Original Mix) [GENESA RECORDS]",
-          "channelName": "Prisoneer",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "episodeContext": "2026-W48 · En la edición: Phosphene Island"
-        },
-        {
-          "id": "rec-francia-2026-W48-3",
-          "videoId": "aBcqQsL9dsU",
-          "artist": "Moli Del Tro",
-          "title": "LIZOT, Holy Molly - Menage A Trois",
-          "youtubeTitle": "LIZOT, Holy Molly - Menage A Trois",
-          "channelName": "Club Sounds",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "episodeContext": "2026-W48 · En la edición: Moli Del Tro"
-        },
-        {
           "id": "cat-francia-0",
           "videoId": "VPOYtC1n5bE",
           "artist": "Serge Gainsbourg",
@@ -1380,30 +1200,18 @@
         "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
       },
       "episodeTrack": {
-        "id": "rec-estados-unidos-2026-W49-0",
-        "videoId": "ZI4FRsW4oGQ",
-        "artist": "Bradford Cox Thanatos",
-        "title": "A Visit With Bradford Cox",
-        "youtubeTitle": "A Visit With Bradford Cox",
-        "channelName": "Atlas Sound",
+        "id": "rec-estados-unidos-2026-W49-2",
+        "videoId": "3qVZ5wvBcGg",
+        "artist": "Liz Harris",
+        "title": "The Bug - 'Void' ft. Liz Harris (of Grouper)",
+        "youtubeTitle": "The Bug - 'Void' ft. Liz Harris (of Grouper)",
+        "channelName": "Ninja Tune",
         "countrySlug": "estados-unidos",
         "countryName": "Estados Unidos",
         "countryFlag": "🇺🇸",
-        "episodeContext": "2026-W49 · En la edición: Bradford Cox Thanatos"
+        "episodeContext": "2026-W49 · En la edición: Liz Harris"
       },
       "countryTracks": [
-        {
-          "id": "rec-estados-unidos-2026-W49-2",
-          "videoId": "3qVZ5wvBcGg",
-          "artist": "Liz Harris",
-          "title": "The Bug - 'Void' ft. Liz Harris (of Grouper)",
-          "youtubeTitle": "The Bug - 'Void' ft. Liz Harris (of Grouper)",
-          "channelName": "Ninja Tune",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "episodeContext": "2026-W49 · En la edición: Liz Harris"
-        },
         {
           "id": "rec-estados-unidos-2026-W49-3",
           "videoId": "BFlZ57dyxOs",
@@ -1415,18 +1223,6 @@
           "countryName": "Estados Unidos",
           "countryFlag": "🇺🇸",
           "episodeContext": "2026-W49 · En la edición: Atlas Sound"
-        },
-        {
-          "id": "rec-estados-unidos-2026-W47-0",
-          "videoId": "rn7Kx92UAnc",
-          "artist": "Armand Hammer Snakes & Ladders",
-          "title": "Armand Hammer & The Alchemist \"California Games\" feat. Earl Sweatshirt (OFFICIAL VIDEO)",
-          "youtubeTitle": "Armand Hammer & The Alchemist \"California Games\" feat. Earl Sweatshirt (OFFICIAL VIDEO)",
-          "channelName": "Armand Hammer",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "episodeContext": "2026-W47 · En la edición: Armand Hammer Snakes & Ladders"
         },
         {
           "id": "rec-estados-unidos-2026-W47-1",
@@ -1600,42 +1396,19 @@
         "audioUrl": "/audio/sep-musica-brasil.mp3"
       },
       "episodeTrack": {
-        "id": "rec-brasil-2026-W49-0",
-        "videoId": "9byWgQjTHmA",
-        "artist": "Pomme La Forteresse",
-        "title": "Pomme - seule dans la foule (clip officiel)",
-        "youtubeTitle": "Pomme - seule dans la foule (clip officiel)",
-        "channelName": "PommeMusic",
+        "id": "ep-fallback-jackpot-2026-W48-brasil",
+        "videoId": "qnlrw6FqFZs",
+        "artist": "Boogarins",
+        "title": "Foimal",
+        "youtubeTitle": "Foimal - DUDA BEAT, Boogarins (VISUALIZER)",
+        "channelName": "Duda Beat",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
-        "episodeContext": "2026-W49 · En la edición: Pomme La Forteresse"
+        "isClassic": false,
+        "episodeContext": "2026-W48 · Selección de escena para Brasil"
       },
       "countryTracks": [
-        {
-          "id": "rec-brasil-2026-W49-1",
-          "videoId": "5m6LEkBEdJ4",
-          "artist": "Pomme",
-          "title": "Pomme et Safia Nolin interprètent \"D'amour ou d'amitié\" (Céline Dion cover)",
-          "youtubeTitle": "Pomme et Safia Nolin interprètent \"D'amour ou d'amitié\" (Céline Dion cover)",
-          "channelName": "Jack - CANAL+",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "episodeContext": "2026-W49 · En la edición: Pomme"
-        },
-        {
-          "id": "rec-brasil-2026-W49-2",
-          "videoId": "l-E9vn324Qk",
-          "artist": "Hayao Miyazaki",
-          "title": "Paris Paloma - Miyazaki [Official Music Video]",
-          "youtubeTitle": "Paris Paloma - Miyazaki [Official Music Video]",
-          "channelName": "Paris Paloma",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "episodeContext": "2026-W49 · En la edición: Hayao Miyazaki"
-        },
         {
           "id": "rec-brasil-2026-W48-0",
           "videoId": "yfkFbjb-ej4",
@@ -1647,30 +1420,6 @@
           "countryName": "Brasil",
           "countryFlag": "🇧🇷",
           "episodeContext": "2026-W48 · En la edición: Vânia Bastos"
-        },
-        {
-          "id": "rec-brasil-2026-W48-1",
-          "videoId": "AblOGt-LjaY",
-          "artist": "Best",
-          "title": "Best English Songs 2026 | Viral Pop Hits, Trending Music Collection, Official Audio & Playlist Mix",
-          "youtubeTitle": "Best English Songs 2026 | Viral Pop Hits, Trending Music Collection, Official Audio & Playlist Mix",
-          "channelName": "NCHO VERSE OFFICIAL",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "episodeContext": "2026-W48 · En la edición: Best"
-        },
-        {
-          "id": "rec-brasil-2026-W48-2",
-          "videoId": "hrwRAjCr_lA",
-          "artist": "Blues",
-          "title": "Cam Cole - New Age Blues (Official Music Video)",
-          "youtubeTitle": "Cam Cole - New Age Blues (Official Music Video)",
-          "channelName": "Cam Cole",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "episodeContext": "2026-W48 · En la edición: Blues"
         },
         {
           "id": "cat-brasil-0",
@@ -1685,23 +1434,11 @@
           "isClassic": true
         },
         {
-          "id": "cat-brasil-1",
-          "videoId": "qnlrw6FqFZs",
-          "artist": "Boogarins",
-          "title": "Foimal",
-          "youtubeTitle": "Foimal - DUDA BEAT, Boogarins (VISUALIZER)",
-          "channelName": "Duda Beat",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "isClassic": false
-        },
-        {
           "id": "cat-brasil-2",
-          "videoId": "e7FsK1qy7B4",
+          "videoId": "CZwZX-QdJ0E",
           "artist": "Liniker",
           "title": "Baby 95",
-          "youtubeTitle": "Liniker - Baby 95 | #YouTubeBlack Voices Liniker 2022",
+          "youtubeTitle": "Liniker - Baby95",
           "channelName": "Liniker",
           "countrySlug": "brasil",
           "countryName": "Brasil",
@@ -1734,11 +1471,11 @@
         },
         {
           "id": "cat-brasil-5",
-          "videoId": "Wd4UvMDaJe0",
+          "videoId": "4SHo9QrH7YI",
           "artist": "Ana Frango Elétrico",
           "title": "Electric Fish",
-          "youtubeTitle": "Electric Fish by Ana Frango Eléctrico [LIVE AT UNION POOL, BROOKLYN]",
-          "channelName": "The Pink Crate",
+          "youtubeTitle": "Ana Frango Elétrico - Eletric Fish (Lyrics)",
+          "channelName": "Brazilian Pop Music",
           "countrySlug": "brasil",
           "countryName": "Brasil",
           "countryFlag": "🇧🇷",
@@ -2173,10 +1910,10 @@
       },
       {
         "id": "cat-brasil-2",
-        "videoId": "e7FsK1qy7B4",
+        "videoId": "CZwZX-QdJ0E",
         "artist": "Liniker",
         "title": "Baby 95",
-        "youtubeTitle": "Liniker - Baby 95 | #YouTubeBlack Voices Liniker 2022",
+        "youtubeTitle": "Liniker - Baby95",
         "channelName": "Liniker",
         "countrySlug": "brasil",
         "countryName": "Brasil",
@@ -2209,11 +1946,11 @@
       },
       {
         "id": "cat-brasil-5",
-        "videoId": "Wd4UvMDaJe0",
+        "videoId": "4SHo9QrH7YI",
         "artist": "Ana Frango Elétrico",
         "title": "Electric Fish",
-        "youtubeTitle": "Electric Fish by Ana Frango Eléctrico [LIVE AT UNION POOL, BROOKLYN]",
-        "channelName": "The Pink Crate",
+        "youtubeTitle": "Ana Frango Elétrico - Eletric Fish (Lyrics)",
+        "channelName": "Brazilian Pop Music",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
@@ -2367,11 +2104,11 @@
       },
       {
         "id": "cat-mexico-8",
-        "videoId": "o3jdKt8zhlo",
+        "videoId": "iyR6N8ey458",
         "artist": "Nortec Collective",
         "title": "Tijuana Sound Machine",
-        "youtubeTitle": "Nortec: Bostich + Fussible - Tijuana Sound Machine (Official Video) HQ 2023",
-        "channelName": "NortecBF",
+        "youtubeTitle": "NORTEC COLLECTIVE - Tijuana Sound Machine (official video)",
+        "channelName": "elvolcanmusica",
         "countrySlug": "mexico",
         "countryName": "México",
         "countryFlag": "🇲🇽",
@@ -2599,11 +2336,11 @@
       },
       {
         "id": "cat-canada-8",
-        "videoId": "WV0EeS_K9XY",
+        "videoId": "6kWWLOampOM",
         "artist": "Backxwash",
         "title": "I Lie Here Buried with My Rings and My Dresses",
-        "youtubeTitle": "Backxwash - I LIE HERE BURIED WITH MY RINGS AND MY DRESSES  - Lyrics/letra subtitulada",
-        "channelName": "Subtitulo_lo_que_me_sale_de_la_polla",
+        "youtubeTitle": "Backxwash - I Lie Here Buried with My Rings and My Dresses ALBUM REVIEW",
+        "channelName": "theneedledrop",
         "countrySlug": "canada",
         "countryName": "Canadá",
         "countryFlag": "🇨🇦",
@@ -2642,18 +2379,6 @@
         "title": "Hacia el fondo",
         "youtubeTitle": "Rubio - Hacia el Fondo (Video Oficial)",
         "channelName": "RUBIO",
-        "countrySlug": "chile",
-        "countryName": "Chile",
-        "countryFlag": "🇨🇱",
-        "isClassic": false
-      },
-      {
-        "id": "cat-chile-2",
-        "videoId": "dTGboC3a9JI",
-        "artist": "Chini.png",
-        "title": "El día libre de Polux",
-        "youtubeTitle": "CHV SHOW | El universo sónico de Chini.png y su nuevo disco, \"El Día libre de Polux\"",
-        "channelName": "CHV Noticias",
         "countrySlug": "chile",
         "countryName": "Chile",
         "countryFlag": "🇨🇱",
@@ -2721,11 +2446,11 @@
       },
       {
         "id": "cat-chile-9",
-        "videoId": "dUUnZtTv2DE",
+        "videoId": "ZkT9jS7rP0g",
         "artist": "Pascuala Ilabaca & Fauna",
         "title": "Lamenta la canela",
-        "youtubeTitle": "Pascuala Ilabaca - \"Lamenta la canela\" 2010 - Video Oficial",
-        "channelName": "SelloMusicadelSur",
+        "youtubeTitle": "🎹💃🏻PASCUALA ILABACA & FAUNA 🎷  - LAMENTA LA CANELA",
+        "channelName": "I Guz",
         "countrySlug": "chile",
         "countryName": "Chile",
         "countryFlag": "🇨🇱",
@@ -2759,11 +2484,11 @@
       },
       {
         "id": "cat-colombia-2",
-        "videoId": "Cje1mE92Ymg",
+        "videoId": "oSBy608ONmQ",
         "artist": "Lido Pimienta",
         "title": "Nada",
-        "youtubeTitle": "Lido Pimienta - \"Nada\" (feat. Li Saumet)",
-        "channelName": "ANTI- Records",
+        "youtubeTitle": "Lido Pimienta - Nada | A COLORS SHOW",
+        "channelName": "COLORS",
         "countrySlug": "colombia",
         "countryName": "Colombia",
         "countryFlag": "🇨🇴",
@@ -2886,30 +2611,6 @@
         "title": "La marcha tropical",
         "youtubeTitle": "Campo - La Marcha Tropical",
         "channelName": "CampodonicoVEVO",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "isClassic": false
-      },
-      {
-        "id": "cat-uruguay-6",
-        "videoId": "iRJLlUy25To",
-        "artist": "Luciano Supervielle",
-        "title": "El hijo del hombre",
-        "youtubeTitle": "Padre e Hijo",
-        "channelName": "Supervielle - Topic",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "isClassic": false
-      },
-      {
-        "id": "cat-uruguay-9",
-        "videoId": "85kT8Fk0_rA",
-        "artist": "Julen y la Gente Sola",
-        "title": "Los niños",
-        "youtubeTitle": "⚡️Fede Julen ft Niños del Cerro - Alquimista.",
-        "channelName": "Tímida Productora",
         "countrySlug": "uruguay",
         "countryName": "Uruguay",
         "countryFlag": "🇺🇾",
@@ -3124,18 +2825,6 @@
         "isClassic": false
       },
       {
-        "id": "cat-irlanda-7",
-        "videoId": "iTz3QZNORg4",
-        "artist": "For Those I Love",
-        "title": "I Have a Love",
-        "youtubeTitle": "For Those I Love - I Have a Love",
-        "channelName": "For Those I Love",
-        "countrySlug": "irlanda",
-        "countryName": "Irlanda",
-        "countryFlag": "🇮🇪",
-        "isClassic": false
-      },
-      {
         "id": "cat-irlanda-8",
         "videoId": "A7ZxRs45tTg",
         "artist": "Bicep",
@@ -3271,11 +2960,11 @@
       },
       {
         "id": "cat-espana-9",
-        "videoId": "oOXUwaro6p8",
+        "videoId": "GiCX3DkOx7o",
         "artist": "Cruz Cafuné",
         "title": "4 PREZ",
-        "youtubeTitle": "Cruzzi - 4 PREZ",
-        "channelName": "Cruzzi",
+        "youtubeTitle": "Cruz Cafuné - 4 Prez (Carlo Remix)",
+        "channelName": "CARLO DJ",
         "countrySlug": "espana",
         "countryName": "España",
         "countryFlag": "🇪🇸",
@@ -3553,10 +3242,10 @@
       },
       {
         "id": "cat-italia-3",
-        "videoId": "N1FDkTO7D_0",
+        "videoId": "lg_dFaq1iSo",
         "artist": "Nu Genea",
         "title": "Marechià",
-        "youtubeTitle": "Nu Genea - Marechià (with Célia Kameni) (Official Video)",
+        "youtubeTitle": "Nu Genea - Marechià (with Célia Kameni) (Official Audio)",
         "channelName": "Nu Genea",
         "countrySlug": "italia",
         "countryName": "Italia",
@@ -3613,11 +3302,11 @@
       },
       {
         "id": "cat-italia-8",
-        "videoId": "Y0w4B5ykAAE",
+        "videoId": "qn0wFaNijSA",
         "artist": "Daniela Pes",
         "title": "Ca' mira",
-        "youtubeTitle": "Daniela Pes - Ca Mira | Live @ AZUL Museo della Pietra - Sampieri",
-        "channelName": "AZUL Vicolo Ritrovato",
+        "youtubeTitle": "Daniela Pes - Ora - Ca Mira - Live at Primavera a la Ciutat 2024 - 28th May - LAUT",
+        "channelName": "salvesubdola",
         "countrySlug": "italia",
         "countryName": "Italia",
         "countryFlag": "🇮🇹",
@@ -3919,11 +3608,11 @@
       },
       {
         "id": "cat-portugal-5",
-        "videoId": "eQul-rkcGPQ",
+        "videoId": "o_T7irLRaQI",
         "artist": "Maro",
         "title": "Saudade, Saudade",
-        "youtubeTitle": "MARO - Saudade Saudade - Portugal 🇵🇹 - Official Music Video - Eurovision 2022",
-        "channelName": "Eurovision Song Contest",
+        "youtubeTitle": "MARO - saudade, saudade (Live in Avinyó)",
+        "channelName": "MARO",
         "countrySlug": "portugal",
         "countryName": "Portugal",
         "countryFlag": "🇵🇹",
@@ -4103,11 +3792,11 @@
     "polonia": [
       {
         "id": "cat-polonia-0",
-        "videoId": "onPcSu-O-2g",
+        "videoId": "WYKfUmoBiEY",
         "artist": "Krzysztof Komeda",
         "title": "Astigmatic",
-        "youtubeTitle": "Astigmatic - Komeda",
-        "channelName": "goga keburia",
+        "youtubeTitle": "Krzysztof Komeda: \"Astigmatic\" An  European Jazz Masterpiece. #jazzalbums #europeanjazz #jazzalbums",
+        "channelName": "Unheard Poland. The Living Archive.",
         "countrySlug": "polonia",
         "countryName": "Polonia",
         "countryFlag": "🇵🇱",
@@ -4811,11 +4500,11 @@
       },
       {
         "id": "cat-nigeria-4",
-        "videoId": "2xflZ1KI2ZU",
+        "videoId": "rIeQnjeB52w",
         "artist": "Odunsi (The Engine)",
         "title": "tipsy",
-        "youtubeTitle": "Odunsi feat RAYE - Tipsy (Official Video)",
-        "channelName": "Odunsi The Engine",
+        "youtubeTitle": "(Lyrics) Tipsy (feat. RAYE) - Odunsi (The Engine)",
+        "channelName": "Freedom",
         "countrySlug": "nigeria",
         "countryName": "Nigeria",
         "countryFlag": "🇳🇬",
@@ -5130,30 +4819,6 @@
   "recentByCountry": {
     "argentina": [
       {
-        "id": "ep-argentina-2026-W49-0",
-        "videoId": "BWs_qLVSNMo",
-        "artist": "Netflix Latinoamérica",
-        "title": "Gordon | Tráiler oficial | Netflix",
-        "youtubeTitle": "Gordon | Tráiler oficial | Netflix",
-        "channelName": "Netflix Latinoamérica",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "episodeContext": "2026-W49 · Registro audiovisual vinculado con la serie Gordon y su paso por la plataforma de streaming."
-      },
-      {
-        "id": "rec-argentina-2026-W49-0",
-        "videoId": "b1oU1Cit5RU",
-        "artist": "Alejandro Terán Hola dulce viento",
-        "title": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
-        "youtubeTitle": "Alejandro Fernández, Christina Aguilera - Hoy tengo ganas de ti (Letra/Lyrics)",
-        "channelName": "Letra de Canciones",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
-      },
-      {
         "id": "rec-argentina-2026-W49-1",
         "videoId": "jMsT5M4yF-I",
         "artist": "Alejandro Terán",
@@ -5178,18 +4843,6 @@
         "episodeContext": "2026-W48 · En la edición: Argies"
       },
       {
-        "id": "rec-argentina-2026-W48-1",
-        "videoId": "kzeABOE3HtM",
-        "artist": "Internacional",
-        "title": "Mandi - Internacional (Official Audio)",
-        "youtubeTitle": "Mandi - Internacional (Official Audio)",
-        "channelName": "Mandi Mustafa Production",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "episodeContext": "2026-W48 · En la edición: Internacional"
-      },
-      {
         "id": "rec-argentina-2026-W48-2",
         "videoId": "nN6yZpVqRE4",
         "artist": "Ilan Amores",
@@ -5204,42 +4857,6 @@
     ],
     "brasil": [
       {
-        "id": "rec-brasil-2026-W49-0",
-        "videoId": "9byWgQjTHmA",
-        "artist": "Pomme La Forteresse",
-        "title": "Pomme - seule dans la foule (clip officiel)",
-        "youtubeTitle": "Pomme - seule dans la foule (clip officiel)",
-        "channelName": "PommeMusic",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "episodeContext": "2026-W49 · En la edición: Pomme La Forteresse"
-      },
-      {
-        "id": "rec-brasil-2026-W49-1",
-        "videoId": "5m6LEkBEdJ4",
-        "artist": "Pomme",
-        "title": "Pomme et Safia Nolin interprètent \"D'amour ou d'amitié\" (Céline Dion cover)",
-        "youtubeTitle": "Pomme et Safia Nolin interprètent \"D'amour ou d'amitié\" (Céline Dion cover)",
-        "channelName": "Jack - CANAL+",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "episodeContext": "2026-W49 · En la edición: Pomme"
-      },
-      {
-        "id": "rec-brasil-2026-W49-2",
-        "videoId": "l-E9vn324Qk",
-        "artist": "Hayao Miyazaki",
-        "title": "Paris Paloma - Miyazaki [Official Music Video]",
-        "youtubeTitle": "Paris Paloma - Miyazaki [Official Music Video]",
-        "channelName": "Paris Paloma",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "episodeContext": "2026-W49 · En la edición: Hayao Miyazaki"
-      },
-      {
         "id": "rec-brasil-2026-W48-0",
         "videoId": "yfkFbjb-ej4",
         "artist": "Vânia Bastos",
@@ -5250,45 +4867,9 @@
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
         "episodeContext": "2026-W48 · En la edición: Vânia Bastos"
-      },
-      {
-        "id": "rec-brasil-2026-W48-1",
-        "videoId": "AblOGt-LjaY",
-        "artist": "Best",
-        "title": "Best English Songs 2026 | Viral Pop Hits, Trending Music Collection, Official Audio & Playlist Mix",
-        "youtubeTitle": "Best English Songs 2026 | Viral Pop Hits, Trending Music Collection, Official Audio & Playlist Mix",
-        "channelName": "NCHO VERSE OFFICIAL",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "episodeContext": "2026-W48 · En la edición: Best"
-      },
-      {
-        "id": "rec-brasil-2026-W48-2",
-        "videoId": "hrwRAjCr_lA",
-        "artist": "Blues",
-        "title": "Cam Cole - New Age Blues (Official Music Video)",
-        "youtubeTitle": "Cam Cole - New Age Blues (Official Music Video)",
-        "channelName": "Cam Cole",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "episodeContext": "2026-W48 · En la edición: Blues"
       }
     ],
     "mexico": [
-      {
-        "id": "rec-mexico-2026-W49-0",
-        "videoId": "lvjPGrvpdBM",
-        "artist": "Rumbo",
-        "title": "Julión Álvarez y su Norteño Banda - Rumbo al Oro (Video Lyric) FIFA World Cup 2026™",
-        "youtubeTitle": "Julión Álvarez y su Norteño Banda - Rumbo al Oro (Video Lyric) FIFA World Cup 2026™",
-        "channelName": "jsu Music",
-        "countrySlug": "mexico",
-        "countryName": "México",
-        "countryFlag": "🇲🇽",
-        "episodeContext": "2026-W49 · En la edición: Rumbo"
-      },
       {
         "id": "rec-mexico-2026-W49-1",
         "videoId": "JZOsbm3ff7c",
@@ -5300,18 +4881,6 @@
         "countryName": "México",
         "countryFlag": "🇲🇽",
         "episodeContext": "2026-W49 · En la edición: Cael Roldán"
-      },
-      {
-        "id": "rec-mexico-2026-W49-2",
-        "videoId": "Z2CO1nQz1f8",
-        "artist": "TikTok",
-        "title": "SI TE SABES EL TIKTOK BAILA! - 2026 👻👻👻👻",
-        "youtubeTitle": "SI TE SABES EL TIKTOK BAILA! - 2026 👻👻👻👻",
-        "channelName": "Déxa TikTok",
-        "countrySlug": "mexico",
-        "countryName": "México",
-        "countryFlag": "🇲🇽",
-        "episodeContext": "2026-W49 · En la edición: TikTok"
       },
       {
         "id": "rec-mexico-2026-W48-0",
@@ -5336,33 +4905,9 @@
         "countryName": "México",
         "countryFlag": "🇲🇽",
         "episodeContext": "2026-W48 · En la edición: Los Cafres"
-      },
-      {
-        "id": "rec-mexico-2026-W48-2",
-        "videoId": "ceAMaW9pYyE",
-        "artist": "Hace Ruido",
-        "title": "David Bisbal - El Ruido",
-        "youtubeTitle": "David Bisbal - El Ruido",
-        "channelName": "DavidBisbalVEVO",
-        "countrySlug": "mexico",
-        "countryName": "México",
-        "countryFlag": "🇲🇽",
-        "episodeContext": "2026-W48 · En la edición: Hace Ruido"
       }
     ],
     "estados-unidos": [
-      {
-        "id": "rec-estados-unidos-2026-W49-0",
-        "videoId": "ZI4FRsW4oGQ",
-        "artist": "Bradford Cox Thanatos",
-        "title": "A Visit With Bradford Cox",
-        "youtubeTitle": "A Visit With Bradford Cox",
-        "channelName": "Atlas Sound",
-        "countrySlug": "estados-unidos",
-        "countryName": "Estados Unidos",
-        "countryFlag": "🇺🇸",
-        "episodeContext": "2026-W49 · En la edición: Bradford Cox Thanatos"
-      },
       {
         "id": "rec-estados-unidos-2026-W49-2",
         "videoId": "3qVZ5wvBcGg",
@@ -5386,18 +4931,6 @@
         "countryName": "Estados Unidos",
         "countryFlag": "🇺🇸",
         "episodeContext": "2026-W49 · En la edición: Atlas Sound"
-      },
-      {
-        "id": "rec-estados-unidos-2026-W47-0",
-        "videoId": "rn7Kx92UAnc",
-        "artist": "Armand Hammer Snakes & Ladders",
-        "title": "Armand Hammer & The Alchemist \"California Games\" feat. Earl Sweatshirt (OFFICIAL VIDEO)",
-        "youtubeTitle": "Armand Hammer & The Alchemist \"California Games\" feat. Earl Sweatshirt (OFFICIAL VIDEO)",
-        "channelName": "Armand Hammer",
-        "countrySlug": "estados-unidos",
-        "countryName": "Estados Unidos",
-        "countryFlag": "🇺🇸",
-        "episodeContext": "2026-W47 · En la edición: Armand Hammer Snakes & Ladders"
       },
       {
         "id": "rec-estados-unidos-2026-W47-1",
@@ -5438,42 +4971,6 @@
         "episodeContext": "2026-W49 · En la edición: Kiwi Jr. Blowin' Up"
       },
       {
-        "id": "rec-canada-2026-W49-1",
-        "videoId": "T4sbnqPZCss",
-        "artist": "FONO HiFi Lounge",
-        "title": "Analog Presentation at The Audio HiFi Show | OpenReelToReel Hub",
-        "youtubeTitle": "Analog Presentation at The Audio HiFi Show | OpenReelToReel Hub",
-        "channelName": "OpenReelToReel Hub",
-        "countrySlug": "canada",
-        "countryName": "Canadá",
-        "countryFlag": "🇨🇦",
-        "episodeContext": "2026-W49 · En la edición: FONO HiFi Lounge"
-      },
-      {
-        "id": "rec-canada-2026-W49-2",
-        "videoId": "RFFyxTKhsWE",
-        "artist": "Backseat Dragon",
-        "title": "BOB DOMINATOR - BACKSEAT (Official Audio)",
-        "youtubeTitle": "BOB DOMINATOR - BACKSEAT (Official Audio)",
-        "channelName": "Bob Dominator",
-        "countrySlug": "canada",
-        "countryName": "Canadá",
-        "countryFlag": "🇨🇦",
-        "episodeContext": "2026-W49 · En la edición: Backseat Dragon"
-      },
-      {
-        "id": "rec-canada-2026-W48-0",
-        "videoId": "0KrmxavLIRM",
-        "artist": "Calgary",
-        "title": "Bon Iver - Calgary - Official Video",
-        "youtubeTitle": "Bon Iver - Calgary - Official Video",
-        "channelName": "Bon Iver",
-        "countrySlug": "canada",
-        "countryName": "Canadá",
-        "countryFlag": "🇨🇦",
-        "episodeContext": "2026-W48 · En la edición: Calgary"
-      },
-      {
         "id": "rec-canada-2026-W48-1",
         "videoId": "dPxKbA0ZTVs",
         "artist": "Green Eyes, Witch Hands",
@@ -5484,18 +4981,6 @@
         "countryName": "Canadá",
         "countryFlag": "🇨🇦",
         "episodeContext": "2026-W48 · En la edición: Green Eyes, Witch Hands"
-      },
-      {
-        "id": "rec-canada-2026-W48-2",
-        "videoId": "HJ9Mzq_wYSc",
-        "artist": "Mientras",
-        "title": "Junior H - MIENTRAS DUERMES [Official Visualizer]",
-        "youtubeTitle": "Junior H - MIENTRAS DUERMES [Official Visualizer]",
-        "channelName": "Junior H",
-        "countrySlug": "canada",
-        "countryName": "Canadá",
-        "countryFlag": "🇨🇦",
-        "episodeContext": "2026-W48 · En la edición: Mientras"
       }
     ],
     "chile": [
@@ -5512,18 +4997,6 @@
         "episodeContext": "2026-W49 · En la edición: New Order"
       },
       {
-        "id": "rec-chile-2026-W49-2",
-        "videoId": "zdBgitjHA6U",
-        "artist": "Werner Fett",
-        "title": "Capítulo 1. Werner Fett.mov",
-        "youtubeTitle": "Capítulo 1. Werner Fett.mov",
-        "channelName": "Flavia Maguida",
-        "countrySlug": "chile",
-        "countryName": "Chile",
-        "countryFlag": "🇨🇱",
-        "episodeContext": "2026-W49 · En la edición: Werner Fett"
-      },
-      {
         "id": "rec-chile-2026-W49-3",
         "videoId": "DJ2S2zKnkdA",
         "artist": "Fauna Primavera",
@@ -5534,30 +5007,6 @@
         "countryName": "Chile",
         "countryFlag": "🇨🇱",
         "episodeContext": "2026-W49 · En la edición: Fauna Primavera"
-      },
-      {
-        "id": "rec-chile-2026-W48-0",
-        "videoId": "NYWu-aqStQs",
-        "artist": "Spiral Vortex Gravedad",
-        "title": "Why is everything rotating in the Universe? / ¿Por qué todo gira en el Universo?",
-        "youtubeTitle": "Why is everything rotating in the Universe? / ¿Por qué todo gira en el Universo?",
-        "channelName": "Coffee Break Podcast",
-        "countrySlug": "chile",
-        "countryName": "Chile",
-        "countryFlag": "🇨🇱",
-        "episodeContext": "2026-W48 · En la edición: Spiral Vortex Gravedad"
-      },
-      {
-        "id": "rec-chile-2026-W48-1",
-        "videoId": "MZcMUYPdLeI",
-        "artist": "Gravedad'",
-        "title": "Luis Fonsi, Cali y El Dandee - Ley De Gravedad (Official Video)",
-        "youtubeTitle": "Luis Fonsi, Cali y El Dandee - Ley De Gravedad (Official Video)",
-        "channelName": "LuisFonsiVEVO",
-        "countrySlug": "chile",
-        "countryName": "Chile",
-        "countryFlag": "🇨🇱",
-        "episodeContext": "2026-W48 · En la edición: Gravedad'"
       },
       {
         "id": "rec-chile-2026-W48-2",
@@ -5575,90 +5024,18 @@
     "colombia": [
       {
         "id": "rec-colombia-2026-W49-0",
-        "videoId": "UeXzUw9mic8",
-        "artist": "Dilson Díaz La Pestilencia",
-        "title": "Soñar Despierto - La Pestilencia - Official Video",
-        "youtubeTitle": "Soñar Despierto - La Pestilencia - Official Video",
-        "channelName": "La Pestilencia Oficial",
+        "videoId": "DdM1U6ZzJlU",
+        "artist": "Dilson Díaz",
+        "title": "PIRAÑAS - DESPIERTA ft. DILSON DÍAZ",
+        "youtubeTitle": "PIRAÑAS - DESPIERTA ft. DILSON DÍAZ",
+        "channelName": "Pirañas",
         "countrySlug": "colombia",
         "countryName": "Colombia",
         "countryFlag": "🇨🇴",
-        "episodeContext": "2026-W49 · En la edición: Dilson Díaz La Pestilencia"
-      },
-      {
-        "id": "rec-colombia-2026-W49-1",
-        "videoId": "1NgXxtpcuW4",
-        "artist": "Pestilencia",
-        "title": "La Pestilencia - Vive Tu Vida (El Ultimo Pogo 2026)(Video En Vivo - Punk)",
-        "youtubeTitle": "La Pestilencia - Vive Tu Vida (El Ultimo Pogo 2026)(Video En Vivo - Punk)",
-        "channelName": "Trafico Sonoro Videos",
-        "countrySlug": "colombia",
-        "countryName": "Colombia",
-        "countryFlag": "🇨🇴",
-        "episodeContext": "2026-W49 · En la edición: Pestilencia"
-      },
-      {
-        "id": "rec-colombia-2026-W48-0",
-        "videoId": "Cvq1v16NYsk",
-        "artist": "Paipa",
-        "title": "Le paipa i gau - Tama ole Muaau",
-        "youtubeTitle": "Le paipa i gau - Tama ole Muaau",
-        "channelName": "kweenzville",
-        "countrySlug": "colombia",
-        "countryName": "Colombia",
-        "countryFlag": "🇨🇴",
-        "episodeContext": "2026-W48 · En la edición: Paipa"
-      },
-      {
-        "id": "rec-colombia-2026-W48-1",
-        "videoId": "RHnMS2yHkhk",
-        "artist": "Arturo Cuéllar",
-        "title": "EL MIL AMORES ARTURO CUELLAR",
-        "youtubeTitle": "EL MIL AMORES ARTURO CUELLAR",
-        "channelName": "MrTury5",
-        "countrySlug": "colombia",
-        "countryName": "Colombia",
-        "countryFlag": "🇨🇴",
-        "episodeContext": "2026-W48 · En la edición: Arturo Cuéllar"
-      },
-      {
-        "id": "rec-colombia-2026-W48-2",
-        "videoId": "YXV85kILiu8",
-        "artist": "Olga Tokarczuk",
-        "title": "Olga Tokarczuk: Nobel Prize banquet speech",
-        "youtubeTitle": "Olga Tokarczuk: Nobel Prize banquet speech",
-        "channelName": "Nobel Prize",
-        "countrySlug": "colombia",
-        "countryName": "Colombia",
-        "countryFlag": "🇨🇴",
-        "episodeContext": "2026-W48 · En la edición: Olga Tokarczuk"
+        "episodeContext": "2026-W49 · En la edición: Dilson Díaz"
       }
     ],
     "uruguay": [
-      {
-        "id": "rec-uruguay-2026-W49-0",
-        "videoId": "fZcfu27OTvo",
-        "artist": "Festival",
-        "title": "We Color Festival Uruguay 2016 - Official Aftermovie",
-        "youtubeTitle": "We Color Festival Uruguay 2016 - Official Aftermovie",
-        "channelName": "The Woods",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "episodeContext": "2026-W49 · En la edición: Festival"
-      },
-      {
-        "id": "rec-uruguay-2026-W49-1",
-        "videoId": "Q2QVU149uDg",
-        "artist": "Jazz",
-        "title": "\"Groovin Hard\" The Antofagasta Big Band, Festival Internacional de Jazz, Mercedes - Uruguay",
-        "youtubeTitle": "\"Groovin Hard\" The Antofagasta Big Band, Festival Internacional de Jazz, Mercedes - Uruguay",
-        "channelName": "Jairo Hofer",
-        "countrySlug": "uruguay",
-        "countryName": "Uruguay",
-        "countryFlag": "🇺🇾",
-        "episodeContext": "2026-W49 · En la edición: Jazz"
-      },
       {
         "id": "rec-uruguay-2026-W49-2",
         "videoId": "-W7_rdNJDyk",
@@ -5712,18 +5089,6 @@
     ],
     "irlanda": [
       {
-        "id": "rec-irlanda-2026-W49-0",
-        "videoId": "sbwLgm6Rud0",
-        "artist": "Jackie Hayden",
-        "title": "Hayden Hansannon - Tingkadai ( Official Music Video )",
-        "youtubeTitle": "Hayden Hansannon - Tingkadai ( Official Music Video )",
-        "channelName": "JOZELA ENTERTAINMENT",
-        "countrySlug": "irlanda",
-        "countryName": "Irlanda",
-        "countryFlag": "🇮🇪",
-        "episodeContext": "2026-W49 · En la edición: Jackie Hayden"
-      },
-      {
         "id": "rec-irlanda-2026-W49-1",
         "videoId": "8Ac34Khe-fc",
         "artist": "George Harrison",
@@ -5736,18 +5101,6 @@
         "episodeContext": "2026-W49 · En la edición: George Harrison"
       },
       {
-        "id": "rec-irlanda-2026-W49-2",
-        "videoId": "V3fYjfJoke0",
-        "artist": "Hot Press",
-        "title": "MG ShoresBoy - Hot Off The Press (Official Audio)",
-        "youtubeTitle": "MG ShoresBoy - Hot Off The Press (Official Audio)",
-        "channelName": "BIG MG •",
-        "countrySlug": "irlanda",
-        "countryName": "Irlanda",
-        "countryFlag": "🇮🇪",
-        "episodeContext": "2026-W49 · En la edición: Hot Press"
-      },
-      {
         "id": "rec-irlanda-2026-W48-0",
         "videoId": "GJdpGt35DMY",
         "artist": "Jeff Tweedy",
@@ -5758,30 +5111,6 @@
         "countryName": "Irlanda",
         "countryFlag": "🇮🇪",
         "episodeContext": "2026-W48 · En la edición: Jeff Tweedy"
-      },
-      {
-        "id": "rec-irlanda-2026-W48-1",
-        "videoId": "Fw730Mvz8o8",
-        "artist": "Wilco",
-        "title": "Wilco - I Must Be High (Video)",
-        "youtubeTitle": "Wilco - I Must Be High (Video)",
-        "channelName": "Warner Records Vault",
-        "countrySlug": "irlanda",
-        "countryName": "Irlanda",
-        "countryFlag": "🇮🇪",
-        "episodeContext": "2026-W48 · En la edición: Wilco"
-      },
-      {
-        "id": "rec-irlanda-2026-W48-2",
-        "videoId": "GvVlzel-STE",
-        "artist": "Catedral",
-        "title": "Catedral - Zélia Duncan",
-        "youtubeTitle": "Catedral - Zélia Duncan",
-        "channelName": "Fernando Pinto",
-        "countrySlug": "irlanda",
-        "countryName": "Irlanda",
-        "countryFlag": "🇮🇪",
-        "episodeContext": "2026-W48 · En la edición: Catedral"
       }
     ],
     "espana": [
@@ -5798,18 +5127,6 @@
         "episodeContext": "2026-W49 · En la edición: Judeline"
       },
       {
-        "id": "rec-espana-2026-W49-2",
-        "videoId": "3UlW93-n9pI",
-        "artist": "Vox",
-        "title": "PEDRO SÁNCHEZ y el 29N | PSOE, PP y VOX — EL PUEBLO UNIDO (Canción)",
-        "youtubeTitle": "PEDRO SÁNCHEZ y el 29N | PSOE, PP y VOX — EL PUEBLO UNIDO (Canción)",
-        "channelName": "VOXTOX",
-        "countrySlug": "espana",
-        "countryName": "España",
-        "countryFlag": "🇪🇸",
-        "episodeContext": "2026-W49 · En la edición: Vox"
-      },
-      {
         "id": "rec-espana-2026-W49-3",
         "videoId": "BIPUYWRPyxM",
         "artist": "Rodrigo Cuevas",
@@ -5820,18 +5137,6 @@
         "countryName": "España",
         "countryFlag": "🇪🇸",
         "episodeContext": "2026-W49 · En la edición: Rodrigo Cuevas"
-      },
-      {
-        "id": "rec-espana-2026-W48-0",
-        "videoId": "gx9pnkjXEBc",
-        "artist": "Agorazein",
-        "title": "Agorazein - King Kong (Vídeo Oficial)",
-        "youtubeTitle": "Agorazein - King Kong (Vídeo Oficial)",
-        "channelName": "AgzTv",
-        "countrySlug": "espana",
-        "countryName": "España",
-        "countryFlag": "🇪🇸",
-        "episodeContext": "2026-W48 · En la edición: Agorazein"
       },
       {
         "id": "rec-espana-2026-W48-1",
@@ -5858,30 +5163,6 @@
         "countryName": "Francia",
         "countryFlag": "🇫🇷",
         "episodeContext": "2026-W48 · En la edición: Pairi Daeza"
-      },
-      {
-        "id": "rec-francia-2026-W48-2",
-        "videoId": "0ehuEWZ1MZw",
-        "artist": "Phosphene Island",
-        "title": "Ducerey Ada Nexino - School Phosphene (Original Mix) [GENESA RECORDS]",
-        "youtubeTitle": "Ducerey Ada Nexino - School Phosphene (Original Mix) [GENESA RECORDS]",
-        "channelName": "Prisoneer",
-        "countrySlug": "francia",
-        "countryName": "Francia",
-        "countryFlag": "🇫🇷",
-        "episodeContext": "2026-W48 · En la edición: Phosphene Island"
-      },
-      {
-        "id": "rec-francia-2026-W48-3",
-        "videoId": "aBcqQsL9dsU",
-        "artist": "Moli Del Tro",
-        "title": "LIZOT, Holy Molly - Menage A Trois",
-        "youtubeTitle": "LIZOT, Holy Molly - Menage A Trois",
-        "channelName": "Club Sounds",
-        "countrySlug": "francia",
-        "countryName": "Francia",
-        "countryFlag": "🇫🇷",
-        "episodeContext": "2026-W48 · En la edición: Moli Del Tro"
       }
     ],
     "alemania": [
@@ -5898,44 +5179,7 @@
         "episodeContext": "2026-W48 · En la edición: SQF2000"
       }
     ],
-    "italia": [
-      {
-        "id": "rec-italia-2026-W49-0",
-        "videoId": "OhXtLdVDtCk",
-        "artist": "SOLIDO",
-        "title": "Solido",
-        "youtubeTitle": "Solido",
-        "channelName": "Vegas Jones - Topic",
-        "countrySlug": "italia",
-        "countryName": "Italia",
-        "countryFlag": "🇮🇹",
-        "episodeContext": "2026-W49 · En la edición: SOLIDO"
-      },
-      {
-        "id": "rec-italia-2026-W48-0",
-        "videoId": "J43GP2DxEiw",
-        "artist": "El Coche",
-        "title": "MadeInParis, Maureen - Auto (Lyrics video)",
-        "youtubeTitle": "MadeInParis, Maureen - Auto (Lyrics video)",
-        "channelName": "MadeInParisMusicVEVO",
-        "countrySlug": "italia",
-        "countryName": "Italia",
-        "countryFlag": "🇮🇹",
-        "episodeContext": "2026-W48 · En la edición: El Coche"
-      },
-      {
-        "id": "rec-italia-2026-W48-1",
-        "videoId": "1CC4ucdhM5c",
-        "artist": "Coche",
-        "title": "GTA 6 - Official Main Theme Music (Full Version)",
-        "youtubeTitle": "GTA 6 - Official Main Theme Music (Full Version)",
-        "channelName": "Dan Allen Gaming",
-        "countrySlug": "italia",
-        "countryName": "Italia",
-        "countryFlag": "🇮🇹",
-        "episodeContext": "2026-W48 · En la edición: Coche"
-      }
-    ],
+    "italia": [],
     "suecia": [
       {
         "id": "rec-suecia-2026-W49-0",
@@ -5950,18 +5194,6 @@
         "episodeContext": "2026-W49 · En la edición: Valter Nilsson"
       },
       {
-        "id": "rec-suecia-2026-W49-1",
-        "videoId": "QXCMLUXm8ME",
-        "artist": "Pustervik",
-        "title": "EAGLES OF DEATH METAL - Pustervik, Gothenburg, Sweden Novemver 2026 #2 (Cell Phone)",
-        "youtubeTitle": "EAGLES OF DEATH METAL - Pustervik, Gothenburg, Sweden Novemver 2026 #2 (Cell Phone)",
-        "channelName": "The Golden Dust Archive",
-        "countrySlug": "suecia",
-        "countryName": "Suecia",
-        "countryFlag": "🇸🇪",
-        "episodeContext": "2026-W49 · En la edición: Pustervik"
-      },
-      {
         "id": "rec-suecia-2026-W48-0",
         "videoId": "yUfFihCrg24",
         "artist": "Per Gessle",
@@ -5972,309 +5204,54 @@
         "countryName": "Suecia",
         "countryFlag": "🇸🇪",
         "episodeContext": "2026-W48 · En la edición: Per Gessle"
-      },
-      {
-        "id": "rec-suecia-2026-W48-1",
-        "videoId": "fsbktAQoUXg",
-        "artist": "Per",
-        "title": "per(version) - (Official Audio)",
-        "youtubeTitle": "per(version) - (Official Audio)",
-        "channelName": "Time EX",
-        "countrySlug": "suecia",
-        "countryName": "Suecia",
-        "countryFlag": "🇸🇪",
-        "episodeContext": "2026-W48 · En la edición: Per"
-      },
-      {
-        "id": "rec-suecia-2026-W48-2",
-        "videoId": "TX-z7k-sDL8",
-        "artist": "Marie",
-        "title": "lovehead - marie (official video)",
-        "youtubeTitle": "lovehead - marie (official video)",
-        "channelName": "lovehead",
-        "countrySlug": "suecia",
-        "countryName": "Suecia",
-        "countryFlag": "🇸🇪",
-        "episodeContext": "2026-W48 · En la edición: Marie"
       }
     ],
-    "paises-bajos": [
-      {
-        "id": "rec-paises-bajos-2026-W49-0",
-        "videoId": "V0VsxsugdUo",
-        "artist": "Inter-City",
-        "title": "Tracks Disintegrated Under Intercity Train At 115 mph | Plainly Difficult",
-        "youtubeTitle": "Tracks Disintegrated Under Intercity Train At 115 mph | Plainly Difficult",
-        "channelName": "Plainly Difficult",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "episodeContext": "2026-W49 · En la edición: Inter-City"
-      },
-      {
-        "id": "rec-paises-bajos-2026-W48-0",
-        "videoId": "WA4DUtrCaN4",
-        "artist": "Abstract Concrete Guilty Buildings",
-        "title": "Triangular Staircase Raindrops HD ColorsFX Stress Relief Iridescent Relaxing",
-        "youtubeTitle": "Triangular Staircase Raindrops HD ColorsFX Stress Relief Iridescent Relaxing",
-        "channelName": "HD ColorsFX VisualFX",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "episodeContext": "2026-W48 · En la edición: Abstract Concrete Guilty Buildings"
-      },
-      {
-        "id": "rec-paises-bajos-2026-W48-2",
-        "videoId": "C6MOKXm8x50",
-        "artist": "Dance Parade Dance",
-        "title": "Fall Out Boy - Dance, Dance (Official Music Video)",
-        "youtubeTitle": "Fall Out Boy - Dance, Dance (Official Music Video)",
-        "channelName": "FallOutBoyVEVO",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "episodeContext": "2026-W48 · En la edición: Dance Parade Dance"
-      }
-    ],
+    "paises-bajos": [],
     "portugal": [
       {
         "id": "rec-portugal-2026-W49-0",
-        "videoId": "mCzCi6gaVB4",
-        "artist": "Queens of the Stone Age Perfecth",
-        "title": "Queens of the Stone Age - From the Cliff (Official Music Video)",
-        "youtubeTitle": "Queens of the Stone Age - From the Cliff (Official Music Video)",
-        "channelName": "Queens Of The Stone Age",
+        "videoId": "MXnBegElebk",
+        "artist": "Queens of the Stone Age",
+        "title": "Did Queens of the Stone Age Make the Wrong Call on Perfecth?",
+        "youtubeTitle": "Did Queens of the Stone Age Make the Wrong Call on Perfecth?",
+        "channelName": "Album Review Roundup",
         "countrySlug": "portugal",
         "countryName": "Portugal",
         "countryFlag": "🇵🇹",
-        "episodeContext": "2026-W49 · En la edición: Queens of the Stone Age Perfecth"
-      },
-      {
-        "id": "rec-portugal-2026-W49-2",
-        "videoId": "uxSIk7CmRxY",
-        "artist": "Marv",
-        "title": "Criimson, Marvi - Pluviophile (Official Music Video)",
-        "youtubeTitle": "Criimson, Marvi - Pluviophile (Official Music Video)",
-        "channelName": "CriimsonVEVO",
-        "countrySlug": "portugal",
-        "countryName": "Portugal",
-        "countryFlag": "🇵🇹",
-        "episodeContext": "2026-W49 · En la edición: Marv"
-      },
-      {
-        "id": "rec-portugal-2026-W48-0",
-        "videoId": "FHsip5xOenQ",
-        "artist": "The Sundays Reading, Writing and Arithmetic",
-        "title": "The Sundays - Here's Where The Story Ends",
-        "youtubeTitle": "The Sundays - Here's Where The Story Ends",
-        "channelName": "TheSundaysVEVO",
-        "countrySlug": "portugal",
-        "countryName": "Portugal",
-        "countryFlag": "🇵🇹",
-        "episodeContext": "2026-W48 · En la edición: The Sundays Reading, Writing and Arithmetic"
-      },
-      {
-        "id": "rec-portugal-2026-W48-1",
-        "videoId": "ETGc7XNYTN4",
-        "artist": "Cartaxo Sessions",
-        "title": "Summer of Hate ~ Love @ Cartaxo Sessions 17. 2 . 2018",
-        "youtubeTitle": "Summer of Hate ~ Love @ Cartaxo Sessions 17. 2 . 2018",
-        "channelName": "Summer of Hate",
-        "countrySlug": "portugal",
-        "countryName": "Portugal",
-        "countryFlag": "🇵🇹",
-        "episodeContext": "2026-W48 · En la edición: Cartaxo Sessions"
-      },
-      {
-        "id": "rec-portugal-2026-W48-2",
-        "videoId": "ZlJicpK7VA8",
-        "artist": "Utopium",
-        "title": "Utopium -  Deliberate Disunion",
-        "youtubeTitle": "Utopium -  Deliberate Disunion",
-        "channelName": "001bsc",
-        "countrySlug": "portugal",
-        "countryName": "Portugal",
-        "countryFlag": "🇵🇹",
-        "episodeContext": "2026-W48 · En la edición: Utopium"
+        "episodeContext": "2026-W49 · En la edición: Queens of the Stone Age"
       }
     ],
     "belgica": [
       {
         "id": "rec-belgica-2026-W49-0",
-        "videoId": "ED-a8TOVJlM",
-        "artist": "David Ronaldo Don’t Die Before You’re Dead",
-        "title": "Shakira ft. Cristiano Ronaldo - GOODBYE | FIFA World Cup 2026 Song (Official Video) 4K",
-        "youtubeTitle": "Shakira ft. Cristiano Ronaldo - GOODBYE | FIFA World Cup 2026 Song (Official Video) 4K",
-        "channelName": "Ember Audio",
+        "videoId": "n60P91vW69g",
+        "artist": "David Ronaldo",
+        "title": "Too Old To Die At 27 - David Ronaldo & the Dice (Live @ Brasov Jazz & Blues Festival 2025)",
+        "youtubeTitle": "Too Old To Die At 27 - David Ronaldo & the Dice (Live @ Brasov Jazz & Blues Festival 2025)",
+        "channelName": "David Ronaldo & The Dice",
         "countrySlug": "belgica",
         "countryName": "Bélgica",
         "countryFlag": "🇧🇪",
-        "episodeContext": "2026-W49 · En la edición: David Ronaldo Don’t Die Before You’re Dead"
-      },
-      {
-        "id": "rec-belgica-2026-W48-0",
-        "videoId": "isCLERWk4t4",
-        "artist": "KWA KWA De Nieuwe Formule",
-        "title": "★ 2026 Wealth & Luck Frequency★ ✨ Fast Manifestation | 2026Hz + 1111Hz + 22Hz + 1Hz + 6Hz +22Hz",
-        "youtubeTitle": "★ 2026 Wealth & Luck Frequency★ ✨ Fast Manifestation | 2026Hz + 1111Hz + 22Hz + 1Hz + 6Hz +22Hz",
-        "channelName": "Quadible Integrity - Healing Frequency Music",
-        "countrySlug": "belgica",
-        "countryName": "Bélgica",
-        "countryFlag": "🇧🇪",
-        "episodeContext": "2026-W48 · En la edición: KWA KWA De Nieuwe Formule"
-      },
-      {
-        "id": "rec-belgica-2026-W48-1",
-        "videoId": "groaPrY41Rk",
-        "artist": "STEVE",
-        "title": "Me, You and Steve by Garfunkel and Oates",
-        "youtubeTitle": "Me, You and Steve by Garfunkel and Oates",
-        "channelName": "Garfunkel And Oates",
-        "countrySlug": "belgica",
-        "countryName": "Bélgica",
-        "countryFlag": "🇧🇪",
-        "episodeContext": "2026-W48 · En la edición: STEVE"
-      },
-      {
-        "id": "rec-belgica-2026-W48-2",
-        "videoId": "_lLFpMAFSxY",
-        "artist": "Listen Festival",
-        "title": "Feel the Beat Now 🎶🔥 | DJ Moggero | Classic 90s Eurodance • Night EDM Festival 2026 | Official Video",
-        "youtubeTitle": "Feel the Beat Now 🎶🔥 | DJ Moggero | Classic 90s Eurodance • Night EDM Festival 2026 | Official Video",
-        "channelName": "DJ Moggero",
-        "countrySlug": "belgica",
-        "countryName": "Bélgica",
-        "countryFlag": "🇧🇪",
-        "episodeContext": "2026-W48 · En la edición: Listen Festival"
+        "episodeContext": "2026-W49 · En la edición: David Ronaldo"
       }
     ],
     "polonia": [
       {
         "id": "rec-polonia-2026-W48-0",
-        "videoId": "i_DgiU2JdqQ",
-        "artist": "Tomasz Stańko Inéditos de Tomasz Stańko",
-        "title": "Honolulu - Stanko",
-        "youtubeTitle": "Honolulu - Stanko",
-        "channelName": "Nico J M",
+        "videoId": "Hkh3O54ZB7k",
+        "artist": "Tomasz Stańko",
+        "title": "tomasz stanko: Suspended Night, concert cut Kazimierz 2004",
+        "youtubeTitle": "tomasz stanko: Suspended Night, concert cut Kazimierz 2004",
+        "channelName": "tomaszstanko",
         "countrySlug": "polonia",
         "countryName": "Polonia",
         "countryFlag": "🇵🇱",
-        "episodeContext": "2026-W48 · En la edición: Tomasz Stańko Inéditos de Tomasz Stańko"
-      },
-      {
-        "id": "rec-polonia-2026-W48-1",
-        "videoId": "dgvcgBleRr0",
-        "artist": "Grammy",
-        "title": "Post Malone, Slash and more Honor Ozzy Osbourne With “War Pigs” | In Memoriam at the 2026 GRAMMYs",
-        "youtubeTitle": "Post Malone, Slash and more Honor Ozzy Osbourne With “War Pigs” | In Memoriam at the 2026 GRAMMYs",
-        "channelName": "GRAMMYS",
-        "countrySlug": "polonia",
-        "countryName": "Polonia",
-        "countryFlag": "🇵🇱",
-        "episodeContext": "2026-W48 · En la edición: Grammy"
-      },
-      {
-        "id": "rec-polonia-2026-W48-2",
-        "videoId": "nn4YQd6gfEc",
-        "artist": "Tomasz Sta",
-        "title": "Tomasz Pauszek - MUSIC FOR SUBWAY 16 (Official Music Video)",
-        "youtubeTitle": "Tomasz Pauszek - MUSIC FOR SUBWAY 16 (Official Music Video)",
-        "channelName": "Tomasz Pauszek",
-        "countrySlug": "polonia",
-        "countryName": "Polonia",
-        "countryFlag": "🇵🇱",
-        "episodeContext": "2026-W48 · En la edición: Tomasz Sta"
+        "episodeContext": "2026-W48 · En la edición: Tomasz Stańko"
       }
     ],
-    "islandia": [
-      {
-        "id": "rec-islandia-2026-W48-1",
-        "videoId": "4lI-nJqrvsI",
-        "artist": "Ante",
-        "title": "NTG - Ante (Official Video) A Film By Newpher",
-        "youtubeTitle": "NTG - Ante (Official Video) A Film By Newpher",
-        "channelName": "NTG",
-        "countrySlug": "islandia",
-        "countryName": "Islandia",
-        "countryFlag": "🇮🇸",
-        "episodeContext": "2026-W48 · En la edición: Ante"
-      },
-      {
-        "id": "rec-islandia-2026-W48-2",
-        "videoId": "v6TP-M3dKcY",
-        "artist": "Iceland Airwaves",
-        "title": "GusGus - Airwaves (Official Video)",
-        "youtubeTitle": "GusGus - Airwaves (Official Video)",
-        "channelName": "Gusgus",
-        "countrySlug": "islandia",
-        "countryName": "Islandia",
-        "countryFlag": "🇮🇸",
-        "episodeContext": "2026-W48 · En la edición: Iceland Airwaves"
-      }
-    ],
-    "japon": [
-      {
-        "id": "rec-japon-2026-W48-0",
-        "videoId": "APIKVLw1tT0",
-        "artist": "Susumu Hirasawa Paprika (Original Soundtrack)",
-        "title": "Susumu Hirasawa - Parade",
-        "youtubeTitle": "Susumu Hirasawa - Parade",
-        "channelName": "Crizz “Chisp” Boi",
-        "countrySlug": "japon",
-        "countryName": "Japón",
-        "countryFlag": "🇯🇵",
-        "episodeContext": "2026-W48 · En la edición: Susumu Hirasawa Paprika (Original Soundtrack)"
-      },
-      {
-        "id": "rec-japon-2026-W48-1",
-        "videoId": "PIUqozzyW2k",
-        "artist": "Satoshi Kon",
-        "title": "PAPRIKA [2007] - Official Trailer (HD)",
-        "youtubeTitle": "PAPRIKA [2007] - Official Trailer (HD)",
-        "channelName": "Sony Pictures Entertainment",
-        "countrySlug": "japon",
-        "countryName": "Japón",
-        "countryFlag": "🇯🇵",
-        "episodeContext": "2026-W48 · En la edición: Satoshi Kon"
-      },
-      {
-        "id": "rec-japon-2026-W48-2",
-        "videoId": "8U8r4TFjmOM",
-        "artist": "Dos",
-        "title": "JO x @Smiley - Totul Pe Dos | Official Audio",
-        "youtubeTitle": "JO x @Smiley - Totul Pe Dos | Official Audio",
-        "channelName": "JO",
-        "countrySlug": "japon",
-        "countryName": "Japón",
-        "countryFlag": "🇯🇵",
-        "episodeContext": "2026-W48 · En la edición: Dos"
-      }
-    ],
+    "islandia": [],
+    "japon": [],
     "corea-del-sur": [
-      {
-        "id": "rec-corea-del-sur-2026-W49-0",
-        "videoId": "4oHC9JyhhOo",
-        "artist": "Beomgyu",
-        "title": "I Forced my Wife to React to TXT Being Whipped for Beomgyu",
-        "youtubeTitle": "I Forced my Wife to React to TXT Being Whipped for Beomgyu",
-        "channelName": "Yesterday’s Youth",
-        "countrySlug": "corea-del-sur",
-        "countryName": "Corea del Sur",
-        "countryFlag": "🇰🇷",
-        "episodeContext": "2026-W49 · En la edición: Beomgyu"
-      },
-      {
-        "id": "rec-corea-del-sur-2026-W49-1",
-        "videoId": "e42AhJzYpVE",
-        "artist": "TXT",
-        "title": "TXT (투모로우바이투게더), Anitta ‘Back for More’ Official MV",
-        "youtubeTitle": "TXT (투모로우바이투게더), Anitta ‘Back for More’ Official MV",
-        "channelName": "HYBE LABELS",
-        "countrySlug": "corea-del-sur",
-        "countryName": "Corea del Sur",
-        "countryFlag": "🇰🇷",
-        "episodeContext": "2026-W49 · En la edición: TXT"
-      },
       {
         "id": "rec-corea-del-sur-2026-W47-0",
         "videoId": "0UPDBODtxzw",
@@ -6286,18 +5263,6 @@
         "countryName": "Corea del Sur",
         "countryFlag": "🇰🇷",
         "episodeContext": "2026-W47 · En la edición: Jennie y Tame Impala Dracula"
-      },
-      {
-        "id": "rec-corea-del-sur-2026-W47-1",
-        "videoId": "xnP7qKxwzjg",
-        "artist": "Dracula",
-        "title": "Tame Impala - Dracula (Official Video)",
-        "youtubeTitle": "Tame Impala - Dracula (Official Video)",
-        "channelName": "tameimpalaVEVO",
-        "countrySlug": "corea-del-sur",
-        "countryName": "Corea del Sur",
-        "countryFlag": "🇰🇷",
-        "episodeContext": "2026-W47 · En la edición: Dracula"
       },
       {
         "id": "rec-corea-del-sur-2026-W47-2",
@@ -6328,18 +5293,6 @@
     ],
     "sudafrica": [
       {
-        "id": "rec-sudafrica-2026-W49-0",
-        "videoId": "5QP6_1NJOyc",
-        "artist": "Blxckie Yena",
-        "title": "Blxckie - welcome to the function (Official Audio)",
-        "youtubeTitle": "Blxckie - welcome to the function (Official Audio)",
-        "channelName": "BlxckieVEVO",
-        "countrySlug": "sudafrica",
-        "countryName": "Sudáfrica",
-        "countryFlag": "🇿🇦",
-        "episodeContext": "2026-W49 · En la edición: Blxckie Yena"
-      },
-      {
         "id": "rec-sudafrica-2026-W49-1",
         "videoId": "DsixWMdScUI",
         "artist": "Jack White",
@@ -6362,57 +5315,9 @@
         "countryName": "Sudáfrica",
         "countryFlag": "🇿🇦",
         "episodeContext": "2026-W49 · En la edición: Cleo Sol"
-      },
-      {
-        "id": "rec-sudafrica-2026-W48-0",
-        "videoId": "80hMEKlLVgQ",
-        "artist": "Necklace Manual Breather",
-        "title": "Manau - La tribu de Dana (Clip Officiel remasterisé)",
-        "youtubeTitle": "Manau - La tribu de Dana (Clip Officiel remasterisé)",
-        "channelName": "ManauVEVO",
-        "countrySlug": "sudafrica",
-        "countryName": "Sudáfrica",
-        "countryFlag": "🇿🇦",
-        "episodeContext": "2026-W48 · En la edición: Necklace Manual Breather"
-      },
-      {
-        "id": "rec-sudafrica-2026-W48-1",
-        "videoId": "OuLW6FhLzcQ",
-        "artist": "Gauteng",
-        "title": "Gauteng by Issa Matthews ft. Bayor97 (Official Audio)",
-        "youtubeTitle": "Gauteng by Issa Matthews ft. Bayor97 (Official Audio)",
-        "channelName": "Issa Matthews",
-        "countrySlug": "sudafrica",
-        "countryName": "Sudáfrica",
-        "countryFlag": "🇿🇦",
-        "episodeContext": "2026-W48 · En la edición: Gauteng"
-      },
-      {
-        "id": "rec-sudafrica-2026-W48-3",
-        "videoId": "ejXzOtkXyNs",
-        "artist": "Necklace",
-        "title": "Big Bag- Necklace (Official Music Video)",
-        "youtubeTitle": "Big Bag- Necklace (Official Music Video)",
-        "channelName": "Big Bag Band",
-        "countrySlug": "sudafrica",
-        "countryName": "Sudáfrica",
-        "countryFlag": "🇿🇦",
-        "episodeContext": "2026-W48 · En la edición: Necklace"
       }
     ],
     "nigeria": [
-      {
-        "id": "rec-nigeria-2026-W48-0",
-        "videoId": "cLha1-NuPzA",
-        "artist": "Rema E-Mortal Boy",
-        "title": "Rema x Rvssian - Beamer (Bad Boys) [Official Music Video]",
-        "youtubeTitle": "Rema x Rvssian - Beamer (Bad Boys) [Official Music Video]",
-        "channelName": "Rema",
-        "countrySlug": "nigeria",
-        "countryName": "Nigeria",
-        "countryFlag": "🇳🇬",
-        "episodeContext": "2026-W48 · En la edición: Rema E-Mortal Boy"
-      },
       {
         "id": "rec-nigeria-2026-W48-1",
         "videoId": "Ecl8Aod0Tl0",
@@ -6450,45 +5355,9 @@
         "countryName": "Australia",
         "countryFlag": "🇦🇺",
         "episodeContext": "2026-W49 · En la edición: Harry Styles"
-      },
-      {
-        "id": "rec-australia-2026-W48-0",
-        "videoId": "9jK-NcRmVcw",
-        "artist": "Countdown",
-        "title": "Europe - The Final Countdown (Official Video)",
-        "youtubeTitle": "Europe - The Final Countdown (Official Video)",
-        "channelName": "EuropeVEVO",
-        "countrySlug": "australia",
-        "countryName": "Australia",
-        "countryFlag": "🇦🇺",
-        "episodeContext": "2026-W48 · En la edición: Countdown"
-      },
-      {
-        "id": "rec-australia-2026-W48-1",
-        "videoId": "rgzWe6gt3dQ",
-        "artist": "Molly Meldrum.",
-        "title": "Molly Meldrum dies: Aussie music guru's most iconic moments",
-        "youtubeTitle": "Molly Meldrum dies: Aussie music guru's most iconic moments",
-        "channelName": "news.com.au",
-        "countrySlug": "australia",
-        "countryName": "Australia",
-        "countryFlag": "🇦🇺",
-        "episodeContext": "2026-W48 · En la edición: Molly Meldrum."
       }
     ],
     "nueva-zelanda": [
-      {
-        "id": "rec-nueva-zelanda-2026-W49-0",
-        "videoId": "zNjnMUXdXFs",
-        "artist": "Joshua Redman If Ever You Would Leave Us (we play for Rollins)",
-        "title": "There Will Never Be Another You",
-        "youtubeTitle": "There Will Never Be Another You",
-        "channelName": "Joshua Redman - Topic",
-        "countrySlug": "nueva-zelanda",
-        "countryName": "Nueva Zelanda",
-        "countryFlag": "🇳🇿",
-        "episodeContext": "2026-W49 · En la edición: Joshua Redman If Ever You Would Leave Us (we play for Rollins)"
-      },
       {
         "id": "rec-nueva-zelanda-2026-W49-1",
         "videoId": "sEpOltVZsUI",
@@ -6536,18 +5405,6 @@
         "countryName": "Nueva Zelanda",
         "countryFlag": "🇳🇿",
         "episodeContext": "2026-W47 · En la edición: Estère"
-      },
-      {
-        "id": "rec-nueva-zelanda-2026-W47-2",
-        "videoId": "vt38bHyfmK0",
-        "artist": "Est",
-        "title": "883 - Nord sud ovest est (Official Video)",
-        "youtubeTitle": "883 - Nord sud ovest est (Official Video)",
-        "channelName": "Warner Music Italy",
-        "countrySlug": "nueva-zelanda",
-        "countryName": "Nueva Zelanda",
-        "countryFlag": "🇳🇿",
-        "episodeContext": "2026-W47 · En la edición: Est"
       }
     ]
   }
