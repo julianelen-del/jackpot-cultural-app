@@ -6,7 +6,7 @@ import { GoogleGenAI } from "@google/genai";
 import "dotenv/config";
 import satori from "satori";
 import sharp from "sharp";
-import { CountryEditionSchema, type Continent, type CountryEdition, type CountrySourceConfig } from "../../src/lib/schema";
+import { CONTINENTS, CountryEditionSchema, type CountryEdition, type CountrySourceConfig } from "../../src/lib/schema";
 
 const SOURCES_PATH = path.join(process.cwd(), "content", "sources.json");
 const COUNTRIES_DIR = path.join(process.cwd(), "content", "countries");
@@ -87,8 +87,6 @@ function runFfmpeg(args: string[]) {
 
 function cleanPlainText(text: string): string {
   return text
-    .replace(/\\r\\n/g, " ")
-    .replace(/\\n/g, " ")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/\s*\(\d{1,2}\)(?=[.,;:\s]|$)/g, "")
     .replace(/\s*\[\d{1,2}\](?=[.,;:\s]|$)/g, "")
@@ -177,19 +175,37 @@ function resolveEditionKeyFromArgentinaDay(): string {
   return map[argDay] || "argentina";
 }
 
+function interleaveByContinent(items: CountryEdition[]): CountryEdition[] {
+  const buckets = new Map<string, CountryEdition[]>();
+  for (const cont of CONTINENTS) {
+    buckets.set(cont, items.filter((e) => e.continent === cont));
+  }
+  const ordered: CountryEdition[] = [];
+  let added = true;
+  while (added) {
+    added = false;
+    for (const cont of CONTINENTS) {
+      const list = buckets.get(cont);
+      if (list && list.length > 0) {
+        ordered.push(list.shift()!);
+        added = true;
+      }
+    }
+  }
+  return ordered;
+}
+
 function selectEditionCountries(editions: CountryEdition[], latestWeek: string, editionKey: string): { selected: CountryEdition[]; label: string; isWorldRoundup: boolean } {
   if (editionKey === "resto-del-mundo") {
     const restPool = editions.filter((e) => !FEATURED_SINGLE_SLUGS.includes(e.slug));
     const weekPool = restPool.filter((e) => e.edition_week === latestWeek);
-    const source = weekPool.length >= 3 ? weekPool : restPool;
+    const source = interleaveByContinent(weekPool.length > 0 ? weekPool : restPool);
     const weekNumMatch = latestWeek.match(/W(\d+)/);
     const weekNum = weekNumMatch ? Number(weekNumMatch[1]) : 1;
-    const startIdx = ((weekNum - 1) * 3) % Math.max(1, source.length);
-    const picked: CountryEdition[] = [];
-    for (let i = 0; i < source.length && picked.length < 3; i++) {
-      picked.push(source[(startIdx + i) % source.length]);
-    }
-    return { selected: picked, label: "Resto del mundo", isWorldRoundup: true };
+    const picked = source[(weekNum - 1) % Math.max(1, source.length)];
+    return picked
+      ? { selected: [picked], label: picked.country, isWorldRoundup: true }
+      : { selected: editions.slice(0, 1), label: editions[0]?.country || "Mundo", isWorldRoundup: true };
   }
 
   const single = editions.find((e) => e.slug === editionKey);
@@ -199,10 +215,9 @@ function selectEditionCountries(editions: CountryEdition[], latestWeek: string, 
 }
 
 async function synthesizeSegmentToWav(ai: GoogleGenAI, speechText: string, voiceName: string, styleRole: "female-host" | "male-host", outWavPath: string, tmpDir: string, idx: number) {
-  const pronunciationRule = "Pronuncia siempre las siglas, bandas, medios, discos y títulos en inglés u otros idiomas en su idioma original de forma natural y consistente de principio a fin (por ejemplo: NME como 'en-em-i', BBC como 'bi-bi-ci', Magic como 'mayic'), manteniendo el resto de la narración en español rioplatense neutro.";
   const styleLine = styleRole === "female-host"
-    ? `Lee el siguiente guion en voz alta en español rioplatense neutro, con voz femenina cálida, clara y elegante de locutora de radio cultural. ${pronunciationRule}`
-    : `Lee el siguiente guion en voz alta en español rioplatense neutro, con voz masculina sobria, cálida y periodística de conductor de radio cultural. ${pronunciationRule}`;
+    ? "Lee el siguiente guion en voz alta en español rioplatense neutro, con voz femenina cálida, clara y elegante de locutora de radio cultural:"
+    : "Lee el siguiente guion en voz alta en español rioplatense neutro, con voz masculina sobria, cálida y periodística de conductor de radio cultural:";
   const response = await ai.models.generateContent({
     model: TTS_MODEL,
     contents: [{ parts: [{ text: `${styleLine}\n\n${speechText}` }] }],
@@ -212,19 +227,7 @@ async function synthesizeSegmentToWav(ai: GoogleGenAI, speechText: string, voice
   if (!b64) throw new Error(`El modelo de voz no devolvió audio en el tramo ${idx}.`);
   const pcmPath = path.join(tmpDir, `seg-${idx}.pcm`);
   fs.writeFileSync(pcmPath, Buffer.from(b64, "base64"));
-
-  const filterChain = [
-    "silenceremove=start_periods=1:start_duration=0:start_threshold=-60dB:stop_periods=-1:stop_duration=1.1:stop_threshold=-58dB",
-    "areverse",
-    "silenceremove=start_periods=1:start_duration=0:start_threshold=-60dB",
-    "areverse",
-    "loudnorm=I=-16:TP=-1.5:LRA=11",
-  ].join(",");
-
-  runFfmpeg(["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", pcmPath, "-af", filterChain, "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", outWavPath]);
-
-  const dur = getAudioDurationSec(outWavPath);
-  console.log(`    ↳ Tramo ${idx} procesado (${formatDuration(dur)})`);
+  runFfmpeg(["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", pcmPath, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", outWavPath]);
 }
 
 function concatWavs(wavs: string[], outWavPath: string, tmpDir: string, tag: string) {
@@ -356,7 +359,7 @@ async function ensurePodcastCover() {
 
 function buildOpeningFemaleScript(editions: CountryEdition[], isWorldRoundup: boolean): string {
   const introScope = isWorldRoundup
-    ? `En el programa de hoy recorremos lo más destacado del resto del mundo en ${editions.map((e) => e.country).join(", ")}.`
+    ? `En nuestra escala dominical por el resto del mundo, hoy viajamos a ${editions[0].country}.`
     : `En la edición de hoy viajamos a ${editions[0].country}.`;
   return `Bienvenidos a Jackpot Cultural, la edición sonora semanal de música, cine, series y libros del mundo. ${introScope} Comenzamos con los títulos destacados de la jornada.`;
 }
@@ -369,13 +372,7 @@ function buildHeadlinesMaleScript(editions: CountryEdition[]): string {
 }
 
 function buildCountryPulseMaleScript(ed: CountryEdition): string {
-  const pulse = ed.cultural_pulse
-    .replace(/\\r\\n/g, "\n")
-    .replace(/\\n/g, "\n")
-    .split(/\n{2,}/)
-    .map((p) => cleanSpeechText(p))
-    .filter(Boolean)
-    .join("\n\n");
+  const pulse = ed.cultural_pulse.split(/\n{2,}/).map((p) => cleanSpeechText(p)).filter(Boolean).join("\n\n");
   return [`Panorama cultural de ${ed.country}.`, cleanSpeechText(ed.intro), pulse].filter(Boolean).join("\n\n");
 }
 
@@ -433,28 +430,21 @@ async function preparePromoSquareUri(url?: string): Promise<string | null> {
   }
 }
 
-async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryEdition[]) {
+async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryEdition[], isWorldRoundup: boolean) {
   fs.mkdirSync(CARDS_DIR, { recursive: true });
   const fonts = await loadCardFonts();
   if (fonts.length === 0) return;
 
-  const isSingleCountry = selected.length === 1;
   const mainEd = selected[0];
   const fallbackImg = mainEd.cover_image?.url || (mainEd.closing_media?.type === "image" ? mainEd.closing_media.url : undefined);
   const squareCoverUri = await preparePromoSquareUri(fallbackImg);
-  const coverSize = isSingleCountry ? "294px" : "240px";
+  const coverSize = "294px";
 
-  const items = isSingleCountry
-    ? mainEd.topics.slice(0, 2).map((t) => ({
-        tag: t.category.toUpperCase(),
-        title: truncateText(cleanPlainText(t.title), 110),
-        summary: fitCompleteSentences(t.summary, 240),
-      }))
-    : selected.slice(0, 3).map((ed) => ({
-        tag: `${ed.country.toUpperCase()} · ${(ed.topics[0]?.category || "CULTURA").toUpperCase()}`,
-        title: truncateText(cleanPlainText(ed.topics[0]?.title || ed.intro), 95),
-        summary: fitCompleteSentences(ed.topics[0]?.summary || ed.intro, 225),
-      }));
+  const items = mainEd.topics.slice(0, 2).map((t) => ({
+    tag: t.category.toUpperCase(),
+    title: truncateText(cleanPlainText(t.title), 110),
+    summary: fitCompleteSentences(t.summary, 240),
+  }));
 
   const waveHeights = [16, 28, 42, 22, 48, 34, 18, 44, 30, 50, 24, 38, 20, 46, 28, 16, 36, 42, 24, 32, 18, 26];
 
@@ -482,6 +472,10 @@ async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryE
       children: [{ type: "polygon", props: { points: "7,4 20,12 7,20" } }],
     },
   };
+
+  const editionTag = isWorldRoundup
+    ? `RESTO DEL MUNDO · ${mainEd.continent.toUpperCase()}`
+    : `EDICIÓN SONORA · ${mainEd.continent.toUpperCase()}`;
 
   const tree = {
     type: "div",
@@ -538,9 +532,9 @@ async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryE
                     props: {
                       style: { flex: 1, display: "flex", flexDirection: "column", justifyContent: "center" },
                       children: [
-                        { type: "span", props: { style: { fontSize: "20px", letterSpacing: "4px", color: "#B83827", fontWeight: 600 }, children: isSingleCountry ? `EDICIÓN SONORA · ${mainEd.continent.toUpperCase()}` : "EDICIÓN SONORA INTERNACIONAL" } },
-                        { type: "span", props: { style: { marginTop: "6px", fontFamily: "Newsreader", fontSize: episode.subtitle.length > 13 ? "54px" : "68px", fontWeight: 500, lineHeight: 1.02, color: "#161615" }, children: episode.subtitle.toUpperCase() } },
-                        { type: "span", props: { style: { marginTop: "8px", fontFamily: "Newsreader", fontStyle: "italic", fontSize: "26px", lineHeight: 1.3, color: "#383530" }, children: isSingleCountry ? "Crónica radial de música, cine, series y libros." : `Panorama semanal en ${selected.map((e) => e.country).join(", ")}.` } },
+                        { type: "span", props: { style: { fontSize: "20px", letterSpacing: "4px", color: "#B83827", fontWeight: 600 }, children: editionTag } },
+                        { type: "span", props: { style: { marginTop: "6px", fontFamily: "Newsreader", fontSize: mainEd.country.length > 13 ? "54px" : "68px", fontWeight: 500, lineHeight: 1.02, color: "#161615" }, children: mainEd.country.toUpperCase() } },
+                        { type: "span", props: { style: { marginTop: "8px", fontFamily: "Newsreader", fontStyle: "italic", fontSize: "26px", lineHeight: 1.3, color: "#383530" }, children: "Crónica radial de música, cine, series y libros." } },
                         {
                           type: "div",
                           props: {
@@ -564,20 +558,20 @@ async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryE
             {
               type: "div",
               props: {
-                style: { width: "952px", display: "flex", flexDirection: "column", gap: isSingleCountry ? "34px" : "20px", borderTop: "2px solid #161615", paddingTop: isSingleCountry ? "26px" : "18px" },
+                style: { width: "952px", display: "flex", flexDirection: "column", gap: "34px", borderTop: "2px solid #161615", paddingTop: "26px" },
                 children: [
                   ...items.map((it) => ({
                     type: "div",
                     props: {
                       style: { width: "952px", boxSizing: "border-box", display: "flex", flexDirection: "column", borderLeft: "5px solid #B83827", paddingLeft: "22px" },
                       children: [
-                        { type: "span", props: { style: { width: "925px", fontSize: isSingleCountry ? "20px" : "18px", letterSpacing: "3px", color: "#B83827", fontWeight: 600 }, children: it.tag } },
-                        { type: "span", props: { style: { width: "925px", marginTop: "4px", fontFamily: "Newsreader", fontSize: isSingleCountry ? "37px" : "31px", fontWeight: 500, lineHeight: 1.13, color: "#161615" }, children: it.title } },
-                        { type: "span", props: { style: { width: "925px", marginTop: "6px", fontSize: isSingleCountry ? "28px" : "23px", fontWeight: 400, lineHeight: 1.3, color: "#161615" }, children: it.summary } },
+                        { type: "span", props: { style: { width: "925px", fontSize: "20px", letterSpacing: "3px", color: "#B83827", fontWeight: 600 }, children: it.tag } },
+                        { type: "span", props: { style: { width: "925px", marginTop: "4px", fontFamily: "Newsreader", fontSize: "37px", fontWeight: 500, lineHeight: 1.13, color: "#161615" }, children: it.title } },
+                        { type: "span", props: { style: { width: "925px", marginTop: "6px", fontSize: "28px", fontWeight: 400, lineHeight: 1.3, color: "#161615" }, children: it.summary } },
                       ],
                     },
                   })),
-                  ...(isSingleCountry ? [{
+                  {
                     type: "div",
                     props: {
                       style: { width: "952px", boxSizing: "border-box", display: "flex", justifyContent: "space-between", alignItems: "center", backgroundColor: "#EFEAE0", border: "1px solid #C8C2B6", padding: "18px 24px" },
@@ -595,7 +589,7 @@ async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryE
                         { type: "span", props: { style: { fontSize: "18px", letterSpacing: "2px", color: "#5C5952", fontWeight: 600 }, children: "EN EL EPISODIO" } },
                       ],
                     },
-                  }] : []),
+                  },
                 ],
               },
             },
@@ -678,11 +672,10 @@ async function main() {
     const targetEp = argEd && argEd !== "automatica_hoy" ? saved.find((e) => e.key === argEd) || saved[0] : saved[0];
     if (!targetEp) throw new Error("No hay episodios guardados.");
     const selected = targetEp.countries.map((slug) => editions.find((e) => e.slug === slug)).filter((e): e is CountryEdition => Boolean(e));
-    const isSingle = selected.length === 1;
-    targetEp.headlines = isSingle
-      ? selected[0].topics.slice(0, 3).map((t) => `${cleanPlainText(t.category)} — ${cleanPlainText(t.title)}`)
-      : selected.map((ed) => `${ed.country}: ${cleanPlainText(ed.topics[0]?.title || ed.intro)}`);
-    await generatePodcastPromoCard(targetEp, selected);
+    const singleSel = selected.slice(0, 1);
+    targetEp.cardFileName = `podcast-${targetEp.week}-${targetEp.key}.jpg`;
+    targetEp.headlines = singleSel[0].topics.slice(0, 3).map((t) => `${cleanPlainText(t.category)} — ${cleanPlainText(t.title)}`);
+    await generatePodcastPromoCard(targetEp, singleSel, targetEp.key === "resto-del-mundo");
     fs.writeFileSync(EPISODES_JSON_PATH, `${JSON.stringify(saved, null, 2)}\n`, "utf-8");
     return;
   }
@@ -783,7 +776,7 @@ async function main() {
 
     const voiceDuration = getAudioDurationSec(voiceFullWav);
     const fileName = `episodio-${latestWeek}-${editionKey}.mp3`;
-    const cardFileName = `podcast-${editionKey}.jpg`;
+    const cardFileName = `podcast-${latestWeek}-${editionKey}.jpg`;
     const finalMp3Path = path.join(PODCAST_DIR, fileName);
 
     const customCortinaPath = path.join(AUDIO_ASSETS_DIR, "cortina.mp3");
@@ -807,19 +800,17 @@ async function main() {
 
     const bytes = fs.statSync(finalMp3Path).size;
     const finalDuration = getAudioDurationSec(finalMp3Path);
-    const headlines = isWorldRoundup
-      ? selected.map((ed) => `${ed.country}: ${cleanPlainText(ed.topics[0]?.title || ed.intro)}`)
-      : selected[0].topics.slice(0, 3).map((t) => `${cleanPlainText(t.category)} — ${cleanPlainText(t.title)}`);
+    const headlines = selected[0].topics.slice(0, 3).map((t) => `${cleanPlainText(t.category)} — ${cleanPlainText(t.title)}`);
 
     const episode: EpisodeMeta = {
       id: `jackpot-${latestWeek}-${editionKey}`,
       key: editionKey,
       week: latestWeek,
-      title: `Jackpot Cultural · ${label} (${latestWeek})`,
-      subtitle: label,
-      description: isWorldRoundup
-        ? `Lo más destacado de la semana en ${selected.map((e) => e.country).join(", ")}.`
-        : `${cleanPlainText(selected[0].intro)}`,
+      title: isWorldRoundup
+        ? `Jackpot Cultural · Resto del mundo: ${label} (${latestWeek})`
+        : `Jackpot Cultural · ${label} (${latestWeek})`,
+      subtitle: isWorldRoundup ? `Resto del mundo · ${label}` : label,
+      description: cleanPlainText(selected[0].intro),
       pubDate: new Date().toISOString(),
       fileName,
       cardFileName,
@@ -829,7 +820,7 @@ async function main() {
       headlines,
     };
 
-    await generatePodcastPromoCard(episode, selected);
+    await generatePodcastPromoCard(episode, selected, isWorldRoundup);
 
     let existing: EpisodeMeta[] = [];
     if (fs.existsSync(EPISODES_JSON_PATH)) {
@@ -840,6 +831,10 @@ async function main() {
     for (const old of merged.slice(MAX_EPISODES_KEPT)) {
       const oldPath = path.join(PODCAST_DIR, old.fileName);
       if (fs.existsSync(oldPath)) fs.unlinkSync(oldPath);
+      if (old.cardFileName) {
+        const oldCard = path.join(CARDS_DIR, old.cardFileName);
+        if (fs.existsSync(oldCard)) fs.unlinkSync(oldCard);
+      }
     }
 
     fs.writeFileSync(EPISODES_JSON_PATH, `${JSON.stringify(kept, null, 2)}\n`, "utf-8");

@@ -9,7 +9,7 @@ const THREADS_BASE = "https://graph.threads.net/v1.0";
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://jackpot-cultural-app.vercel.app").replace(/\/+$/, "");
 
 async function waitForPublicJpeg(url: string): Promise<boolean> {
-  for (let i = 0; i < 8; i++) {
+  for (let i = 0; i < 15; i++) {
     try {
       const res = await fetch(url, { method: "HEAD" });
       if (res.ok && (res.headers.get("content-type") || "").includes("jpeg")) return true;
