@@ -1,13 +1,7 @@
-import fs from "node:fs";
-import path from "node:path";
 import type { Metadata } from "next";
 import { getCountriesGroupedByContinent } from "@/lib/countries";
 import { EditorialNav } from "@/components/EditorialNav";
-import {
-  RadioPlayer,
-  type RadioEpisodeMeta,
-  type RadioProgram,
-} from "@/components/RadioPlayer";
+import { RadioPlayer } from "@/components/RadioPlayer";
 
 export const metadata: Metadata = {
   title: "Radio — JACKPOT CULTURAL",
@@ -15,38 +9,8 @@ export const metadata: Metadata = {
     "Jackpot Cultural Radio: episodios semanales por país combinados con rock alternativo, indie, hip hop, electrónica y música contemporánea del mundo.",
 };
 
-function loadRadioProgram(): RadioProgram {
-  const programPath = path.join(process.cwd(), "public", "radio", "program.json");
-  if (fs.existsSync(programPath)) {
-    try {
-      return JSON.parse(fs.readFileSync(programPath, "utf-8")) as RadioProgram;
-    } catch {
-      // Seguir con respaldo
-    }
-  }
-
-  const episodesPath = path.join(
-    process.cwd(),
-    "public",
-    "podcast",
-    "episodes.json"
-  );
-  const allEpisodes: RadioEpisodeMeta[] = fs.existsSync(episodesPath)
-    ? (JSON.parse(fs.readFileSync(episodesPath, "utf-8")) as RadioEpisodeMeta[])
-    : [];
-
-  return {
-    generatedAt: new Date().toISOString(),
-    bumpers: [],
-    blocks: [],
-    allEpisodes,
-    catalogByCountry: {},
-  };
-}
-
 export default function RadioPage() {
   const groupedCountries = getCountriesGroupedByContinent();
-  const program = loadRadioProgram();
 
   return (
     <div className="min-h-dvh bg-paper pb-24">
@@ -67,7 +31,7 @@ export default function RadioPage() {
           </p>
         </header>
 
-        <RadioPlayer program={program} />
+        <RadioPlayer />
 
         <footer className="mt-16 space-y-3 border-t border-hairline pt-6 text-center text-xs text-ink-muted">
           <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] font-medium tracking-[0.12em] uppercase">
