@@ -84,7 +84,9 @@ export function RadioPlayer() {
     return () => registerVideoSlot(null);
   }, [registerVideoSlot]);
 
-  if (program.blocks.length === 0) {
+  const musicOnlyBlocks = program.musicOnlyBlocks || [];
+
+  if (program.blocks.length === 0 && musicOnlyBlocks.length === 0) {
     return (
       <section className="mx-auto max-w-3xl border border-ink/25 bg-paper-warm p-8 text-center">
         <Radio className="mx-auto h-10 w-10 text-accent" />
@@ -295,7 +297,6 @@ export function RadioPlayer() {
             </div>
           </div>
 
-          {/* Marco destino donde se posiciona YouTube o la foto del país */}
           <div
             ref={slotRef}
             className="relative aspect-video w-full overflow-hidden border border-ink/25 bg-ink"
@@ -343,47 +344,82 @@ export function RadioPlayer() {
         </div>
       </section>
 
-      <section aria-labelledby="dial-heading">
-        <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-2">
-          <h2
-            id="dial-heading"
-            className="text-[11px] font-semibold tracking-[0.2em] text-accent uppercase"
-          >
-            Sintonizar un país
-          </h2>
-          <span className="font-serif text-xs italic text-ink-muted">
-            Elegí con qué episodio empezar la rotación
-          </span>
-        </div>
+      <section aria-labelledby="dial-heading" className="space-y-6">
+        <div>
+          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-2">
+            <h2
+              id="dial-heading"
+              className="text-[11px] font-semibold tracking-[0.2em] text-accent uppercase"
+            >
+              Sintonizar país con episodio
+            </h2>
+            <span className="font-serif text-xs italic text-ink-muted">
+              Se intercalan automáticamente con los países musicales
+            </span>
+          </div>
 
-        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-          {program.blocks.map((block) => {
-            const active = selectedBlockKey === block.key;
-            return (
-              <button
-                key={block.key}
-                type="button"
-                onClick={() => selectBlock(block.key)}
-                className={`flex cursor-pointer items-center justify-between gap-2 border px-4 py-3 text-left transition-colors ${
-                  active
-                    ? "border-ink bg-ink text-paper"
-                    : "border-ink/20 bg-paper-warm/70 text-ink hover:border-ink"
-                }`}
-              >
-                <span className="truncate font-serif text-base font-medium">
-                  {block.label}
-                </span>
-                <span
-                  className={`shrink-0 whitespace-nowrap text-[10px] font-semibold tracking-[0.12em] uppercase ${
-                    active ? "text-paper/80" : "text-ink-muted"
+          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+            {program.blocks.map((block) => {
+              const active = selectedBlockKey === block.key;
+              return (
+                <button
+                  key={block.key}
+                  type="button"
+                  onClick={() => selectBlock(block.key)}
+                  className={`flex cursor-pointer items-center justify-between gap-2 border px-4 py-3 text-left transition-colors ${
+                    active
+                      ? "border-ink bg-ink text-paper"
+                      : "border-ink/20 bg-paper-warm/70 text-ink hover:border-ink"
                   }`}
                 >
-                  {block.week}
-                </span>
-              </button>
-            );
-          })}
+                  <span className="truncate font-serif text-base font-medium">
+                    {block.label}
+                  </span>
+                  <span
+                    className={`shrink-0 whitespace-nowrap text-[10px] font-semibold tracking-[0.12em] uppercase ${
+                      active ? "text-paper/80" : "text-ink-muted"
+                    }`}
+                  >
+                    {block.week}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
         </div>
+
+        {musicOnlyBlocks.length > 0 && (
+          <div>
+            <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-2">
+              <h3 className="text-[11px] font-semibold tracking-[0.2em] text-ink-muted uppercase">
+                Tandas musicales del resto del mundo
+              </h3>
+              <span className="font-serif text-xs italic text-ink-muted">
+                Música actual y tema semanal de cada país
+              </span>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              {musicOnlyBlocks.map((mb) => {
+                const active = selectedBlockKey === mb.key;
+                return (
+                  <button
+                    key={mb.key}
+                    type="button"
+                    onClick={() => selectBlock(mb.key)}
+                    className={`cursor-pointer border px-3 py-1.5 font-serif text-sm transition-colors ${
+                      active
+                        ? "border-ink bg-ink text-paper"
+                        : "border-ink/20 bg-paper-warm/50 text-ink hover:border-ink"
+                    }`}
+                  >
+                    {mb.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </section>
 
       {currentBlockQueue.length > 0 && (
@@ -396,7 +432,7 @@ export function RadioPlayer() {
               En este bloque · {currentItem?.blockLabel}
             </h2>
             <span className="font-serif text-xs italic text-ink-muted">
-              Episodio + tema de la edición + escena musical del país
+              Programa en curso
             </span>
           </div>
 
