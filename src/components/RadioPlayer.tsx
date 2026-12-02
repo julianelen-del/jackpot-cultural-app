@@ -17,7 +17,7 @@ import {
   Volume2,
   VolumeX,
 } from "lucide-react";
-import { useRadio, type QueueItemKind } from "./RadioProvider";
+import { useRadio, type QueueItem, type QueueItemKind } from "./RadioProvider";
 
 function formatClock(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds < 0) return "00:00";
@@ -38,17 +38,26 @@ function formatShortDate(iso: string): string {
   }
 }
 
-function kindBadgeLabel(kind: QueueItemKind): string {
-  switch (kind) {
-    case "bumper":
-      return "Separador radial";
-    case "episode":
-      return "Episodio del pódcast";
-    case "episode-track":
-      return "Tema ligado al episodio";
-    case "country-track":
-      return "Selección musical del país";
+function kindBadgeLabel(item: QueueItem): string {
+  if (item.kind === "bumper") return "Separador radial";
+  if (item.kind === "episode") return "Episodio del pódcast";
+  if (item.kind === "episode-track" || item.trackRole === "episode") {
+    return "Tema ligado al episodio";
   }
+  if (item.trackRole === "classic" || item.isClassic) {
+    return "Clásico del país";
+  }
+  if (item.trackRole === "traditional") {
+    return "Estilo tradicional";
+  }
+  return "Escena actual del país";
+}
+
+function kindBadgeIcon(kind: QueueItemKind) {
+  if (kind === "episode") return <Headphones className="h-3 w-3" />;
+  if (kind === "episode-track") return <Sparkles className="h-3 w-3" />;
+  if (kind === "bumper") return <Radio className="h-3 w-3" />;
+  return <Music className="h-3 w-3" />;
 }
 
 export function RadioPlayer() {
@@ -137,23 +146,9 @@ export function RadioPlayer() {
                 <>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex items-center gap-1.5 border border-accent/50 bg-accent/10 px-2.5 py-1 text-[10px] font-semibold tracking-[0.16em] text-accent uppercase">
-                      {currentItem.kind === "episode" ? (
-                        <Headphones className="h-3 w-3" />
-                      ) : currentItem.kind === "episode-track" ? (
-                        <Sparkles className="h-3 w-3" />
-                      ) : currentItem.kind === "bumper" ? (
-                        <Radio className="h-3 w-3" />
-                      ) : (
-                        <Music className="h-3 w-3" />
-                      )}
-                      <span>{kindBadgeLabel(currentItem.kind)}</span>
+                      {kindBadgeIcon(currentItem.kind)}
+                      <span>{kindBadgeLabel(currentItem)}</span>
                     </span>
-
-                    {currentItem.isClassic && (
-                      <span className="border border-ink/25 px-2 py-0.5 text-[10px] font-medium tracking-[0.12em] text-ink-muted uppercase">
-                        Clásico de referencia
-                      </span>
-                    )}
                   </div>
 
                   <div className="mt-4 flex items-start gap-4">
@@ -395,7 +390,7 @@ export function RadioPlayer() {
                 Tandas musicales del resto del mundo
               </h3>
               <span className="font-serif text-xs italic text-ink-muted">
-                Música actual y tema semanal de cada país
+                Actualidad, clásico y estilo tradicional de cada país
               </span>
             </div>
 
@@ -453,7 +448,7 @@ export function RadioPlayer() {
                   >
                     <div className="min-w-0">
                       <p className="text-[10px] font-semibold tracking-[0.16em] text-accent uppercase">
-                        {kindBadgeLabel(item.kind)}
+                        {kindBadgeLabel(item)}
                       </p>
                       <p className="truncate font-serif text-base font-medium">
                         {item.title}

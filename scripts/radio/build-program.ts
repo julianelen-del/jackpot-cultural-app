@@ -20,9 +20,12 @@ const USER_AGENT =
 
 const MAX_RECENT_PER_COUNTRY = 12;
 
+export type TrackRole = "modern" | "classic" | "traditional" | "episode";
+
 interface CatalogEntry {
   artist: string;
   title: string;
+  role?: "modern" | "classic" | "traditional";
 }
 
 interface EpisodeMeta {
@@ -51,6 +54,7 @@ export interface RadioTrack {
   countrySlug: string;
   countryName: string;
   countryFlag: string;
+  role?: TrackRole;
   isClassic?: boolean;
   episodeContext?: string;
 }
@@ -611,18 +615,20 @@ async function resolveWeeklyEditionMusic(
   edition: CountryEdition,
   existingRecent: RadioTrack[]
 ): Promise<{ episodeTrack: RadioTrack | null; updatedRecent: RadioTrack[] }> {
-  const sanitizedRecent = existingRecent.filter(
-    (t) =>
-      !isBlockedMusicEntity(t.artist) &&
-      !normalizeKey(t.youtubeTitle).includes("take my breath away")
-  );
+  const sanitizedRecent = existingRecent
+    .filter(
+      (t) =>
+        !isBlockedMusicEntity(t.artist) &&
+        !normalizeKey(t.youtubeTitle).includes("take my breath away")
+    )
+    .map((t) => ({ ...t, role: "modern" as TrackRole }));
 
   const alreadyThisWeek = sanitizedRecent.filter((t) =>
     t.episodeContext?.startsWith(edition.edition_week)
   );
   if (alreadyThisWeek.length > 0) {
     return {
-      episodeTrack: alreadyThisWeek[0],
+      episodeTrack: { ...alreadyThisWeek[0], role: "episode" },
       updatedRecent: sanitizedRecent,
     };
   }
@@ -644,6 +650,7 @@ async function resolveWeeklyEditionMusic(
           countrySlug: edition.slug,
           countryName: edition.country,
           countryFlag: edition.flag,
+          role: "modern",
           episodeContext: `${edition.edition_week} · ${edition.closing_media.caption}`,
         });
       }
@@ -668,6 +675,7 @@ async function resolveWeeklyEditionMusic(
         countrySlug: edition.slug,
         countryName: edition.country,
         countryFlag: edition.flag,
+        role: "modern",
         episodeContext: `${edition.edition_week} · En la edición: ${q}`,
       } satisfies RadioTrack;
     })
@@ -691,7 +699,9 @@ async function resolveWeeklyEditionMusic(
   }
 
   return {
-    episodeTrack: discovered[0] || null,
+    episodeTrack: discovered[0]
+      ? { ...discovered[0], role: "episode" }
+      : null,
     updatedRecent: mergedRecent,
   };
 }
@@ -751,11 +761,13 @@ async function main() {
       const chunkResults = await Promise.all(
         chunk.map(async (entry, offset) => {
           const idx = start + offset;
-          const isClassic = idx === 0;
+          const role: "modern" | "classic" | "traditional" =
+            entry.role || (idx === 0 ? "classic" : "modern");
+          const isClassic = role === "classic";
           const cacheKey = `${cfg.slug}::${normalizeKey(entry.artist)}::${normalizeKey(entry.title)}`;
           const cached = prevTracksIndex.get(cacheKey);
           if (cached) {
-            return { ...cached, isClassic };
+            return { ...cached, role, isClassic };
           }
 
           const found = await resolveVerifiedYouTubeTrack(
@@ -779,6 +791,7 @@ async function main() {
             countrySlug: cfg.slug,
             countryName: cfg.country,
             countryFlag: cfg.flag,
+            role,
             isClassic,
           } satisfies RadioTrack;
         })
@@ -849,10 +862,12 @@ async function main() {
     let episodeTrack = episodeTrackBySlug.get(primarySlug) || null;
     if (!episodeTrack) {
       const pool = catalogByCountry[primarySlug] || [];
-      const nonClassic = pool.find((t) => !t.isClassic) || pool[0];
-      if (nonClassic) {
+      const modernFallback =
+        pool.find((t) => t.role === "modern") || pool[0];
+      if (modernFallback) {
         episodeTrack = {
-          ...nonClassic,
+          ...modernFallback,
+          role: "episode",
           id: `ep-fallback-${ep.id}`,
           episodeContext: `${ep.week} · Selección de escena para ${ep.subtitle}`,
         };
@@ -890,7 +905,7 @@ async function main() {
     )
       ? {
           id: `sep-musica-${key}`,
-          label: `Jackpot Cultural · Música de ${ep.subtitle || primaryCfg?.country || key}`,
+          label: `Presentación · Música de ${ep.subtitle || primaryCfg?.country || key}`,
           audioUrl: `/audio/${musicBumperFile}`,
         }
       : null;
@@ -911,11 +926,10 @@ async function main() {
     });
 
     console.log(
-      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones en reserva${musicBumper ? " + separador de país" : ""}`
+      `  ✓ Bloque [${key}] (${ep.week}): episodio + tema (${episodeTrack?.artist || "sin tema"}) + ${countryTracks.length} canciones${musicBumper ? " + separador propio" : ""}`
     );
   }
 
-  // Países que no tienen bloque propio con pódcast esta semana: se intercalan con su música + tema de la revista
   const musicOnlyBlocks: RadioMusicBlock[] = [];
   console.log("\n=== Armado de tandas musicales para países sin pódcast ===");
 
@@ -923,10 +937,12 @@ async function main() {
     if (countriesCoveredByPodcast.has(cfg.slug)) continue;
     const edition = editionBySlug.get(cfg.slug);
     const episodeTrack = episodeTrackBySlug.get(cfg.slug) || null;
-    const seenVid = new Set<string>(
-      episodeTrack ? [episodeTrack.videoId] : []
-    );
+    const seenVid = new Set<string>();
     const countryTracks: RadioTrack[] = [];
+
+    if (episodeTrack) {
+      seenVid.add(episodeTrack.videoId);
+    }
 
     for (const tr of [
       ...(recentByCountry[cfg.slug] || []).slice(0, 6),
@@ -957,7 +973,7 @@ async function main() {
     )
       ? {
           id: `sep-musica-${cfg.slug}`,
-          label: `Jackpot Cultural · Música de ${cfg.country}`,
+          label: `Presentación · Música de ${cfg.country}`,
           audioUrl: `/audio/${musicBumperFile}`,
         }
       : null;
