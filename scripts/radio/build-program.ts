@@ -56,7 +56,7 @@ export interface RadioTrack {
   countryFlag: string;
   role?: TrackRole;
   isClassic?: boolean;
-  embedVerified?: boolean;
+  embedV2Verified?: boolean;
   episodeContext?: string;
 }
 
@@ -351,23 +351,31 @@ function extractVideoIdFromUrl(rawUrl: string): string | null {
 
 async function isEmbedPlayable(videoId: string): Promise<boolean> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 4500);
+  const timer = setTimeout(() => controller.abort(), 5000);
   try {
     const res = await fetch(`https://www.youtube.com/embed/${videoId}`, {
       signal: controller.signal,
       headers: {
         "User-Agent": USER_AGENT,
+        "Accept-Language": "en-US,en;q=0.9",
         Referer: "https://jackpot-cultural-app.vercel.app/",
       },
     });
     if (!res.ok) return false;
     const html = await res.text();
+    const lower = html.toLowerCase();
     if (
       html.includes('"playableInEmbed":false') ||
-      html.includes("Playback on other websites has been disabled") ||
-      html.includes("UNPLAYABLE") ||
-      html.includes("LOGIN_REQUIRED") ||
-      html.includes("Video unavailable")
+      html.includes('"status":"ERROR"') ||
+      html.includes('"status":"UNPLAYABLE"') ||
+      html.includes('"status":"LOGIN_REQUIRED"') ||
+      lower.includes("playback on other websites has been disabled") ||
+      lower.includes("age-restricted") ||
+      lower.includes("age_restricted") ||
+      lower.includes("confirm your age") ||
+      lower.includes("only available on youtube") ||
+      lower.includes("video unavailable") ||
+      lower.includes("sign in to confirm")
     ) {
       return false;
     }
@@ -535,10 +543,13 @@ async function resolveVerifiedYouTubeTrack(
     const bNorm = normalizeKey(b.title);
     const aMatch = artistTokens.some((tok) => aNorm.includes(tok)) ? 1 : 0;
     const bMatch = artistTokens.some((tok) => bNorm.includes(tok)) ? 1 : 0;
-    return bMatch - aMatch;
+    if (bMatch !== aMatch) return bMatch - aMatch;
+    const aAudio = aNorm.includes("audio") ? 1 : 0;
+    const bAudio = bNorm.includes("audio") ? 1 : 0;
+    return bAudio - aAudio;
   });
 
-  for (const cand of sorted.slice(0, 5)) {
+  for (const cand of sorted.slice(0, 6)) {
     const oembed = await verifyYouTubeEmbeddable(cand.videoId);
     if (!oembed) continue;
     if (
@@ -658,11 +669,11 @@ async function resolveWeeklyEditionMusic(
     ) {
       continue;
     }
-    if (!t.embedVerified) {
+    if (!t.embedV2Verified) {
       const ok = await isEmbedPlayable(t.videoId);
       if (!ok) continue;
     }
-    sanitizedRecent.push({ ...t, role: "modern", embedVerified: true });
+    sanitizedRecent.push({ ...t, role: "modern", embedV2Verified: true });
   }
 
   const alreadyThisWeek = sanitizedRecent.filter((t) =>
@@ -693,7 +704,7 @@ async function resolveWeeklyEditionMusic(
           countryName: edition.country,
           countryFlag: edition.flag,
           role: "modern",
-          embedVerified: true,
+          embedV2Verified: true,
           episodeContext: `${edition.edition_week} · ${edition.closing_media.caption}`,
         });
       }
@@ -719,7 +730,7 @@ async function resolveWeeklyEditionMusic(
         countryName: edition.country,
         countryFlag: edition.flag,
         role: "modern",
-        embedVerified: true,
+        embedV2Verified: true,
         episodeContext: `${edition.edition_week} · En la edición: ${q}`,
       } satisfies RadioTrack;
     })
@@ -792,7 +803,7 @@ async function main() {
   }
 
   const catalogByCountry: Record<string, RadioTrack[]> = {};
-  console.log("=== Verificando catálogo curado e incrustación real en YouTube ===");
+  console.log("=== Verificando catálogo curado, Vevo y restricción de edad ===");
 
   const BATCH_SIZE = 4;
 
@@ -812,20 +823,18 @@ async function main() {
           const cached = prevTracksIndex.get(cacheKey);
 
           if (cached) {
-            // Verificar si el video cacheado realmente permite reproducirse fuera de YouTube
-            if (cached.embedVerified) {
+            if (cached.embedV2Verified) {
               return { ...cached, role, isClassic };
             }
             const ok = await isEmbedPlayable(cached.videoId);
             if (ok) {
-              return { ...cached, role, isClassic, embedVerified: true };
+              return { ...cached, role, isClassic, embedV2Verified: true };
             }
             console.warn(
-              `    ↻ [${cfg.country}] Reemplazando video bloqueado fuera de YouTube: ${entry.artist} — ${entry.title}`
+              `    ↻ [${cfg.country}] Reemplazando video bloqueado o con restricción de edad: ${entry.artist} — ${entry.title}`
             );
           }
 
-          // Priorizar audio oficial / Topic (no suele bloquearse como algunos Vevo)
           let found = await resolveVerifiedYouTubeTrack(
             `${entry.artist} ${entry.title} audio`,
             entry.artist,
@@ -856,7 +865,7 @@ async function main() {
             countryFlag: cfg.flag,
             role,
             isClassic,
-            embedVerified: true,
+            embedV2Verified: true,
           } satisfies RadioTrack;
         })
       );
