@@ -4,12 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       generar_separadores:
-        description: "Generar separadores radiales faltantes en voz femenina (gasta 4 pedidos una sola vez)"
+        description: "Generar separadores radiales faltantes en voz femenina (hasta 6 por corrida)"
         required: false
         type: boolean
         default: true
       refrescar_catalogo:
         description: "Volver a buscar y verificar desde cero todas las canciones del catálogo"
+        required: false
+        type: boolean
+        default: false
+      verificar_radios:
+        description: "Comprobar si funcionan todas las radios y audios de los 27 países"
         required: false
         type: boolean
         default: false
@@ -36,7 +41,12 @@ jobs:
       - name: Instalar dependencias
         run: npm install
 
-      - name: Generar separadores radiales cortitos (una sola vez)
+      - name: Comprobar enlaces y radios de los 27 países
+        if: ${{ inputs.verificar_radios == true }}
+        continue-on-error: true
+        run: npx tsx scripts/radio/check-listening-links.ts
+
+      - name: Generar separadores radiales cortitos
         if: ${{ inputs.generar_separadores == true }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

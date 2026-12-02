@@ -203,13 +203,53 @@ async function synthesizeSegmentToWav(ai: GoogleGenAI, speechText: string, voice
   const styleLine = styleRole === "female-host"
     ? `Lee el siguiente guion en voz alta en español rioplatense neutro, con voz femenina cálida, clara y elegante de locutora de radio cultural. ${pronunciationRule}`
     : `Lee el siguiente guion en voz alta en español rioplatense neutro, con voz masculina sobria, cálida y periodística de conductor de radio cultural. ${pronunciationRule}`;
-  const response = await ai.models.generateContent({
-    model: TTS_MODEL,
-    contents: [{ parts: [{ text: `${styleLine}\n\n${speechText}` }] }],
-    config: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName } } } },
-  });
-  const b64 = response.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
-  if (!b64) throw new Error(`El modelo de voz no devolvió audio en el tramo ${idx}.`);
+
+  let b64: string | undefined;
+  let lastErr: unknown;
+
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const controller = new AbortController();
+    let timerId: ReturnType<typeof setTimeout> | undefined;
+    try {
+      const requestPromise = ai.models.generateContent({
+        model: TTS_MODEL,
+        contents: [{ parts: [{ text: `${styleLine}\n\n${speechText}` }] }],
+        config: {
+          abortSignal: controller.signal,
+          responseModalities: ["AUDIO"],
+          speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName } } },
+        },
+      });
+      const timeoutPromise = new Promise<never>((_, reject) => {
+        timerId = setTimeout(() => {
+          controller.abort();
+          reject(new Error(`Tiempo máximo de espera (150s) superado en el tramo ${idx}.`));
+        }, 150000);
+      });
+
+      const response = await Promise.race([requestPromise, timeoutPromise]);
+      b64 = response.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+      if (b64) break;
+      lastErr = new Error(`El modelo de voz no devolvió audio en el tramo ${idx}.`);
+    } catch (err) {
+      lastErr = err;
+      const msg = err instanceof Error ? err.message : String(err);
+      const isDailyQuota = msg.includes("PerDay") || msg.includes("limit: 10") || msg.includes("free_tier");
+      if (attempt < 2 && !isDailyQuota) {
+        console.warn(`    ⚠ Tramo ${idx} demoró o falló (${msg.slice(0, 120)}). Esperando 22s para reintentar...`);
+        await new Promise((r) => setTimeout(r, 22000));
+        continue;
+      }
+      throw err;
+    } finally {
+      if (timerId) clearTimeout(timerId);
+    }
+  }
+
+  if (!b64) {
+    throw lastErr instanceof Error ? lastErr : new Error(`El modelo de voz no devolvió audio en el tramo ${idx}.`);
+  }
+
   const pcmPath = path.join(tmpDir, `seg-${idx}.pcm`);
   fs.writeFileSync(pcmPath, Buffer.from(b64, "base64"));
 

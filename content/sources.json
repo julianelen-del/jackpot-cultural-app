@@ -59,8 +59,7 @@
           "kind": "Radio / Programa",
           "name": "Toma y Daca (Futurock)",
           "url": "https://futurock.fm/",
-          "description": "Programa dominguero de radio en Futurock FM",
-          "audio_url": "https://nowplaying.mdstrm.com/5b7dcf666253b80766f27858/576b06096457cff453000015/live/icecast.audio"
+          "description": "Programa dominguero de radio en Futurock FM"
         },
         {
           "kind": "Podcast",

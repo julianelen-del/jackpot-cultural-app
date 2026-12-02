@@ -56,6 +56,7 @@ export interface RadioTrack {
   countryFlag: string;
   role?: TrackRole;
   isClassic?: boolean;
+  embedVerified?: boolean;
   episodeContext?: string;
 }
 
@@ -348,7 +349,37 @@ function extractVideoIdFromUrl(rawUrl: string): string | null {
   return null;
 }
 
-async function verifyYouTubeOEmbed(
+async function isEmbedPlayable(videoId: string): Promise<boolean> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4500);
+  try {
+    const res = await fetch(`https://www.youtube.com/embed/${videoId}`, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": USER_AGENT,
+        Referer: "https://jackpot-cultural-app.vercel.app/",
+      },
+    });
+    if (!res.ok) return false;
+    const html = await res.text();
+    if (
+      html.includes('"playableInEmbed":false') ||
+      html.includes("Playback on other websites has been disabled") ||
+      html.includes("UNPLAYABLE") ||
+      html.includes("LOGIN_REQUIRED") ||
+      html.includes("Video unavailable")
+    ) {
+      return false;
+    }
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function verifyYouTubeEmbeddable(
   videoId: string
 ): Promise<{ title: string; authorName: string } | null> {
   const watchUrl = `https://www.youtube.com/watch?v=${videoId}`;
@@ -365,6 +396,10 @@ async function verifyYouTubeOEmbed(
       author_name?: string;
     };
     if (!data.title) return null;
+
+    const playable = await isEmbedPlayable(videoId);
+    if (!playable) return null;
+
     return {
       title: data.title.trim(),
       authorName: (data.author_name || "YouTube").trim(),
@@ -425,7 +460,7 @@ async function searchYouTubeHtml(
       if (BAD_VIDEO_TERMS.some((term) => titleLower.includes(term))) continue;
 
       candidates.push({ videoId, title, seconds });
-      if (candidates.length >= 6) break;
+      if (candidates.length >= 8) break;
     }
 
     return candidates;
@@ -468,7 +503,7 @@ async function searchPipedFallback(
           title: item.title || "",
           seconds: sec,
         });
-        if (out.length >= 4) break;
+        if (out.length >= 5) break;
       }
       if (out.length > 0) return out;
     } catch {
@@ -503,8 +538,8 @@ async function resolveVerifiedYouTubeTrack(
     return bMatch - aMatch;
   });
 
-  for (const cand of sorted.slice(0, 4)) {
-    const oembed = await verifyYouTubeOEmbed(cand.videoId);
+  for (const cand of sorted.slice(0, 5)) {
+    const oembed = await verifyYouTubeEmbeddable(cand.videoId);
     if (!oembed) continue;
     if (
       !matchesExpectedMetadata(
@@ -615,13 +650,20 @@ async function resolveWeeklyEditionMusic(
   edition: CountryEdition,
   existingRecent: RadioTrack[]
 ): Promise<{ episodeTrack: RadioTrack | null; updatedRecent: RadioTrack[] }> {
-  const sanitizedRecent = existingRecent
-    .filter(
-      (t) =>
-        !isBlockedMusicEntity(t.artist) &&
-        !normalizeKey(t.youtubeTitle).includes("take my breath away")
-    )
-    .map((t) => ({ ...t, role: "modern" as TrackRole }));
+  const sanitizedRecent: RadioTrack[] = [];
+  for (const t of existingRecent) {
+    if (
+      isBlockedMusicEntity(t.artist) ||
+      normalizeKey(t.youtubeTitle).includes("take my breath away")
+    ) {
+      continue;
+    }
+    if (!t.embedVerified) {
+      const ok = await isEmbedPlayable(t.videoId);
+      if (!ok) continue;
+    }
+    sanitizedRecent.push({ ...t, role: "modern", embedVerified: true });
+  }
 
   const alreadyThisWeek = sanitizedRecent.filter((t) =>
     t.episodeContext?.startsWith(edition.edition_week)
@@ -638,7 +680,7 @@ async function resolveWeeklyEditionMusic(
   if (edition.closing_media?.type === "video") {
     const vid = extractVideoIdFromUrl(edition.closing_media.url);
     if (vid) {
-      const oembed = await verifyYouTubeOEmbed(vid);
+      const oembed = await verifyYouTubeEmbeddable(vid);
       if (oembed) {
         discovered.push({
           id: `ep-${edition.slug}-${edition.edition_week}-0`,
@@ -651,6 +693,7 @@ async function resolveWeeklyEditionMusic(
           countryName: edition.country,
           countryFlag: edition.flag,
           role: "modern",
+          embedVerified: true,
           episodeContext: `${edition.edition_week} · ${edition.closing_media.caption}`,
         });
       }
@@ -661,8 +704,8 @@ async function resolveWeeklyEditionMusic(
   const resolvedChunk = await Promise.all(
     queries.slice(0, 4).map(async (q, idx) => {
       const searchTerms = q.includes(" ")
-        ? `${q} official video OR official audio`
-        : `${q} ${edition.country} music official`;
+        ? `${q} official audio OR official video`
+        : `${q} ${edition.country} music audio`;
       const found = await resolveVerifiedYouTubeTrack(searchTerms, q);
       if (!found) return null;
       return {
@@ -676,6 +719,7 @@ async function resolveWeeklyEditionMusic(
         countryName: edition.country,
         countryFlag: edition.flag,
         role: "modern",
+        embedVerified: true,
         episodeContext: `${edition.edition_week} · En la edición: ${q}`,
       } satisfies RadioTrack;
     })
@@ -748,7 +792,7 @@ async function main() {
   }
 
   const catalogByCountry: Record<string, RadioTrack[]> = {};
-  console.log("=== Verificando catálogo curado para Jackpot Cultural Radio (lotes en paralelo) ===");
+  console.log("=== Verificando catálogo curado e incrustación real en YouTube ===");
 
   const BATCH_SIZE = 4;
 
@@ -766,18 +810,37 @@ async function main() {
           const isClassic = role === "classic";
           const cacheKey = `${cfg.slug}::${normalizeKey(entry.artist)}::${normalizeKey(entry.title)}`;
           const cached = prevTracksIndex.get(cacheKey);
+
           if (cached) {
-            return { ...cached, role, isClassic };
+            // Verificar si el video cacheado realmente permite reproducirse fuera de YouTube
+            if (cached.embedVerified) {
+              return { ...cached, role, isClassic };
+            }
+            const ok = await isEmbedPlayable(cached.videoId);
+            if (ok) {
+              return { ...cached, role, isClassic, embedVerified: true };
+            }
+            console.warn(
+              `    ↻ [${cfg.country}] Reemplazando video bloqueado fuera de YouTube: ${entry.artist} — ${entry.title}`
+            );
           }
 
-          const found = await resolveVerifiedYouTubeTrack(
-            `${entry.artist} ${entry.title} official`,
+          // Priorizar audio oficial / Topic (no suele bloquearse como algunos Vevo)
+          let found = await resolveVerifiedYouTubeTrack(
+            `${entry.artist} ${entry.title} audio`,
             entry.artist,
             entry.title
           );
           if (!found) {
+            found = await resolveVerifiedYouTubeTrack(
+              `${entry.artist} ${entry.title} official`,
+              entry.artist,
+              entry.title
+            );
+          }
+          if (!found) {
             console.warn(
-              `    ✗ [${cfg.country}] Sin video válido: ${entry.artist} — ${entry.title}`
+              `    ✗ [${cfg.country}] Sin video reproducible fuera de YouTube: ${entry.artist} — ${entry.title}`
             );
             return null;
           }
@@ -793,6 +856,7 @@ async function main() {
             countryFlag: cfg.flag,
             role,
             isClassic,
+            embedVerified: true,
           } satisfies RadioTrack;
         })
       );
@@ -800,7 +864,7 @@ async function main() {
       for (const item of chunkResults) {
         if (item) verifiedList.push(item);
       }
-      await sleep(250);
+      await sleep(200);
     }
 
     catalogByCountry[cfg.slug] = verifiedList;
