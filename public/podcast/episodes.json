@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W49-francia",
+    "key": "francia",
+    "week": "2026-W49",
+    "title": "Jackpot Cultural · Francia (2026-W49)",
+    "subtitle": "Francia",
+    "description": "El sello Moli Del Tro edita a Pairi Daeza, París rescata Hero y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.",
+    "pubDate": "2026-12-03T12:47:54.971Z",
+    "fileName": "episodio-2026-W49-francia.mp3",
+    "cardFileName": "podcast-francia.jpg",
+    "bytes": 2580523,
+    "durationSec": 161.215533,
+    "countries": [
+      "francia"
+    ],
+    "headlines": [
+      "Música — Pairi Daeza y el catálogo de Moli Del Tro",
+      "Cine — Day for Night rescata Hero en París",
+      "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
+    ]
+  },
+  {
     "id": "jackpot-2026-W49-argentina",
     "key": "argentina",
     "week": "2026-W49",

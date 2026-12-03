@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Francia (2026-W49)</title>
+      <description>El sello Moli Del Tro edita a Pairi Daeza, París rescata Hero y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.</description>
+      <pubDate>Thu, 03 Dec 2026 12:47:54 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W49-francia</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W49-francia.mp3" length="2580523" type="audio/mpeg" />
+      <itunes:duration>02:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Argentina (2026-W49)</title>
       <description>El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.</description>
       <pubDate>Mon, 30 Nov 2026 11:32:47 GMT</pubDate>
