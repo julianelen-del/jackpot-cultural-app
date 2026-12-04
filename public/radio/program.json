@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:09:42.163Z",
+  "generatedAt": "2026-12-04T02:51:18.526Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -1831,47 +1831,19 @@
       },
       "episodeTrack": {
         "id": "rec-brasil-2026-W49-0",
-        "videoId": "9byWgQjTHmA",
-        "artist": "Pomme La Forteresse",
-        "title": "Pomme - seule dans la foule (clip officiel)",
-        "youtubeTitle": "Pomme - seule dans la foule (clip officiel)",
-        "channelName": "PommeMusic",
+        "videoId": "bhALn2g-mcY",
+        "artist": "Forteresse",
+        "title": "Zero & Serguei - Forteresse [audio]",
+        "youtubeTitle": "Zero & Serguei - Forteresse [audio]",
+        "channelName": "zero serguei",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
         "role": "episode",
-        "episodeContext": "2026-W49 · En la edición: Pomme La Forteresse",
-        "embedV2Verified": true
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Forteresse"
       },
       "countryTracks": [
-        {
-          "id": "rec-brasil-2026-W49-1",
-          "videoId": "0vldCmG7IrI",
-          "artist": "Pomme",
-          "title": "Teatro Renaul - São paulo - 26 de Maio - Pomme - des excuses",
-          "youtubeTitle": "Teatro Renaul - São paulo - 26 de Maio - Pomme - des excuses",
-          "channelName": "Miss Clare",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "episodeContext": "2026-W49 · En la edición: Pomme",
-          "embedV2Verified": true
-        },
-        {
-          "id": "rec-brasil-2026-W49-2",
-          "videoId": "l-E9vn324Qk",
-          "artist": "Hayao Miyazaki",
-          "title": "Paris Paloma - Miyazaki [Official Music Video]",
-          "youtubeTitle": "Paris Paloma - Miyazaki [Official Music Video]",
-          "channelName": "Paris Paloma",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "episodeContext": "2026-W49 · En la edición: Hayao Miyazaki",
-          "embedV2Verified": true
-        },
         {
           "id": "rec-brasil-2026-W48-0",
           "videoId": "yfkFbjb-ej4",
@@ -2510,34 +2482,20 @@
         "audioUrl": "/audio/sep-musica-chile.mp3"
       },
       "episodeTrack": {
-        "id": "rec-chile-2026-W49-1",
-        "videoId": "tkOr12AQpnU",
-        "artist": "New Order",
-        "title": "New Order - Bizarre Love Triangle (Official Music Video) [HD]",
-        "youtubeTitle": "New Order - Bizarre Love Triangle (Official Music Video) [HD]",
-        "channelName": "New Order",
+        "id": "rec-chile-2026-W49-3",
+        "videoId": "DJ2S2zKnkdA",
+        "artist": "Fauna Primavera",
+        "title": "Massive Attack - Teardrop ft. Elizabeth Fraser | Fauna Primavera 2025 Multicam [4K HDR HQ Audio]",
+        "youtubeTitle": "Massive Attack - Teardrop ft. Elizabeth Fraser | Fauna Primavera 2025 Multicam [4K HDR HQ Audio]",
+        "channelName": "Felipe Joaquin Pasten Cáceres",
         "countrySlug": "chile",
         "countryName": "Chile",
         "countryFlag": "🇨🇱",
-        "episodeContext": "2026-W49 · En la edición: New Order",
+        "episodeContext": "2026-W49 · En la edición: Fauna Primavera",
         "role": "episode",
         "embedV2Verified": true
       },
       "countryTracks": [
-        {
-          "id": "rec-chile-2026-W49-3",
-          "videoId": "DJ2S2zKnkdA",
-          "artist": "Fauna Primavera",
-          "title": "Massive Attack - Teardrop ft. Elizabeth Fraser | Fauna Primavera 2025 Multicam [4K HDR HQ Audio]",
-          "youtubeTitle": "Massive Attack - Teardrop ft. Elizabeth Fraser | Fauna Primavera 2025 Multicam [4K HDR HQ Audio]",
-          "channelName": "Felipe Joaquin Pasten Cáceres",
-          "countrySlug": "chile",
-          "countryName": "Chile",
-          "countryFlag": "🇨🇱",
-          "episodeContext": "2026-W49 · En la edición: Fauna Primavera",
-          "role": "modern",
-          "embedV2Verified": true
-        },
         {
           "id": "rec-chile-2026-W48-2",
           "videoId": "go2qOmG97NI",
@@ -10372,45 +10330,17 @@
     "brasil": [
       {
         "id": "rec-brasil-2026-W49-0",
-        "videoId": "9byWgQjTHmA",
-        "artist": "Pomme La Forteresse",
-        "title": "Pomme - seule dans la foule (clip officiel)",
-        "youtubeTitle": "Pomme - seule dans la foule (clip officiel)",
-        "channelName": "PommeMusic",
+        "videoId": "bhALn2g-mcY",
+        "artist": "Forteresse",
+        "title": "Zero & Serguei - Forteresse [audio]",
+        "youtubeTitle": "Zero & Serguei - Forteresse [audio]",
+        "channelName": "zero serguei",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
         "role": "modern",
-        "episodeContext": "2026-W49 · En la edición: Pomme La Forteresse",
-        "embedV2Verified": true
-      },
-      {
-        "id": "rec-brasil-2026-W49-1",
-        "videoId": "0vldCmG7IrI",
-        "artist": "Pomme",
-        "title": "Teatro Renaul - São paulo - 26 de Maio - Pomme - des excuses",
-        "youtubeTitle": "Teatro Renaul - São paulo - 26 de Maio - Pomme - des excuses",
-        "channelName": "Miss Clare",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "role": "modern",
-        "episodeContext": "2026-W49 · En la edición: Pomme",
-        "embedV2Verified": true
-      },
-      {
-        "id": "rec-brasil-2026-W49-2",
-        "videoId": "l-E9vn324Qk",
-        "artist": "Hayao Miyazaki",
-        "title": "Paris Paloma - Miyazaki [Official Music Video]",
-        "youtubeTitle": "Paris Paloma - Miyazaki [Official Music Video]",
-        "channelName": "Paris Paloma",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "role": "modern",
-        "episodeContext": "2026-W49 · En la edición: Hayao Miyazaki",
-        "embedV2Verified": true
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Forteresse"
       },
       {
         "id": "rec-brasil-2026-W48-0",
@@ -10560,20 +10490,6 @@
       }
     ],
     "chile": [
-      {
-        "id": "rec-chile-2026-W49-1",
-        "videoId": "tkOr12AQpnU",
-        "artist": "New Order",
-        "title": "New Order - Bizarre Love Triangle (Official Music Video) [HD]",
-        "youtubeTitle": "New Order - Bizarre Love Triangle (Official Music Video) [HD]",
-        "channelName": "New Order",
-        "countrySlug": "chile",
-        "countryName": "Chile",
-        "countryFlag": "🇨🇱",
-        "episodeContext": "2026-W49 · En la edición: New Order",
-        "role": "modern",
-        "embedV2Verified": true
-      },
       {
         "id": "rec-chile-2026-W49-3",
         "videoId": "DJ2S2zKnkdA",
