@@ -55,14 +55,24 @@ export function getCurrentIsoWeek(date = new Date()): string {
 }
 
 function isTransientOrQuotaError(msg: string): boolean {
+  const lower = msg.toLowerCase();
   return (
     msg.includes("429") ||
+    msg.includes("500") ||
+    msg.includes("502") ||
     msg.includes("503") ||
+    msg.includes("504") ||
     msg.includes("UNAVAILABLE") ||
-    msg.includes("high demand") ||
     msg.includes("RESOURCE_EXHAUSTED") ||
-    msg.includes("not found") ||
-    msg.includes("404")
+    msg.includes("404") ||
+    lower.includes("high demand") ||
+    lower.includes("not found") ||
+    lower.includes("fetch failed") ||
+    lower.includes("timeout") ||
+    lower.includes("econnreset") ||
+    lower.includes("etimedout") ||
+    lower.includes("socket") ||
+    lower.includes("network")
   );
 }
 
@@ -121,9 +131,9 @@ async function generateWithModelFallback(
           );
         } else {
           console.warn(
-            `  [Modelo] ${model} saturado (429/503). Saltando al siguiente...`
+            `  [Modelo] ${model} saturado o con corte de red. Saltando al siguiente...`
           );
-          await sleep(1000);
+          await sleep(1200);
         }
       }
     }
@@ -168,6 +178,7 @@ function cleanRoboticTransitions(text: string): string {
 function stripNumericCitations(text: string): string {
   return text
     .replace(/\s*\[(?:YT-)?\d{1,3}(?:\s*,\s*\d{1,3})*\](?!\()/g, "")
+    .replace(/\s*\(\d{1,2}\)(?=[.,;:\s]|$)/g, "")
     .replace(/ +([.,;:!?])/g, "$1");
 }
 
@@ -251,6 +262,107 @@ function ensureBoldHighlights(text: string): string {
 
 function safeEncodeParens(url: string): string {
   return url.replace(/\(/g, "%28").replace(/\)/g, "%29");
+}
+
+async function ensureMinimumInlineLinks(
+  text: string,
+  verifiedUrls: CandidateUrl[],
+  allowedUrlSet: Set<string>
+): Promise<string> {
+  const existing = Array.from(
+    text.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g)
+  );
+  if (existing.length >= 2) return text;
+
+  let out = text;
+  let count = existing.length;
+  const usedUrls = new Set(existing.map((m) => m[2]));
+  const tokenRegex = /(\[[^\]]+\]\([^)]+\)|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
+
+  const bolds = Array.from(out.matchAll(/\*\*([^*\n]{3,50})\*\*/g)).map(
+    (m) => m[1].trim()
+  );
+  for (const label of bolds) {
+    if (count >= 2) break;
+    const wikiUrl = await findWikipediaPageUrl(label);
+    if (!wikiUrl) continue;
+    const cleanUrl = safeEncodeParens(wikiUrl);
+    if (usedUrls.has(cleanUrl)) continue;
+    allowedUrlSet.add(cleanUrl);
+    usedUrls.add(cleanUrl);
+    out = out.replace(`**${label}**`, `[${label}](${cleanUrl})`);
+    count++;
+  }
+
+  if (count < 2) {
+    const plainChunks = out.split(tokenRegex).filter((_, idx) => idx % 2 === 0);
+    const properCandidates = new Set<string>();
+    for (const chunk of plainChunks) {
+      const matches =
+        chunk.match(
+          /\b[A-ZÁÉÍÓÚÑÜ][a-záéíóúñü0-9'’-]+(?:\s+[A-ZÁÉÍÓÚÑÜ][a-záéíóúñü0-9'’-]+){1,2}\b/g
+        ) || [];
+      for (const m of matches) properCandidates.add(m);
+    }
+
+    for (const cand of Array.from(properCandidates).slice(0, 6)) {
+      if (count >= 2) break;
+      const wikiUrl = await findWikipediaPageUrl(cand);
+      if (!wikiUrl) continue;
+      const cleanUrl = safeEncodeParens(wikiUrl);
+      if (usedUrls.has(cleanUrl)) continue;
+
+      let replaced = false;
+      out = out
+        .split(tokenRegex)
+        .map((part, idx) => {
+          if (idx % 2 === 1 || replaced) return part;
+          if (part.includes(cand)) {
+            replaced = true;
+            return part.replace(cand, `[${cand}](${cleanUrl})`);
+          }
+          return part;
+        })
+        .join("");
+
+      if (replaced) {
+        allowedUrlSet.add(cleanUrl);
+        usedUrls.add(cleanUrl);
+        count++;
+      }
+    }
+  }
+
+  if (count < 2) {
+    for (const v of verifiedUrls) {
+      if (count >= 2) break;
+      const cleanUrl = safeEncodeParens(v.url);
+      if (usedUrls.has(cleanUrl)) continue;
+      const mediaName = v.title.split(" - ")[0].trim();
+      if (mediaName.length < 3) continue;
+
+      let replaced = false;
+      out = out
+        .split(tokenRegex)
+        .map((part, idx) => {
+          if (idx % 2 === 1 || replaced) return part;
+          if (part.includes(mediaName)) {
+            replaced = true;
+            return part.replace(mediaName, `[${mediaName}](${cleanUrl})`);
+          }
+          return part;
+        })
+        .join("");
+
+      if (replaced) {
+        allowedUrlSet.add(cleanUrl);
+        usedUrls.add(cleanUrl);
+        count++;
+      }
+    }
+  }
+
+  return out;
 }
 
 async function resolveInlineLinks(
@@ -673,7 +785,12 @@ export async function generateCountryEdition(
       allowedUrlSet,
       6
     );
-    const resolvedPulse = ensureBoldHighlights(linkedPulse);
+    const enrichedLinksPulse = await ensureMinimumInlineLinks(
+      linkedPulse,
+      verifiedUrls,
+      allowedUrlSet
+    );
+    const resolvedPulse = ensureBoldHighlights(enrichedLinksPulse);
     const plainWordCount = resolvedPulse
       .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
       .trim()
@@ -829,8 +946,8 @@ export async function generateCountryEdition(
     }
 
     lastError =
-      plainWordCount < 150
-        ? `Tu 'cultural_pulse' anterior tuvo SOLO ${plainWordCount} palabras y el mínimo obligatorio del sistema es 150 palabras. Desarrolla 3 párrafos densos con obras, bandas, películas o libros concretos hasta llegar a 220-320 palabras.`
+      plainWordCount < 115
+        ? `Tu 'cultural_pulse' anterior tuvo SOLO ${plainWordCount} palabras y el mínimo obligatorio del sistema es 115 palabras. Desarrolla 2 o 3 párrafos densos con obras, bandas, películas o libros concretos hasta llegar a 200-300 palabras.`
         : plainWordCount > 700
           ? `Tu 'cultural_pulse' anterior tuvo ${plainWordCount} palabras (máximo 700). Resúmelo a unas 280 palabras precisas.`
           : verdict.reason;

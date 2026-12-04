@@ -175,10 +175,13 @@ const KNOWN_ARTIST_ORIGIN: Record<string, string> = {
   interpol: "estados-unidos",
   "hayley williams": "estados-unidos",
   "armand hammer": "estados-unidos",
+  "new order": "reino-unido",
+  "joy division": "reino-unido",
   "gary numan": "reino-unido",
   radiohead: "reino-unido",
   oasis: "reino-unido",
   blur: "reino-unido",
+  pulp: "reino-unido",
   gorillaz: "reino-unido",
   underworld: "reino-unido",
   spiritualized: "reino-unido",
@@ -324,6 +327,38 @@ const NON_MUSIC_ENTITIES = new Set([
   "ademas",
 ]);
 
+const COUNTRY_DEMONYMS: Array<{ pattern: RegExp; slug: string }> = [
+  { pattern: /\bsouth african\b/i, slug: "sudafrica" },
+  { pattern: /\b(?:new zealand|new zealander)\b/i, slug: "nueva-zelanda" },
+  { pattern: /\b(?:south korean|korean)\b/i, slug: "corea-del-sur" },
+  { pattern: /\b(?:argentine|argentinian)\b/i, slug: "argentina" },
+  { pattern: /\bbrazilian\b/i, slug: "brasil" },
+  { pattern: /\bmexican\b/i, slug: "mexico" },
+  { pattern: /\bamerican\b/i, slug: "estados-unidos" },
+  { pattern: /\bcanadian\b/i, slug: "canada" },
+  { pattern: /\bchilean\b/i, slug: "chile" },
+  { pattern: /\bcolombian\b/i, slug: "colombia" },
+  { pattern: /\buruguayan\b/i, slug: "uruguay" },
+  { pattern: /\b(?:british|english|scottish|welsh)\b/i, slug: "reino-unido" },
+  { pattern: /\birish\b/i, slug: "irlanda" },
+  { pattern: /\bspanish\b/i, slug: "espana" },
+  { pattern: /\bfrench\b/i, slug: "francia" },
+  { pattern: /\bgerman\b/i, slug: "alemania" },
+  { pattern: /\bitalian\b/i, slug: "italia" },
+  { pattern: /\bswedish\b/i, slug: "suecia" },
+  { pattern: /\bdutch\b/i, slug: "paises-bajos" },
+  { pattern: /\bportuguese\b/i, slug: "portugal" },
+  { pattern: /\bbelgian\b/i, slug: "belgica" },
+  { pattern: /\bpolish\b/i, slug: "polonia" },
+  { pattern: /\bicelandic\b/i, slug: "islandia" },
+  { pattern: /\bjapanese\b/i, slug: "japon" },
+  { pattern: /\bindian\b/i, slug: "india" },
+  { pattern: /\bnigerian\b/i, slug: "nigeria" },
+  { pattern: /\baustralian\b/i, slug: "australia" },
+];
+
+const wikiExtractCache = new Map<string, string | null>();
+
 function sleep(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -373,6 +408,109 @@ function belongsToAnotherCountry(
   if (catalogOrigin && catalogOrigin !== targetSlug) return true;
 
   return false;
+}
+
+async function fetchWikipediaSummaryExtract(
+  query: string
+): Promise<string | null> {
+  const key = normalizeKey(query);
+  if (!key) return null;
+  if (wikiExtractCache.has(key)) {
+    return wikiExtractCache.get(key) ?? null;
+  }
+
+  try {
+    const searchUrl =
+      "https://en.wikipedia.org/w/api.php?" +
+      new URLSearchParams({
+        action: "query",
+        list: "search",
+        srsearch: `${query} musician OR band`,
+        srlimit: "1",
+        format: "json",
+        origin: "*",
+      }).toString();
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 3500);
+    const searchRes = await fetch(searchUrl, {
+      signal: controller.signal,
+      headers: { "User-Agent": "JackpotCulturalBot/1.0" },
+    });
+    clearTimeout(timer);
+    if (!searchRes.ok) {
+      wikiExtractCache.set(key, null);
+      return null;
+    }
+
+    const searchData = (await searchRes.json()) as {
+      query?: { search?: Array<{ title?: string }> };
+    };
+    const title = searchData.query?.search?.[0]?.title;
+    if (!title) {
+      wikiExtractCache.set(key, null);
+      return null;
+    }
+
+    const sumController = new AbortController();
+    const sumTimer = setTimeout(() => sumController.abort(), 3500);
+    const sumRes = await fetch(
+      `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(
+        title.replace(/ /g, "_")
+      )}`,
+      {
+        signal: sumController.signal,
+        headers: { "User-Agent": "JackpotCulturalBot/1.0" },
+      }
+    );
+    clearTimeout(sumTimer);
+    if (!sumRes.ok) {
+      wikiExtractCache.set(key, null);
+      return null;
+    }
+
+    const sumData = (await sumRes.json()) as { extract?: string };
+    const extract = sumData.extract?.slice(0, 320) || null;
+    wikiExtractCache.set(key, extract);
+    return extract;
+  } catch {
+    wikiExtractCache.set(key, null);
+    return null;
+  }
+}
+
+async function isWrongOriginOrNonMusicViaWiki(
+  artistName: string,
+  targetSlug: string
+): Promise<boolean> {
+  const extract = await fetchWikipediaSummaryExtract(artistName);
+  if (!extract) return false;
+
+  const head = extract.slice(0, 260).replace(/\bLatin American\b/gi, "");
+  const isMusicEntity =
+    /\b(band|musician|singer|songwriter|rapper|dj|producer|duo|trio|quartet|composer|rock|pop|hip hop|electronic|jazz|punk|indie|record)\b/i.test(
+      head
+    );
+  const isOtherProfession =
+    /\b(author|historian|novelist|writer|painter|sculptor|film director|filmmaker|actor|actress|politician)\b/i.test(
+      head
+    );
+
+  if (!isMusicEntity && isOtherProfession) {
+    return true;
+  }
+  if (!isMusicEntity) return false;
+
+  const matchedSlugs = new Set<string>();
+  for (const d of COUNTRY_DEMONYMS) {
+    if (d.pattern.test(head)) {
+      matchedSlugs.add(d.slug);
+    }
+  }
+
+  if (matchedSlugs.size === 0) return false;
+  if (matchedSlugs.has(targetSlug)) return false;
+  return true;
 }
 
 function matchesExpectedMetadata(
@@ -786,6 +924,9 @@ async function resolveWeeklyEditionMusic(
     ) {
       continue;
     }
+    if (await isWrongOriginOrNonMusicViaWiki(t.artist, edition.slug)) {
+      continue;
+    }
     if (!t.embedV2Verified) {
       const ok = await isEmbedPlayable(t.videoId);
       if (!ok) continue;
@@ -812,7 +953,8 @@ async function resolveWeeklyEditionMusic(
       if (
         oembed &&
         !belongsToAnotherCountry(oembed.title, edition.slug, catalogArtistOrigin) &&
-        !belongsToAnotherCountry(oembed.authorName, edition.slug, catalogArtistOrigin)
+        !belongsToAnotherCountry(oembed.authorName, edition.slug, catalogArtistOrigin) &&
+        !(await isWrongOriginOrNonMusicViaWiki(oembed.authorName, edition.slug))
       ) {
         discovered.push({
           id: `ep-${edition.slug}-${edition.edition_week}-0`,
@@ -832,9 +974,19 @@ async function resolveWeeklyEditionMusic(
     }
   }
 
-  const queries = extractMusicCandidatesFromEdition(edition, catalogArtistOrigin);
+  const rawQueries = extractMusicCandidatesFromEdition(
+    edition,
+    catalogArtistOrigin
+  );
+  const localQueries: string[] = [];
+  for (const q of rawQueries) {
+    const wrong = await isWrongOriginOrNonMusicViaWiki(q, edition.slug);
+    if (!wrong) localQueries.push(q);
+    if (localQueries.length >= 4) break;
+  }
+
   const resolvedChunk = await Promise.all(
-    queries.slice(0, 4).map(async (q, idx) => {
+    localQueries.map(async (q, idx) => {
       const searchTerms = q.includes(" ")
         ? `${q} ${edition.country} audio OR music`
         : `${q} ${edition.country} music audio`;
@@ -1022,7 +1174,7 @@ async function main() {
   const episodeTrackBySlug = new Map<string, RadioTrack | null>();
   const editionBySlug = new Map<string, CountryEdition>();
 
-  console.log("\n=== Extrayendo novedades musicales de las notas semanales ===");
+  console.log("\n=== Extrayendo novedades musicales verificadas por país ===");
   for (const cfg of configs) {
     const edition = loadCountryEdition(cfg.slug);
     if (!edition) continue;

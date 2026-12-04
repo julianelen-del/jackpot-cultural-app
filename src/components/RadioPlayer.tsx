@@ -179,9 +179,11 @@ export function RadioPlayer() {
                     <div className="mt-4">
                       <Link
                         href={`/pais/${currentItem.countrySlug}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 border-b border-ink/40 pb-0.5 text-[11px] font-semibold tracking-[0.15em] text-ink uppercase transition-colors hover:border-accent hover:text-accent"
                       >
-                        <span>Leer edición completa sin cortar la radio</span>
+                        <span>Leer edición en otra pestaña sin cortar la radio</span>
                         <ExternalLink className="h-3 w-3" />
                       </Link>
                     </div>
@@ -541,6 +543,8 @@ export function RadioPlayer() {
                   {ep.countries[0] && (
                     <Link
                       href={`/pais/${ep.countries[0]}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-[11px] font-medium tracking-[0.12em] text-ink-muted uppercase transition-colors hover:text-ink"
                     >
                       Leer nota
