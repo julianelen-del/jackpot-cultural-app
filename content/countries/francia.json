@@ -3,59 +3,49 @@
   "country": "Francia",
   "continent": "Europa",
   "flag": "🇫🇷",
-  "updated_at": "2026-12-04T02:55:17.677Z",
+  "updated_at": "2026-12-04T04:05:30.423Z",
   "edition_week": "2026-W49",
-  "intro": "El punk ochentero de Romance en *Promis ce soir* y la pausa de Jonathan Morali conviven con el revés crítico de *Il faut brûler maman*.",
+  "intro": "Jonathan Morali rompe el silencio tras dieciséis años con Syd Matters, mientras el Musée d'Orsay exhibe la joya rescatada de Gustave Caillebotte y La Gradiva destaca en Nueva York.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/GD-FR-Paris-Maison_de_la_Radio.jpg/1280px-GD-FR-Paris-Maison_de_la_Radio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "La Maison de la Radio en París, sede de France Inter y del programa crítico Le Masque et la Plume.",
-    "credit": "Foto: CC BY-SA 2.5"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Restaurant_in_The_Mus%C3%A9e_d%27Orsay.jpg/1280px-Restaurant_in_The_Mus%C3%A9e_d%27Orsay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Fachada del Musée d'Orsay en París, donde se expone el lienzo monumental de Gustave Caillebotte.",
+    "credit": "Foto: Ignis · CC BY-SA 3.0"
   },
-  "cultural_pulse": "En París, el grupo [Romance](https://en.wikipedia.org/wiki/Romance) sacude la escena de clubes y electrónica con su debut *Promis ce soir*, un disco que mira de frente al punk francés de los años ochenta y reivindica la electricidad seca de *Marie et les Garçons* y *Stinky Toys*, según destaca [Gonzaï]. A esa energía de urgencia se contrapone el retiro discográfico de **Jonathan Morali**: tras dieciséis años sin publicar álbum con [Syd Matters], el músico repasa su decisión de apartarse del circuito pop para componer bandas sonoras, mientras Matthieu Chedid (-M-) y la ilustradora [Pénélope Bagieu](https://es.wikipedia.org/wiki/P%C3%A9n%C3%A9lope_Bagieu) reinterpretan canciones infantiles en un libro musical editado por Gallimard.\n\nEl cine francés concentra el debate crítico de la semana en torno a *Il faut brûler maman*, la nueva comedia negra de **Albert Dupontel** sobre una familia reunida en una funeraria. En el último episodio de [Le Masque et la Plume], críticos de *Les Inrockuptibles* y *Télérama* manifestaron su decepción e irritación con la película, dentro de una cartelera que también incluye *Les Braves* de Lukas Dhont y *15/18* de **Cédric Kahn**. La cinefilia parisina suma además el *Carrefour du cinéma d’animation* y el cineclub de *Critikat* en [Les 3 Luxembourg], que el 14 de diciembre proyecta *Millénium: Les Hommes qui n’aimaient pas les femmes* de David Fincher.\n\nFuera de las salas, el patrimonio gráfico registra un rescate excepcional tras la muerte del coleccionista **Alain Gesgon**: en su apartamento aparecieron 40.000 afiches y 160.000 objetos políticos que abarcan desde la Revolución francesa hasta Mayo del 68. Gracias a Marc Simon y al [Musée d'art contemporain du Val-de-Marne], ese archivo evitó su dispersión. En narrativa contemporánea, el sello La Manufacture de Livres suma a las novedades de ficción la novela *La brûlure*, firmada por **Nicolas Geibel**.",
+  "cultural_pulse": "El regreso mediático de [Jonathan Morali](https://gonzai.com/syd-matters-la-grosse-interview/), compositor al frente de **[Syd Matters](https://es.wikipedia.org/wiki/Syd_Matters)**, quiebra un silencio discográfico de dieciséis años. En una extensa conversación con la revista [Gonzaï](https://gonzai.com/syd-matters-la-grosse-interview/), el músico parisino repasa su repliegue voluntario hacia las bandas sonoras cinematográficas, al margen de las urgencias de la industria musical. Su trayectoria revalida la artesanía de un folclor melancólico que eludió los mandatos de las modas efímeras.  En las artes visuales, la escena parisina celebra la incorporación definitiva de **[Boulevard vu d'en haut](https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html)** de [Gustave Caillebotte](https://es.wikipedia.org/wiki/Gustave_Caillebotte) a las salas del [Musée d'Orsay](https://es.wikipedia.org/wiki/Museo_de_Orsay). Clasificado como tesoro nacional, el lienzo ofrece una perspectiva cenital clave del impresionismo urbano. A esta restitución se suma la conservación en el MAC VAL del valioso archivo político rescatado al coleccionista Alain Gesgon, compuesto por doscientas mil piezas desde la Revolución francesa hasta Mayo del 68.  El cine independiente francés anota un logro internacional con el triunfo de la película **La Gradiva** en los Gotham Film Awards. La distinción cosechada por la cinta en Estados Unidos confirma la vitalidad del largometraje de autor gala frente a las dinámicas de exhibición estandarizadas.",
   "topics": [
     {
       "category": "Música",
-      "title": "Romance y el retorno al punk francés de los ochenta",
-      "summary": "La banda parisina debuta con *Promis ce soir*, un álbum que recupera el nervio de Marie et les Garçons y Stinky Toys frente al dominio DJ. Desde otra orilla, Jonathan Morali explica en [Gonzaï] por qué dejó en pausa a Syd Matters durante dieciséis años para componer para cine."
+      "title": "El retorno analítico de Jonathan Morali",
+      "summary": "El líder de [Syd Matters](https://gonzai.com/syd-matters-la-grosse-interview/) aborda en [Gonzaï](https://gonzai.com/syd-matters-la-grosse-interview/) sus dieciséis años centrado en el cine y la distancia crítica con las exigencias del mercado discográfico."
     },
     {
-      "category": "Cine",
-      "title": "Tropiezo crítico de Albert Dupontel y agenda cinéfila",
-      "summary": "La comedia negra *Il faut brûler maman* decepciona a los críticos de [Le Masque et la Plume], donde también se analizan *Les Braves* de Lukas Dhont y *15/18* de Cédric Kahn. En París, la agenda suma el cineclub de Critikat en Les 3 Luxembourg con *Millénium* y el *Carrefour du cinéma d’animation*."
+      "category": "Exhibiciones",
+      "title": "Caillebotte brilla en el Musée d'Orsay",
+      "summary": "El lienzo [Boulevard vu d'en haut](https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html) de [Gustave Caillebotte](https://es.wikipedia.org/wiki/Gustave_Caillebotte) entra en la colección permanente tras su declaración como tesoro nacional."
     },
     {
-      "category": "Libros",
-      "title": "La brûlure de Nicolas Geibel y las canciones de -M- y Bagieu",
-      "summary": "La Manufacture de Livres edita la novela *La brûlure* de Nicolas Geibel, destacada en [Livres Hebdo]. En el terreno del libro ilustrado y sonoro, Gallimard publica una edición con radio integrada donde Matthieu Chedid (-M-) y la dibujante Pénélope Bagieu revisitan canciones infantiles clásicas."
+      "category": "Cine y Series",
+      "title": "Reconocimiento internacional para La Gradiva",
+      "summary": "El largometraje [La Gradiva](https://news.google.com/rss/articles/CBMingFBVV95cUxNaUVkSWVnZjcwWTNUSHRKSGVZUEk3SDBzQmNxTVFDYmlLUHZHbjFTQl9hMzcwT3RCMVdUWkRMY2w5amx6ckZMNl9kaUgtVnVGd1JHMTNsSDNDUnNST0R1NXdzOXpGZjV6ejN2UzV2anluMVdNTEdmSXl2VmFLcFlnT182ZDlBSWdJVzdueWh1dHFCTXFzVEVUZXgtQldHdw?oc=5) resulta premiado en los Gotham Film Awards, reforzando la proyección exterior del cine de autor producido en Francia."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Promis ce soir",
-    "creator": "Romance",
-    "context": "El debut de esta joven banda parisina recupera el nervio letrado del punk francés de los ochenta frente al predominio electrónico.",
-    "url": "https://gonzai.com/romance-est-il-le-groupe-francais-le-plus-anachronique-du-moment/"
+    "type": "Exposición",
+    "title": "Boulevard vu d'en haut",
+    "creator": "Gustave Caillebotte",
+    "context": "La joya pictórica del impresionismo urbano se expone al público en el Musée d'Orsay tras ser declarada tesoro nacional.",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Albert_Dupontel_%28c%29_Chistophe_Brachet.JPG/960px-Albert_Dupontel_%28c%29_Chistophe_Brachet.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El cineasta y actor francés Albert Dupontel, cuyo filme Il faut brûler maman divide esta semana a la crítica en Le Masque et la Plume.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vista exterior del Musée d'Orsay en París, institución que alberga la recién incorporada pintura de Caillebotte.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Gonzaï",
-      "url": "https://gonzai.com/romance-est-il-le-groupe-francais-le-plus-anachronique-du-moment/",
-      "paywalled": false
-    },
-    {
-      "name": "Le Masque et la Plume (France Inter)",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/il-faut-bruler-maman-1339770",
-      "paywalled": false
-    },
-    {
-      "name": "Critikat",
-      "url": "https://www.critikat.com/autres-pages/cine-club-autres-pages/cine-club-critikat-millenium-les-hommes-qui-naimaient-pas-les-femmes/",
+      "url": "https://gonzai.com/syd-matters-la-grosse-interview/",
       "paywalled": false
     },
     {
@@ -64,13 +54,13 @@
       "paywalled": false
     },
     {
-      "name": "Le Monde Culture",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-chanteur-m-et-la-dessinatrice-penelope-bagieu-revisitent-les-comptines-pour-enfants_6817935_3246.html",
-      "paywalled": true
+      "name": "Les Inrockuptibles",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaUVkSWVnZjcwWTNUSHRKSGVZUEk3SDBzQmNxTVFDYmlLUHZHbjFTQl9hMzcwT3RCMVdUWkRMY2w5amx6ckZMNl9kaUgtVnVGd1JHMTNsSDNDUnNST0R1NXdzOXpGZjV6ejN2UzV2anluMVdNTEdmSXl2VmFLcFlnT182ZDlBSWdJVzdueWh1dHFCTXFzVEVUZXgtQldHdw?oc=5",
+      "paywalled": false
     },
     {
-      "name": "Livres Hebdo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkllNEhydnUtdWVsZy1NRUpoa0pCd2U0MU1zdFhfM0Zia2VLSUlLR2ZfRVB1bThXWVEydF85aThWM0paVW1Nd1JHeXUtTkttaWM3MmJ5NkVwWDUzdnhYb2dnbElEcjlXMFRpc1dVQnk3NGlOWEhpTTBDTU9FSGhkc3ctUnp3eWxUQ0JkY0d3?oc=5",
+      "name": "Le Monde Culture",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html",
       "paywalled": false
     }
   ]
