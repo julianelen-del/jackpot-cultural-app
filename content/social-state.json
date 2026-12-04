@@ -28,7 +28,14 @@
       "instagramMediaId": "17917572120476883",
       "instagramMode": "carousel",
       "threadsPostId": "18128413345909254"
+    },
+    "japon": {
+      "publishedAt": "2026-12-04T21:17:51.789Z",
+      "facebookPostId": "1398558576677562_122116122603544924",
+      "instagramMediaId": "18020251118972162",
+      "instagramMode": "carousel",
+      "threadsPostId": "18221056891358844"
     }
   },
-  "countryPostsSinceRadio": 5
+  "countryPostsSinceRadio": 6
 }
