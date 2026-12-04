@@ -47,7 +47,7 @@
     { "artist": "Muddy Waters", "title": "Mannish Boy", "role": "traditional" },
     { "artist": "Dolly Parton", "title": "Jolene", "role": "traditional" },
     { "artist": "Big Thief", "title": "Simulation Swarm", "role": "modern" },
-    { "artist": "Turnstile", "title": "BLACKOUT", "role": "modern" },
+    { "artist": "Kamasi Washington", "title": "Street Fighter Mas", "role": "modern" },
     { "artist": "Kendrick Lamar", "title": "N95", "role": "modern" },
     { "artist": "JPEGMAFIA", "title": "1539 N. Calvert", "role": "modern" },
     { "artist": "Yves Tumor", "title": "Gospel For A New Century", "role": "modern" },
@@ -85,7 +85,7 @@
   ],
   "colombia": [
     { "artist": "Aterciopelados", "title": "Bolero falaz", "role": "classic" },
-    { "artist": "Carlos Vives", "title": "La gota fría", "role": "classic" },
+    { "artist": "Bomba Estéreo", "title": "Fuego", "role": "classic" },
     { "artist": "Totó la Momposina", "title": "El pescador", "role": "traditional" },
     { "artist": "Petrona Martínez", "title": "La vida vale la pena", "role": "traditional" },
     { "artist": "Meridian Brothers", "title": "Guaracha U.F.O.", "role": "modern" },
@@ -121,7 +121,7 @@
     { "artist": "Squid", "title": "Narrator", "role": "modern" },
     { "artist": "Dry Cleaning", "title": "Scratchcard Lanyard", "role": "modern" },
     { "artist": "Overmono", "title": "Good Lies", "role": "modern" },
-    { "artist": "Fred again..", "title": "Delilah (pull me out of this)", "role": "modern" },
+    { "artist": "Ezra Collective", "title": "Victory Dance", "role": "modern" },
     { "artist": "Yard Act", "title": "The Overload", "role": "modern" },
     { "artist": "Sampha", "title": "Spirit 2.0", "role": "modern" }
   ],
@@ -316,7 +316,7 @@
     { "artist": "Lifafa", "title": "Jaago", "role": "modern" },
     { "artist": "Prabh Deep", "title": "Chitta", "role": "modern" },
     { "artist": "Hanumankind", "title": "Big Dawgs", "role": "modern" },
-    { "artist": "Bloodywood", "title": "Gaddaar", "role": "modern" },
+    { "artist": "Parekh & Singh", "title": "I Love You Baby, I Love You Doll", "role": "modern" },
     { "artist": "Parvaaz", "title": "Color White", "role": "modern" },
     { "artist": "Ritviz", "title": "Udd Gaye", "role": "modern" },
     { "artist": "The Local Train", "title": "Choo Lo", "role": "modern" }
@@ -373,7 +373,7 @@
     { "artist": "Unknown Mortal Orchestra", "title": "Hunnybee", "role": "modern" },
     { "artist": "Fazerdaze", "title": "Break!", "role": "modern" },
     { "artist": "L.A.B", "title": "In the Air", "role": "modern" },
-    { "artist": "Alien Weaponry", "title": "Kai Tangata", "role": "modern" },
+    { "artist": "Fat Freddy's Drop", "title": "Wandering Eye", "role": "modern" },
     { "artist": "Avantdale Bowling Club", "title": "Years Gone By", "role": "modern" },
     { "artist": "Mild Orange", "title": "Freak In Me", "role": "modern" }
   ]
