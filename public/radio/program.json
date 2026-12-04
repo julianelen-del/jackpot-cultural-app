@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:51:32.928Z",
+  "generatedAt": "2026-12-04T02:09:42.163Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -3077,20 +3077,6 @@
           "episodeContext": "2026-W49 · En la edición: Glass Pawns"
         },
         {
-          "id": "rec-irlanda-2026-W48-0",
-          "videoId": "GJdpGt35DMY",
-          "artist": "Jeff Tweedy",
-          "title": "Jeff Tweedy \"Lou Reed Was My Babysitter\" Official Video (Twilight Override)",
-          "youtubeTitle": "Jeff Tweedy \"Lou Reed Was My Babysitter\" Official Video (Twilight Override)",
-          "channelName": "wilco",
-          "countrySlug": "irlanda",
-          "countryName": "Irlanda",
-          "countryFlag": "🇮🇪",
-          "episodeContext": "2026-W48 · En la edición: Jeff Tweedy",
-          "role": "modern",
-          "embedV2Verified": true
-        },
-        {
           "id": "cat-irlanda-0",
           "videoId": "BJLcbj80Ka8",
           "artist": "My Bloody Valentine",
@@ -4303,20 +4289,6 @@
           "embedV2Verified": true
         },
         {
-          "id": "cat-japon-0",
-          "videoId": "bIieWn42beY",
-          "artist": "Yellow Magic Orchestra",
-          "title": "Behind the Mask",
-          "youtubeTitle": "YELLOW MAGIC ORCHESTRA - “BEHIND THE MASK” LIVE AT THE GREEK THEATRE 1979 (Official Video)",
-          "channelName": "ALFA MUSIC YouTube Channel",
-          "countrySlug": "japon",
-          "countryName": "Japón",
-          "countryFlag": "🇯🇵",
-          "isClassic": true,
-          "role": "classic",
-          "embedV2Verified": true
-        },
-        {
           "id": "cat-japon-1",
           "videoId": "ELJf83TelA0",
           "artist": "Ryuichi Sakamoto",
@@ -4884,34 +4856,20 @@
       "coverCaption": "El Sunbet Arena en Pretoria, una de las paradas clave del debut de Cleo Sol en Sudáfrica.",
       "musicBumper": null,
       "episodeTrack": {
-        "id": "rec-sudafrica-2026-W49-1",
-        "videoId": "DsixWMdScUI",
-        "artist": "Jack White",
-        "title": "Jack White - Sixteen Saltines (Official Video)",
-        "youtubeTitle": "Jack White - Sixteen Saltines (Official Video)",
-        "channelName": "JackWhiteVEVO",
+        "id": "rec-sudafrica-2026-W49-2",
+        "videoId": "geojyCFYqGk",
+        "artist": "Cleo Sol",
+        "title": "Cleo Sol - One (Official Video)",
+        "youtubeTitle": "Cleo Sol - One (Official Video)",
+        "channelName": "Cleo Sol",
         "countrySlug": "sudafrica",
         "countryName": "Sudáfrica",
         "countryFlag": "🇿🇦",
-        "episodeContext": "2026-W49 · En la edición: Jack White",
+        "episodeContext": "2026-W49 · En la edición: Cleo Sol",
         "role": "episode",
         "embedV2Verified": true
       },
       "countryTracks": [
-        {
-          "id": "rec-sudafrica-2026-W49-2",
-          "videoId": "geojyCFYqGk",
-          "artist": "Cleo Sol",
-          "title": "Cleo Sol - One (Official Video)",
-          "youtubeTitle": "Cleo Sol - One (Official Video)",
-          "channelName": "Cleo Sol",
-          "countrySlug": "sudafrica",
-          "countryName": "Sudáfrica",
-          "countryFlag": "🇿🇦",
-          "episodeContext": "2026-W49 · En la edición: Cleo Sol",
-          "role": "modern",
-          "embedV2Verified": true
-        },
         {
           "id": "cat-sudafrica-0",
           "videoId": "n4Bb7p9gggc",
@@ -9205,20 +9163,6 @@
     ],
     "japon": [
       {
-        "id": "cat-japon-0",
-        "videoId": "bIieWn42beY",
-        "artist": "Yellow Magic Orchestra",
-        "title": "Behind the Mask",
-        "youtubeTitle": "YELLOW MAGIC ORCHESTRA - “BEHIND THE MASK” LIVE AT THE GREEK THEATRE 1979 (Official Video)",
-        "channelName": "ALFA MUSIC YouTube Channel",
-        "countrySlug": "japon",
-        "countryName": "Japón",
-        "countryFlag": "🇯🇵",
-        "isClassic": true,
-        "role": "classic",
-        "embedV2Verified": true
-      },
-      {
         "id": "cat-japon-1",
         "videoId": "ELJf83TelA0",
         "artist": "Ryuichi Sakamoto",
@@ -10777,20 +10721,6 @@
         "role": "modern",
         "embedV2Verified": true,
         "episodeContext": "2026-W49 · En la edición: Glass Pawns"
-      },
-      {
-        "id": "rec-irlanda-2026-W48-0",
-        "videoId": "GJdpGt35DMY",
-        "artist": "Jeff Tweedy",
-        "title": "Jeff Tweedy \"Lou Reed Was My Babysitter\" Official Video (Twilight Override)",
-        "youtubeTitle": "Jeff Tweedy \"Lou Reed Was My Babysitter\" Official Video (Twilight Override)",
-        "channelName": "wilco",
-        "countrySlug": "irlanda",
-        "countryName": "Irlanda",
-        "countryFlag": "🇮🇪",
-        "episodeContext": "2026-W48 · En la edición: Jeff Tweedy",
-        "role": "modern",
-        "embedV2Verified": true
       }
     ],
     "espana": [
@@ -11086,20 +11016,6 @@
       }
     ],
     "sudafrica": [
-      {
-        "id": "rec-sudafrica-2026-W49-1",
-        "videoId": "DsixWMdScUI",
-        "artist": "Jack White",
-        "title": "Jack White - Sixteen Saltines (Official Video)",
-        "youtubeTitle": "Jack White - Sixteen Saltines (Official Video)",
-        "channelName": "JackWhiteVEVO",
-        "countrySlug": "sudafrica",
-        "countryName": "Sudáfrica",
-        "countryFlag": "🇿🇦",
-        "episodeContext": "2026-W49 · En la edición: Jack White",
-        "role": "modern",
-        "embedV2Verified": true
-      },
       {
         "id": "rec-sudafrica-2026-W49-2",
         "videoId": "geojyCFYqGk",
