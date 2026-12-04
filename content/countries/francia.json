@@ -3,70 +3,75 @@
   "country": "Francia",
   "continent": "Europa",
   "flag": "🇫🇷",
-  "updated_at": "2026-11-23T10:17:29.246Z",
-  "edition_week": "2026-W48",
-  "intro": "El sello Moli Del Tro edita a Pairi Daeza, París rescata *Hero* y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.",
+  "updated_at": "2026-12-04T02:55:17.677Z",
+  "edition_week": "2026-W49",
+  "intro": "El punk ochentero de Romance en *Promis ce soir* y la pausa de Jonathan Morali conviven con el revés crítico de *Il faut brûler maman*.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_Comedie-Francaise.jpg/1280px-Paris_Comedie-Francaise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Sede de la Comédie-Française en París, donde Julie Duclos estrena su puesta en escena de *Ruy Blas*.",
-    "credit": "Foto: Antoine Meunier · Public domain"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/GD-FR-Paris-Maison_de_la_Radio.jpg/1280px-GD-FR-Paris-Maison_de_la_Radio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "La Maison de la Radio en París, sede de France Inter y del programa crítico Le Masque et la Plume.",
+    "credit": "Foto: CC BY-SA 2.5"
   },
-  "cultural_pulse": "La escena independiente francesa enfrenta dos registros opuestos en sus novedades musicales. El proyecto [Chandail Chandail](https://gonzai.com/cest-bien-cest-nouveau-chandail-chandail/) recoge el guante ácido de **Sexy Sushi** con un sencillo burlón dedicado al presidente más impopular de la Quinta República. En la orilla instrumental, **Pairi Daeza** entrega *Phosphene Island*, decimoséptima referencia en cuatro años del sello franco-belga [Moli Del Tro](https://gonzai.com/phosphene-island-de-pairi-daeza-attention-disque-zoophonique/): un disco meditativo y «zoofónico» que funciona como un particular manual de jardinería mental.\n\nEn París, la cartelera alternativa apuesta por rescates históricos y formatos breves. El festival [Day for Night](https://day4night.org/en), dedicado al cine independiente norteamericano, abre el 20 de noviembre en el cine Saint-André-des-Arts con [*Hero*](https://www.critikat.com/actualite-cine/critique/hero/) (1983), segundo largo de **Alexandre Rockwell** premiado en Sundance y casi invisible durante décadas antes de su futuro reestreno en 2027. Además, el cineclub de Critikat reúne el lunes 23 en Les 3 Luxembourg dos mediometrajes de **Christelle Lheureux**: *La terre penche* (2015) y *Myrtilles la nuit*.\n\nLos estrenos escénicos y editoriales completan la agenda de la capital. En [Le Masque et la Plume](https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-22-novembre-2026-5391972) debaten el *Ruy Blas* dirigido por **Julie Duclos** en la [Comédie-Française](https://es.wikipedia.org/wiki/Com%C3%A9die-Fran%C3%A7aise), el *Faust* de Roméo Castellucci en el Odéon y *Le Père* de Florian Zeller. La **Opéra de Paris** invoca la libertad de interpretación ante las críticas de la diputada Caroline Yadan por omitir la judeidad de Bérénice en *La clemenza di Tito*. En librerías destacan *X, la biographie* de Catherine Lacey en Denoël y el cómic *Saint Lucky Luke* de Jul y Achdé.",
+  "cultural_pulse": "En París, el grupo [Romance](https://en.wikipedia.org/wiki/Romance) sacude la escena de clubes y electrónica con su debut *Promis ce soir*, un disco que mira de frente al punk francés de los años ochenta y reivindica la electricidad seca de *Marie et les Garçons* y *Stinky Toys*, según destaca [Gonzaï]. A esa energía de urgencia se contrapone el retiro discográfico de **Jonathan Morali**: tras dieciséis años sin publicar álbum con [Syd Matters], el músico repasa su decisión de apartarse del circuito pop para componer bandas sonoras, mientras Matthieu Chedid (-M-) y la ilustradora [Pénélope Bagieu](https://es.wikipedia.org/wiki/P%C3%A9n%C3%A9lope_Bagieu) reinterpretan canciones infantiles en un libro musical editado por Gallimard.\n\nEl cine francés concentra el debate crítico de la semana en torno a *Il faut brûler maman*, la nueva comedia negra de **Albert Dupontel** sobre una familia reunida en una funeraria. En el último episodio de [Le Masque et la Plume], críticos de *Les Inrockuptibles* y *Télérama* manifestaron su decepción e irritación con la película, dentro de una cartelera que también incluye *Les Braves* de Lukas Dhont y *15/18* de **Cédric Kahn**. La cinefilia parisina suma además el *Carrefour du cinéma d’animation* y el cineclub de *Critikat* en [Les 3 Luxembourg], que el 14 de diciembre proyecta *Millénium: Les Hommes qui n’aimaient pas les femmes* de David Fincher.\n\nFuera de las salas, el patrimonio gráfico registra un rescate excepcional tras la muerte del coleccionista **Alain Gesgon**: en su apartamento aparecieron 40.000 afiches y 160.000 objetos políticos que abarcan desde la Revolución francesa hasta Mayo del 68. Gracias a Marc Simon y al [Musée d'art contemporain du Val-de-Marne], ese archivo evitó su dispersión. En narrativa contemporánea, el sello La Manufacture de Livres suma a las novedades de ficción la novela *La brûlure*, firmada por **Nicolas Geibel**.",
   "topics": [
     {
       "category": "Música",
-      "title": "Pairi Daeza y el catálogo de Moli Del Tro",
-      "summary": "El dúo [Pairi Daeza](https://gonzai.com/phosphene-island-de-pairi-daeza-attention-disque-zoophonique/) publica *Phosphene Island*, decimoséptima entrega en cuatro años del sello franco-belga Moli Del Tro, en contraste con el sarcasmo pop de Chandail Chandail."
+      "title": "Romance y el retorno al punk francés de los ochenta",
+      "summary": "La banda parisina debuta con *Promis ce soir*, un álbum que recupera el nervio de Marie et les Garçons y Stinky Toys frente al dominio DJ. Desde otra orilla, Jonathan Morali explica en [Gonzaï] por qué dejó en pausa a Syd Matters durante dieciséis años para componer para cine."
     },
     {
       "category": "Cine",
-      "title": "Day for Night rescata *Hero* en París",
-      "summary": "El festival [Day for Night](https://day4night.org/en) abre en el Saint-André-des-Arts con *Hero* (1983), de Alexandre Rockwell, mientras Critikat proyecta dos mediometrajes de Christelle Lheureux en Les 3 Luxembourg."
+      "title": "Tropiezo crítico de Albert Dupontel y agenda cinéfila",
+      "summary": "La comedia negra *Il faut brûler maman* decepciona a los críticos de [Le Masque et la Plume], donde también se analizan *Les Braves* de Lukas Dhont y *15/18* de Cédric Kahn. En París, la agenda suma el cineclub de Critikat en Les 3 Luxembourg con *Millénium* y el *Carrefour du cinéma d’animation*."
     },
     {
-      "category": "Debates artísticos",
-      "title": "Polémica en la Ópera y debate en la Comédie-Française",
-      "summary": "La [Opéra de Paris](https://www.franceinfo.fr/culture/musique/opera/l-opera-de-paris-accuse-de-gommer-la-judeite-du-personnage-de-berenice-dans-la-clemence-de-titus-de-mozart-plaide-la-liberte-d-interpretation_8295659.html) defiende su montaje de *La clemenza di Tito* de Mozart ante cuestionamientos por el personaje de Bérénice, mientras Julie Duclos lleva *Ruy Blas* a la Comédie-Française."
+      "category": "Libros",
+      "title": "La brûlure de Nicolas Geibel y las canciones de -M- y Bagieu",
+      "summary": "La Manufacture de Livres edita la novela *La brûlure* de Nicolas Geibel, destacada en [Livres Hebdo]. En el terreno del libro ilustrado y sonoro, Gallimard publica una edición con radio integrada donde Matthieu Chedid (-M-) y la dibujante Pénélope Bagieu revisitan canciones infantiles clásicas."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Phosphene Island",
-    "creator": "Pairi Daeza",
-    "context": "Decimoséptima entrega del sello Moli Del Tro, un ejercicio instrumental y meditativo ideal para descubrir la escena experimental franco-belga.",
-    "url": "https://gonzai.com/phosphene-island-de-pairi-daeza-attention-disque-zoophonique/"
+    "title": "Promis ce soir",
+    "creator": "Romance",
+    "context": "El debut de esta joven banda parisina recupera el nervio letrado del punk francés de los ochenta frente al predominio electrónico.",
+    "url": "https://gonzai.com/romance-est-il-le-groupe-francais-le-plus-anachronique-du-moment/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Alexandre_Rockwell_%2841412%29.jpg/960px-Alexandre_Rockwell_%2841412%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El cineasta Alexandre Rockwell, cuyo segundo largometraje *Hero* (1983) inaugura el festival Day for Night en el cine Saint-André-des-Arts de París.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Albert_Dupontel_%28c%29_Chistophe_Brachet.JPG/960px-Albert_Dupontel_%28c%29_Chistophe_Brachet.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El cineasta y actor francés Albert Dupontel, cuyo filme Il faut brûler maman divide esta semana a la crítica en Le Masque et la Plume.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Gonzaï",
-      "url": "https://gonzai.com/cest-bien-cest-nouveau-chandail-chandail/",
+      "url": "https://gonzai.com/romance-est-il-le-groupe-francais-le-plus-anachronique-du-moment/",
+      "paywalled": false
+    },
+    {
+      "name": "Le Masque et la Plume (France Inter)",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/il-faut-bruler-maman-1339770",
       "paywalled": false
     },
     {
       "name": "Critikat",
-      "url": "https://www.critikat.com/actualite-cine/critique/hero/",
-      "paywalled": false
-    },
-    {
-      "name": "Le Masque et la Plume (France Inter) - Teatro",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-22-novembre-2026-5391972",
+      "url": "https://www.critikat.com/autres-pages/cine-club-autres-pages/cine-club-critikat-millenium-les-hommes-qui-naimaient-pas-les-femmes/",
       "paywalled": false
     },
     {
       "name": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/musique/opera/l-opera-de-paris-accuse-de-gommer-la-judeite-du-personnage-de-berenice-dans-la-clemence-de-titus-de-mozart-plaide-la-liberte-d-interpretation_8295659.html",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/de-la-revolution-francaise-a-mai-68-un-tresor-de-200-000-pieces-retrouve-dans-l-appartement-d-un-collectionneur_8313336.html",
       "paywalled": false
     },
     {
-      "name": "Livres Hebdo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oLUxDZWx6S25kVXpsVkxIbXJaaXlIOFd2eW1iLW04b1JTRHRxZEFKZUFUbk15M3JJb3pnUTJXMHFhY2VsbGVIaVNhcXdoRkIxcEFwa2FBMWg1c19fcjdSenczWktZZ0NUdlE1UTJNVnh5MTUyQU5tQzRZOWdFZw?oc=5",
+      "name": "Le Monde Culture",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-chanteur-m-et-la-dessinatrice-penelope-bagieu-revisitent-les-comptines-pour-enfants_6817935_3246.html",
       "paywalled": true
+    },
+    {
+      "name": "Livres Hebdo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkllNEhydnUtdWVsZy1NRUpoa0pCd2U0MU1zdFhfM0Zia2VLSUlLR2ZfRVB1bThXWVEydF85aThWM0paVW1Nd1JHeXUtTkttaWM3MmJ5NkVwWDUzdnhYb2dnbElEcjlXMFRpc1dVQnk3NGlOWEhpTTBDTU9FSGhkc3ctUnp3eWxUQ0JkY0d3?oc=5",
+      "paywalled": false
     }
   ]
 }

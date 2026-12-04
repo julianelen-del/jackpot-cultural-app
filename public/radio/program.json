@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:51:18.526Z",
+  "generatedAt": "2026-12-04T02:57:48.372Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -32,8 +32,8 @@
       "countries": [
         "francia"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_Comedie-Francaise.jpg/1280px-Paris_Comedie-Francaise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Sede de la Comédie-Française en París, donde Julie Duclos estrena su puesta en escena de *Ruy Blas*.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/GD-FR-Paris-Maison_de_la_Radio.jpg/1280px-GD-FR-Paris-Maison_de_la_Radio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "La Maison de la Radio en París, sede de France Inter y del programa crítico Le Masque et la Plume.",
       "episode": {
         "id": "jackpot-2026-W49-francia",
         "key": "francia",
@@ -61,20 +61,62 @@
         "audioUrl": "/audio/sep-musica-francia.mp3"
       },
       "episodeTrack": {
-        "id": "rec-francia-2026-W48-1",
-        "videoId": "rfSdBo6p3yI",
-        "artist": "Pairi Daeza",
-        "title": "Pairidaeza",
-        "youtubeTitle": "Pairidaeza",
-        "channelName": "VALKIN - Topic",
+        "id": "rec-francia-2026-W49-0",
+        "videoId": "z32CLrYB8nQ",
+        "artist": "Romance Promis ce soir",
+        "title": "🇫🇷❤️ Ce soir, je reste | A Romantic Love Song from 1960s France",
+        "youtubeTitle": "🇫🇷❤️ Ce soir, je reste | A Romantic Love Song from 1960s France",
+        "channelName": "French Vintage",
         "countrySlug": "francia",
         "countryName": "Francia",
         "countryFlag": "🇫🇷",
-        "episodeContext": "2026-W48 · En la edición: Pairi Daeza",
         "role": "episode",
-        "embedV2Verified": true
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Romance Promis ce soir"
       },
       "countryTracks": [
+        {
+          "id": "rec-francia-2026-W49-1",
+          "videoId": "RnlTqKH4BGI",
+          "artist": "Jonathan Morali",
+          "title": "Golden Hour - Jonathan Morali (slowed + reverb)",
+          "youtubeTitle": "Golden Hour - Jonathan Morali (slowed + reverb)",
+          "channelName": "𝐁𝐑𝐀𝐍𝐃𝐎𝐍, 𝐓𝐇𝐄 𝐁𝐀𝐃 𝐆𝐔𝐘",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "embedV2Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Jonathan Morali"
+        },
+        {
+          "id": "rec-francia-2026-W49-2",
+          "videoId": "cS2OHeq2C2M",
+          "artist": "Promis",
+          "title": "promise",
+          "youtubeTitle": "promise",
+          "channelName": "dualshock - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "embedV2Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Promis"
+        },
+        {
+          "id": "rec-francia-2026-W48-1",
+          "videoId": "rfSdBo6p3yI",
+          "artist": "Pairi Daeza",
+          "title": "Pairidaeza",
+          "youtubeTitle": "Pairidaeza",
+          "channelName": "VALKIN - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "episodeContext": "2026-W48 · En la edición: Pairi Daeza",
+          "role": "modern",
+          "embedV2Verified": true
+        },
         {
           "id": "cat-francia-0",
           "videoId": "VPOYtC1n5bE",
@@ -10670,6 +10712,48 @@
       }
     ],
     "francia": [
+      {
+        "id": "rec-francia-2026-W49-0",
+        "videoId": "z32CLrYB8nQ",
+        "artist": "Romance Promis ce soir",
+        "title": "🇫🇷❤️ Ce soir, je reste | A Romantic Love Song from 1960s France",
+        "youtubeTitle": "🇫🇷❤️ Ce soir, je reste | A Romantic Love Song from 1960s France",
+        "channelName": "French Vintage",
+        "countrySlug": "francia",
+        "countryName": "Francia",
+        "countryFlag": "🇫🇷",
+        "role": "modern",
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Romance Promis ce soir"
+      },
+      {
+        "id": "rec-francia-2026-W49-1",
+        "videoId": "RnlTqKH4BGI",
+        "artist": "Jonathan Morali",
+        "title": "Golden Hour - Jonathan Morali (slowed + reverb)",
+        "youtubeTitle": "Golden Hour - Jonathan Morali (slowed + reverb)",
+        "channelName": "𝐁𝐑𝐀𝐍𝐃𝐎𝐍, 𝐓𝐇𝐄 𝐁𝐀𝐃 𝐆𝐔𝐘",
+        "countrySlug": "francia",
+        "countryName": "Francia",
+        "countryFlag": "🇫🇷",
+        "role": "modern",
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Jonathan Morali"
+      },
+      {
+        "id": "rec-francia-2026-W49-2",
+        "videoId": "cS2OHeq2C2M",
+        "artist": "Promis",
+        "title": "promise",
+        "youtubeTitle": "promise",
+        "channelName": "dualshock - Topic",
+        "countrySlug": "francia",
+        "countryName": "Francia",
+        "countryFlag": "🇫🇷",
+        "role": "modern",
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Promis"
+      },
       {
         "id": "rec-francia-2026-W48-1",
         "videoId": "rfSdBo6p3yI",
