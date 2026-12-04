@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:00:41.035Z",
+  "generatedAt": "2026-12-04T19:21:20.442Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,215 @@
     }
   ],
   "blocks": [
+    {
+      "key": "reino-unido",
+      "label": "Reino Unido",
+      "flag": "🇬🇧",
+      "week": "2026-W49",
+      "isWorldRoundup": false,
+      "countries": [
+        "reino-unido"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Middlesbrough_Institute_of_Modern_Art_-_MIMA.jpg/1280px-Middlesbrough_Institute_of_Modern_Art_-_MIMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El Middlesbrough Institute of Modern Art, escenario de la exposición escultórica de Marguerite Humeau.",
+      "episode": {
+        "id": "jackpot-2026-W49-reino-unido",
+        "key": "reino-unido",
+        "week": "2026-W49",
+        "title": "Jackpot Cultural · Reino Unido (2026-W49)",
+        "subtitle": "Reino Unido",
+        "description": "50.º aniversario del álbum Oxygene de Jean-Michel Jarre en la BBC, las esculturas de Marguerite Humeau en Middlesbrough y las retrospectivas musicales de The Quietus.",
+        "pubDate": "2026-12-04T19:19:07.635Z",
+        "fileName": "episodio-2026-W49-reino-unido.mp3",
+        "cardFileName": "podcast-reino-unido.jpg",
+        "bytes": 3102554,
+        "durationSec": 193.852993,
+        "countries": [
+          "reino-unido"
+        ],
+        "headlines": [
+          "Música — Cincuenta años de Oxygene y revisiones del rock alternativo",
+          "Exhibiciones y Teatro — Esculturas rumbo al Turner y dramaturgia en Londres",
+          "Libros — Balances editoriales de 2026 en no ficción y música"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-reino-unido",
+        "label": "Presentación · Música de Reino Unido",
+        "audioUrl": "/audio/sep-musica-reino-unido.mp3"
+      },
+      "episodeTrack": {
+        "id": "ep-fallback-jackpot-2026-W49-reino-unido",
+        "videoId": "hxfGQ2AJHGk",
+        "artist": "Little Simz",
+        "title": "Introvert",
+        "youtubeTitle": "Little Simz - Introvert (Official Video)",
+        "channelName": "Little Simz",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "episode",
+        "isClassic": false,
+        "embedV3Verified": true,
+        "episodeContext": "2026-W49 · Selección de escena para Reino Unido"
+      },
+      "countryTracks": [
+        {
+          "id": "cat-reino-unido-0",
+          "videoId": "Kx3EqNYQklg",
+          "artist": "Joy Division",
+          "title": "Transmission",
+          "youtubeTitle": "Transmission (2010 Remaster)",
+          "channelName": "Joy Division - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-1",
+          "videoId": "HZFdP5cEz74",
+          "artist": "The Smiths",
+          "title": "There Is a Light That Never Goes Out",
+          "youtubeTitle": "There Is a Light That Never Goes Out (Take 1)",
+          "channelName": "The Smiths - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-2",
+          "videoId": "dtVkYMFueWs",
+          "artist": "Fairport Convention",
+          "title": "Matty Groves",
+          "youtubeTitle": "Matty Groves",
+          "channelName": "Fairport Convention - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-3",
+          "videoId": "JbTjd1DeRR0",
+          "artist": "Shirley Collins",
+          "title": "Sweet England",
+          "youtubeTitle": "Sweet England",
+          "channelName": "Shirley Collins - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-5",
+          "videoId": "Jqy6WPSfZSA",
+          "artist": "Black Country, New Road",
+          "title": "Chaos Space Marine",
+          "youtubeTitle": "Black Country, New Road - 'Chaos Space Marine' (Official Audio)",
+          "channelName": "Black Country, New Road",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-6",
+          "videoId": "wgNJYKa_dpQ",
+          "artist": "Squid",
+          "title": "Narrator",
+          "youtubeTitle": "Squid - Narrator | Glastonbury 2022",
+          "channelName": "BBC Music",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-7",
+          "videoId": "6PuqlOTyJt0",
+          "artist": "Dry Cleaning",
+          "title": "Scratchcard Lanyard",
+          "youtubeTitle": "Dry Cleaning - Scratchcard Lanyard (Official Video)",
+          "channelName": "Dry Cleaning",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-8",
+          "videoId": "ioGlU73zXMk",
+          "artist": "Overmono",
+          "title": "Good Lies",
+          "youtubeTitle": "Good Lies",
+          "channelName": "Overmono - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-9",
+          "videoId": "XZCdl6ax1Aw",
+          "artist": "Ezra Collective",
+          "title": "Victory Dance",
+          "youtubeTitle": "Victory Dance",
+          "channelName": "Ezra Collective - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-10",
+          "videoId": "3tIUdiDrxU4",
+          "artist": "Yard Act",
+          "title": "The Overload",
+          "youtubeTitle": "The Overload",
+          "channelName": "Yard Act - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-11",
+          "videoId": "a-P2CrYrjXU",
+          "artist": "Sampha",
+          "title": "Spirit 2.0",
+          "youtubeTitle": "Sampha - Spirit 2.0 (Lyrics) - Full Audio, 4k Video",
+          "channelName": "Helfmadian",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "francia",
       "label": "Francia",
@@ -1030,215 +1239,6 @@
       ]
     },
     {
-      "key": "reino-unido",
-      "label": "Reino Unido",
-      "flag": "🇬🇧",
-      "week": "2026-W48",
-      "isWorldRoundup": false,
-      "countries": [
-        "reino-unido"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Middlesbrough_Institute_of_Modern_Art_-_MIMA.jpg/1280px-Middlesbrough_Institute_of_Modern_Art_-_MIMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Middlesbrough Institute of Modern Art, escenario de la exposición escultórica de Marguerite Humeau.",
-      "episode": {
-        "id": "jackpot-2026-W48-reino-unido",
-        "key": "reino-unido",
-        "week": "2026-W48",
-        "title": "Jackpot Cultural · Reino Unido (2026-W48)",
-        "subtitle": "Reino Unido",
-        "description": "Londres mira los reversos de Van Eyck en la National Gallery y la galería rebelde de Peggy Guggenheim en la Royal Academy, mientras RIP Magic agita el dance-punk en NME.",
-        "pubDate": "2026-11-28T16:26:46.047Z",
-        "fileName": "episodio-2026-W48-reino-unido.mp3",
-        "cardFileName": "podcast-reino-unido.jpg",
-        "bytes": 3698563,
-        "durationSec": 231.086281,
-        "countries": [
-          "reino-unido"
-        ],
-        "headlines": [
-          "Música — RIP Magic en la portada de NME y Gary Numan rumbo a Blackpool",
-          "Exhibiciones — Van Eyck al desnudo en la National Gallery y Peggy Guggenheim en la Royal Academy",
-          "Cine — Cinco proyecciones para diseccionar The Journey, de Peter Watkins"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-reino-unido",
-        "label": "Presentación · Música de Reino Unido",
-        "audioUrl": "/audio/sep-musica-reino-unido.mp3"
-      },
-      "episodeTrack": {
-        "id": "ep-fallback-jackpot-2026-W48-reino-unido",
-        "videoId": "hxfGQ2AJHGk",
-        "artist": "Little Simz",
-        "title": "Introvert",
-        "youtubeTitle": "Little Simz - Introvert (Official Video)",
-        "channelName": "Little Simz",
-        "countrySlug": "reino-unido",
-        "countryName": "Reino Unido",
-        "countryFlag": "🇬🇧",
-        "role": "episode",
-        "isClassic": false,
-        "embedV3Verified": true,
-        "episodeContext": "2026-W48 · Selección de escena para Reino Unido"
-      },
-      "countryTracks": [
-        {
-          "id": "cat-reino-unido-0",
-          "videoId": "Kx3EqNYQklg",
-          "artist": "Joy Division",
-          "title": "Transmission",
-          "youtubeTitle": "Transmission (2010 Remaster)",
-          "channelName": "Joy Division - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-1",
-          "videoId": "HZFdP5cEz74",
-          "artist": "The Smiths",
-          "title": "There Is a Light That Never Goes Out",
-          "youtubeTitle": "There Is a Light That Never Goes Out (Take 1)",
-          "channelName": "The Smiths - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-2",
-          "videoId": "dtVkYMFueWs",
-          "artist": "Fairport Convention",
-          "title": "Matty Groves",
-          "youtubeTitle": "Matty Groves",
-          "channelName": "Fairport Convention - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-3",
-          "videoId": "JbTjd1DeRR0",
-          "artist": "Shirley Collins",
-          "title": "Sweet England",
-          "youtubeTitle": "Sweet England",
-          "channelName": "Shirley Collins - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-5",
-          "videoId": "Jqy6WPSfZSA",
-          "artist": "Black Country, New Road",
-          "title": "Chaos Space Marine",
-          "youtubeTitle": "Black Country, New Road - 'Chaos Space Marine' (Official Audio)",
-          "channelName": "Black Country, New Road",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-6",
-          "videoId": "wgNJYKa_dpQ",
-          "artist": "Squid",
-          "title": "Narrator",
-          "youtubeTitle": "Squid - Narrator | Glastonbury 2022",
-          "channelName": "BBC Music",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-7",
-          "videoId": "6PuqlOTyJt0",
-          "artist": "Dry Cleaning",
-          "title": "Scratchcard Lanyard",
-          "youtubeTitle": "Dry Cleaning - Scratchcard Lanyard (Official Video)",
-          "channelName": "Dry Cleaning",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-8",
-          "videoId": "ioGlU73zXMk",
-          "artist": "Overmono",
-          "title": "Good Lies",
-          "youtubeTitle": "Good Lies",
-          "channelName": "Overmono - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-9",
-          "videoId": "XZCdl6ax1Aw",
-          "artist": "Ezra Collective",
-          "title": "Victory Dance",
-          "youtubeTitle": "Victory Dance",
-          "channelName": "Ezra Collective - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-10",
-          "videoId": "3tIUdiDrxU4",
-          "artist": "Yard Act",
-          "title": "The Overload",
-          "youtubeTitle": "The Overload",
-          "channelName": "Yard Act - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-11",
-          "videoId": "a-P2CrYrjXU",
-          "artist": "Sampha",
-          "title": "Spirit 2.0",
-          "youtubeTitle": "Sampha - Spirit 2.0 (Lyrics) - Full Audio, 4k Video",
-          "channelName": "Helfmadian",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
       "key": "alemania",
       "label": "Alemania",
       "flag": "🇩🇪",
@@ -1705,19 +1705,18 @@
         "audioUrl": "/audio/sep-musica-brasil.mp3"
       },
       "episodeTrack": {
-        "id": "ep-fallback-jackpot-2026-W48-brasil",
-        "videoId": "ZzaqnOmV2fw",
-        "artist": "Boogarins",
-        "title": "Foimal",
-        "youtubeTitle": "FOIMAL",
-        "channelName": "Boogarins - Topic",
+        "id": "rec-brasil-2026-W49-0",
+        "videoId": "TAou5t8Aw7U",
+        "artist": "Forteresse",
+        "title": "Forteresse",
+        "youtubeTitle": "Forteresse",
+        "channelName": "Audio Idols - Topic",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
         "role": "episode",
-        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W48 · Selección de escena para Brasil"
+        "episodeContext": "2026-W49 · En la edición: Forteresse"
       },
       "countryTracks": [
         {
@@ -1773,6 +1772,20 @@
           "countryName": "Brasil",
           "countryFlag": "🇧🇷",
           "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-4",
+          "videoId": "ZzaqnOmV2fw",
+          "artist": "Boogarins",
+          "title": "Foimal",
+          "youtubeTitle": "FOIMAL",
+          "channelName": "Boogarins - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -4877,7 +4890,11 @@
       "countrySlug": "nueva-zelanda",
       "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Roger_Waters_-_Spark_Arena_Auckland_-_Wednesday_24th_January_2018_RogerWatersNZ240118-4_%2825176384947%29.jpg/1280px-Roger_Waters_-_Spark_Arena_Auckland_-_Wednesday_24th_January_2018_RogerWatersNZ240118-4_%2825176384947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "coverCaption": "Exterior de Spark Arena en Auckland, sede de grandes conciertos internacionales en Nueva Zelanda.",
-      "musicBumper": null,
+      "musicBumper": {
+        "id": "sep-musica-nueva-zelanda",
+        "label": "Presentación · Música de Nueva Zelanda",
+        "audioUrl": "/audio/sep-musica-nueva-zelanda.mp3"
+      },
       "episodeTrack": null,
       "countryTracks": [
         {
@@ -5052,6 +5069,27 @@
     }
   ],
   "allEpisodes": [
+    {
+      "id": "jackpot-2026-W49-reino-unido",
+      "key": "reino-unido",
+      "week": "2026-W49",
+      "title": "Jackpot Cultural · Reino Unido (2026-W49)",
+      "subtitle": "Reino Unido",
+      "description": "50.º aniversario del álbum Oxygene de Jean-Michel Jarre en la BBC, las esculturas de Marguerite Humeau en Middlesbrough y las retrospectivas musicales de The Quietus.",
+      "pubDate": "2026-12-04T19:19:07.635Z",
+      "fileName": "episodio-2026-W49-reino-unido.mp3",
+      "cardFileName": "podcast-reino-unido.jpg",
+      "bytes": 3102554,
+      "durationSec": 193.852993,
+      "countries": [
+        "reino-unido"
+      ],
+      "headlines": [
+        "Música — Cincuenta años de Oxygene y revisiones del rock alternativo",
+        "Exhibiciones y Teatro — Esculturas rumbo al Turner y dramaturgia en Londres",
+        "Libros — Balances editoriales de 2026 en no ficción y música"
+      ]
+    },
     {
       "id": "jackpot-2026-W49-francia",
       "key": "francia",
@@ -9741,7 +9779,22 @@
         "episodeContext": "2026-W49 · En la edición: Fernando Samalea"
       }
     ],
-    "brasil": [],
+    "brasil": [
+      {
+        "id": "rec-brasil-2026-W49-0",
+        "videoId": "TAou5t8Aw7U",
+        "artist": "Forteresse",
+        "title": "Forteresse",
+        "youtubeTitle": "Forteresse",
+        "channelName": "Audio Idols - Topic",
+        "countrySlug": "brasil",
+        "countryName": "Brasil",
+        "countryFlag": "🇧🇷",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Forteresse"
+      }
+    ],
     "mexico": [],
     "estados-unidos": [
       {

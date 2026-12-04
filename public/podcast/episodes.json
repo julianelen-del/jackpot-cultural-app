@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W49-reino-unido",
+    "key": "reino-unido",
+    "week": "2026-W49",
+    "title": "Jackpot Cultural · Reino Unido (2026-W49)",
+    "subtitle": "Reino Unido",
+    "description": "50.º aniversario del álbum Oxygene de Jean-Michel Jarre en la BBC, las esculturas de Marguerite Humeau en Middlesbrough y las retrospectivas musicales de The Quietus.",
+    "pubDate": "2026-12-04T19:19:07.635Z",
+    "fileName": "episodio-2026-W49-reino-unido.mp3",
+    "cardFileName": "podcast-reino-unido.jpg",
+    "bytes": 3102554,
+    "durationSec": 193.852993,
+    "countries": [
+      "reino-unido"
+    ],
+    "headlines": [
+      "Música — Cincuenta años de Oxygene y revisiones del rock alternativo",
+      "Exhibiciones y Teatro — Esculturas rumbo al Turner y dramaturgia en Londres",
+      "Libros — Balances editoriales de 2026 en no ficción y música"
+    ]
+  },
+  {
     "id": "jackpot-2026-W49-francia",
     "key": "francia",
     "week": "2026-W49",
