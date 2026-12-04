@@ -66,6 +66,19 @@ jobs:
           fi
           npm run podcast:generate -- --edition=${{ inputs.edicion || 'automatica_hoy' }} $EXTRA
 
+      - name: Completar separadores radiales pendientes (Lunes a Sábado)
+        if: ${{ inputs.solo_placa != true }}
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARG_DAY=$(TZ="America/Argentina/Buenos_Aires" date +%u)
+          if [ "$ARG_DAY" -lt 7 ] && [ "${{ inputs.edicion || 'automatica_hoy' }}" != "resto-del-mundo" ]; then
+            npm run radio:bumpers -- --limit=4
+          else
+            echo "Domingo o edición múltiple: se reservan los pedidos diarios de voz."
+          fi
+
       - name: Actualizar programación de Jackpot Cultural Radio
         if: ${{ inputs.solo_placa != true }}
         continue-on-error: true
@@ -80,6 +93,7 @@ jobs:
             echo "Sin cambios nuevos en el pódcast."
           else
             git commit -m "chore: episodio pódcast $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
             git push
           fi
 
