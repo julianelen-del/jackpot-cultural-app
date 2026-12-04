@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:57:48.372Z",
+  "generatedAt": "2026-12-04T03:51:45.895Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -1122,8 +1122,8 @@
       "countries": [
         "reino-unido"
       ],
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/National_Gallery_London_2013_March_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "coverCaption": "La National Gallery de Londres exhibe por primera vez juntos los diez retratos de Jan van Eyck y sus reversos.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Main_Block_of_the_County_Hall_from_Belvedere_Road_3.JPG/1280px-Main_Block_of_the_County_Hall_from_Belvedere_Road_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El London County Hall de Londres, sede esta semana de la puesta teatral The Pelicot Trial con Kate Winslet.",
       "episode": {
         "id": "jackpot-2026-W48-reino-unido",
         "key": "reino-unido",
@@ -1151,20 +1151,62 @@
         "audioUrl": "/audio/sep-musica-reino-unido.mp3"
       },
       "episodeTrack": {
-        "id": "rec-reino-unido-2026-W48-0",
-        "videoId": "Nztxj2LHA9k",
-        "artist": "RIP Magic",
-        "title": "RIP Magic '5words'",
-        "youtubeTitle": "RIP Magic '5words'",
-        "channelName": "RIP Magic",
+        "id": "rec-reino-unido-2026-W49-0",
+        "videoId": "sfh9gRQSlBk",
+        "artist": "BST Hyde Park",
+        "title": "ATEEZ with Official Charts at BST Hyde Park | Official Charts",
+        "youtubeTitle": "ATEEZ with Official Charts at BST Hyde Park | Official Charts",
+        "channelName": "Official Charts",
         "countrySlug": "reino-unido",
         "countryName": "Reino Unido",
         "countryFlag": "🇬🇧",
-        "episodeContext": "2026-W48 · En la edición: RIP Magic",
         "role": "episode",
-        "embedV2Verified": true
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: BST Hyde Park"
       },
       "countryTracks": [
+        {
+          "id": "rec-reino-unido-2026-W49-1",
+          "videoId": "WKyjGHTLSgM",
+          "artist": "The Temperance Movement",
+          "title": "The Temperance Movement - In Their Own Words",
+          "youtubeTitle": "The Temperance Movement - In Their Own Words",
+          "channelName": "Earache Records",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "embedV2Verified": true,
+          "episodeContext": "2026-W49 · En la edición: The Temperance Movement"
+        },
+        {
+          "id": "rec-reino-unido-2026-W49-2",
+          "videoId": "D7kwb5dBQjw",
+          "artist": "Let It All",
+          "title": "🎵 Cappella – U Got 2 Let the Music (UK Version) (1993)",
+          "youtubeTitle": "🎵 Cappella – U Got 2 Let the Music (UK Version) (1993)",
+          "channelName": "OldSchoolParty",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "embedV2Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Let It All"
+        },
+        {
+          "id": "rec-reino-unido-2026-W48-0",
+          "videoId": "Nztxj2LHA9k",
+          "artist": "RIP Magic",
+          "title": "RIP Magic '5words'",
+          "youtubeTitle": "RIP Magic '5words'",
+          "channelName": "RIP Magic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "episodeContext": "2026-W48 · En la edición: RIP Magic",
+          "role": "modern",
+          "embedV2Verified": true
+        },
         {
           "id": "rec-reino-unido-2026-W48-1",
           "videoId": "Im3JzxlatUs",
@@ -10594,6 +10636,48 @@
       }
     ],
     "reino-unido": [
+      {
+        "id": "rec-reino-unido-2026-W49-0",
+        "videoId": "sfh9gRQSlBk",
+        "artist": "BST Hyde Park",
+        "title": "ATEEZ with Official Charts at BST Hyde Park | Official Charts",
+        "youtubeTitle": "ATEEZ with Official Charts at BST Hyde Park | Official Charts",
+        "channelName": "Official Charts",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "modern",
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: BST Hyde Park"
+      },
+      {
+        "id": "rec-reino-unido-2026-W49-1",
+        "videoId": "WKyjGHTLSgM",
+        "artist": "The Temperance Movement",
+        "title": "The Temperance Movement - In Their Own Words",
+        "youtubeTitle": "The Temperance Movement - In Their Own Words",
+        "channelName": "Earache Records",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "modern",
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: The Temperance Movement"
+      },
+      {
+        "id": "rec-reino-unido-2026-W49-2",
+        "videoId": "D7kwb5dBQjw",
+        "artist": "Let It All",
+        "title": "🎵 Cappella – U Got 2 Let the Music (UK Version) (1993)",
+        "youtubeTitle": "🎵 Cappella – U Got 2 Let the Music (UK Version) (1993)",
+        "channelName": "OldSchoolParty",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "modern",
+        "embedV2Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Let It All"
+      },
       {
         "id": "rec-reino-unido-2026-W48-0",
         "videoId": "Nztxj2LHA9k",
