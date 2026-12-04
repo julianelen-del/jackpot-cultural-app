@@ -30,19 +30,19 @@ interface BumperSpec {
 
 const GENERAL_BUMPERS: BumperSpec[] = [
   {
-    fileName: "sep-revista.mp3",
-    script:
-      "Estás en Jackpot Cultural Radio. Leé las crónicas completas de veintisiete países en nuestra revista digital.",
-  },
-  {
     fileName: "sep-ruleta.mp3",
     script:
-      "Esto es Jackpot Cultural Radio. Volvé a la portada, accioná la palanca y viajá a otro rincón cultural del mundo.",
+      "Esto es Jackpot Cultural Radio. Volvé a la portada, hacé girar la ruleta y viajá a otro rincón cultural del mundo.",
+  },
+  {
+    fileName: "sep-revista.mp3",
+    script:
+      "Estás escuchando Jackpot Cultural Radio. Leé las crónicas completas de veintisiete países en nuestra revista digital.",
   },
   {
     fileName: "sep-spotify.mp3",
     script:
-      "Escuchás Jackpot Cultural Radio. Suscribite gratis a nuestro pódcast diario en Spotify y no te pierdas ninguna emisión.",
+      "Jackpot Cultural Radio. Suscribite gratis a nuestro pódcast diario en Spotify y no te pierdas ninguna emisión.",
   },
   {
     fileName: "sep-redes.mp3",
@@ -52,7 +52,7 @@ const GENERAL_BUMPERS: BumperSpec[] = [
 ];
 
 function buildMusicIdScript(countryName: string): string {
-  return `Jackpot Cultural Radio. A continuación vas a escuchar música de ${countryName}.`;
+  return `Jackpot Cultural Radio. Estás escuchando música de ${countryName}.`;
 }
 
 function buildAllBumpers(): BumperSpec[] {
@@ -76,7 +76,7 @@ function buildAllBumpers(): BumperSpec[] {
   featuredBumpers.push({
     fileName: "sep-musica-resto-del-mundo.mp3",
     script:
-      "Jackpot Cultural Radio. A continuación vas a escuchar música internacional de los países de nuestra edición.",
+      "Jackpot Cultural Radio. Estás escuchando música internacional de nuestra edición de hoy.",
   });
 
   const restBumpers: BumperSpec[] = [];
@@ -128,7 +128,6 @@ function createSilenceWav(outPath: string, sec: number) {
 }
 
 function createRadioCortinaWav(outPath: string, tmpDir: string) {
-  // Cortina identificatoria propia de Jackpot Cultural Radio (arpegio indie/lounge en Mi menor)
   const pattern = [
     { bass: 164.81, note: 329.63 },
     { bass: 164.81, note: 392.0 },
@@ -325,7 +324,6 @@ async function main() {
     }
     const bedSet = new Set(bedApplied);
 
-    // Sumar la cortina identificatoria a separadores ya existentes sin gastar cuota de voz
     const allBumpers = buildAllBumpers();
     for (let i = 0; i < allBumpers.length; i++) {
       const b = allBumpers[i];

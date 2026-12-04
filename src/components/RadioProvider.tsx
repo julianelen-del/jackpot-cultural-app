@@ -53,6 +53,7 @@ export interface RadioTrack {
   countryFlag: string;
   role?: TrackRole;
   isClassic?: boolean;
+  embedV2Verified?: boolean;
   episodeContext?: string;
 }
 
@@ -95,10 +96,12 @@ export interface RadioProgram {
   bumpers: RadioBumper[];
   blocks: RadioCountryBlock[];
   musicOnlyBlocks?: RadioMusicBlock[];
-  allEpisodes: RadioEpisodeMeta[];
+  allEpisodes: EpisodeMetaCompat[];
   catalogByCountry: Record<string, RadioTrack[]>;
   recentByCountry?: Record<string, RadioTrack[]>;
 }
+
+type EpisodeMetaCompat = RadioEpisodeMeta;
 
 export type QueueItemKind =
   | "bumper"
@@ -176,15 +179,21 @@ function isValidYtId(id?: string): id is string {
   return Boolean(id && /^[a-zA-Z0-9_-]{11}$/.test(id));
 }
 
-function pickStructuredTracks(
+function ytThumbUrl(videoId: string): string {
+  return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+}
+
+// Orden musical fijo: [Clásico] -> [3 o 4 Canciones nuevas] -> [Cierre Tradicional]
+function pickOrderedCountrySongs(
   pool: RadioTrack[],
   modernCount: number,
-  includeClassic: boolean,
-  includeTraditional: boolean
+  weeklyModernFirst?: RadioTrack | null
 ): RadioTrack[] {
   const validPool = pool.filter((t) => isValidYtId(t.videoId));
   const modernPool = shuffleCopy(
-    validPool.filter((t) => (t.role || (t.isClassic ? "classic" : "modern")) === "modern")
+    validPool.filter(
+      (t) => (t.role || (t.isClassic ? "classic" : "modern")) === "modern"
+    )
   );
   const classicPool = shuffleCopy(
     validPool.filter((t) => t.role === "classic" || (!t.role && t.isClassic))
@@ -193,80 +202,54 @@ function pickStructuredTracks(
     validPool.filter((t) => t.role === "traditional")
   );
 
-  const selected: RadioTrack[] = [];
   const usedIds = new Set<string>();
+  const ordered: RadioTrack[] = [];
 
-  const pushUnique = (tr: RadioTrack | undefined, forcedRole?: TrackRole) => {
-    if (!tr || usedIds.has(tr.videoId)) return false;
-    usedIds.add(tr.videoId);
-    selected.push(forcedRole ? { ...tr, role: forcedRole } : tr);
-    return true;
-  };
-
-  for (const tr of modernPool) {
-    if (selected.length >= modernCount) break;
-    pushUnique(tr, "modern");
+  // 1) Un clásico del país
+  if (classicPool[0]) {
+    usedIds.add(classicPool[0].videoId);
+    ordered.push({ ...classicPool[0], role: "classic" });
   }
 
-  if (includeClassic) {
-    pushUnique(classicPool[0], "classic");
-  }
-
-  if (includeTraditional) {
-    pushUnique(tradPool[0], "traditional");
-  }
-
-  // Rellenar si algún país tuviera menos temas clasificados
-  const targetTotal =
-    modernCount + (includeClassic ? 1 : 0) + (includeTraditional ? 1 : 0);
-  for (const tr of shuffleCopy(validPool)) {
-    if (selected.length >= targetTotal) break;
-    pushUnique(tr);
-  }
-
-  return selected;
-}
-
-function ytThumbUrl(videoId: string): string {
-  return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
-}
-
-function pushMusicWithRadioBumpers(
-  queue: QueueItem[],
-  songs: QueueItem[],
-  blockKey: string,
-  blockLabel: string,
-  countrySlug: string,
-  blockImage: string,
-  imageCaption: string | undefined,
-  turnIdx: number,
-  bumpers: RadioBumper[],
-  bumperState: { cursor: number }
-) {
-  songs.forEach((song, idx) => {
-    queue.push(song);
-    const songNum = idx + 1;
-    if (
-      bumpers.length > 0 &&
-      songNum % 3 === 0 &&
-      songNum < songs.length
-    ) {
-      const radioIdBumper = bumpers[bumperState.cursor % bumpers.length];
-      bumperState.cursor++;
-      queue.push({
-        uid: `rb-${blockKey}-${turnIdx}-${songNum}-${radioIdBumper.id}`,
-        kind: "bumper",
-        blockKey,
-        blockLabel,
-        countrySlug,
-        title: "Jackpot Cultural Radio",
-        subtitle: radioIdBumper.label,
-        audioUrl: radioIdBumper.audioUrl,
-        imageUrl: blockImage,
-        imageCaption,
-      });
+  // 2) 3 o 4 canciones nuevas (incluyendo novedad semanal si corresponde)
+  const modernsPicked: RadioTrack[] = [];
+  if (weeklyModernFirst && isValidYtId(weeklyModernFirst.videoId)) {
+    if (!usedIds.has(weeklyModernFirst.videoId)) {
+      usedIds.add(weeklyModernFirst.videoId);
+      modernsPicked.push({ ...weeklyModernFirst, role: "modern" });
     }
-  });
+  }
+  for (const tr of modernPool) {
+    if (modernsPicked.length >= modernCount) break;
+    if (usedIds.has(tr.videoId)) continue;
+    usedIds.add(tr.videoId);
+    modernsPicked.push({ ...tr, role: "modern" });
+  }
+  for (const m of modernsPicked) ordered.push(m);
+
+  // 3) Cierre con estilo tradicional del país
+  const trad = tradPool.find((t) => !usedIds.has(t.videoId));
+  if (trad) {
+    usedIds.add(trad.videoId);
+    ordered.push({ ...trad, role: "traditional" });
+  }
+
+  return ordered;
+}
+
+function getNextGeneralBumper(
+  bumpers: RadioBumper[],
+  bumperState: { cursor: number },
+  excludeId?: string
+): RadioBumper | null {
+  if (bumpers.length === 0) return null;
+  const pool =
+    excludeId && bumpers.length > 1
+      ? bumpers.filter((b) => b.id !== excludeId)
+      : bumpers;
+  const chosen = pool[bumperState.cursor % pool.length];
+  bumperState.cursor++;
+  return chosen;
 }
 
 function appendPodcastBlock(
@@ -274,12 +257,32 @@ function appendPodcastBlock(
   block: RadioCountryBlock,
   turnIdx: number,
   bumpers: RadioBumper[],
-  bumperState: { cursor: number }
+  bumperState: { cursor: number },
+  includeOpeningBumper: boolean
 ) {
   const primarySlug = block.countries[0] || block.key;
   const blockImage = block.coverImageUrl || "/podcast-cover.png";
 
-  // 1. Episodio del pódcast
+  // 1. Separador inicial (si corresponde al abrir turno)
+  if (includeOpeningBumper) {
+    const openBumper = getNextGeneralBumper(bumpers, bumperState, "sep-ruleta");
+    if (openBumper) {
+      queue.push({
+        uid: `b-open-${block.key}-${turnIdx}-${openBumper.id}`,
+        kind: "bumper",
+        blockKey: block.key,
+        blockLabel: block.label,
+        countrySlug: primarySlug,
+        title: "Jackpot Cultural Radio",
+        subtitle: openBumper.label,
+        audioUrl: openBumper.audioUrl,
+        imageUrl: blockImage,
+        imageCaption: block.coverCaption || block.episode.description,
+      });
+    }
+  }
+
+  // 2. Pódcast del país
   queue.push({
     uid: `ep-${block.key}-${turnIdx}-${block.episode.id}`,
     kind: "episode",
@@ -294,44 +297,30 @@ function appendPodcastBlock(
     durationHintSec: block.episode.durationSec,
   });
 
-  // 2. Separador al inicio del bloque musical presentando el país
-  if (block.musicBumper) {
+  // 3. Presentación de música del pódcast
+  const introMusicBumper = getNextGeneralBumper(
+    bumpers,
+    bumperState,
+    "sep-ruleta"
+  );
+  if (introMusicBumper) {
     queue.push({
-      uid: `mb-start-${block.key}-${turnIdx}`,
+      uid: `b-pres-${block.key}-${turnIdx}-${introMusicBumper.id}`,
       kind: "bumper",
       blockKey: block.key,
       blockLabel: block.label,
       countrySlug: primarySlug,
       title: `Música de ${block.label}`,
-      subtitle: block.musicBumper.label,
-      audioUrl: block.musicBumper.audioUrl,
-      imageUrl: blockImage,
-      imageCaption: block.coverCaption || block.episode.description,
-    });
-  } else if (bumpers.length > 0) {
-    const bumper = bumpers[bumperState.cursor % bumpers.length];
-    bumperState.cursor++;
-    queue.push({
-      uid: `mb-start-gen-${block.key}-${turnIdx}`,
-      kind: "bumper",
-      blockKey: block.key,
-      blockLabel: block.label,
-      countrySlug: primarySlug,
-      title: `Música de ${block.label}`,
-      subtitle: bumper.label,
-      audioUrl: bumper.audioUrl,
+      subtitle: introMusicBumper.label,
+      audioUrl: introMusicBumper.audioUrl,
       imageUrl: blockImage,
       imageCaption: block.coverCaption || block.episode.description,
     });
   }
 
-  // 3. Armar las 6 canciones: 1 asociada al pódcast + 3 actuales + 1 clásico + 1 tradicional
+  // 4. Armar canciones: Canción del pódcast + Clásico + 3 o 4 nuevas + Cierre tradicional
   const songs: QueueItem[] = [];
-  const hasEpisodeSong = Boolean(
-    block.episodeTrack && isValidYtId(block.episodeTrack.videoId)
-  );
-
-  if (hasEpisodeSong && block.episodeTrack) {
+  if (block.episodeTrack && isValidYtId(block.episodeTrack.videoId)) {
     const tr = block.episodeTrack;
     songs.push({
       uid: `eptr-${block.key}-${turnIdx}-${tr.videoId}`,
@@ -348,15 +337,10 @@ function appendPodcastBlock(
     });
   }
 
-  const picked = pickStructuredTracks(
-    block.countryTracks,
-    hasEpisodeSong ? 3 : 4,
-    true,
-    true
-  );
-  picked.forEach((tr, idx) => {
-    const role: TrackRole =
-      tr.role || (tr.isClassic ? "classic" : "modern");
+  const modernGoal = turnIdx % 2 === 0 ? 4 : 3;
+  const structured = pickOrderedCountrySongs(block.countryTracks, modernGoal);
+  structured.forEach((tr, idx) => {
+    const role: TrackRole = tr.role || "modern";
     songs.push({
       uid: `cat-${block.key}-${turnIdx}-${idx}-${tr.videoId}`,
       kind: "country-track",
@@ -372,19 +356,43 @@ function appendPodcastBlock(
     });
   });
 
-  // 4. Insertar separador de la radio cada 3 canciones
-  pushMusicWithRadioBumpers(
-    queue,
-    songs,
-    block.key,
-    block.label,
-    primarySlug,
-    blockImage,
-    block.coverCaption || block.episode.description,
-    turnIdx,
-    bumpers,
-    bumperState
-  );
+  // 5-7. Música del pódcast + país con separador que indica de qué país es a las 3 canciones
+  songs.forEach((song, idx) => {
+    queue.push(song);
+    const songNum = idx + 1;
+    if (songNum === 3 && songNum < songs.length) {
+      if (block.musicBumper) {
+        queue.push({
+          uid: `mb-mid-${block.key}-${turnIdx}`,
+          kind: "bumper",
+          blockKey: block.key,
+          blockLabel: block.label,
+          countrySlug: primarySlug,
+          title: `Jackpot Cultural · ${block.label}`,
+          subtitle: block.musicBumper.label,
+          audioUrl: block.musicBumper.audioUrl,
+          imageUrl: blockImage,
+          imageCaption: block.coverCaption || block.episode.description,
+        });
+      } else {
+        const midGen = getNextGeneralBumper(bumpers, bumperState, "sep-ruleta");
+        if (midGen) {
+          queue.push({
+            uid: `mb-mid-gen-${block.key}-${turnIdx}`,
+            kind: "bumper",
+            blockKey: block.key,
+            blockLabel: block.label,
+            countrySlug: primarySlug,
+            title: `Jackpot Cultural · ${block.label}`,
+            subtitle: midGen.label,
+            audioUrl: midGen.audioUrl,
+            imageUrl: blockImage,
+            imageCaption: block.coverCaption || block.episode.description,
+          });
+        }
+      }
+    }
+  });
 }
 
 function appendMusicOnlyBlock(
@@ -392,11 +400,12 @@ function appendMusicOnlyBlock(
   block: RadioMusicBlock,
   turnIdx: number,
   bumpers: RadioBumper[],
-  bumperState: { cursor: number }
+  bumperState: { cursor: number },
+  includeRouletteOutro: boolean
 ) {
   const blockImage = block.coverImageUrl || "/podcast-cover.png";
 
-  // 1. Separador al inicio del bloque musical presentando de qué país es la música
+  // 8. Presentación de otro país (sin pódcast)
   if (block.musicBumper) {
     queue.push({
       uid: `m-start-${block.key}-${turnIdx}`,
@@ -410,56 +419,35 @@ function appendMusicOnlyBlock(
       imageUrl: blockImage,
       imageCaption: block.coverCaption,
     });
-  } else if (bumpers.length > 0) {
-    const bumper = bumpers[bumperState.cursor % bumpers.length];
-    bumperState.cursor++;
-    queue.push({
-      uid: `m-start-gen-${block.key}-${turnIdx}-${bumper.id}`,
-      kind: "bumper",
-      blockKey: block.key,
-      blockLabel: block.label,
-      countrySlug: block.countrySlug,
-      title: `Música de ${block.label}`,
-      subtitle: bumper.label,
-      audioUrl: bumper.audioUrl,
-      imageUrl: blockImage,
-      imageCaption: block.coverCaption,
-    });
+  } else {
+    const startGen = getNextGeneralBumper(bumpers, bumperState, "sep-ruleta");
+    if (startGen) {
+      queue.push({
+        uid: `m-start-gen-${block.key}-${turnIdx}`,
+        kind: "bumper",
+        blockKey: block.key,
+        blockLabel: block.label,
+        countrySlug: block.countrySlug,
+        title: `Música de ${block.label}`,
+        subtitle: startGen.label,
+        audioUrl: startGen.audioUrl,
+        imageUrl: blockImage,
+        imageCaption: block.coverCaption,
+      });
+    }
   }
 
-  // 2. Armar las canciones: 3 actuales (priorizando 1 semanal de la revista si hay) + 1 clásico + 1 tradicional
-  const songs: QueueItem[] = [];
-  const hasWeeklySong = Boolean(
-    block.episodeTrack && isValidYtId(block.episodeTrack.videoId)
-  );
-
-  if (hasWeeklySong && block.episodeTrack) {
-    const tr = block.episodeTrack;
-    songs.push({
-      uid: `m-eptr-${block.key}-${turnIdx}-${tr.videoId}`,
-      kind: "episode-track",
-      trackRole: "modern",
-      blockKey: block.key,
-      blockLabel: block.label,
-      countrySlug: block.countrySlug,
-      title: tr.title,
-      subtitle: `${tr.artist} · ${block.label}`,
-      videoId: tr.videoId,
-      imageUrl: ytThumbUrl(tr.videoId),
-      episodeContext: tr.episodeContext,
-    });
-  }
-
-  const picked = pickStructuredTracks(
+  // 9. Música de ese país: Clásico + 3 o 4 nuevas (incl. semanal si hay) + Cierre tradicional
+  const modernGoal = turnIdx % 2 === 0 ? 3 : 4;
+  const structured = pickOrderedCountrySongs(
     block.countryTracks,
-    hasWeeklySong ? 2 : 3,
-    true,
-    true
+    modernGoal,
+    block.episodeTrack
   );
-  picked.forEach((tr, idx) => {
-    const role: TrackRole =
-      tr.role || (tr.isClassic ? "classic" : "modern");
-    songs.push({
+
+  const songs: QueueItem[] = structured.map((tr, idx) => {
+    const role: TrackRole = tr.role || "modern";
+    return {
       uid: `m-cat-${block.key}-${turnIdx}-${idx}-${tr.videoId}`,
       kind: "country-track",
       trackRole: role,
@@ -470,23 +458,53 @@ function appendMusicOnlyBlock(
       subtitle: `${tr.artist} · ${block.label}`,
       videoId: tr.videoId,
       imageUrl: ytThumbUrl(tr.videoId),
+      episodeContext: tr.episodeContext,
       isClassic: role === "classic",
-    });
+    };
   });
 
-  // 3. Insertar separador de la radio cada 3 canciones
-  pushMusicWithRadioBumpers(
-    queue,
-    songs,
-    block.key,
-    block.label,
-    block.countrySlug,
-    blockImage,
-    block.coverCaption,
-    turnIdx,
-    bumpers,
-    bumperState
-  );
+  songs.forEach((song, idx) => {
+    queue.push(song);
+    const songNum = idx + 1;
+    if (songNum === 3 && songNum < songs.length) {
+      const midBumper = getNextGeneralBumper(bumpers, bumperState, "sep-ruleta");
+      if (midBumper) {
+        queue.push({
+          uid: `m-mid-${block.key}-${turnIdx}`,
+          kind: "bumper",
+          blockKey: block.key,
+          blockLabel: block.label,
+          countrySlug: block.countrySlug,
+          title: "Jackpot Cultural Radio",
+          subtitle: midBumper.label,
+          audioUrl: midBumper.audioUrl,
+          imageUrl: blockImage,
+          imageCaption: block.coverCaption,
+        });
+      }
+    }
+  });
+
+  // 10. Separador que invita a hacer girar la ruleta antes del próximo pódcast
+  if (includeRouletteOutro) {
+    const rouletteBumper =
+      bumpers.find((b) => b.id === "sep-ruleta") ||
+      getNextGeneralBumper(bumpers, bumperState);
+    if (rouletteBumper) {
+      queue.push({
+        uid: `m-ruleta-${block.key}-${turnIdx}`,
+        kind: "bumper",
+        blockKey: block.key,
+        blockLabel: block.label,
+        countrySlug: block.countrySlug,
+        title: "Jackpot Cultural Radio",
+        subtitle: rouletteBumper.label,
+        audioUrl: rouletteBumper.audioUrl,
+        imageUrl: blockImage,
+        imageCaption: block.coverCaption,
+      });
+    }
+  }
 }
 
 function buildQueueFromProgram(
@@ -515,7 +533,14 @@ function buildQueueFromProgram(
       ...shuffleCopy(musicOnlyBlocks.filter((_, i) => i !== startMusicIdx)),
     ];
     orderedPodcasts = shuffleCopy(blocks);
-    appendMusicOnlyBlock(queue, orderedMusic[0], 0, bumpers, bumperState);
+    appendMusicOnlyBlock(
+      queue,
+      orderedMusic[0],
+      0,
+      bumpers,
+      bumperState,
+      orderedPodcasts.length > 0
+    );
     const remainingMusic = orderedMusic.slice(1);
     const totalTurns = Math.max(orderedPodcasts.length, remainingMusic.length);
     for (let i = 0; i < totalTurns; i++) {
@@ -525,7 +550,8 @@ function buildQueueFromProgram(
           orderedPodcasts[i % orderedPodcasts.length],
           i + 1,
           bumpers,
-          bumperState
+          bumperState,
+          false
         );
       }
       if (i < remainingMusic.length) {
@@ -534,7 +560,8 @@ function buildQueueFromProgram(
           remainingMusic[i],
           i + 1,
           bumpers,
-          bumperState
+          bumperState,
+          orderedPodcasts.length > 0
         );
       }
     }
@@ -556,11 +583,19 @@ function buildQueueFromProgram(
         orderedPodcasts[i % orderedPodcasts.length],
         i,
         bumpers,
-        bumperState
+        bumperState,
+        i === 0
       );
     }
     if (i < orderedMusic.length) {
-      appendMusicOnlyBlock(queue, orderedMusic[i], i, bumpers, bumperState);
+      appendMusicOnlyBlock(
+        queue,
+        orderedMusic[i],
+        i,
+        bumpers,
+        bumperState,
+        orderedPodcasts.length > 0
+      );
     }
   }
 
@@ -755,7 +790,6 @@ export function RadioProvider({
     };
   }, [isOnRadioPage, currentIndex, statusNotice]);
 
-  // Al volver a la pestaña de la radio, reanuda YouTube si había quedado congelado en 2.º plano
   useEffect(() => {
     const onVisChange = () => {
       if (
@@ -999,7 +1033,6 @@ export function RadioProvider({
         if (!ytReady || !ytPlayerRef.current) return;
         const yt = ytPlayerRef.current;
 
-        // Si el navegador ocultó la pestaña, no avanzar ni saltar canciones en silencio
         if (document.visibilityState === "hidden") {
           try {
             const st = yt.getPlayerState?.();
@@ -1134,7 +1167,7 @@ export function RadioProvider({
 
       const primarySlug = ep.countries[0] || ep.key;
       const pool = program.catalogByCountry[primarySlug] || [];
-      const customTracks = pickStructuredTracks(pool, 3, true, true);
+      const customTracks = pickOrderedCountrySongs(pool, 3);
       const fallbackImage =
         existingBlock?.coverImageUrl || "/podcast-cover.png";
 
@@ -1155,7 +1188,7 @@ export function RadioProvider({
         ...customTracks.map((tr, idx) => ({
           uid: `arch-tr-${ep.id}-${idx}`,
           kind: "country-track" as const,
-          trackRole: tr.role || (tr.isClassic ? "classic" : "modern"),
+          trackRole: tr.role || "modern",
           blockKey: ep.key,
           blockLabel: ep.subtitle || ep.title,
           countrySlug: tr.countrySlug,

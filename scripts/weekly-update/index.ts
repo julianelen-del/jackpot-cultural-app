@@ -15,6 +15,15 @@ function sleep(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+function normalizeCountryArg(value: string): string {
+  return value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 function getPreviousTopics(filePath: string): string[] {
   try {
     if (!fs.existsSync(filePath)) return [];
@@ -38,15 +47,37 @@ async function main() {
   const sourcesRaw = fs.readFileSync(SOURCES_PATH, "utf-8");
   const allCountries = JSON.parse(sourcesRaw) as CountrySourceConfig[];
 
-  const countryArg = process.argv.find((arg) => arg.startsWith("--country="));
-  const filterSlug = countryArg?.split("=")[1]?.trim().toLowerCase();
+  const countryFlagIdx = process.argv.findIndex((arg) =>
+    arg.startsWith("--country=")
+  );
+  let rawFilter = "";
+  if (countryFlagIdx !== -1) {
+    const rest: string[] = [
+      process.argv[countryFlagIdx].slice("--country=".length),
+    ];
+    for (let j = countryFlagIdx + 1; j < process.argv.length; j++) {
+      if (process.argv[j].startsWith("--")) break;
+      rest.push(process.argv[j]);
+    }
+    rawFilter = rest.join(" ").trim();
+  }
 
-  const targets = filterSlug
-    ? allCountries.filter((c) => c.slug === filterSlug)
-    : allCountries;
+  const filterTokens = rawFilter
+    .split(",")
+    .map((s) => normalizeCountryArg(s))
+    .filter(Boolean);
+
+  const targets =
+    filterTokens.length > 0
+      ? allCountries.filter(
+          (c) =>
+            filterTokens.includes(c.slug) ||
+            filterTokens.includes(normalizeCountryArg(c.country))
+        )
+      : allCountries;
 
   if (!targets.length) {
-    console.error(`No se encontró ningún país con slug "${filterSlug}".`);
+    console.error(`No se encontró ningún país con slug "${rawFilter}".`);
     process.exit(1);
   }
 
