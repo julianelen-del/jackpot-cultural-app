@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:21:20.442Z",
+  "generatedAt": "2026-12-05T01:58:49.198Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -492,34 +492,20 @@
         "audioUrl": "/audio/sep-musica-argentina.mp3"
       },
       "episodeTrack": {
-        "id": "ep-argentina-2026-W49-0",
-        "videoId": "BWs_qLVSNMo",
-        "artist": "Netflix Latinoamérica",
-        "title": "Gordon | Tráiler oficial | Netflix",
-        "youtubeTitle": "Gordon | Tráiler oficial | Netflix",
-        "channelName": "Netflix Latinoamérica",
+        "id": "rec-argentina-2026-W49-0",
+        "videoId": "T8TtE-enslA",
+        "artist": "Alejandro Terán Hola dulce viento",
+        "title": "Caifanes - Viento (Cover Audio)",
+        "youtubeTitle": "Caifanes - Viento (Cover Audio)",
+        "channelName": "caifanesVEVO",
         "countrySlug": "argentina",
         "countryName": "Argentina",
         "countryFlag": "🇦🇷",
         "role": "episode",
         "embedV3Verified": true,
-        "episodeContext": "2026-W49 · Registro audiovisual vinculado con la serie Gordon y su paso por la plataforma de streaming."
+        "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
       },
       "countryTracks": [
-        {
-          "id": "rec-argentina-2026-W49-0",
-          "videoId": "T8TtE-enslA",
-          "artist": "Alejandro Terán Hola dulce viento",
-          "title": "Caifanes - Viento (Cover Audio)",
-          "youtubeTitle": "Caifanes - Viento (Cover Audio)",
-          "channelName": "caifanesVEVO",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
-        },
         {
           "id": "rec-argentina-2026-W49-2",
           "videoId": "fOSTRfDfRTQ",
@@ -9736,20 +9722,6 @@
   },
   "recentByCountry": {
     "argentina": [
-      {
-        "id": "ep-argentina-2026-W49-0",
-        "videoId": "BWs_qLVSNMo",
-        "artist": "Netflix Latinoamérica",
-        "title": "Gordon | Tráiler oficial | Netflix",
-        "youtubeTitle": "Gordon | Tráiler oficial | Netflix",
-        "channelName": "Netflix Latinoamérica",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "role": "modern",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W49 · Registro audiovisual vinculado con la serie Gordon y su paso por la plataforma de streaming."
-      },
       {
         "id": "rec-argentina-2026-W49-0",
         "videoId": "T8TtE-enslA",
