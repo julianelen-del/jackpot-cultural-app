@@ -11,6 +11,8 @@ interface WikimediaPage {
     extmetadata?: {
       Artist?: { value?: string };
       LicenseShortName?: { value?: string };
+      ObjectName?: { value?: string };
+      ImageDescription?: { value?: string };
     };
   }>;
 }
@@ -41,8 +43,47 @@ function cleanHtml(raw?: string): string {
     .trim();
 }
 
+function normalizeForMatch(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function matchesQueryInSubject(
+  pageTitle: string,
+  objectName: string,
+  description: string,
+  query: string
+): boolean {
+  const tokens = normalizeForMatch(query)
+    .split(" ")
+    .filter((t) => t.length >= 2);
+  if (tokens.length === 0) return true;
+
+  // Nunca usar el nombre del fotógrafo (Artist) para validar coincidencia
+  const subjectText = normalizeForMatch(
+    `${pageTitle} ${objectName} ${description}`
+  );
+  const subjectWords = new Set(subjectText.split(" "));
+
+  let hits = 0;
+  for (const tok of tokens) {
+    if (subjectWords.has(tok) || subjectText.includes(tok)) {
+      hits++;
+    }
+  }
+
+  const requiredHits =
+    tokens.length <= 2 ? tokens.length : Math.ceil(tokens.length * 0.65);
+  return hits >= requiredHits;
+}
+
 function pickWikimediaCandidate(
   pages: WikimediaPage[],
+  query: string,
   caption: string,
   excludeUrl: string | undefined,
   allowAnyOrientation: boolean
@@ -58,6 +99,19 @@ function pickWikimediaCandidate(
 
     const mime = info.mime || "";
     if (!["image/jpeg", "image/png", "image/webp"].includes(mime)) continue;
+
+    const objectName = cleanHtml(info.extmetadata?.ObjectName?.value);
+    const description = cleanHtml(info.extmetadata?.ImageDescription?.value);
+    if (
+      !matchesQueryInSubject(
+        page.title || "",
+        objectName,
+        description,
+        query
+      )
+    ) {
+      continue;
+    }
 
     const width = info.width || 0;
     const height = info.height || 0;
@@ -127,19 +181,19 @@ export async function fetchWikimediaCoverImage(
       };
       const pages = Object.values(data.query?.pages || {});
 
-      // 1ra pasada: orientación ideal (apaisada para portada, o libre si allowPortrait)
       const firstPass = pickWikimediaCandidate(
         pages,
+        query,
         caption,
         excludeUrl,
         allowPortrait
       );
       if (firstPass) return firstPass;
 
-      // 2da pasada: si no hubo foto apaisada grande, acepta cuadrada o vertical nítida
       if (!allowPortrait) {
         const secondPass = pickWikimediaCandidate(
           pages,
+          query,
           caption,
           excludeUrl,
           true
@@ -151,7 +205,6 @@ export async function fetchWikimediaCoverImage(
     // Seguir con respaldo de Wikipedia
   }
 
-  // Respaldo automático con la imagen principal de Wikipedia si Wikimedia no encontró nada
   return fetchWikipediaLeadImage(query, caption, excludeUrl);
 }
 
@@ -161,6 +214,10 @@ export async function fetchWikipediaLeadImage(
   excludeUrl?: string
 ): Promise<CoverImage | undefined> {
   if (!query || query.trim().length < 2) return undefined;
+
+  const queryTokens = normalizeForMatch(query)
+    .split(" ")
+    .filter((t) => t.length >= 2);
 
   for (const lang of ["en", "es"] as const) {
     try {
@@ -189,6 +246,14 @@ export async function fetchWikipediaLeadImage(
       };
       const pageTitle = searchData.query?.search?.[0]?.title;
       if (!pageTitle) continue;
+
+      const normTitle = normalizeForMatch(pageTitle);
+      if (
+        queryTokens.length > 0 &&
+        !queryTokens.some((tok) => normTitle.includes(tok))
+      ) {
+        continue;
+      }
 
       const summaryUrl = `https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(
         pageTitle.replace(/ /g, "_")
