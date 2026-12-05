@@ -65,11 +65,22 @@ function formatEditorialDate(isoDate: string): string {
   }
 }
 
+function sameText(a: string, b: string): boolean {
+  const norm = (s: string) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  return norm(a) === norm(b);
+}
+
 function estimateReadingMinutes(text: string): number {
   const plain = text
     .replace(/\\r\\n/g, " ")
     .replace(/\\n/g, " ")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\[([^\]\n]+)\]/g, "$1")
     .replace(/\s*\(\d{1,2}\)(?=[.,;:\s]|$)/g, "")
     .replace(/\s*\[\d{1,2}\](?=[.,;:\s]|$)/g, "")
     .replace(/\*/g, "");
@@ -84,7 +95,8 @@ function renderEditorialText(text: string) {
     .replace(/\*\*(\[[^\]]+\]\([^)]+\))\*\*/g, "$1")
     .replace(/\*(\[[^\]]+\]\([^)]+\))\*/g, "$1")
     .replace(/\s*\(\d{1,2}\)(?=[.,;:\s]|$)/g, "")
-    .replace(/\s*\[\d{1,2}\](?=[.,;:\s]|$)/g, "");
+    .replace(/\s*\[\d{1,2}\](?=[.,;:\s]|$)/g, "")
+    .replace(/\[([^\]\n]+)\](?!\(https?:\/\/)/g, "$1");
 
   const tokenRegex =
     /(\[[^\]]+\]\(https?:\/\/[^)]+\)|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
@@ -240,6 +252,10 @@ export default async function CountryPage({ params }: PageProps) {
       : null,
   ].filter((item): item is NonNullable<typeof item> => item !== null);
 
+  const showCreator =
+    Boolean(edition.recommendation.creator) &&
+    !sameText(edition.recommendation.title, edition.recommendation.creator);
+
   return (
     <div className="min-h-dvh bg-paper pb-24">
       <EditorialNav groupedCountries={groupedCountries} currentSlug={slug} />
@@ -373,9 +389,11 @@ export default async function CountryPage({ params }: PageProps) {
           <h3 className="mt-5 font-serif text-3xl font-medium tracking-tight text-ink sm:text-4xl">
             {edition.recommendation.title}
           </h3>
-          <p className="mt-1 font-serif text-lg italic text-ink-muted">
-            {edition.recommendation.creator}
-          </p>
+          {showCreator && (
+            <p className="mt-1 font-serif text-lg italic text-ink-muted">
+              {edition.recommendation.creator}
+            </p>
+          )}
 
           <p className="mt-4 text-base leading-relaxed text-ink/90">
             {renderEditorialText(edition.recommendation.context)}

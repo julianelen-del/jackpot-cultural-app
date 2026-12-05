@@ -182,6 +182,10 @@ function stripNumericCitations(text: string): string {
     .replace(/ +([.,;:!?])/g, "$1");
 }
 
+function stripDanglingBrackets(text: string): string {
+  return text.replace(/\[([^\]\n]+)\](?!\()/g, "$1");
+}
+
 function trimAtBoundary(text: string, maxLen: number): string {
   const clean = text.trim();
   if (clean.length <= maxLen) return clean;
@@ -373,7 +377,7 @@ async function resolveInlineLinks(
 ): Promise<string> {
   const regex = /\[([^\]]+)\]\(([^)]+)\)/g;
   const matches = Array.from(rawText.matchAll(regex));
-  if (matches.length === 0) return rawText;
+  if (matches.length === 0) return stripDanglingBrackets(rawText);
 
   const wikiQueries = Array.from(
     new Set(
@@ -449,7 +453,7 @@ async function resolveInlineLinks(
   }
 
   result += rawText.slice(lastIndex);
-  return result;
+  return stripDanglingBrackets(result);
 }
 
 const EDITION_RESPONSE_SCHEMA = {
@@ -721,11 +725,11 @@ export async function generateCountryEdition(
       type: recRaw.type,
       title:
         typeof recRaw.title === "string"
-          ? trimAtBoundary(collapseLineBreaks(recRaw.title), 138)
+          ? trimAtBoundary(stripDanglingBrackets(collapseLineBreaks(recRaw.title)), 138)
           : recRaw.title,
       creator:
         typeof recRaw.creator === "string"
-          ? trimAtBoundary(collapseLineBreaks(recRaw.creator), 118)
+          ? trimAtBoundary(stripDanglingBrackets(collapseLineBreaks(recRaw.creator)), 118)
           : recRaw.creator,
       context: recContext,
       url: recUrl,
@@ -768,7 +772,9 @@ export async function generateCountryEdition(
         : country.country;
     const visualCaption =
       typeof parsedJson.visual_caption === "string"
-        ? stripNumericCitations(collapseLineBreaks(parsedJson.visual_caption))
+        ? stripDanglingBrackets(
+            stripNumericCitations(collapseLineBreaks(parsedJson.visual_caption))
+          )
         : `${country.country}: panorama cultural semanal.`;
 
     const rawPulse =
@@ -808,7 +814,9 @@ export async function generateCountryEdition(
     const closingRaw = (parsedJson.closing_media || {}) as Record<string, unknown>;
     const closingCaption =
       typeof closingRaw.caption === "string"
-        ? stripNumericCitations(collapseLineBreaks(closingRaw.caption))
+        ? stripDanglingBrackets(
+            stripNumericCitations(collapseLineBreaks(closingRaw.caption))
+          )
         : "";
 
     if (

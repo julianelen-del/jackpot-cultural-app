@@ -21,13 +21,27 @@ interface FontAsset {
 
 function stripEditorialMarkdown(text: string): string {
   return text
+    .replace(/\\r\\n/g, " ")
+    .replace(/\\n/g, " ")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\[([^\]\n]+)\]/g, "$1")
+    .replace(/\[/g, "")
     .replace(/\s*\(\d{1,2}\)(?=[.,;:\s]|$)/g, "")
     .replace(/\s*\[\d{1,2}\](?=[.,;:\s]|$)/g, "")
     .replace(/\*\*/g, "")
     .replace(/\*/g, "")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function sameText(a: string, b: string): boolean {
+  const norm = (s: string) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  return norm(a) === norm(b);
 }
 
 function truncateText(text: string, maxLen: number): string {
@@ -39,7 +53,7 @@ function truncateText(text: string, maxLen: number): string {
 
 function fitCompleteSentences(text: string, maxLen: number): string {
   const clean = stripEditorialMarkdown(text);
-  const sentences = clean.match(/[^.!?]+[.!?]+/g);
+  const sentences = clean.match(/.*?(?:[.!?]+(?=\s|$)|$)/g)?.filter((s) => s.trim());
   if (sentences && sentences.length > 0) {
     let acc = "";
     for (const rawSentence of sentences) {
@@ -544,6 +558,11 @@ async function renderSlide3(
     cfg.listening?.podcast?.name,
     cfg.listening?.playlist?.name,
   ].filter((x): x is string => Boolean(x));
+
+  const recTitle = stripEditorialMarkdown(edition.recommendation.title);
+  const recCreator = stripEditorialMarkdown(edition.recommendation.creator);
+  const showCreator = recCreator && !sameText(recTitle, recCreator);
+
   const body = [
     {
       type: "div",
@@ -611,23 +630,27 @@ async function renderSlide3(
                 lineHeight: 1.1,
                 color: "#161615",
               },
-              children: truncateText(edition.recommendation.title, 140),
+              children: truncateText(recTitle, 140),
             },
           },
-          {
-            type: "span",
-            props: {
-              style: {
-                width: "868px",
-                marginTop: "8px",
-                fontFamily: "Newsreader",
-                fontStyle: "italic",
-                fontSize: "35px",
-                color: "#5C5952",
-              },
-              children: edition.recommendation.creator,
-            },
-          },
+          ...(showCreator
+            ? [
+                {
+                  type: "span",
+                  props: {
+                    style: {
+                      width: "868px",
+                      marginTop: "8px",
+                      fontFamily: "Newsreader",
+                      fontStyle: "italic",
+                      fontSize: "35px",
+                      color: "#5C5952",
+                    },
+                    children: recCreator,
+                  },
+                },
+              ]
+            : []),
           {
             type: "span",
             props: {

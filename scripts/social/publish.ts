@@ -37,11 +37,36 @@ interface SocialState {
 
 function stripMarkdown(text: string): string {
   return text
+    .replace(/\\r\\n/g, " ")
+    .replace(/\\n/g, " ")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\[([^\]\n]+)\]/g, "$1")
+    .replace(/\[/g, "")
     .replace(/\*\*/g, "")
     .replace(/\*/g, "")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function formatRecommendationLabel(
+  title: string,
+  creator: string,
+  separator = " — "
+): string {
+  const cleanTitle = stripMarkdown(title);
+  const cleanCreator = stripMarkdown(creator);
+  const norm = (s: string) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  if (!cleanCreator || norm(cleanTitle) === norm(cleanCreator)) {
+    return cleanTitle;
+  }
+  return separator === " ()"
+    ? `${cleanTitle} (${cleanCreator})`
+    : `${cleanTitle}${separator}${cleanCreator}`;
 }
 
 function loadState(targetWeek: string): SocialState {
@@ -178,6 +203,11 @@ function buildFacebookCaption(edition: CountryEdition): string {
     .slice(0, 3)
     .map((t) => `• ${stripMarkdown(t.title)}`)
     .join("\n");
+  const recLabel = formatRecommendationLabel(
+    edition.recommendation.title,
+    edition.recommendation.creator,
+    " ()"
+  );
   const pageUrl = `${SITE_URL}/pais/${edition.slug}`;
 
   return [
@@ -188,7 +218,7 @@ function buildFacebookCaption(edition: CountryEdition): string {
     "En esta edición:",
     bullets,
     "",
-    `Para descubrir: ${edition.recommendation.title} (${edition.recommendation.creator})`,
+    `Para descubrir: ${recLabel}`,
     "",
     `Leé la edición completa y escuchá radios locales en: ${pageUrl}`,
   ].join("\n");
@@ -203,6 +233,11 @@ function buildInstagramCaption(
     .slice(0, 3)
     .map((t) => `• ${stripMarkdown(t.title)}`)
     .join("\n");
+  const recLabel = formatRecommendationLabel(
+    edition.recommendation.title,
+    edition.recommendation.creator,
+    " — "
+  );
   const countryTag = edition.country
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
@@ -219,7 +254,7 @@ function buildInstagramCaption(
     "En esta edición:",
     bullets,
     "",
-    `Para descubrir: ${edition.recommendation.title} — ${edition.recommendation.creator}.`,
+    `Para descubrir: ${recLabel}.`,
     "",
     `Leé la crónica completa y escuchá las radios del país en el enlace de nuestra bio (${SITE_URL.replace(/^https?:\/\//, "")}).`,
     "",
@@ -230,7 +265,12 @@ function buildInstagramCaption(
 function buildThreadsText(edition: CountryEdition): string {
   const pageUrl = `${SITE_URL}/pais/${edition.slug}`;
   const intro = stripMarkdown(edition.intro);
-  const rec = `Para descubrir: ${edition.recommendation.title} (${edition.recommendation.creator}).`;
+  const recLabel = formatRecommendationLabel(
+    edition.recommendation.title,
+    edition.recommendation.creator,
+    " ()"
+  );
+  const rec = `Para descubrir: ${recLabel}.`;
   const header = `${edition.flag} ${edition.country} (${edition.edition_week})`;
   const full = `${header}\n\n${intro}\n\n${rec}\n\n${pageUrl}`;
   if (full.length <= 495) return full;

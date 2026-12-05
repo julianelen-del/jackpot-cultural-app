@@ -90,12 +90,24 @@ function cleanPlainText(text: string): string {
     .replace(/\\r\\n/g, " ")
     .replace(/\\n/g, " ")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\[([^\]\n]+)\]/g, "$1")
+    .replace(/\[/g, "")
     .replace(/\s*\(\d{1,2}\)(?=[.,;:\s]|$)/g, "")
     .replace(/\s*\[\d{1,2}\](?=[.,;:\s]|$)/g, "")
     .replace(/\*\*/g, "")
     .replace(/\*/g, "")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function sameText(a: string, b: string): boolean {
+  const norm = (s: string) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  return norm(a) === norm(b);
 }
 
 function cleanSpeechText(text: string): string {
@@ -111,7 +123,7 @@ function truncateText(text: string, maxLen: number): string {
 
 function fitCompleteSentences(text: string, maxLen: number): string {
   const clean = cleanPlainText(text);
-  const sentences = clean.match(/[^.!?]+[.!?]+/g);
+  const sentences = clean.match(/.*?(?:[.!?]+(?=\s|$)|$)/g)?.filter((s) => s.trim());
   if (sentences && sentences.length > 0) {
     let acc = "";
     for (const rawSentence of sentences) {
@@ -420,7 +432,10 @@ function buildCountryPulseMaleScript(ed: CountryEdition): string {
 }
 
 function buildCountryRecommendationMaleScript(ed: CountryEdition, hasMore: boolean): string {
-  const rec = `Para descubrir en ${ed.country}: ${cleanSpeechText(ed.recommendation.title)}, de ${cleanSpeechText(ed.recommendation.creator)}. ${cleanSpeechText(ed.recommendation.context)}`;
+  const title = cleanSpeechText(ed.recommendation.title);
+  const creator = cleanSpeechText(ed.recommendation.creator);
+  const head = !creator || sameText(title, creator) ? title : `${title}, de ${creator}`;
+  const rec = `Para descubrir en ${ed.country}: ${head}. ${cleanSpeechText(ed.recommendation.context)}`;
   return hasMore ? `${rec} Pasamos al siguiente destino de la jornada.` : rec;
 }
 
@@ -483,6 +498,10 @@ async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryE
   const fallbackImg = mainEd.cover_image?.url || (mainEd.closing_media?.type === "image" ? mainEd.closing_media.url : undefined);
   const squareCoverUri = await preparePromoSquareUri(fallbackImg);
   const coverSize = isSingleCountry ? "294px" : "240px";
+
+  const recTitle = cleanPlainText(mainEd.recommendation.title);
+  const recCreator = cleanPlainText(mainEd.recommendation.creator);
+  const recLine = !recCreator || sameText(recTitle, recCreator) ? recTitle : `${recTitle} — ${recCreator}`;
 
   const items = isSingleCountry
     ? mainEd.topics.slice(0, 2).map((t) => ({
@@ -628,7 +647,7 @@ async function generatePodcastPromoCard(episode: EpisodeMeta, selected: CountryE
                             style: { display: "flex", flexDirection: "column", maxWidth: "740px" },
                             children: [
                               { type: "span", props: { style: { fontSize: "19px", letterSpacing: "3px", color: "#B83827", fontWeight: 600 }, children: `PARA DESCUBRIR · ${mainEd.recommendation.type.toUpperCase()}` } },
-                              { type: "span", props: { style: { marginTop: "4px", fontFamily: "Newsreader", fontSize: "29px", color: "#161615" }, children: `${mainEd.recommendation.title} — ${mainEd.recommendation.creator}` } },
+                              { type: "span", props: { style: { marginTop: "4px", fontFamily: "Newsreader", fontSize: "29px", color: "#161615" }, children: recLine } },
                             ],
                           },
                         },
