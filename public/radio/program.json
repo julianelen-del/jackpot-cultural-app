@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:58:49.198Z",
+  "generatedAt": "2026-12-05T21:16:30.383Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,227 @@
     }
   ],
   "blocks": [
+    {
+      "key": "alemania",
+      "label": "Alemania",
+      "flag": "🇩🇪",
+      "week": "2026-W49",
+      "isWorldRoundup": false,
+      "countries": [
+        "alemania"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kino_International_-_Westfassade_%28Berlin-Mitte_2013%29_1231-1111-%28120%29.jpg/1280px-Kino_International_-_Westfassade_%28Berlin-Mitte_2013%29_1231-1111-%28120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El histórico Kino International de Berlín, símbolo de las salas de cine alemán donde hoy se debate You Can See Everything.",
+      "episode": {
+        "id": "jackpot-2026-W49-alemania",
+        "key": "alemania",
+        "week": "2026-W49",
+        "title": "Jackpot Cultural · Alemania (2026-W49)",
+        "subtitle": "Alemania",
+        "description": "De la impaciencia punk de REDD. en \"sugar high\" y Cosa Nostra de Anno Schreier en Núremberg al documental You Can See Everything en cines.",
+        "pubDate": "2026-12-05T21:15:31.960Z",
+        "fileName": "episodio-2026-W49-alemania.mp3",
+        "cardFileName": "podcast-alemania.jpg",
+        "bytes": 2863063,
+        "durationSec": 178.880363,
+        "countries": [
+          "alemania"
+        ],
+        "headlines": [
+          "Música — REDD. mezcla punk y electro-pop en sugar high",
+          "Cine — You Can See Everything sacude la cartelera alemana"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-alemania",
+        "label": "Presentación · Música de Alemania",
+        "audioUrl": "/audio/sep-musica-alemania.mp3"
+      },
+      "episodeTrack": {
+        "id": "ep-alemania-2026-W49-0",
+        "videoId": "mtb3NAlKwQk",
+        "artist": "REDDOFFICIALVEVO",
+        "title": "REDD. - sugar high (official video)",
+        "youtubeTitle": "REDD. - sugar high (official video)",
+        "channelName": "REDDOFFICIALVEVO",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W49 · Videoclip de \"sugar high\" de REDD., ideado junto a Cole Surrey, que abre con una muñeca Barbie para abordar la disforia de género."
+      },
+      "countryTracks": [
+        {
+          "id": "cat-alemania-0",
+          "videoId": "qCFIRjycV5Q",
+          "artist": "Kraftwerk",
+          "title": "The Model",
+          "youtubeTitle": "Das Model",
+          "channelName": "Kraftwerk - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-1",
+          "videoId": "bVlvFP_6bI4",
+          "artist": "Can",
+          "title": "Vitamin C",
+          "youtubeTitle": "Vitamin C",
+          "channelName": "Can - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-2",
+          "videoId": "z_K_w1Yb5Yk",
+          "artist": "Hildegard Knef",
+          "title": "Für mich soll's rote Rosen regnen",
+          "youtubeTitle": "Hildegard Knef - Für mich, soll's rote Rosen regnen",
+          "channelName": "nikmar",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-3",
+          "videoId": "tx8nEd2OSsE",
+          "artist": "LaBrassBanda",
+          "title": "Autobahn",
+          "youtubeTitle": "Autobahn",
+          "channelName": "LaBrassBanda - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-4",
+          "videoId": "3NPxqXMZq7o",
+          "artist": "Moderat",
+          "title": "Bad Kingdom",
+          "youtubeTitle": "Moderat - Bad Kingdom",
+          "channelName": "Monkeytown Records",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-5",
+          "videoId": "dIwwjy4slI8",
+          "artist": "Nils Frahm",
+          "title": "Says",
+          "youtubeTitle": "Nils Frahm - Says (Official Music Video)",
+          "channelName": "Erased Tapes",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-6",
+          "videoId": "qvRmNBD0tEs",
+          "artist": "Isolation Berlin",
+          "title": "Alles grau",
+          "youtubeTitle": "Isolation Berlin - Alles Grau",
+          "channelName": "Isolation Berlin",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-7",
+          "videoId": "lvJAwGi0pI0",
+          "artist": "Von Wegen Lisbeth",
+          "title": "Wenn du tanzt",
+          "youtubeTitle": "Wenn du tanzt",
+          "channelName": "Von Wegen Lisbeth - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-8",
+          "videoId": "dyyORoZHc3w",
+          "artist": "Die Nerven",
+          "title": "Europa",
+          "youtubeTitle": "EUROPA",
+          "channelName": "Die Nerven - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-9",
+          "videoId": "heaBzFjcL3c",
+          "artist": "Edwin Rosen",
+          "title": "leichter//kälter",
+          "youtubeTitle": "leichter//kälter",
+          "channelName": "Edwin Rosen - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-10",
+          "videoId": "8dej21Z8bmU",
+          "artist": "OG Keemo",
+          "title": "Geist",
+          "youtubeTitle": "Geist",
+          "channelName": "OG Keemo - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-11",
+          "videoId": "9CqUw6WRXjk",
+          "artist": "Paula Hartmann",
+          "title": "Kugeln im Lauf",
+          "youtubeTitle": "Kugeln im Lauf",
+          "channelName": "Paula Hartmann - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "reino-unido",
       "label": "Reino Unido",
@@ -1218,227 +1439,6 @@
           "countrySlug": "portugal",
           "countryName": "Portugal",
           "countryFlag": "🇵🇹",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "alemania",
-      "label": "Alemania",
-      "flag": "🇩🇪",
-      "week": "2026-W48",
-      "isWorldRoundup": false,
-      "countries": [
-        "alemania"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kino_International_-_Westfassade_%28Berlin-Mitte_2013%29_1231-1111-%28120%29.jpg/1280px-Kino_International_-_Westfassade_%28Berlin-Mitte_2013%29_1231-1111-%28120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El histórico Kino International de Berlín, símbolo de las salas de cine alemán donde hoy se debate You Can See Everything.",
-      "episode": {
-        "id": "jackpot-2026-W48-alemania",
-        "key": "alemania",
-        "week": "2026-W48",
-        "title": "Jackpot Cultural · Alemania (2026-W48)",
-        "subtitle": "Alemania",
-        "description": "El legado del cineasta Herrmann Zschoche y las nuevas entregas sonoras de SQF2000 y Trettmann marcan la agenda cultural en Alemania.",
-        "pubDate": "2026-11-28T14:01:50.840Z",
-        "fileName": "episodio-2026-W48-alemania.mp3",
-        "cardFileName": "podcast-alemania.jpg",
-        "bytes": 2693790,
-        "durationSec": 168.294898,
-        "countries": [
-          "alemania"
-        ],
-        "headlines": [
-          "Música — Electrónica de club y lírica urbana",
-          "Cine y Series — Adiós a un maestro de la DEFA"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-alemania",
-        "label": "Presentación · Música de Alemania",
-        "audioUrl": "/audio/sep-musica-alemania.mp3"
-      },
-      "episodeTrack": {
-        "id": "ep-alemania-2026-W49-0",
-        "videoId": "mtb3NAlKwQk",
-        "artist": "REDDOFFICIALVEVO",
-        "title": "REDD. - sugar high (official video)",
-        "youtubeTitle": "REDD. - sugar high (official video)",
-        "channelName": "REDDOFFICIALVEVO",
-        "countrySlug": "alemania",
-        "countryName": "Alemania",
-        "countryFlag": "🇩🇪",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W49 · Videoclip de \"sugar high\" de REDD., ideado junto a Cole Surrey, que abre con una muñeca Barbie para abordar la disforia de género."
-      },
-      "countryTracks": [
-        {
-          "id": "cat-alemania-0",
-          "videoId": "qCFIRjycV5Q",
-          "artist": "Kraftwerk",
-          "title": "The Model",
-          "youtubeTitle": "Das Model",
-          "channelName": "Kraftwerk - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-1",
-          "videoId": "bVlvFP_6bI4",
-          "artist": "Can",
-          "title": "Vitamin C",
-          "youtubeTitle": "Vitamin C",
-          "channelName": "Can - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-2",
-          "videoId": "z_K_w1Yb5Yk",
-          "artist": "Hildegard Knef",
-          "title": "Für mich soll's rote Rosen regnen",
-          "youtubeTitle": "Hildegard Knef - Für mich, soll's rote Rosen regnen",
-          "channelName": "nikmar",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-3",
-          "videoId": "tx8nEd2OSsE",
-          "artist": "LaBrassBanda",
-          "title": "Autobahn",
-          "youtubeTitle": "Autobahn",
-          "channelName": "LaBrassBanda - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-4",
-          "videoId": "3NPxqXMZq7o",
-          "artist": "Moderat",
-          "title": "Bad Kingdom",
-          "youtubeTitle": "Moderat - Bad Kingdom",
-          "channelName": "Monkeytown Records",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-5",
-          "videoId": "dIwwjy4slI8",
-          "artist": "Nils Frahm",
-          "title": "Says",
-          "youtubeTitle": "Nils Frahm - Says (Official Music Video)",
-          "channelName": "Erased Tapes",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-6",
-          "videoId": "qvRmNBD0tEs",
-          "artist": "Isolation Berlin",
-          "title": "Alles grau",
-          "youtubeTitle": "Isolation Berlin - Alles Grau",
-          "channelName": "Isolation Berlin",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-7",
-          "videoId": "lvJAwGi0pI0",
-          "artist": "Von Wegen Lisbeth",
-          "title": "Wenn du tanzt",
-          "youtubeTitle": "Wenn du tanzt",
-          "channelName": "Von Wegen Lisbeth - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-8",
-          "videoId": "dyyORoZHc3w",
-          "artist": "Die Nerven",
-          "title": "Europa",
-          "youtubeTitle": "EUROPA",
-          "channelName": "Die Nerven - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-9",
-          "videoId": "heaBzFjcL3c",
-          "artist": "Edwin Rosen",
-          "title": "leichter//kälter",
-          "youtubeTitle": "leichter//kälter",
-          "channelName": "Edwin Rosen - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-10",
-          "videoId": "8dej21Z8bmU",
-          "artist": "OG Keemo",
-          "title": "Geist",
-          "youtubeTitle": "Geist",
-          "channelName": "OG Keemo - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-11",
-          "videoId": "9CqUw6WRXjk",
-          "artist": "Paula Hartmann",
-          "title": "Kugeln im Lauf",
-          "youtubeTitle": "Kugeln im Lauf",
-          "channelName": "Paula Hartmann - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -5055,6 +5055,26 @@
     }
   ],
   "allEpisodes": [
+    {
+      "id": "jackpot-2026-W49-alemania",
+      "key": "alemania",
+      "week": "2026-W49",
+      "title": "Jackpot Cultural · Alemania (2026-W49)",
+      "subtitle": "Alemania",
+      "description": "De la impaciencia punk de REDD. en \"sugar high\" y Cosa Nostra de Anno Schreier en Núremberg al documental You Can See Everything en cines.",
+      "pubDate": "2026-12-05T21:15:31.960Z",
+      "fileName": "episodio-2026-W49-alemania.mp3",
+      "cardFileName": "podcast-alemania.jpg",
+      "bytes": 2863063,
+      "durationSec": 178.880363,
+      "countries": [
+        "alemania"
+      ],
+      "headlines": [
+        "Música — REDD. mezcla punk y electro-pop en sugar high",
+        "Cine — You Can See Everything sacude la cartelera alemana"
+      ]
+    },
     {
       "id": "jackpot-2026-W49-reino-unido",
       "key": "reino-unido",
