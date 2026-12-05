@@ -148,6 +148,17 @@ const BAD_VIDEO_TERMS = [
   "resumen",
   "teaser",
   "trailer",
+  "tráiler",
+  "avance",
+  "netflix",
+  "prime video",
+  "disney+",
+  "apple tv",
+  "hbo",
+  "temporada",
+  "película",
+  "pelicula",
+  "official clip",
   "documentary",
   "documental",
   "documentário",
@@ -173,6 +184,9 @@ const BAD_VIDEO_TERMS = [
   "forced my wife",
   "#shorts",
 ];
+
+const NON_MUSIC_CAPTION_REGEX =
+  /(tr[aá]iler|serie|pel[ií]cula|filme|cine|streaming|netflix|hbo|prime video|disney|temporada|avance|documental)/i;
 
 const KNOWN_ARTIST_ORIGIN: Record<string, string> = {
   "jack white": "estados-unidos",
@@ -393,7 +407,10 @@ function normalizeKey(text: string): string {
 
 function hasBadVideoTerm(title: string): boolean {
   const lower = title.toLowerCase();
-  return BAD_VIDEO_TERMS.some((term) => lower.includes(term));
+  const norm = normalizeKey(title);
+  return BAD_VIDEO_TERMS.some(
+    (term) => lower.includes(term) || norm.includes(normalizeKey(term))
+  );
 }
 
 function isMusicChannelOrTitle(
@@ -555,7 +572,6 @@ async function isWrongOriginOrNonMusicViaWiki(
   }
   if (!isMusicEntity) return false;
 
-  // Descartar K-pop comercial mainstream de boybands/girlbands en Corea
   if (/\bk-pop\b/i.test(head) && /\b(boy band|girl group|idol)\b/i.test(head)) {
     return true;
   }
@@ -995,6 +1011,7 @@ async function resolveWeeklyEditionMusic(
       isBlockedMusicEntity(t.artist) ||
       hasBadVideoTerm(t.youtubeTitle) ||
       hasBadVideoTerm(t.channelName) ||
+      NON_MUSIC_CAPTION_REGEX.test(t.episodeContext || "") ||
       belongsToAnotherCountry(t.artist, edition.slug, catalogArtistOrigin) ||
       belongsToAnotherCountry(t.youtubeTitle, edition.slug, catalogArtistOrigin) ||
       !isMusicChannelOrTitle(t.youtubeTitle, t.channelName, t.artist)
@@ -1019,7 +1036,10 @@ async function resolveWeeklyEditionMusic(
 
   const discovered: RadioTrack[] = [];
 
-  if (edition.closing_media?.type === "video") {
+  if (
+    edition.closing_media?.type === "video" &&
+    !NON_MUSIC_CAPTION_REGEX.test(edition.closing_media.caption || "")
+  ) {
     const vid = extractVideoIdFromUrl(edition.closing_media.url);
     if (vid) {
       const oembed = await verifyYouTubeEmbeddable(vid);
@@ -1047,7 +1067,6 @@ async function resolveWeeklyEditionMusic(
     }
   }
 
-  // Para países con pódcast (o refuerzo semanal) exigimos canal musical real y < 6 min
   if (hasPodcastBlock) {
     const rawQueries = extractMusicCandidatesFromEdition(
       edition,
@@ -1193,7 +1212,11 @@ async function main() {
               return { ...cached, role, isClassic };
             }
             const ok = await isEmbedPlayable(cached.videoId);
-            if (ok && !hasBadVideoTerm(cached.youtubeTitle)) {
+            if (
+              ok &&
+              !hasBadVideoTerm(cached.youtubeTitle) &&
+              !hasBadVideoTerm(cached.channelName)
+            ) {
               return { ...cached, role, isClassic, embedV3Verified: true };
             }
             console.warn(
@@ -1394,7 +1417,6 @@ async function main() {
       seenVid.add(episodeTrack.videoId);
     }
 
-    // Países sin pódcast: 100 % catálogo curado verificado (sin búsquedas sueltas de notas)
     for (const tr of catalogByCountry[cfg.slug] || []) {
       if (seenVid.has(tr.videoId)) continue;
       seenVid.add(tr.videoId);
