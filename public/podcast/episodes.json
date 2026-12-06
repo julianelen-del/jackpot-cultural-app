@@ -1,5 +1,28 @@
 [
   {
+    "id": "jackpot-2026-W49-resto-del-mundo",
+    "key": "resto-del-mundo",
+    "week": "2026-W49",
+    "title": "Jackpot Cultural · Resto del mundo (2026-W49)",
+    "subtitle": "Resto del mundo",
+    "description": "Lo más destacado de la semana en Nigeria, Australia, Nueva Zelanda.",
+    "pubDate": "2026-12-06T21:15:39.763Z",
+    "fileName": "episodio-2026-W49-resto-del-mundo.mp3",
+    "cardFileName": "podcast-resto-del-mundo.jpg",
+    "bytes": 7109528,
+    "durationSec": 444.279569,
+    "countries": [
+      "nigeria",
+      "australia",
+      "nueva-zelanda"
+    ],
+    "headlines": [
+      "Nigeria: Rema, Asake y la estética del arte de tapa",
+      "Australia: La infraestructura del directo y los recintos masivos",
+      "Nueva Zelanda: Tributos al jazz y grandes directos"
+    ]
+  },
+  {
     "id": "jackpot-2026-W49-alemania",
     "key": "alemania",
     "week": "2026-W49",
@@ -272,19 +295,6 @@
       "Cine y Series — De la página a la pantalla alemana",
       "Música y Rock — Nuevas coordenadas del indie local",
       "Teatro y Espectáculos — El retorno del rock de estadios a Stuttgart"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W47",
-    "week": "2026-W47",
-    "title": "Jackpot Cultural (2026-W47): Argentina",
-    "description": "Titulares y crónicas culturales de la semana en Argentina.",
-    "pubDate": "2026-11-20T21:08:23.907Z",
-    "fileName": "episodio-2026-W47.mp3",
-    "bytes": 3457819,
-    "durationSec": 216.053923,
-    "countries": [
-      "argentina"
     ]
   }
 ]

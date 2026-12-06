@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Resto del mundo (2026-W49)</title>
+      <description>Lo más destacado de la semana en Nigeria, Australia, Nueva Zelanda.</description>
+      <pubDate>Sun, 06 Dec 2026 21:15:39 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W49-resto-del-mundo</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W49-resto-del-mundo.mp3" length="7109528" type="audio/mpeg" />
+      <itunes:duration>07:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Alemania (2026-W49)</title>
       <description>De la impaciencia punk de REDD. en &quot;sugar high&quot; y Cosa Nostra de Anno Schreier en Núremberg al documental You Can See Everything en cines.</description>
       <pubDate>Sat, 05 Dec 2026 21:15:31 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W47-alemania</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W47-alemania.mp3" length="3323654" type="audio/mpeg" />
       <itunes:duration>03:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural (2026-W47): Argentina</title>
-      <description>Titulares y crónicas culturales de la semana en Argentina.</description>
-      <pubDate>Fri, 20 Nov 2026 21:08:23 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W47</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W47.mp3" length="3457819" type="audio/mpeg" />
-      <itunes:duration>03:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
