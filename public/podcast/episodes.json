@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W49-argentina",
+    "key": "argentina",
+    "week": "2026-W49",
+    "title": "Jackpot Cultural · Argentina (2026-W49)",
+    "subtitle": "Argentina",
+    "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
+    "pubDate": "2026-12-07T23:57:16.706Z",
+    "fileName": "episodio-2026-W49-argentina.mp3",
+    "cardFileName": "podcast-argentina.jpg",
+    "bytes": 2730152,
+    "durationSec": 170.574558,
+    "countries": [
+      "argentina"
+    ],
+    "headlines": [
+      "Música — Cincuenta años de pulso instrumental",
+      "Cine — Series y tensiones en el streaming",
+      "Libros — Contra la literatura blanda"
+    ]
+  },
+  {
     "id": "jackpot-2026-W49-resto-del-mundo",
     "key": "resto-del-mundo",
     "week": "2026-W49",
@@ -82,27 +103,6 @@
       "Música — Pairi Daeza y el catálogo de Moli Del Tro",
       "Cine — Day for Night rescata Hero en París",
       "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W49-argentina",
-    "key": "argentina",
-    "week": "2026-W49",
-    "title": "Jackpot Cultural · Argentina (2026-W49)",
-    "subtitle": "Argentina",
-    "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
-    "pubDate": "2026-11-30T11:32:47.226Z",
-    "fileName": "episodio-2026-W49-argentina.mp3",
-    "cardFileName": "podcast-argentina.jpg",
-    "bytes": 2744363,
-    "durationSec": 171.467007,
-    "countries": [
-      "argentina"
-    ],
-    "headlines": [
-      "Música — Cincuenta años de pulso instrumental",
-      "Cine — Series y tensiones en el streaming",
-      "Libros — Contra la literatura blanda"
     ]
   },
   {

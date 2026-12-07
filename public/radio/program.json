@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:16:39.085Z",
+  "generatedAt": "2026-12-07T23:58:15.295Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,242 @@
     }
   ],
   "blocks": [
+    {
+      "key": "argentina",
+      "label": "Argentina",
+      "flag": "🇦🇷",
+      "week": "2026-W49",
+      "isWorldRoundup": false,
+      "countries": [
+        "argentina"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Club_Ciudad_De_Buenos_Aires.jpg/1280px-Club_Ciudad_De_Buenos_Aires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El Club Ciudad de Buenos Aires durante la primera jornada del festival Primavera Sound 2026.",
+      "episode": {
+        "id": "jackpot-2026-W49-argentina",
+        "key": "argentina",
+        "week": "2026-W49",
+        "title": "Jackpot Cultural · Argentina (2026-W49)",
+        "subtitle": "Argentina",
+        "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
+        "pubDate": "2026-12-07T23:57:16.706Z",
+        "fileName": "episodio-2026-W49-argentina.mp3",
+        "cardFileName": "podcast-argentina.jpg",
+        "bytes": 2730152,
+        "durationSec": 170.574558,
+        "countries": [
+          "argentina"
+        ],
+        "headlines": [
+          "Música — Cincuenta años de pulso instrumental",
+          "Cine — Series y tensiones en el streaming",
+          "Libros — Contra la literatura blanda"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-argentina",
+        "label": "Presentación · Música de Argentina",
+        "audioUrl": "/audio/sep-musica-argentina.mp3"
+      },
+      "episodeTrack": {
+        "id": "rec-argentina-2026-W49-0",
+        "videoId": "T8TtE-enslA",
+        "artist": "Alejandro Terán Hola dulce viento",
+        "title": "Caifanes - Viento (Cover Audio)",
+        "youtubeTitle": "Caifanes - Viento (Cover Audio)",
+        "channelName": "caifanesVEVO",
+        "countrySlug": "argentina",
+        "countryName": "Argentina",
+        "countryFlag": "🇦🇷",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-argentina-2026-W49-2",
+          "videoId": "fOSTRfDfRTQ",
+          "artist": "Fernando Samalea",
+          "title": "Plaza de Mayo / Primera Junta",
+          "youtubeTitle": "Plaza de Mayo / Primera Junta",
+          "channelName": "Fernando Samalea - Topic",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Fernando Samalea"
+        },
+        {
+          "id": "cat-argentina-0",
+          "videoId": "am-JeYOF6bk",
+          "artist": "Virus",
+          "title": "Imágenes paganas",
+          "youtubeTitle": "Virus - Imágenes Paganas (Official Audio )",
+          "channelName": "VIRUSOFICIALVEVO",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-1",
+          "videoId": "jzO8x1pnbCk",
+          "artist": "Charly García",
+          "title": "Nos siguen pegando abajo",
+          "youtubeTitle": "Charly García - Nos Siguen Pegando Abajo (Audio)",
+          "channelName": "CharlyGarciaVEVO",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-2",
+          "videoId": "AQX6h2x6dwc",
+          "artist": "Astor Piazzolla",
+          "title": "Adiós Nonino",
+          "youtubeTitle": "Adiós Nonino",
+          "channelName": "Astor Piazzolla - Topic",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-3",
+          "videoId": "oqW6DAfLiVI",
+          "artist": "Mercedes Sosa",
+          "title": "Alfonsina y el mar",
+          "youtubeTitle": "Mercedes Sosa - Alfonsina Y El Mar (Audio)",
+          "channelName": "MercedesSosaVEVO",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-4",
+          "videoId": "ACQ4KEcIRL4",
+          "artist": "Fin del Mundo",
+          "title": "El próximo verano",
+          "youtubeTitle": "Fin del Mundo - El próximo verano [Video Oficial]",
+          "channelName": "Fin del Mundo",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-5",
+          "videoId": "sclGbndUX_A",
+          "artist": "Dillom",
+          "title": "OPA",
+          "youtubeTitle": "OPA ATP (Kids Friendly Version)",
+          "channelName": "Dillom - Topic",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-6",
+          "videoId": "-F0epdTFmgU",
+          "artist": "Ca7riel & Paco Amoroso",
+          "title": "Dumbai",
+          "youtubeTitle": "DUMBAI (Live at NPR MUSIC's Tiny Desk)",
+          "channelName": "Ca7riel - Topic",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-7",
+          "videoId": "ueeFA99YnkU",
+          "artist": "Marilina Bertoldi",
+          "title": "Fumar de día",
+          "youtubeTitle": "fumar de día - marilina bertoldi",
+          "channelName": "Marilina Bertoldi",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-8",
+          "videoId": "E_ZWxlZndD8",
+          "artist": "Peces Raros",
+          "title": "Cicuta",
+          "youtubeTitle": "Peces Raros | Cicuta (Video Oficial)",
+          "channelName": "Peces Raros",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-9",
+          "videoId": "9OTa2N9OXwM",
+          "artist": "Juana Molina",
+          "title": "Cosoco",
+          "youtubeTitle": "Juana Molina  - Cosoco (official music video)",
+          "channelName": "Juana Molina",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-10",
+          "videoId": "ZfmauA0ipxg",
+          "artist": "Bandalos Chinos",
+          "title": "Departamento",
+          "youtubeTitle": "Bandalos Chinos - Departamento (Audio)",
+          "channelName": "Bander Percovich (PP)",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-argentina-11",
+          "videoId": "tTsCHSlKSrM",
+          "artist": "WOS",
+          "title": "Culpa",
+          "youtubeTitle": "⁠CULPA (En Vivo Estadio Racing Club)",
+          "channelName": "WOS - Topic",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "resto-del-mundo",
       "label": "Resto del mundo",
@@ -1231,242 +1467,6 @@
           "countrySlug": "francia",
           "countryName": "Francia",
           "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "argentina",
-      "label": "Argentina",
-      "flag": "🇦🇷",
-      "week": "2026-W49",
-      "isWorldRoundup": false,
-      "countries": [
-        "argentina"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Club_Ciudad_De_Buenos_Aires.jpg/1280px-Club_Ciudad_De_Buenos_Aires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Club Ciudad de Buenos Aires durante la primera jornada del festival Primavera Sound 2026.",
-      "episode": {
-        "id": "jackpot-2026-W49-argentina",
-        "key": "argentina",
-        "week": "2026-W49",
-        "title": "Jackpot Cultural · Argentina (2026-W49)",
-        "subtitle": "Argentina",
-        "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
-        "pubDate": "2026-11-30T11:32:47.226Z",
-        "fileName": "episodio-2026-W49-argentina.mp3",
-        "cardFileName": "podcast-argentina.jpg",
-        "bytes": 2744363,
-        "durationSec": 171.467007,
-        "countries": [
-          "argentina"
-        ],
-        "headlines": [
-          "Música — Cincuenta años de pulso instrumental",
-          "Cine — Series y tensiones en el streaming",
-          "Libros — Contra la literatura blanda"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-argentina",
-        "label": "Presentación · Música de Argentina",
-        "audioUrl": "/audio/sep-musica-argentina.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-argentina-2026-W49-0",
-        "videoId": "T8TtE-enslA",
-        "artist": "Alejandro Terán Hola dulce viento",
-        "title": "Caifanes - Viento (Cover Audio)",
-        "youtubeTitle": "Caifanes - Viento (Cover Audio)",
-        "channelName": "caifanesVEVO",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
-      },
-      "countryTracks": [
-        {
-          "id": "rec-argentina-2026-W49-2",
-          "videoId": "fOSTRfDfRTQ",
-          "artist": "Fernando Samalea",
-          "title": "Plaza de Mayo / Primera Junta",
-          "youtubeTitle": "Plaza de Mayo / Primera Junta",
-          "channelName": "Fernando Samalea - Topic",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W49 · En la edición: Fernando Samalea"
-        },
-        {
-          "id": "cat-argentina-0",
-          "videoId": "am-JeYOF6bk",
-          "artist": "Virus",
-          "title": "Imágenes paganas",
-          "youtubeTitle": "Virus - Imágenes Paganas (Official Audio )",
-          "channelName": "VIRUSOFICIALVEVO",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-1",
-          "videoId": "jzO8x1pnbCk",
-          "artist": "Charly García",
-          "title": "Nos siguen pegando abajo",
-          "youtubeTitle": "Charly García - Nos Siguen Pegando Abajo (Audio)",
-          "channelName": "CharlyGarciaVEVO",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-2",
-          "videoId": "AQX6h2x6dwc",
-          "artist": "Astor Piazzolla",
-          "title": "Adiós Nonino",
-          "youtubeTitle": "Adiós Nonino",
-          "channelName": "Astor Piazzolla - Topic",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-3",
-          "videoId": "oqW6DAfLiVI",
-          "artist": "Mercedes Sosa",
-          "title": "Alfonsina y el mar",
-          "youtubeTitle": "Mercedes Sosa - Alfonsina Y El Mar (Audio)",
-          "channelName": "MercedesSosaVEVO",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-4",
-          "videoId": "ACQ4KEcIRL4",
-          "artist": "Fin del Mundo",
-          "title": "El próximo verano",
-          "youtubeTitle": "Fin del Mundo - El próximo verano [Video Oficial]",
-          "channelName": "Fin del Mundo",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-5",
-          "videoId": "sclGbndUX_A",
-          "artist": "Dillom",
-          "title": "OPA",
-          "youtubeTitle": "OPA ATP (Kids Friendly Version)",
-          "channelName": "Dillom - Topic",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-6",
-          "videoId": "-F0epdTFmgU",
-          "artist": "Ca7riel & Paco Amoroso",
-          "title": "Dumbai",
-          "youtubeTitle": "DUMBAI (Live at NPR MUSIC's Tiny Desk)",
-          "channelName": "Ca7riel - Topic",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-7",
-          "videoId": "ueeFA99YnkU",
-          "artist": "Marilina Bertoldi",
-          "title": "Fumar de día",
-          "youtubeTitle": "fumar de día - marilina bertoldi",
-          "channelName": "Marilina Bertoldi",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-8",
-          "videoId": "E_ZWxlZndD8",
-          "artist": "Peces Raros",
-          "title": "Cicuta",
-          "youtubeTitle": "Peces Raros | Cicuta (Video Oficial)",
-          "channelName": "Peces Raros",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-9",
-          "videoId": "9OTa2N9OXwM",
-          "artist": "Juana Molina",
-          "title": "Cosoco",
-          "youtubeTitle": "Juana Molina  - Cosoco (official music video)",
-          "channelName": "Juana Molina",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-10",
-          "videoId": "ZfmauA0ipxg",
-          "artist": "Bandalos Chinos",
-          "title": "Departamento",
-          "youtubeTitle": "Bandalos Chinos - Departamento (Audio)",
-          "channelName": "Bander Percovich (PP)",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-argentina-11",
-          "videoId": "tTsCHSlKSrM",
-          "artist": "WOS",
-          "title": "Culpa",
-          "youtubeTitle": "⁠CULPA (En Vivo Estadio Racing Club)",
-          "channelName": "WOS - Topic",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -5069,6 +5069,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W49-argentina",
+      "key": "argentina",
+      "week": "2026-W49",
+      "title": "Jackpot Cultural · Argentina (2026-W49)",
+      "subtitle": "Argentina",
+      "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
+      "pubDate": "2026-12-07T23:57:16.706Z",
+      "fileName": "episodio-2026-W49-argentina.mp3",
+      "cardFileName": "podcast-argentina.jpg",
+      "bytes": 2730152,
+      "durationSec": 170.574558,
+      "countries": [
+        "argentina"
+      ],
+      "headlines": [
+        "Música — Cincuenta años de pulso instrumental",
+        "Cine — Series y tensiones en el streaming",
+        "Libros — Contra la literatura blanda"
+      ]
+    },
+    {
       "id": "jackpot-2026-W49-resto-del-mundo",
       "key": "resto-del-mundo",
       "week": "2026-W49",
@@ -5151,27 +5172,6 @@
         "Música — Pairi Daeza y el catálogo de Moli Del Tro",
         "Cine — Day for Night rescata Hero en París",
         "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W49-argentina",
-      "key": "argentina",
-      "week": "2026-W49",
-      "title": "Jackpot Cultural · Argentina (2026-W49)",
-      "subtitle": "Argentina",
-      "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
-      "pubDate": "2026-11-30T11:32:47.226Z",
-      "fileName": "episodio-2026-W49-argentina.mp3",
-      "cardFileName": "podcast-argentina.jpg",
-      "bytes": 2744363,
-      "durationSec": 171.467007,
-      "countries": [
-        "argentina"
-      ],
-      "headlines": [
-        "Música — Cincuenta años de pulso instrumental",
-        "Cine — Series y tensiones en el streaming",
-        "Libros — Contra la literatura blanda"
       ]
     },
     {
