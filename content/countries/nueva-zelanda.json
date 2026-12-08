@@ -3,54 +3,48 @@
   "country": "Nueva Zelanda",
   "continent": "Oceanía",
   "flag": "🇳🇿",
-  "updated_at": "2026-11-30T10:55:26.873Z",
-  "edition_week": "2026-W49",
-  "intro": "El jazz íntimo de [Joshua Redman](https://13thfloor.co.nz/joshua-redman-on-sonny-rollins-13th-floor-musictalk-interview/) dialoga con la actualidad literaria y las novedades escénicas en Aotearoa.",
+  "updated_at": "2026-12-08T17:07:37.380Z",
+  "edition_week": "2026-W50",
+  "intro": "El debate tecnológico y la cartelera escénica de Auckland marcan el pulso cultural de la semana.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Roger_Waters_-_Spark_Arena_Auckland_-_Wednesday_24th_January_2018_RogerWatersNZ240118-4_%2825176384947%29.jpg/1280px-Roger_Waters_-_Spark_Arena_Auckland_-_Wednesday_24th_January_2018_RogerWatersNZ240118-4_%2825176384947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Exterior de Spark Arena en Auckland, sede de grandes conciertos internacionales en Nueva Zelanda.",
-    "credit": "Foto: Raph_PH · CC BY 2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AucklandPano_MC.jpg/1280px-AucklandPano_MC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Vista panorámica de Auckland, el epicentro de la actividad escénica y musical en Nueva Zelanda.",
+    "credit": "Foto: Christian Mehlführer, User:Chmehl · CC BY 2.5"
   },
-  "cultural_pulse": "La escena musical de Aotearoa mantiene su pulso con visitas internacionales de peso como la del irlandés **[Dermot Kennedy](https://13thfloor.co.nz/dermot-kennedy-spark-arena-november-28-2026-13th-floor-photo-gallery/)**, quien celebró su reciente álbum *The Weight of The Woods* ante una multitud en el **Spark Arena de Auckland** junto al proyecto local [Mountain Boy]. Este tipo de grandes directos convive con la trastienda del jazz contemporáneo y la memoria del género, impulsada por figuras como el saxofonista [Joshua Redman](https://13thfloor.co.nz/joshua-redman-on-sonny-rollins-13th-floor-musictalk-interview/), que acaba de editar un personal tributo discográfico dedicado al legendario [Sonny Rollins].\n\nEl pulso editorial y cultural de las librerías independientes de **Wellington y Auckland** sigue marcando la agenda de lectura para los círculos locales. Lejos de las grandes franquicias, los lectores continúan debatiendo las listas de **[Unity Books](https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0tEdHhKcWw2eVFZNFpOTklLUi1GYWh1Qkp0UXA5dGJxVGFTVC02RUZuUkNpdmZJeFc5bk1ST2k0OWMyQVpXT3hmTjNhMWJ6U01LYXZMclo3TWlyMUFCMzlnVXF5MktfaGhIVV91U3lPYmhCS3YyRzcyNlJCOUJIcUhyUS1nYmtNUVMyWWhiZGg0Q1pFUlF2TXd3ZTh2c0hoS1Y5YnJHcnBBcUhf?oc=5)** y la no ficción analítica, mientras el circuito cinematográfico local digiere la inesperada exclusión de una de sus producciones en la carrera hacia los Óscar, un revés que reaviva las discusiones sobre la representación del cine independiente del país en los grandes escenarios internacionales.",
+  "cultural_pulse": "La discusión en torno a la inteligencia artificial y su impacto en las emociones humanas llega a los escenarios de Auckland con la puesta de [I Can Not Give Hugs](https://es.wikipedia.org/wiki/Debbie_Gibson) en el TAPAC Theatre. La obra, estructurada como un cruce entre un episodio de televisión distópico y el cine de ciencia ficción clásico, expone las tensiones contemporáneas entre los vínculos afectivos y la automatización digital. La escena musical en vivo se prepara para recibir al compositor de música country [Nate Smith](https://es.wikipedia.org/wiki/Nate_Smith), quien confirmó una fecha exclusiva en el **Powerstation de Auckland** para marzo de 2027.\n\nEn el terreno del diseño y la cinematografía local, trayectorias marcadas por colaboraciones con cineastas fundamentales como **Jane Campion** continúan expandiéndose hacia proyectos artísticos y arquitectónicos de perfil independiente. Estos movimientos demuestran que la infraestructura creativa de **Nueva Zelanda** mantiene su dinamismo a pesar de los vaivenes comerciales que afectan a las salas de exhibición tradicionales en las principales ciudades del país.",
   "topics": [
     {
-      "category": "Música y Rock",
-      "title": "Tributos al jazz y grandes directos",
-      "summary": "El saxofonista [Joshua Redman](https://13thfloor.co.nz/joshua-redman-on-sonny-rollins-13th-floor-musictalk-interview/) repasa su profundo homenaje discográfico a [Sonny Rollins], mientras la visita de [Dermot Kennedy](https://13thfloor.co.nz/dermot-kennedy-spark-arena-november-28-2026-13th-floor-photo-gallery/) a Auckland consolida las grandes paradas internacionales en la agenda en vivo junto a teloneros locales como [Mountain Boy]."
+      "category": "Teatro",
+      "title": "Debates tecnológicos sobre las tablas de Auckland",
+      "summary": "El TAPAC Theatre acoge la obra I Can Not Give Hugs, una exploración escénica centrada en los dilemas emocionales que plantea la inteligencia artificial en la vida cotidiana."
     },
     {
-      "category": "Libros de Ficción y No Ficción",
-      "title": "Los títulos más buscados en Unity Books",
-      "summary": "Las listas de ventas de [Unity Books](https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0tEdHhKcWw2eVFZNFpOTklLUi1GYWh1Qkp0UXA5dGJxVGFTVC02RUZuUkNpdmZJeFc5bk1ST2k0OWMyQVpXT3hmTjNhMWJ6U01LYXZMclo3TWlyMUFCMzlnVXF5MktfaGhIVV91U3lPYmhCS3YyRzcyNlJCOUJIcUhyUS1nYmtNUVMyWWhiZGg0Q1pFUlF2TXd3ZTh2c0hoS1Y5YnJHcnBBcUhf?oc=5) vuelven a reflejar el interés de los lectores locales por la narrativa independiente y los ensayos de no ficción que circulan con fuerza en las mesas de novedades de Wellington y Auckland."
+      "category": "Música",
+      "title": "Giras internacionales rumbo a 2027",
+      "summary": "El intérprete de country Nate Smith anunció un concierto exclusivo en el Powerstation de Auckland, consolidando a la capital neozelandesa como parada clave para artistas de proyección global."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "If Ever You Would Leave Us (we play for Rollins)",
-    "creator": "Joshua Redman",
-    "context": "Un conmovedor y riguroso tributo jazzístico grabado poco después del fallecimiento del gigante [Sonny Rollins].",
-    "url": "https://13thfloor.co.nz/joshua-redman-on-sonny-rollins-13th-floor-musictalk-interview/"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Joshua_Redman_Kongsberg_Jazzfestival_2017_%28234336%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Retrato de Joshua Redman, referente contemporáneo del saxo tenor y autor del reciente álbum tributo editado por [Blue Note Records].",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Obra teatral",
+    "title": "I Can Not Give Hugs",
+    "creator": "TAPAC Theatre",
+    "context": "Una inmersión teatral aguda sobre la dependencia emocional de la tecnología y los bots de inteligencia artificial.",
+    "url": "https://13thfloor.co.nz/i-can-not-give-hugs-tapac-theatre-december-8-2026-13th-floor-theatre-review/"
   },
   "sources": [
     {
       "name": "The 13th Floor",
-      "url": "https://13thfloor.co.nz/joshua-redman-on-sonny-rollins-13th-floor-musictalk-interview/",
+      "url": "https://13thfloor.co.nz/i-can-not-give-hugs-tapac-theatre-december-8-2026-13th-floor-theatre-review/",
       "paywalled": false
     },
     {
-      "name": "The Spinoff",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0tEdHhKcWw2eVFZNFpOTklLUi1GYWh1Qkp0UXA5dGJxVGFTVC02RUZuUkNpdmZJeFc5bk1ST2k0OWMyQVpXT3hmTjNhMWJ6U01LYXZMclo3TWlyMUFCMzlnVXF5MktfaGhIVV91U3lPYmhCS3YyRzcyNlJCOUJIcUhyUS1nYmtNUVMyWWhiZGg0Q1pFUlF2TXd3ZTh2c0hoS1Y5YnJHcnBBcUhf?oc=5",
+      "name": "OneRoof",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZS1WeFNJRVJzZWlnRjltamlKdEhTRnRZN1lHcFlSdEdWb2JXT0JGWjVkb2JkV1pIcG1Ja1NfTW1iNkV6dFFrMGY4YVNMTDcyclhZNl9wd095eDNiUzBmeXpYSFlIWE9sMTlnR0pyUlNIQ3hFWXVUb1Btak52RE5vQXgtdXlLQ0dkNERSbkh5bzJHdFlGUXR4cjdqMmZJdDdpcHExMEpYOVlQQzA2SmdmN25vbzJfaUt2VFVqVUNkZVlWR0l3ZUE?oc=5",
       "paywalled": false
     },
     {
-      "name": "NZ Herald",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdkF6aUswZldsZTVJalo0Q0xlNFliaVVfcXJRRC00LUFDYlNXa2NrSWFoeHo0WWJqLURVWVBPeGxMRFViLTNIejA5Qk1FeVJWcmZadzNUWEcxNklIWWppNUJvMzU5aVlTdHNvSF9XX2lBbXZrUzh0XzVpRlk2UkZ3aElYTEdGdHNBTmtvNkdtbTZwQUNOU0xLNFBZNEEtNm9YMEZwZ19ETmRCT0NfLW5ocE1zdmlCUTVBN3R4UnVHMzhkUWpIcERYVU5iM2lQNHRDUElFbVBOR2dURC0tSGo5NlFXVDBGQ0daMEREaVFlalhBemNkVkduVUd3c1ZhS3FqbXJzdnY4YUJYNy1FSzRkV3NROHNlX3ZVdUE?oc=5",
+      "name": "The 13th Floor",
+      "url": "https://13thfloor.co.nz/multi-platinum-country-star-nate-smith-announces-exclusive-auckland-show-for-march-2027/",
       "paywalled": false
     }
   ]

@@ -3,69 +3,58 @@
   "country": "Nigeria",
   "continent": "África",
   "flag": "🇳🇬",
-  "updated_at": "2026-12-04T04:16:33.519Z",
-  "edition_week": "2026-W49",
-  "intro": "La muerte de Pete Edochie sacude a Nollywood mientras Rema estrena E-Mortal Boy y The Culture Custodian examina las portadas del pop nigeriano.",
+  "updated_at": "2026-12-08T17:07:01.211Z",
+  "edition_week": "2026-W50",
+  "intro": "Lagos concentra los estrenos cinematográficos más esperados de la temporada mientras el streaming consagra a su gran figura.",
   "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_National_Arts_Theatre_in_Lagos_%287099736099%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "caption": "El Teatro Nacional de Lagos, epicentro histórico de las artes escénicas, la música y el cine en Nigeria.",
-    "credit": "Foto: Maersk Line · CC BY-SA 2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagos_skyline.jpg/1280px-Lagos_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Vista panorámica de Lagos, el epicentro de la industria cultural y audiovisual de Nigeria.",
+    "credit": "Foto: Clara Sanchiz · CC BY-SA 2.0"
   },
-  "cultural_pulse": "La música nigeriana reparte su semana entre el estreno de sencillos y el debate sobre la estética de sus discos. **Rema** encabeza la conversación crítica con la reseña de [E-Mortal Boy] en NativeMag, dentro de una oleada de lanzamientos que también incluye canciones nuevas de Wizkid, Falz y Simi recogidas por BellaNaija, además de los videoclips recientes de [Asake](https://es.wikipedia.org/wiki/Pr%C3%ADncipe_Yasuhiko_Asaka) y Darkoo. Fuera de las listas de novedades, [The Culture Custodian] examina la cultura contemporánea del **arte de tapa** en Nigeria y cómo los músicos definen su identidad visual en cada entrega. En directo, Flavour, BNXN y el productor Sarz encabezan el cartel musical de los CAF Awards 2026 en Lagos.\n\nEl cine del país atraviesa el duelo por la muerte de [Pete Edochie](https://es.wikipedia.org/wiki/Pete_Edochie) a los 79 años, actor veterano cuya participación en *Things Fall Apart* lo consagró como figura fundacional de **Nollywood**, según repasa la [BBC]. Junto al homenaje a su trayectoria, la escena audiovisual registra movimiento en el circuito de exhibición y formación: en Abuya, el encuentro **The Magic Of Cinema** estrenó una muestra de cortometrajes nacionales, mientras el festival [AFRIFF] respaldó a veinte cineastas nigerianos en un programa de intercambio con realizadores estadounidenses. En el terreno documental, un reportaje de The Guardian muestra cómo la realización de documentales transforma el día a día de adolescentes casadas en Nigeria.",
+  "cultural_pulse": "La semana cultural en Lagos gira en torno a la consagración absoluta de [Asake](https://es.wikipedia.org/wiki/Pr%C3%ADncipe_Yasuhiko_Asaka), quien lideró las listas de reproducción de Spotify en el país, marcando el pulso de la escucha masiva actual junto a nombres fundamentales como **Wizkid y Seyi Vibez**. La industria musical amplía sus horizontes con la llegada de festivales de cruce internacional como el anunciado encuentro franco-nigeriano que reunirá a [Adekunle Gold](https://es.wikipedia.org/wiki/Adasa_Cookey) y Tayc, consolidando un intercambio sonoro que trasciende las fronteras locales sin perder su raíz urbana.\n\nEl cine atraviesa un momento de alta tensión creativa e institucional. La directora Gina Prince-Bythewood prepara el esperado estreno mundial en Lagos de la adaptación cinematográfica de la novela fantástica *Children of Blood and Bone*, un acontecimiento que reconcilia a la autora **Tomi Adeyemi** con la superproducción audiovisual tras meses de seguimiento minucioso por parte de la comunidad lectora y los medios culturales independientes.",
   "topics": [
     {
       "category": "Música",
-      "title": "Rema, Asake y la estética del arte de tapa",
-      "summary": "NativeMag analiza E-Mortal Boy de Rema en una semana marcada por nuevas canciones de Wizkid, Falz y Simi, además de los videoclips de Asake y Darkoo. En el plano visual, [The Culture Custodian] disecciona el diseño de portadas en la escena nigeriana, mientras Flavour, BNXN y Sarz encabezan el cartel en vivo de los CAF Awards 2026 en Lagos."
+      "title": "El pulso del streaming y la edición independiente",
+      "summary": "Mientras **Asake** domina los registros anuales de reproducción en las plataformas digitales, la escena urbana busca contrapesos en formatos breves de autor. El artista **Zinoleesky** edita el EP de nueve canciones titulado Euphoria, apostando por un sonido de perfil autónomo dentro del ecosistema discográfico actual."
     },
     {
-      "category": "Cine",
-      "title": "El adiós a Pete Edochie y los cortos en Abuya",
-      "summary": "La muerte de [Pete Edochie] a los 79 años deja sin uno de sus pilares a Nollywood, industria que ayudó a definir desde la versión televisiva de Things Fall Apart. En la agenda actual, veinte directores nigerianos recibieron respaldo estadounidense en el festival AFRIFF y el ciclo The Magic Of Cinema estrenó nuevos cortometrajes nacionales en Abuya."
+      "category": "Cine y Series",
+      "title": "Nuevas miradas en el audiovisual nigeriano",
+      "summary": "La cartelera y los circuitos de exhibición apuestan por directores y creadores que rehúyen de los moldes industriales convencionales. Los hermanos **Esiri** continúan consolidando una estética propia dentro del cine contemporáneo de autor, explorando narrativas intimistas y de fuerte arraigo social."
     }
   ],
   "recommendation": {
-    "type": "Artista",
-    "title": "Pete Edochie",
-    "creator": "Pionero de Nollywood y estrella de Things Fall Apart",
-    "context": "El perfil de la BBC repasa cómo su papel en Things Fall Apart marcó el nacimiento del cine popular nigeriano.",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CRnZNcjZyVmZQaTJNQmkxSDBGTTVKaUFydHd3Wlh5TERWZFJpdVFKR29TNWpGazNaLXlQcF90OG84TVRDWXV3MzJteEd3UC1JVmlRVFdXMnFQX00?oc=5"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pete-edochie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Pete Edochie, figura esencial de Nollywood desde su papel en Things Fall Apart, fallecido esta semana a los 79 años.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Álbum",
+    "title": "Euphoria",
+    "creator": "Zinoleesky",
+    "context": "Un EP de nueve canciones que profundiza en la vertiente más independiente de la música nigeriana actual.",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXdnNXBWb2kyWDA2T3htSmpxRmRrVmJVN2VuWThfUV9sRnJFX19kdGdQdjhkTk1RMy1yeHJWRUJhYkxlc3IteXczR1lTTnlrVTVSTmJ1MU9NcjJQdU93REVKdENjQThZVGlIZ0N6QTFHY1JqbHRWMWQzUmxnVVN2UXBoa3VuazRMbEprdTBVWFprcDdTRmozTHIxV0lWTWo4WUx1UVV1LTN6NGdLWEFsQ0xGNy1Bdw?oc=5"
   },
   "sources": [
     {
-      "name": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CRnZNcjZyVmZQaTJNQmkxSDBGTTVKaUFydHd3Wlh5TERWZFJpdVFKR29TNWpGazNaLXlQcF90OG84TVRDWXV3MzJteEd3UC1JVmlRVFdXMnFQX00?oc=5",
+      "name": "Brittle Paper",
+      "url": "https://brittlepaper.com/2026/12/tomi-adeyemi-apologizes-for-detracting-from-the-power-of-this-moment-after-watching-the-children-of-blood-and-bone-film/",
       "paywalled": false
     },
     {
-      "name": "The Culture Custodian",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSTFoQlp4YjlmU2tlZlpwclVJeGM1cHFoUkFoUFN3Zjc2QWV6TlRDeW92RzBzVk9zVS1pRXJSNkpteW5PV0g4bXJVU1E5dHBqN0R6VGRfUVZhZjFFcm41TENLaWlLbGF5czM1Wg?oc=5",
+      "name": "LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmNWelNqd3Z0c0tsMEhnNmZHN0RleFBjc0VIdHlxeFM3bnlIa0pwdWt1OW5mSE52MVc2ZG8zYWFYZHdPUU16MkRhOHhGYm90Wmk2NmRQY011RnNmVk15RkM0MlRYVjhES1Y2bDRDRlFRdmx2UVdkMHU5Y2hEc3RDSlJwczdZX00xZ0dMWGlES28zaFJtaTA3NjAzTmoyZzg?oc=5",
       "paywalled": false
     },
     {
-      "name": "Arise News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3Z3Nm5MTEhuWDBSZ3dycGdmcTdqa2c4U1RHaWpLRTRqUjRER0cycE0wY21vT3Z2VmluZGlZNjlNNzF0VXQ4ZmVESVZiTGcxWFFKZFFoX0p5VjhnR2VoZ3lHMjJPcS02VFFhcHNyLXdkZklOcDBZbld0dDdZYzVZUTNnM2VtUk5yQ2VwZDN3dm9YYktQaklRZWoyVWg?oc=5",
+      "name": "OkayAfrica",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2p6U2NnVnBxR3FhOTZyTk0yWDNYalM4LXRnWGZiR1lnRldrT1BPNzZmR1Z1MkNlN0Z2ZDdzS3RxYTMwa1UyNVpnSUhqRlFzay1HTWFKSTEtMkdBanlqSi1XOFlKWmwybngxckFzU2ZKZlF1YnhXNTBKZzFqNWxPekkxQWpZVjR4U2w1OFAxdnItQ1V6R0FSVUtyVUtCV3NxVVZKeQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "News Agency of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVpKS3RzSTluV0p6eC1vVlNKZDRGbzkySnV2MnJ4WWhlQjExNzV4NlQ1LW9vVnROTG93NTlvNngxRTA1Nm8wY015ZVhmRlhSQUxjd3NsVkdDTjBMeVEtNjhoVTFrQXdsWFhOWW8xajRKaVhRQXRaM0NFMzlvTHp5aDIybUlYQTY1ZFE?oc=5",
+      "name": "Music In Africa",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXdnNXBWb2kyWDA2T3htSmpxRmRrVmJVN2VuWThfUV9sRnJFX19kdGdQdjhkTk1RMy1yeHJWRUJhYkxlc3IteXczR1lTTnlrVTVSTmJ1MU9NcjJQdU93REVKdENjQThZVGlIZ0N6QTFHY1JqbHRWMWQzUmxnVVN2UXBoa3VuazRMbEprdTBVWFprcDdTRmozTHIxV0lWTWo4WUx1UVV1LTN6NGdLWEFsQ0xGNy1Bdw?oc=5",
       "paywalled": false
     },
     {
-      "name": "BellaNaija",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUl2RFZxazhRZUtlM2c3SGl2aV83dkdKT2lMV1VTYmI5aHFaaE5QRE0tVDU0NG5fUWxYd0ZOeUdIWWZ3VHNPYXJPVGRaUG91RHN4Mk91bWd6ZnBieW9hbXdNWWVoY2FzMzltZ2dlT3g3M2VaWnhDU2tlOE51SzZpdGVjZFF0WW41QmtaQ0ZwN1ZuYWlHUkE?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "NativeMag",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQ09VaFlaSHFWNUhxM3dYZnZPOG50WXNLQTBxdml4N0tnX2kzOHJld2VIaXBnbWdOQ2Q1N0d3SE4xd3ZGVnNwanJaa1dHUGtVX18tMWVsV1p2UzJEaDVEZTNCTThKRDdUMDM2YUZkTQ?oc=5",
+      "name": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmVEUXVhVmpqcUlnbmNVbGFzYWVqZ2tTTGtaMllIU0NPVVVwbzlNSjRmeHlsN0g0SkduUXRTRlVmcUt4bnViaTFkRjA2VklOWVJVTG12ZENfRUJhREtqZHh1WS05cDdsOWNlSmU2TTdPM1gwdjZFaTlLSzdhdzQwZDd2NzFIQ05vY1daUV9UdTc1bWk1WElFdU1vbmlXNmJjZVpnWFp6a0RYTlk5?oc=5",
       "paywalled": false
     }
   ]

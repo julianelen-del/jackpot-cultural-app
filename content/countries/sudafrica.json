@@ -3,65 +3,49 @@
   "country": "Sudáfrica",
   "continent": "África",
   "flag": "🇿🇦",
-  "updated_at": "2026-11-30T10:54:35.954Z",
-  "edition_week": "2026-W49",
-  "intro": "El soul británico de Cleo Sol llega a Sudáfrica, mientras el hip-hop local se sacude con los lanzamientos de Blxckie y Nobuhle.",
+  "updated_at": "2026-12-08T17:05:59.970Z",
+  "edition_week": "2026-W50",
+  "intro": "El regreso de Ecca Vandal a Soweto y los debates sobre la educación musical redefinen el pulso cultural sudafricano.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/SunBet_Arena_2024_BAL_season.png/1280px-SunBet_Arena_2024_BAL_season.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El Sunbet Arena en Pretoria, una de las paradas clave del debut de Cleo Sol en Sudáfrica.",
-    "credit": "Foto: VOA Afrique · Public domain"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Soweto_Cooling_Towers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "caption": "Las icónicas torres de enfriamiento en Soweto, epicentro del show de Ecca Vandal.",
+    "credit": "Foto: Tim giddings · Public domain"
   },
-  "cultural_pulse": "La agenda musical de **Sudáfrica** se sacude con el anuncio de las primeras fechas en el continente de la británica [Cleo Sol](https://texxandthecity.com/2026/11/cleo-sol-announces-two-performances-in-south-africa/?utm_source=rss&utm_medium=rss&utm_campaign=cleo-sol-announces-two-performances-in-south-africa), quien llevará su aclamado Gentlewoman Tour a escenarios como el Sunbet Arena en Pretoria y el Grand Arena de Ciudad del Cabo. Con una propuesta de soul y R&B introspectivo centrada en la sanación y lazos afectivos, la compositora genera una enorme expectativa en la escena local ante su inminente debut en vivo ante el público sudafricano.\n\nEl pulso discográfico local late con fuerza gracias a las recientes entregas de referentes contemporáneos. [Blxckie](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nczNVNWdKbTJVd3JwcnlzMTRGREFsS283RkFmcmZETHdIN2N1Y3Jtb2FESTRQTXEtcTZjUDYtZGx2RXQ0WXhXdlNlMks0X2d2aUIwQUE0TDlpVWV4RXFnTHNjbVdJMXVMOUswbklXLVk?oc=5) profundiza su madurez artística en su nuevo álbum *Yena*, un trabajo donde consolida su versatilidad vocal y su lugar central dentro del rap y la vanguardia urbana del país. Por el otro, **Nobuhle** regresa con *Imvula: Rebirth*, un disco profundamente introspectivo que marca un reencuentro con su esencia vocal tras una etapa de intensa búsqueda creativa y personal.\n\nEsta efervescencia sonora encuentra su contrapunto en los escenarios en vivo con la confirmación de los teloneros locales que acompañarán los conciertos de **Jack White** en territorio sudafricano. Espacios de debate y programación cultural como Divas' Repartee, conducido por **Nambitha Mpumlwana**, y las nuevas propuestas musicales de artistas como **Robot Boii** y **Vusi Mahlasela** mantienen activa una agenda de creadores que redefinen constantemente las coordenadas artísticas de la región.",
+  "cultural_pulse": "La escena musical sudafricana atraviesa un momento de intensa revisión identitaria y territorial. Ecca Vandal regresa a su lugar de nacimiento para presentarse en las históricas [Soweto Towers](https://es.wikipedia.org/wiki/Soweto), compartiendo escenario con la banda local [Twenty One Children](https://es.wikipedia.org/wiki/Brotherhood_of_Man) en una apuesta por conectar directamente con las bases musicales comunitarias. Este movimiento coincide con la atención prestada al nuevo videoclip del sencillo *African Child* de **Tatum Tides**, una pieza audiovisual que pone el foco en la conservación ambiental y la identidad continental.\n\nEl sector educativo enfrenta turbulencias institucionales a raíz de la decisión del **DBE** de suprimir el reconocimiento de la música en los exámenes externos de matriculación. Esta medida pone en jaque la continuidad formal de la **formación musical** en las escuelas del país, generando preocupación entre docentes y creadores independientes que dependen del semillero institucional para sostener el tejido cultural a largo plazo.",
   "topics": [
     {
-      "category": "Música",
-      "title": "El desembarco de Cleo Sol y el pulso del rap local",
-      "summary": "La llegada de [Cleo Sol](https://texxandthecity.com/2026/11/cleo-sol-announces-two-performances-in-south-africa/?utm_source=rss&utm_medium=rss&utm_campaign=cleo-sol-announces-two-performances-in-south-africa) con su Gentlewoman Tour convive con la edición del disco *Yena* de Blxckie y la revelación de los soportes locales para los recitales de Jack White."
+      "category": "Música y Rock",
+      "title": "El esperado regreso de Ecca Vandal a Soweto",
+      "summary": "La cantautora nacida en Sudáfrica regresa al país para ofrecer un concierto en las Soweto Towers junto a Twenty One Children, consolidando un puente creativo con la escena comunitaria local."
     },
     {
-      "category": "Literatura",
-      "title": "Narrativas de superación y nuevos repertorios de no ficción",
-      "summary": "El panorama literario destaca historias de resiliencia como la del estudiante sordo y ciego de Worcester, quien compagina sus estudios terciarios con la escritura de cuatro libros."
+      "category": "Educación y Debate Artístico",
+      "title": "Incertidumbre ante el fin de la música en los exámenes de matriculación",
+      "summary": "La decisión del Departamento de Educación Básica de eliminar el reconocimiento externo de la materia musical amenaza el futuro de la enseñanza artística formal en el país."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Yena",
-    "creator": "Blxckie",
-    "context": "Un disco fundamental para entender la evolución y el peso actual del rap y la música urbana en Sudáfrica.",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nczNVNWdKbTJVd3JwcnlzMTRGREFsS283RkFmcmZETHdIN2N1Y3Jtb2FESTRQTXEtcTZjUDYtZGx2RXQ0WXhXdlNlMks0X2d2aUIwQUE0TDlpVWV4RXFnTHNjbVdJMXVMOUswbklXLVk?oc=5"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Blxckie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Retrato de Blxckie, referente ineludible de la actual renovación del hip-hop en Sudáfrica.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "title": "LOOKING FOR PEOPLE TO UNFOLLOW",
+    "creator": "Ecca Vandal",
+    "context": "El segundo álbum de la artista marca su madurez sonora antes de su esperado reencuentro en vivo con el público sudafricano.",
+    "url": "https://texxandthecity.com/2026/12/ecca-vandal-is-coming-home-for-a-special-show-in-soweto/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandal-is-coming-home-for-a-special-show-in-soweto"
   },
   "sources": [
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/11/cleo-sol-announces-two-performances-in-south-africa/?utm_source=rss&utm_medium=rss&utm_campaign=cleo-sol-announces-two-performances-in-south-africa",
+      "url": "https://texxandthecity.com/2026/12/ecca-vandal-is-coming-home-for-a-special-show-in-soweto/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandal-is-coming-home-for-a-special-show-in-soweto",
       "paywalled": false
     },
     {
-      "name": "Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zajB5Z0x3LWNqdXZ3SFFITjlEb1dZTUtvQkg5V2tTLUhSUmdIeXFQaEdwLWE2bmdqc3pSZDZkTjNmdDk1UW5mS3FnbFBEaS1ZeFo3N0ZrZk5QVnZRcTk5NmxoOG1HcmkyeUVTbzVJdFV0T3p3TkprWXJmSnlCZw?oc=5",
-      "paywalled": true
-    },
-    {
-      "name": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc0hDbmhDM0xqSGhVVWhQdnpybE1CakhJS2xJM2QxeTJ1VjdPczJ0Q3JWTHZFSmpsMjY2alZOWHhlZmU0WHNzMzlZRm1RdXhGX0lZVGJDaWFrYlc1TFVVWnN4YjdsLVVkT3JjaWpiX0owUlM4U01EcFIweWVDakJZNV9yaEdXa04tQVBoQWhkVHR2WlB0enAzd2tXV3B1T25ELWFnTl94NXZIeTdzbkFyMkV2WHBLZy13dGVHR3QwNkdWTU5GUW95Sk5SbjhaTWQ2NEFQTXl0cXBlVFJWWFhr?oc=5",
+      "name": "Music In Africa",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXlISkwxZnlsWGc3cXNJVW43NDAwUnpfNU9JVENNVU9wNXpqM0wwYlg4MVJWVkpiY1A4a1RDSXRabk5Ueng3QjZOVjNuS0VlZTQ3N20yNlNaYWpUZGxkX1lEd0k4MUZKaVU1RGt1Z1Z3NlVnaXd2Mm5KcFZBVll5NnZ4OTFtVFpaTV9iOW5pUk9YNDJQYmlVWXdJUDVQSF9xYk9WWnFRbTIybmVqZ1B4bTRFV21CZkFHV3I0OXRpOVF2UGFr?oc=5",
       "paywalled": false
     },
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/11/local-support-acts-announced-for-highly-anticipated-jack-white-concerts/?utm_source=rss&utm_medium=rss&utm_campaign=local-support-acts-announced-for-highly-anticipated-jack-white-concerts",
+      "url": "https://texxandthecity.com/2026/12/tatum-tides-celebrates-african-identity-and-conservation-in-new-music-video/?utm_source=rss&utm_medium=rss&utm_campaign=tatum-tides-celebrates-african-identity-and-conservation-in-new-music-video",
       "paywalled": false
-    },
-    {
-      "name": "Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nczNVNWdKbTJVd3JwcnlzMTRGREFsS283RkFmcmZETHdIN2N1Y3Jtb2FESTRQTXEtcTZjUDYtZGx2RXQ0WXhXdlNlMks0X2d2aUIwQUE0TDlpVWV4RXFnTHNjbVdJMXVMOUswbklXLVk?oc=5",
-      "paywalled": true
     }
   ]
 }

@@ -3,59 +3,48 @@
   "country": "Australia",
   "continent": "Oceanía",
   "flag": "🇦🇺",
-  "updated_at": "2026-11-30T10:55:15.295Z",
-  "edition_week": "2026-W49",
-  "intro": "El debate sobre la economía del arte indígena, el impacto de Marvel Stadium y las nuevas políticas de programación en la televisión pública marcan la agenda cultural australiana.",
+  "updated_at": "2026-12-08T17:07:16.556Z",
+  "edition_week": "2026-W50",
+  "intro": "La agenda australiana de la semana trae el desembarco escénico de Skydance en la televisión y los debates literarios de Overland.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Melbourne_yarra_twilight.jpg/1280px-Melbourne_yarra_twilight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Panorámica de Melbourne, epicentro de la escena musical y cultural en Australia.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "La Ópera de Sídney, epicentro de la actividad cultural y escénica en Australia.",
     "credit": "Foto: Diliff · CC BY-SA 3.0"
   },
-  "cultural_pulse": "La discusión en torno a la economía de la creación de las **Primeras Naciones** sacude el panorama literario y ensayístico australiano. En la más reciente edición de la revista **[Overland](https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/)**, voces como la de **Hana Pera Aoake** cuestionan las estructuras de un mercado desregulado que prioriza el individualismo por encima de la colectividad comunitaria, mientras que **John Kinsella** propone la desoriginalidad como un método poético de resistencia política. Este análisis crítico sobre las formas de producción artística resuena en un momento en que las instituciones culturales del país reconfiguran sus prioridades de contenido.\n\nEn el terreno audiovisual, los cambios estructurales en los medios públicos cobran fuerza tras el anuncio de la dirección de la **[ABC](https://www.screenhub.com.au/news/article/abc-to-close-abc-entertains-and-boost-drama-comedy-and-kids-content-2711220/)** de cerrar el sello ABC Entertains para duplicar su apuesta por la ficción dramática, la comedia y los contenidos infantiles originales. Esta reasignación de recursos busca blindar la producción local frente a la homogenización de las plataformas de streaming y revitalizar el tejido narrativo australiano.\n\nLa música en vivo y los grandes recintos vuelven a estar bajo escrutinio tras el incidente registrado en el Marvel Stadium de Melbourne durante el concierto de **[Harry Styles](https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium)**. El hecho reabre debates sobre la seguridad en las estructuras arquitectónicas de los estadios masivos y la gestión de grandes multitudes en los circuitos de giras internacionales que visitan Oceanía cada temporada.",
+  "cultural_pulse": "El panorama cultural australiano se mueve entre la reconfiguración de sus pantallas y la agitación de sus páginas literarias más afiladas. La llegada de [Skydance](https://es.wikipedia.org/wiki/Skydance_Corporation) para producir series en el país marca un giro estratégico mientras el futuro de la cadena Network 10 sigue en la cuerda floja tras los movimientos de sus nuevos propietarios. Esta tensión industrial contrasta con la vitalidad analítica de publicaciones independientes que abordan los dilemas económicos y políticos de la creación contemporánea.\n\nEn el terreno de las letras y el pensamiento crítico, la vigesimosexta entrega de Overland consolida su peso específico al publicar a los galardonados de los prestigiosos premios de poesía [Judith Wright](https://es.wikipedia.org/wiki/Judith_Ezekiel) y el de relato corto **Neilma Sidney**. Lejos de la complacencia, el volumen incluye análisis incisivos sobre las contradicciones mercantiles del arte de las **Primeras Naciones** y reflexiones sobre la repetición como método poético y trinchera política. Este pulso demuestra que la escena cultural australiana prefiere debatir sus propias estructuras antes que refugiarse en fórmulas inanes.",
   "topics": [
     {
-      "category": "Música",
-      "title": "La infraestructura del directo y los recintos masivos",
-      "summary": "El accidente ocurrido en el concierto de **[Harry Styles](https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium)** en el Marvel Stadium de Melbourne expone los riesgos de seguridad en las estructuras de los grandes estadios durante las visitas de estrellas internacionales a Australia."
+      "category": "Televisión e Industria",
+      "title": "La incertidumbre y los nuevos pactos en la pantalla local",
+      "summary": "Mientras el estudio **Skydance** sella alianzas para rodar ficción guionizada en territorio australiano, la continuidad de la señal Network 10 se debate entre la venta inminente o una reestructuración profunda que altera el mapa audiovisual."
     },
     {
-      "category": "Televisión",
-      "title": "Reestructuración en la televisión pública australiana",
-      "summary": "La directiva de la **[ABC](https://www.screenhub.com.au/news/article/abc-to-close-abc-entertains-and-boost-drama-comedy-and-kids-content-2711220/)** implementa un giro estratégico con el cierre de ABC Entertains para destinar mayores presupuestos a la producción propia de dramas, comedias y contenidos infantiles de calidad."
-    },
-    {
-      "category": "Literatura",
-      "title": "Debates sobre economía y creación indígena",
-      "summary": "El número 260 de la revista **[Overland](https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/)** publica ensayos incisivos que cuestionan el individualismo en el mercado del arte de las Primeras Naciones y plantean nuevas vías de resistencia poética."
+      "category": "Literatura y Ensayo",
+      "title": "Nuevas voces y debates críticos en Overland",
+      "summary": "El reciente número doble de la revista Overland reúne los textos premiados de los galardones Judith Wright y Neilma Sidney, poniendo el foco en los dilemas comerciales que enfrentan los artistas indígenas en un mercado regulado por el individualismo."
     }
   ],
   "recommendation": {
-    "type": "Movimiento",
-    "title": "Overland Issue 260",
-    "creator": "Varios autores",
-    "context": "Una inmersión fundamental en los debates poéticos, políticos y económicos del arte indígena actual en Australia.",
-    "url": "https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/HarryStylesWembley170623_%2814_of_93%29_%2852982076132%29_%28cropped%29.jpg/960px-HarryStylesWembley170623_%2814_of_93%29_%2852982076132%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Harry Styles en directo, cuyo concierto reciente en Melbourne generó un intenso debate sobre seguridad en estadios.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "type": "Libro",
+    "title": "Issue 260",
+    "creator": "Overland Literary Journal",
+    "context": "Una inmersión fundamental en la poesía y el ensayo crítico australiano actual.",
+    "url": "https://overland.org.au/2026/12/when-a-place-is-no-longer-a-home-how-repeated-displacement-is-affecting-the-people-of-gaza/"
   },
   "sources": [
     {
       "name": "Overland literary journal",
-      "url": "https://overland.org.au/2026/11/for-your-freedom-and-ours-reclaiming-the-bunds-political-tradition/",
+      "url": "https://overland.org.au/2026/12/when-a-place-is-no-longer-a-home-how-repeated-displacement-is-affecting-the-people-of-gaza/",
       "paywalled": false
     },
     {
       "name": "ScreenHub Australia",
-      "url": "https://www.screenhub.com.au/news/article/abc-to-close-abc-entertains-and-boost-drama-comedy-and-kids-content-2711220/",
+      "url": "https://www.screenhub.com.au/news/industry-news/skydance-signs-deal-to-make-australian-tv-series-while-network-10s-future-hangs-in-the-balance-2711515/",
       "paywalled": false
     },
     {
-      "name": "The Guardian Australia Culture",
-      "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+      "name": "ScreenHub Australia",
+      "url": "https://www.screenhub.com.au/news/news/golden-globes-2027-nominations-the-full-list-plus-where-to-watch-in-australia-2711522/",
       "paywalled": false
     }
   ]
