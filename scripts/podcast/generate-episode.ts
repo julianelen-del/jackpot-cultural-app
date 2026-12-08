@@ -6,7 +6,8 @@ import { GoogleGenAI } from "@google/genai";
 import "dotenv/config";
 import satori from "satori";
 import sharp from "sharp";
-import { CountryEditionSchema, type Continent, type CountryEdition, type CountrySourceConfig } from "../../src/lib/schema";
+import { CountryEditionSchema, type CountryEdition, type CountrySourceConfig } from "../../src/lib/schema";
+import { generateCountryEdition, getCurrentIsoWeek } from "../weekly-update/generate-edition";
 
 const SOURCES_PATH = path.join(process.cwd(), "content", "sources.json");
 const COUNTRIES_DIR = path.join(process.cwd(), "content", "countries");
@@ -153,7 +154,7 @@ function getAudioDurationSec(filePath: string): number {
   return Number.isFinite(val) ? val : 0;
 }
 
-function loadEditions(): CountryEdition[] {
+function loadConfigsAndEditions(): { configs: CountrySourceConfig[]; editions: CountryEdition[] } {
   const configs = JSON.parse(fs.readFileSync(SOURCES_PATH, "utf-8")) as CountrySourceConfig[];
   const editions: CountryEdition[] = [];
   for (const cfg of configs) {
@@ -166,13 +167,13 @@ function loadEditions(): CountryEdition[] {
       // Ignorar archivo corrupto
     }
   }
-  return editions;
+  return { configs, editions };
 }
 
 function pickLatestWeek(editions: CountryEdition[]): string {
   const counts = new Map<string, number>();
   for (const ed of editions) counts.set(ed.edition_week, (counts.get(ed.edition_week) || 0) + 1);
-  return Array.from(counts.entries()).sort((a, b) => b[0].localeCompare(a[0]))[0]?.[0] || "2026-W01";
+  return Array.from(counts.entries()).sort((a, b) => b[0].localeCompare(a[0]))[0]?.[0] || getCurrentIsoWeek();
 }
 
 function resolveEditionKeyFromArgentinaDay(): string {
@@ -208,6 +209,48 @@ function selectEditionCountries(editions: CountryEdition[], latestWeek: string, 
   if (single) return { selected: [single], label: single.country, isWorldRoundup: false };
 
   return { selected: editions.slice(0, 1), label: editions[0]?.country || "Mundo", isWorldRoundup: false };
+}
+
+async function ensureFreshCountryEditions(
+  ai: GoogleGenAI,
+  selected: CountryEdition[],
+  configs: CountrySourceConfig[],
+  targetWeek: string
+): Promise<CountryEdition[]> {
+  const cfgMap = new Map(configs.map((c) => [c.slug, c]));
+  const updated: CountryEdition[] = [];
+
+  for (const ed of selected) {
+    if (ed.edition_week >= targetWeek) {
+      updated.push(ed);
+      continue;
+    }
+
+    const cfg = cfgMap.get(ed.slug);
+    if (!cfg) {
+      updated.push(ed);
+      continue;
+    }
+
+    console.log(
+      `  ↻ ${ed.country} estaba en ${ed.edition_week} (semana actual ${targetWeek}); actualizando texto antes de locutar...`
+    );
+    try {
+      const previousTopics = ed.topics.map((t) => t.title).filter(Boolean);
+      const fresh = await generateCountryEdition(ai, cfg, previousTopics);
+      const outPath = path.join(COUNTRIES_DIR, `${cfg.slug}.json`);
+      fs.writeFileSync(outPath, `${JSON.stringify(fresh, null, 2)}\n`, "utf-8");
+      console.log(`  ✓ ${ed.country} actualizado a ${fresh.edition_week}.`);
+      updated.push(fresh);
+    } catch (err) {
+      console.warn(
+        `  ⚠ No se pudo refrescar ${ed.country} (${err instanceof Error ? err.message : String(err)}); se usa la edición guardada.`
+      );
+      updated.push(ed);
+    }
+  }
+
+  return updated;
 }
 
 async function synthesizeSegmentToWav(ai: GoogleGenAI, speechText: string, voiceName: string, styleRole: "female-host" | "male-host", outWavPath: string, tmpDir: string, idx: number) {
@@ -728,7 +771,7 @@ async function main() {
   const onlyCard = args.includes("--only-card");
   const argEd = args.find((a) => a.startsWith("--edition=") || a.startsWith("--countries=") || a.startsWith("--country="))?.split("=")[1]?.trim();
 
-  const editions = loadEditions();
+  const { configs, editions } = loadConfigsAndEditions();
   if (editions.length === 0) throw new Error("No hay ediciones disponibles.");
 
   if (onlyCard) {
@@ -750,16 +793,23 @@ async function main() {
   if (!apiKey) throw new Error("Falta GEMINI_API_KEY en el entorno.");
 
   const editionKey = !argEd || argEd === "automatica_hoy" ? resolveEditionKeyFromArgentinaDay() : argEd;
-  const latestWeek = pickLatestWeek(editions);
-  const { selected, label, isWorldRoundup } = selectEditionCountries(editions, latestWeek, editionKey);
-  if (selected.length === 0) throw new Error("No se encontraron países válidos.");
+  const currentWeek = getCurrentIsoWeek();
+  const latestSavedWeek = pickLatestWeek(editions);
+  const targetWeek = currentWeek > latestSavedWeek ? currentWeek : latestSavedWeek;
 
-  console.log(`=== Generando episodio [${editionKey}] (${latestWeek}): ${selected.map((s) => s.country).join(", ")} ===`);
+  const initialPick = selectEditionCountries(editions, targetWeek, editionKey);
+  if (initialPick.selected.length === 0) throw new Error("No se encontraron países válidos.");
+
+  const ai = new GoogleGenAI({ apiKey });
+  const selected = await ensureFreshCountryEditions(ai, initialPick.selected, configs, targetWeek);
+  const { label, isWorldRoundup } = initialPick;
+  const episodeWeek = selected[0]?.edition_week || targetWeek;
+
+  console.log(`=== Generando episodio [${editionKey}] (${episodeWeek}): ${selected.map((s) => s.country).join(", ")} ===`);
   fs.mkdirSync(PODCAST_DIR, { recursive: true });
   fs.mkdirSync(AUDIO_ASSETS_DIR, { recursive: true });
   await ensurePodcastCover();
 
-  const ai = new GoogleGenAI({ apiKey });
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "jackpot-podcast-"));
 
   try {
@@ -841,7 +891,7 @@ async function main() {
     concatWavs(timelineWavs, voiceFullWav, tmpDir, "full");
 
     const voiceDuration = getAudioDurationSec(voiceFullWav);
-    const fileName = `episodio-${latestWeek}-${editionKey}.mp3`;
+    const fileName = `episodio-${episodeWeek}-${editionKey}.mp3`;
     const cardFileName = `podcast-${editionKey}.jpg`;
     const finalMp3Path = path.join(PODCAST_DIR, fileName);
 
@@ -871,10 +921,10 @@ async function main() {
       : selected[0].topics.slice(0, 3).map((t) => `${cleanPlainText(t.category)} — ${cleanPlainText(t.title)}`);
 
     const episode: EpisodeMeta = {
-      id: `jackpot-${latestWeek}-${editionKey}`,
+      id: `jackpot-${episodeWeek}-${editionKey}`,
       key: editionKey,
-      week: latestWeek,
-      title: `Jackpot Cultural · ${label} (${latestWeek})`,
+      week: episodeWeek,
+      title: `Jackpot Cultural · ${label} (${episodeWeek})`,
       subtitle: label,
       description: isWorldRoundup
         ? `Lo más destacado de la semana en ${selected.map((e) => e.country).join(", ")}.`

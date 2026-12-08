@@ -34,6 +34,8 @@ const MODEL_CHAIN = Array.from(
   ])
 );
 
+const GEMINI_TEXT_TIMEOUT_MS = 65000;
+
 let disableSearchForSession = false;
 const exhaustedModelsForSession = new Set<string>();
 
@@ -69,6 +71,7 @@ function isTransientOrQuotaError(msg: string): boolean {
     lower.includes("not found") ||
     lower.includes("fetch failed") ||
     lower.includes("timeout") ||
+    lower.includes("abort") ||
     lower.includes("econnreset") ||
     lower.includes("etimedout") ||
     lower.includes("socket") ||
@@ -87,6 +90,32 @@ function isDailyOrMissingModelError(msg: string): boolean {
   );
 }
 
+async function callGeminiWithTimeout(
+  ai: GoogleGenAI,
+  model: string,
+  contents: string,
+  config: Record<string, unknown>
+) {
+  const controller = new AbortController();
+  let timerId: ReturnType<typeof setTimeout> | undefined;
+  try {
+    const req = ai.models.generateContent({
+      model,
+      contents,
+      config: { ...config, abortSignal: controller.signal },
+    });
+    const timeout = new Promise<never>((_, reject) => {
+      timerId = setTimeout(() => {
+        controller.abort();
+        reject(new Error(`Timeout de ${GEMINI_TEXT_TIMEOUT_MS / 1000}s en ${model}`));
+      }, GEMINI_TEXT_TIMEOUT_MS);
+    });
+    return await Promise.race([req, timeout]);
+  } finally {
+    if (timerId) clearTimeout(timerId);
+  }
+}
+
 async function generateWithModelFallback(
   ai: GoogleGenAI,
   contents: string,
@@ -96,26 +125,18 @@ async function generateWithModelFallback(
     const searchModel =
       MODEL_CHAIN.find((m) => !exhaustedModelsForSession.has(m)) ||
       MODEL_CHAIN[0];
-    return await ai.models.generateContent({
-      model: searchModel,
-      contents,
-      config,
-    });
+    return await callGeminiWithTimeout(ai, searchModel, contents, config);
   }
 
   let lastErr: unknown;
-  const roundDelays = [2500, 6000, 0];
+  const roundDelays = [1500, 3500, 0];
 
   for (let round = 0; round < 3; round++) {
     for (const model of MODEL_CHAIN) {
       if (exhaustedModelsForSession.has(model)) continue;
 
       try {
-        return await ai.models.generateContent({
-          model,
-          contents,
-          config,
-        });
+        return await callGeminiWithTimeout(ai, model, contents, config);
       } catch (err) {
         lastErr = err;
         const msg = err instanceof Error ? err.message : String(err);
@@ -131,9 +152,9 @@ async function generateWithModelFallback(
           );
         } else {
           console.warn(
-            `  [Modelo] ${model} saturado o con corte de red. Saltando al siguiente...`
+            `  [Modelo] ${model} saturado o demorado. Saltando al siguiente...`
           );
-          await sleep(1200);
+          await sleep(800);
         }
       }
     }

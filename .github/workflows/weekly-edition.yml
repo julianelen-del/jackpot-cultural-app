@@ -2,8 +2,8 @@ name: Edición Semanal Automática
 
 on:
   schedule:
-    # Todos los lunes a las 09:00 UTC (06:00 hora Argentina, tras el reseteo diario de cuota)
-    - cron: "0 9 * * 1"
+    # Todos los lunes en minuto no pico (09:23 UTC = 06:23 hora Argentina)
+    - cron: "23 9 * * 1"
   workflow_dispatch:
     inputs:
       country_slug:
@@ -22,7 +22,7 @@ permissions:
 jobs:
   update-cultural-editions:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
 
     steps:
       - name: Descargar repositorio
@@ -42,7 +42,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -n "${{ inputs.country_slug }}" ]; then
-            npm run update-editions -- --country=${{ inputs.country_slug }}
+            npm run update-editions -- --country="${{ inputs.country_slug }}"
           else
             npm run update-editions
           fi
@@ -64,5 +64,6 @@ jobs:
             echo "Sin cambios nuevos esta semana."
           else
             git commit -m "chore: edición cultural semanal $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
             git push
           fi
