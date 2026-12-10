@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:09:27.732Z",
+  "generatedAt": "2026-12-10T01:08:48.600Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,215 @@
     }
   ],
   "blocks": [
+    {
+      "key": "estados-unidos",
+      "label": "Estados Unidos",
+      "flag": "🇺🇸",
+      "week": "2026-W50",
+      "isWorldRoundup": false,
+      "countries": [
+        "estados-unidos"
+      ],
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ariel_Pink_performs_at_Pioneer_Works_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "Sede de Pioneer Works en Red Hook, Brooklyn, escenario del polémico evento tecnológico denunciado por el medio Hell Gate.",
+      "episode": {
+        "id": "jackpot-2026-W50-estados-unidos",
+        "key": "estados-unidos",
+        "week": "2026-W50",
+        "title": "Jackpot Cultural · Estados Unidos (2026-W50)",
+        "subtitle": "Estados Unidos",
+        "description": "De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.",
+        "pubDate": "2026-12-10T01:03:12.664Z",
+        "fileName": "episodio-2026-W50-estados-unidos.mp3",
+        "cardFileName": "podcast-estados-unidos.jpg",
+        "bytes": 2843001,
+        "durationSec": 177.624263,
+        "countries": [
+          "estados-unidos"
+        ],
+        "headlines": [
+          "Música — Las sesiones directas de Makaya McCraven",
+          "Cine y Series — Damon Albarn compone para Luca Guadagnino",
+          "Debates artísticos — Tensión ética en Pioneer Works"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-estados-unidos",
+        "label": "Presentación · Música de Estados Unidos",
+        "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
+      },
+      "episodeTrack": {
+        "id": "ep-fallback-jackpot-2026-W50-estados-unidos",
+        "videoId": "RnatkV_92Bw",
+        "artist": "Big Thief",
+        "title": "Simulation Swarm",
+        "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
+        "channelName": "Big Thief",
+        "countrySlug": "estados-unidos",
+        "countryName": "Estados Unidos",
+        "countryFlag": "🇺🇸",
+        "role": "episode",
+        "isClassic": false,
+        "embedV3Verified": true,
+        "episodeContext": "2026-W50 · Selección de escena para Estados Unidos"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-estados-unidos-2026-W49-2",
+          "videoId": "GANKx7XQWbg",
+          "artist": "Liz Harris",
+          "title": "The way her hair falls",
+          "youtubeTitle": "The way her hair falls",
+          "channelName": "Liz Harris - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Liz Harris"
+        },
+        {
+          "id": "cat-estados-unidos-0",
+          "videoId": "w6T_X7MXg40",
+          "artist": "Talking Heads",
+          "title": "Born Under Punches",
+          "youtubeTitle": "Born Under Punches (The Heat Goes On) (2005 Remaster)",
+          "channelName": "Talking Heads - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-1",
+          "videoId": "49FB9hhoO6c",
+          "artist": "Pixies",
+          "title": "Where Is My Mind?",
+          "youtubeTitle": "Where Is My Mind?",
+          "channelName": "Pixies - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-2",
+          "videoId": "RxgCGd_Meu8",
+          "artist": "Muddy Waters",
+          "title": "Mannish Boy",
+          "youtubeTitle": "Mannish Boy",
+          "channelName": "Muddy Waters - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-3",
+          "videoId": "Ixrje2rXLMA",
+          "artist": "Dolly Parton",
+          "title": "Jolene",
+          "youtubeTitle": "Dolly Parton - Jolene (Official Audio)",
+          "channelName": "DollyPartonVEVO",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-5",
+          "videoId": "LdyabrdFMC8",
+          "artist": "Kamasi Washington",
+          "title": "Street Fighter Mas",
+          "youtubeTitle": "Kamasi Washington - Street Fighter Mas",
+          "channelName": "Kamasi Washington",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-6",
+          "videoId": "XEV4x7xEprw",
+          "artist": "Kendrick Lamar",
+          "title": "N95",
+          "youtubeTitle": "Kendrick Lamar - N95 (Official Audio)",
+          "channelName": "Kendrick Lamar",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-7",
+          "videoId": "T26PZXbClHk",
+          "artist": "JPEGMAFIA",
+          "title": "1539 N. Calvert",
+          "youtubeTitle": "1539 N. Calvert",
+          "channelName": "JPEGMAFIA - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-8",
+          "videoId": "F1XiABcV9uc",
+          "artist": "Yves Tumor",
+          "title": "Gospel For A New Century",
+          "youtubeTitle": "Gospel For A New Century",
+          "channelName": "Yves Tumor - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-10",
+          "videoId": "E7-jiktiwPg",
+          "artist": "Japanese Breakfast",
+          "title": "Be Sweet",
+          "youtubeTitle": "Japanese Breakfast - Be Sweet",
+          "channelName": "David Dean Burkhart",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-11",
+          "videoId": "MYr5MypHAhQ",
+          "artist": "Oneohtrix Point Never",
+          "title": "Long Road Home",
+          "youtubeTitle": "Oneohtrix Point Never - Long Road Home (Official Audio)",
+          "channelName": "Oneohtrix Point Never",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "argentina",
       "label": "Argentina",
@@ -88,20 +297,6 @@
           "role": "modern",
           "embedV3Verified": true,
           "episodeContext": "2026-W50 · En la edición: Patricio Rey"
-        },
-        {
-          "id": "rec-argentina-2026-W50-3",
-          "videoId": "hkij4LvACZ0",
-          "artist": "Babymetal",
-          "title": "BABYMETAL - メタり！！ (feat. Tom Morello) (OFFICIAL)",
-          "youtubeTitle": "BABYMETAL - メタり！！ (feat. Tom Morello) (OFFICIAL)",
-          "channelName": "BABYMETAL",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Babymetal"
         },
         {
           "id": "rec-argentina-2026-W49-0",
@@ -1593,214 +1788,6 @@
           "countrySlug": "francia",
           "countryName": "Francia",
           "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "estados-unidos",
-      "label": "Estados Unidos",
-      "flag": "🇺🇸",
-      "week": "2026-W48",
-      "isWorldRoundup": false,
-      "countries": [
-        "estados-unidos"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Deerhunter_-_Bradford_Cox%2C_Josh_Fauver%2C_Lockett_Pundt_-_LouFest_2011%2C_Forest_Park%2C_St._Louis_%282011-08-27_by_Ian_T._McFarland%29.jpg/1280px-Deerhunter_-_Bradford_Cox%2C_Josh_Fauver%2C_Lockett_Pundt_-_LouFest_2011%2C_Forest_Park%2C_St._Louis_%282011-08-27_by_Ian_T._McFarland%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Bradford Cox regresa con Thanatos, su primer álbum solista como Atlas Sound en quince años.",
-      "episode": {
-        "id": "jackpot-2026-W48-estados-unidos",
-        "key": "estados-unidos",
-        "week": "2026-W48",
-        "title": "Jackpot Cultural · Estados Unidos (2026-W48)",
-        "subtitle": "Estados Unidos",
-        "description": "Armand Hammer edita Snakes & Ladders, Bob Dylan abre su archivo de 1976 y Annie Proulx reúne sus cuentos mientras el Whitney desata debate por un De Kooning.",
-        "pubDate": "2026-11-25T11:26:28.893Z",
-        "fileName": "episodio-2026-W48-estados-unidos.mp3",
-        "cardFileName": "podcast-estados-unidos.jpg",
-        "bytes": 3439847,
-        "durationSec": 214.934898,
-        "countries": [
-          "estados-unidos"
-        ],
-        "headlines": [
-          "Música — Armand Hammer y el archivo de Bob Dylan",
-          "Festivales y giras — Interpol en Los Ángeles y la curaduría de Hayley Williams",
-          "Libros — Annie Proulx vuelve al relato corto"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-estados-unidos",
-        "label": "Presentación · Música de Estados Unidos",
-        "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-estados-unidos-2026-W49-2",
-        "videoId": "GANKx7XQWbg",
-        "artist": "Liz Harris",
-        "title": "The way her hair falls",
-        "youtubeTitle": "The way her hair falls",
-        "channelName": "Liz Harris - Topic",
-        "countrySlug": "estados-unidos",
-        "countryName": "Estados Unidos",
-        "countryFlag": "🇺🇸",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W49 · En la edición: Liz Harris"
-      },
-      "countryTracks": [
-        {
-          "id": "cat-estados-unidos-0",
-          "videoId": "w6T_X7MXg40",
-          "artist": "Talking Heads",
-          "title": "Born Under Punches",
-          "youtubeTitle": "Born Under Punches (The Heat Goes On) (2005 Remaster)",
-          "channelName": "Talking Heads - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-1",
-          "videoId": "49FB9hhoO6c",
-          "artist": "Pixies",
-          "title": "Where Is My Mind?",
-          "youtubeTitle": "Where Is My Mind?",
-          "channelName": "Pixies - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-2",
-          "videoId": "RxgCGd_Meu8",
-          "artist": "Muddy Waters",
-          "title": "Mannish Boy",
-          "youtubeTitle": "Mannish Boy",
-          "channelName": "Muddy Waters - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-3",
-          "videoId": "Ixrje2rXLMA",
-          "artist": "Dolly Parton",
-          "title": "Jolene",
-          "youtubeTitle": "Dolly Parton - Jolene (Official Audio)",
-          "channelName": "DollyPartonVEVO",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-4",
-          "videoId": "RnatkV_92Bw",
-          "artist": "Big Thief",
-          "title": "Simulation Swarm",
-          "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
-          "channelName": "Big Thief",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-5",
-          "videoId": "LdyabrdFMC8",
-          "artist": "Kamasi Washington",
-          "title": "Street Fighter Mas",
-          "youtubeTitle": "Kamasi Washington - Street Fighter Mas",
-          "channelName": "Kamasi Washington",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-6",
-          "videoId": "XEV4x7xEprw",
-          "artist": "Kendrick Lamar",
-          "title": "N95",
-          "youtubeTitle": "Kendrick Lamar - N95 (Official Audio)",
-          "channelName": "Kendrick Lamar",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-7",
-          "videoId": "T26PZXbClHk",
-          "artist": "JPEGMAFIA",
-          "title": "1539 N. Calvert",
-          "youtubeTitle": "1539 N. Calvert",
-          "channelName": "JPEGMAFIA - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-8",
-          "videoId": "F1XiABcV9uc",
-          "artist": "Yves Tumor",
-          "title": "Gospel For A New Century",
-          "youtubeTitle": "Gospel For A New Century",
-          "channelName": "Yves Tumor - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-10",
-          "videoId": "E7-jiktiwPg",
-          "artist": "Japanese Breakfast",
-          "title": "Be Sweet",
-          "youtubeTitle": "Japanese Breakfast - Be Sweet",
-          "channelName": "David Dean Burkhart",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-11",
-          "videoId": "MYr5MypHAhQ",
-          "artist": "Oneohtrix Point Never",
-          "title": "Long Road Home",
-          "youtubeTitle": "Oneohtrix Point Never - Long Road Home (Official Audio)",
-          "channelName": "Oneohtrix Point Never",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -4538,6 +4525,20 @@
       "episodeTrack": null,
       "countryTracks": [
         {
+          "id": "cat-japon-0",
+          "videoId": "i8EjK2TrM9c",
+          "artist": "Yellow Magic Orchestra",
+          "title": "Behind the Mask",
+          "youtubeTitle": "Yellow Magic Orchestra – Computer Game “Theme From The Circus“ (Official Music Video)",
+          "channelName": "ALFA MUSIC YouTube Channel",
+          "countrySlug": "japon",
+          "countryName": "Japón",
+          "countryFlag": "🇯🇵",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
           "id": "cat-japon-1",
           "videoId": "1OZDaRhHHyM",
           "artist": "Ryuichi Sakamoto",
@@ -5237,6 +5238,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W50-estados-unidos",
+      "key": "estados-unidos",
+      "week": "2026-W50",
+      "title": "Jackpot Cultural · Estados Unidos (2026-W50)",
+      "subtitle": "Estados Unidos",
+      "description": "De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.",
+      "pubDate": "2026-12-10T01:03:12.664Z",
+      "fileName": "episodio-2026-W50-estados-unidos.mp3",
+      "cardFileName": "podcast-estados-unidos.jpg",
+      "bytes": 2843001,
+      "durationSec": 177.624263,
+      "countries": [
+        "estados-unidos"
+      ],
+      "headlines": [
+        "Música — Las sesiones directas de Makaya McCraven",
+        "Cine y Series — Damon Albarn compone para Luca Guadagnino",
+        "Debates artísticos — Tensión ética en Pioneer Works"
+      ]
+    },
+    {
       "id": "jackpot-2026-W49-argentina",
       "key": "argentina",
       "week": "2026-W49",
@@ -5511,27 +5533,6 @@
         "Polonia: Camerimage premia a Fatherland",
         "Islandia: La mutación de los directos",
         "Japón: El regreso de Tetsuya Tsutsui con Ortrans"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W47-alemania",
-      "key": "alemania",
-      "week": "2026-W47",
-      "title": "Jackpot Cultural · Alemania (2026-W47)",
-      "subtitle": "Alemania",
-      "description": "El cine alemán cruza la adaptación literaria con la crudeza contemporánea mientras la escena musical celebra nuevos debuts y debates de programación.",
-      "pubDate": "2026-11-21T13:58:06.086Z",
-      "fileName": "episodio-2026-W47-alemania.mp3",
-      "cardFileName": "podcast-alemania.jpg",
-      "bytes": 3323654,
-      "durationSec": 207.658866,
-      "countries": [
-        "alemania"
-      ],
-      "headlines": [
-        "Cine y Series — De la página a la pantalla alemana",
-        "Música y Rock — Nuevas coordenadas del indie local",
-        "Teatro y Espectáculos — El retorno del rock de estadios a Stuttgart"
       ]
     }
   ],
@@ -8770,6 +8771,20 @@
     ],
     "japon": [
       {
+        "id": "cat-japon-0",
+        "videoId": "i8EjK2TrM9c",
+        "artist": "Yellow Magic Orchestra",
+        "title": "Behind the Mask",
+        "youtubeTitle": "Yellow Magic Orchestra – Computer Game “Theme From The Circus“ (Official Music Video)",
+        "channelName": "ALFA MUSIC YouTube Channel",
+        "countrySlug": "japon",
+        "countryName": "Japón",
+        "countryFlag": "🇯🇵",
+        "role": "classic",
+        "isClassic": true,
+        "embedV3Verified": true
+      },
+      {
         "id": "cat-japon-1",
         "videoId": "1OZDaRhHHyM",
         "artist": "Ryuichi Sakamoto",
@@ -9960,20 +9975,6 @@
         "role": "modern",
         "embedV3Verified": true,
         "episodeContext": "2026-W50 · En la edición: Patricio Rey"
-      },
-      {
-        "id": "rec-argentina-2026-W50-3",
-        "videoId": "hkij4LvACZ0",
-        "artist": "Babymetal",
-        "title": "BABYMETAL - メタり！！ (feat. Tom Morello) (OFFICIAL)",
-        "youtubeTitle": "BABYMETAL - メタり！！ (feat. Tom Morello) (OFFICIAL)",
-        "channelName": "BABYMETAL",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "role": "modern",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Babymetal"
       },
       {
         "id": "rec-argentina-2026-W49-0",

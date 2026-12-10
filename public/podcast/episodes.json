@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W50-estados-unidos",
+    "key": "estados-unidos",
+    "week": "2026-W50",
+    "title": "Jackpot Cultural · Estados Unidos (2026-W50)",
+    "subtitle": "Estados Unidos",
+    "description": "De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.",
+    "pubDate": "2026-12-10T01:03:12.664Z",
+    "fileName": "episodio-2026-W50-estados-unidos.mp3",
+    "cardFileName": "podcast-estados-unidos.jpg",
+    "bytes": 2843001,
+    "durationSec": 177.624263,
+    "countries": [
+      "estados-unidos"
+    ],
+    "headlines": [
+      "Música — Las sesiones directas de Makaya McCraven",
+      "Cine y Series — Damon Albarn compone para Luca Guadagnino",
+      "Debates artísticos — Tensión ética en Pioneer Works"
+    ]
+  },
+  {
     "id": "jackpot-2026-W49-argentina",
     "key": "argentina",
     "week": "2026-W49",
@@ -274,27 +295,6 @@
       "Polonia: Camerimage premia a Fatherland",
       "Islandia: La mutación de los directos",
       "Japón: El regreso de Tetsuya Tsutsui con Ortrans"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W47-alemania",
-    "key": "alemania",
-    "week": "2026-W47",
-    "title": "Jackpot Cultural · Alemania (2026-W47)",
-    "subtitle": "Alemania",
-    "description": "El cine alemán cruza la adaptación literaria con la crudeza contemporánea mientras la escena musical celebra nuevos debuts y debates de programación.",
-    "pubDate": "2026-11-21T13:58:06.086Z",
-    "fileName": "episodio-2026-W47-alemania.mp3",
-    "cardFileName": "podcast-alemania.jpg",
-    "bytes": 3323654,
-    "durationSec": 207.658866,
-    "countries": [
-      "alemania"
-    ],
-    "headlines": [
-      "Cine y Series — De la página a la pantalla alemana",
-      "Música y Rock — Nuevas coordenadas del indie local",
-      "Teatro y Espectáculos — El retorno del rock de estadios a Stuttgart"
     ]
   }
 ]

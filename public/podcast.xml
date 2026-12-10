@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Estados Unidos (2026-W50)</title>
+      <description>De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.</description>
+      <pubDate>Thu, 10 Dec 2026 01:03:12 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W50-estados-unidos</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W50-estados-unidos.mp3" length="2843001" type="audio/mpeg" />
+      <itunes:duration>02:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Argentina (2026-W49)</title>
       <description>El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.</description>
       <pubDate>Mon, 07 Dec 2026 23:57:16 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W47-resto-del-mundo</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W47-resto-del-mundo.mp3" length="8302384" type="audio/mpeg" />
       <itunes:duration>08:39</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Alemania (2026-W47)</title>
-      <description>El cine alemán cruza la adaptación literaria con la crudeza contemporánea mientras la escena musical celebra nuevos debuts y debates de programación.</description>
-      <pubDate>Sat, 21 Nov 2026 13:58:06 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W47-alemania</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W47-alemania.mp3" length="3323654" type="audio/mpeg" />
-      <itunes:duration>03:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
