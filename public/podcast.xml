@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Reino Unido (2026-W50)</title>
+      <description>El adiós definitivo del festival TRNSMT en Glasgow, la muestra Magic and Mess en Londres y el musical Fourteen Again marcan la semana cultural británica.</description>
+      <pubDate>Fri, 11 Dec 2026 03:37:46 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W50-reino-unido</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W50-reino-unido.mp3" length="3502958" type="audio/mpeg" />
+      <itunes:duration>03:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Estados Unidos (2026-W50)</title>
       <description>De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.</description>
       <pubDate>Thu, 10 Dec 2026 01:03:12 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W48-argentina</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-argentina.mp3" length="2584284" type="audio/mpeg" />
       <itunes:duration>02:41</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Resto del mundo (2026-W47)</title>
-      <description>Lo más destacado de la semana en Polonia, Islandia, Japón.</description>
-      <pubDate>Sun, 22 Nov 2026 13:58:52 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W47-resto-del-mundo</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W47-resto-del-mundo.mp3" length="8302384" type="audio/mpeg" />
-      <itunes:duration>08:39</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
