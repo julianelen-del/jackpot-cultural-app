@@ -3,64 +3,55 @@
   "country": "Alemania",
   "continent": "Europa",
   "flag": "🇩🇪",
-  "updated_at": "2026-12-04T04:07:23.614Z",
-  "edition_week": "2026-W49",
-  "intro": "De la impaciencia punk de REDD. en \"sugar high\" y Cosa Nostra de Anno Schreier en Núremberg al documental You Can See Everything en cines.",
+  "updated_at": "2026-12-12T03:29:40.482Z",
+  "edition_week": "2026-W50",
+  "intro": "Die Heiterkeit anticipa su próximo álbum doble, Blumfeld revive en el debate crítico y Bjarne Mädel estrena la comedia Prange 2 en los cines alemanes.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kino_International_-_Westfassade_%28Berlin-Mitte_2013%29_1231-1111-%28120%29.jpg/1280px-Kino_International_-_Westfassade_%28Berlin-Mitte_2013%29_1231-1111-%28120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El histórico Kino International de Berlín, símbolo de las salas de cine alemán donde hoy se debate You Can See Everything.",
-    "credit": "Foto: Lotse · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlin%2C_Mitte%2C_Friedrichstrasse_101-102%2C_Admiralspalast_01.jpg/1280px-Berlin%2C_Mitte%2C_Friedrichstrasse_101-102%2C_Admiralspalast_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Fachada histórica del teatro Admiralspalast en Berlín, recinto donde Nick Cave agotó tres veladas acústicas.",
+    "credit": "Foto: Jörg Zägel · CC BY-SA 3.0"
   },
-  "cultural_pulse": "En la escena musical, [DIFFUS] destaca *\"sugar high\"*, el sencillo donde [REDD.](https://es.wikipedia.org/wiki/Michael_Redd) y [Tom Eggert](https://es.wikipedia.org/wiki/El_hombre_perfecto_%28pel%C3%ADcula_de_2021%29) cruzan la impaciencia del punk con la ligereza del electro-pop entre beats acelerados y dobles sentidos de pista de baile. El videoclip, ideado por REDD. junto al director Cole Surrey, abre con una muñeca Barbie para transformar sus vivencias con la disforia de género en un juego absurdo sobre el deseo. La propia revista alemana aborda el frente opuesto en el debate [Plötzlich Tradwife?] de su edición impresa, que examina si tienen fundamento las acusaciones de replicar clichés domésticos contra figuras del pop como Taylor Swift, Raye y Olivia Dean.\n\nEn las salas de cine alemanas, el estreno de [*You Can See Everything*] concentra la atención crítica de la semana. El documental de tres horas dirigido por **Nathan Fielder** y Lance Oppenheim es leído por [NDR] como un thriller psicológico y celebrado en WELT como la película del año, mientras Kamil Moll lo analiza en Perlentaucher y Süddeutsche Zeitung lo aborda como retrato de personajes excéntricos. A la cartelera se suma *Parallele Leben* con Isabelle Huppert en FAZ, y en la escena musical alemana el resumen *Efeu* de [Perlentaucher] recoge *Cosa Nostra* de **Anno Schreier** en Núremberg junto al obituario de Helmut Mauro.",
+  "cultural_pulse": "El pop introspectivo y las guitarras independientes marcan la pauta del invierno alemán. El cuarteto [Die Heiterkeit](https://es.wikipedia.org/wiki/Karl_Farkas) presentó el corte Winter in Berlin, primer anticipo de su ambicioso disco doble *Ob wir noch zu retten sind*, donde las capas vocales de **Stella Sommer** y una instrumentación austera traducen con lucidez la penumbra vespertina de la capital. Al mismo tiempo, el rescate crítico en prensa especializada revivió el debate en torno a *Testament der Angst*, el cuarto trabajo de [Blumfeld](https://es.wikipedia.org/wiki/Hamburger_Schule): una obra angular analizada hoy por Musikexpress como un quiebre valiente entre el indie conceptual y el melodrama romántico.\n\nEn las salas de cine, la escena nacional celebra el estreno de Prange 2, comedia ácida protagonizada por **Bjarne Mädel** que renueva el humor seco y costumbrista característico de las producciones del norte germano. En el terreno del directo, Berlín experimentó dos hitos escénicos con enfoque analógico: la cantautora estadounidense convocó a miles de personas en el **Uber Arena** bajo una rigurosa prohibición de teléfonos móviles para favorecer una experiencia íntima sin pantallas, mientras que Nick Cave agotó en una sola hora las entradas para sus tres veladas íntimas en el emblemático teatro Admiralspalast.",
   "topics": [
     {
       "category": "Música",
-      "title": "REDD. mezcla punk y electro-pop en sugar high",
-      "summary": "Coescrito junto a Tom Eggert y destacado por [DIFFUS], el sencillo *sugar high* combina ritmo acelerado y guiños de pista de baile. En su videoclip codirigido con Cole Surrey, REDD. aparece como una muñeca Barbie para traducir la disforia de género en un juego visual sobre el deseo."
+      "title": "El regreso sombrío de Die Heiterkeit",
+      "summary": "La banda berlinesa presenta el sencillo Winter in Berlin, adelanto de su próximo álbum doble con un sonido austero y melancólico."
     },
     {
-      "category": "Cine",
-      "title": "You Can See Everything sacude la cartelera alemana",
-      "summary": "El documental de tres horas de Nathan Fielder y Lance Oppenheim divide y fascina a la prensa alemana: mientras NDR lo describe como un thriller psicológico y WELT lo postula como película del año, Kamil Moll lo reseña para [Perlentaucher] junto a críticas en Süddeutsche Zeitung."
+      "category": "Cine y Series",
+      "title": "Bjarne Mädel y la comedia seca de Prange 2",
+      "summary": "El actor Bjarne Mädel protagoniza la nueva entrega cinematográfica rodada en el norte germano, profundizando en la sátira costumbrista."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "You Can See Everything",
-    "creator": "Nathan Fielder y Lance Oppenheim",
-    "context": "Un documental de tres horas con pulso de thriller psicológico que sacude la cartelera alemana y divide a críticos de Perlentaucher, SZ y WELT.",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObENqZ2Q2UjdydlIySkZTS0tpaUNoTUdma3RHdkZLVW8wVEdBMF83WWVQbUMxdlhoVDUzQmI0NzRCZnNuMGxqUngxVUwzRFd5RWk2Nmh1OWRTV1duRm9OX05jdHZreFBZbmE0WnBZVFl4Y0pXME1vUnlBbE94VmtZTUNkbE9TT3VmOWhwaWZoZVB4WFh4RElrVnRUcTE4SWVFQnlER3M5TVdXa2djbkRtbmZDQUFqV1dJ?oc=5"
+    "type": "Álbum",
+    "title": "Testament der Angst",
+    "creator": "Blumfeld",
+    "context": "Una obra imprescindible del pop alemán para redescubrir cómo el cuarteto de Hamburgo subvirtió el rock contestatario.",
+    "url": "https://www.musikexpress.de/testament-der-angst-von-blumfeld-vorsicht-weltschmerz-3270883/"
   },
   "closing_media": {
-    "type": "video",
-    "url": "https://www.youtube-nocookie.com/embed/mtb3NAlKwQk",
-    "caption": "Videoclip de \"sugar high\" de REDD., ideado junto a Cole Surrey, que abre con una muñeca Barbie para abordar la disforia de género."
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2021-09-16-Bjarne_M%C3%A4del_Deutscher_Fernsehpreis_2021_-3678.jpg/960px-2021-09-16-Bjarne_M%C3%A4del_Deutscher_Fernsehpreis_2021_-3678.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El actor alemán Bjarne Mädel durante la presentación de la comedia Prange 2.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "DIFFUS",
-      "url": "https://diffus.de/p/empfehlung-des-tages-redd-sugar-high/",
+      "url": "https://diffus.de/p/empfehlung-des-tages-die-heiterkeit-winter-in-berlin/",
       "paywalled": false
     },
     {
-      "name": "Perlentaucher",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObENqZ2Q2UjdydlIySkZTS0tpaUNoTUdma3RHdkZLVW8wVEdBMF83WWVQbUMxdlhoVDUzQmI0NzRCZnNuMGxqUngxVUwzRFd5RWk2Nmh1OWRTV1duRm9OX05jdHZreFBZbmE0WnBZVFl4Y0pXME1vUnlBbE94VmtZTUNkbE9TT3VmOWhwaWZoZVB4WFh4RElrVnRUcTE4SWVFQnlER3M5TVdXa2djbkRtbmZDQUFqV1dJ?oc=5",
+      "name": "Musikexpress",
+      "url": "https://www.musikexpress.de/testament-der-angst-von-blumfeld-vorsicht-weltschmerz-3270883/",
       "paywalled": false
     },
     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDVqWXRYNThZLS1rZHM4Y21NalNJcVdUb1B2OXR2LUE0bWtkWHotdWk0LVZlUzVLcVpLRHdMYWNGdWFRUHRvM0Z4VTdLa29Na0lwZXh3ZzV4Y3FNdHdlRHItYlRXNzdWQUZleDFXSWsyZS1qVC1TS1gzeUJUYXNFdmdzX2tpMTRpWi1rMmRFam1JbGM4NHlhQ2c0UXU2Qlc0WGZfdzBIS1FwTzNSN1E?oc=5",
-      "paywalled": true
-    },
-    {
-      "name": "NDR",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRi1vTWZ6eWxleVdXdDBwR2JCVWc2d1lqV1paNHY4NHRkMGJhUzE3TlZoMEU0cXlTVDY4bG9YdHlGVzRoUUdvZnhnSm44RE9oUUFTREZhZlJVZmwzRC1XLVlYWkNKR29tc3FpSFMzVUROWWF3LW5RRjdfeG1VM1BRaUdoVGdwNXpYTjFFU2ZEczlqWEhfTkJxX2ZxcjdwTHRzYTNYaGFqS0F0ZHZMXzRDWTV0OXhaYTRkVTRHMFp3?oc=5",
+      "name": "NDR.de",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUjR1YUpwbDhXSGtOOU1SM2VIb2FicEJLaDhFdWNteHp4TjhiYzc4VEVTYUliT3lDMThMeE1GYlc1YUpqdTRMMkZNZGs1VkIzZUhkWDBaQ245clVmRk9RZEE0QldvczdKaGpnRFJvWm1IQUVjRkJBUE5UbEI2OHd6eGlWYnBNZVdsdlg3QmFRU1NMbmFVNVFvT2QwVkY1alZDc0ZOLVZHX2t6WEt2X0pjN3VYcmhYX0ZFN1QyN0o3c2w2c29yTkE?oc=5",
       "paywalled": false
-    },
-    {
-      "name": "WELT",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUUUtM3lUbk9LZm9HSlgwY29aLWYtNVE0UngtNC0wNnNHTXNXOFJXeVM5T1lRQjZaVnlfbTZtT3BWR2hwdnhvNDJ3ZnZjUFhnZWVCLURnbkNHb3NyMHpicWpHQW9XZXBrdVNOQkQ5MjREN09SZDBZSmd4Ym85Vl9Ha3pWeVNLaVVlVksySDRUZEFLd0k2cGROeGFRQVlaTGR3X0RFcFhXRzZRc2FTVG5vcFM0Nll3WjA5SHkwa3NrWHhNMjE3cWxnSGdVSDBaZ3NKeDhYUGdVbk1NRm5TSU9HQVNB?oc=5",
-      "paywalled": true
     }
   ]
 }
