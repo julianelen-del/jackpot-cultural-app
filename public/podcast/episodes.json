@@ -1,5 +1,28 @@
 [
   {
+    "id": "jackpot-2026-W50-resto-del-mundo",
+    "key": "resto-del-mundo",
+    "week": "2026-W50",
+    "title": "Jackpot Cultural · Resto del mundo (2026-W50)",
+    "subtitle": "Resto del mundo",
+    "description": "Lo más destacado de la semana en Irlanda, España, Bélgica.",
+    "pubDate": "2026-12-13T05:18:56.082Z",
+    "fileName": "episodio-2026-W50-resto-del-mundo.mp3",
+    "cardFileName": "podcast-resto-del-mundo.jpg",
+    "bytes": 6905564,
+    "durationSec": 431.537324,
+    "countries": [
+      "irlanda",
+      "espana",
+      "belgica"
+    ],
+    "headlines": [
+      "Irlanda: El metal folclórico de The Scratch y el homenaje a Shane MacGowan",
+      "España: El pop lo-fi de PRENDA",
+      "Bélgica: El Dour Festival destapa sus primeros nombres para 2027"
+    ]
+  },
+  {
     "id": "jackpot-2026-W50-alemania",
     "key": "alemania",
     "week": "2026-W50",
@@ -271,27 +294,6 @@
       "Música — Armand Hammer y el archivo de Bob Dylan",
       "Festivales y giras — Interpol en Los Ángeles y la curaduría de Hayley Williams",
       "Libros — Annie Proulx vuelve al relato corto"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W48-brasil",
-    "key": "brasil",
-    "week": "2026-W48",
-    "title": "Jackpot Cultural · Brasil (2026-W48)",
-    "subtitle": "Brasil",
-    "description": "La biografía de Tuca por Renato Gonçalves, el sencillo \"Mulher de Areia\" con Vânia Bastos y el paso de \"Jim Queen\" por Mix Brasil marcan la agenda.",
-    "pubDate": "2026-11-24T11:20:51.078Z",
-    "fileName": "episodio-2026-W48-brasil.mp3",
-    "cardFileName": "podcast-brasil.jpg",
-    "bytes": 3855298,
-    "durationSec": 240.894898,
-    "countries": [
-      "brasil"
-    ],
-    "headlines": [
-      "Música — Chris Isaak en São Paulo y Vânia Bastos en \"Mulher de Areia\"",
-      "Libros — La biografía de Tuca y la prehistoria según Jeovanna Vieira",
-      "Cine — \"Jim Queen\" en Mix Brasil, 20.º FOR RAINBOW y García-Pelayo en Porto Alegre"
     ]
   }
 ]

@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Resto del mundo (2026-W50)</title>
+      <description>Lo más destacado de la semana en Irlanda, España, Bélgica.</description>
+      <pubDate>Sun, 13 Dec 2026 05:18:56 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W50-resto-del-mundo</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W50-resto-del-mundo.mp3" length="6905564" type="audio/mpeg" />
+      <itunes:duration>07:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Alemania (2026-W50)</title>
       <description>Die Heiterkeit anticipa su próximo álbum doble, Blumfeld revive en el debate crítico y Bjarne Mädel estrena la comedia Prange 2 en los cines alemanes.</description>
       <pubDate>Sat, 12 Dec 2026 03:34:35 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W48-estados-unidos</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-estados-unidos.mp3" length="3439847" type="audio/mpeg" />
       <itunes:duration>03:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Brasil (2026-W48)</title>
-      <description>La biografía de Tuca por Renato Gonçalves, el sencillo &quot;Mulher de Areia&quot; con Vânia Bastos y el paso de &quot;Jim Queen&quot; por Mix Brasil marcan la agenda.</description>
-      <pubDate>Tue, 24 Nov 2026 11:20:51 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W48-brasil</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-brasil.mp3" length="3855298" type="audio/mpeg" />
-      <itunes:duration>04:01</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
