@@ -183,7 +183,6 @@ function ytThumbUrl(videoId: string): string {
   return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
 }
 
-// Orden musical fijo: [Clásico] -> [3 o 4 Canciones nuevas] -> [Cierre Tradicional]
 function pickOrderedCountrySongs(
   pool: RadioTrack[],
   modernCount: number,
@@ -205,13 +204,11 @@ function pickOrderedCountrySongs(
   const usedIds = new Set<string>();
   const ordered: RadioTrack[] = [];
 
-  // 1) Un clásico del país
   if (classicPool[0]) {
     usedIds.add(classicPool[0].videoId);
     ordered.push({ ...classicPool[0], role: "classic" });
   }
 
-  // 2) 3 o 4 canciones nuevas (incluyendo novedad semanal si corresponde)
   const modernsPicked: RadioTrack[] = [];
   if (weeklyModernFirst && isValidYtId(weeklyModernFirst.videoId)) {
     if (!usedIds.has(weeklyModernFirst.videoId)) {
@@ -227,7 +224,6 @@ function pickOrderedCountrySongs(
   }
   for (const m of modernsPicked) ordered.push(m);
 
-  // 3) Cierre con estilo tradicional del país
   const trad = tradPool.find((t) => !usedIds.has(t.videoId));
   if (trad) {
     usedIds.add(trad.videoId);
@@ -263,7 +259,6 @@ function appendPodcastBlock(
   const primarySlug = block.countries[0] || block.key;
   const blockImage = block.coverImageUrl || "/podcast-cover.png";
 
-  // 1. Separador inicial (si corresponde al abrir turno)
   if (includeOpeningBumper) {
     const openBumper = getNextGeneralBumper(bumpers, bumperState, "sep-ruleta");
     if (openBumper) {
@@ -282,7 +277,6 @@ function appendPodcastBlock(
     }
   }
 
-  // 2. Pódcast del país
   queue.push({
     uid: `ep-${block.key}-${turnIdx}-${block.episode.id}`,
     kind: "episode",
@@ -297,7 +291,6 @@ function appendPodcastBlock(
     durationHintSec: block.episode.durationSec,
   });
 
-  // 3. Presentación de música del pódcast
   const introMusicBumper = getNextGeneralBumper(
     bumpers,
     bumperState,
@@ -318,7 +311,6 @@ function appendPodcastBlock(
     });
   }
 
-  // 4. Armar canciones: Canción del pódcast + Clásico + 3 o 4 nuevas + Cierre tradicional
   const songs: QueueItem[] = [];
   if (block.episodeTrack && isValidYtId(block.episodeTrack.videoId)) {
     const tr = block.episodeTrack;
@@ -356,7 +348,6 @@ function appendPodcastBlock(
     });
   });
 
-  // 5-7. Música del pódcast + país con separador que indica de qué país es a las 3 canciones
   songs.forEach((song, idx) => {
     queue.push(song);
     const songNum = idx + 1;
@@ -405,7 +396,6 @@ function appendMusicOnlyBlock(
 ) {
   const blockImage = block.coverImageUrl || "/podcast-cover.png";
 
-  // 8. Presentación de otro país (sin pódcast)
   if (block.musicBumper) {
     queue.push({
       uid: `m-start-${block.key}-${turnIdx}`,
@@ -437,7 +427,6 @@ function appendMusicOnlyBlock(
     }
   }
 
-  // 9. Música de ese país: Clásico + 3 o 4 nuevas (incl. semanal si hay) + Cierre tradicional
   const modernGoal = turnIdx % 2 === 0 ? 3 : 4;
   const structured = pickOrderedCountrySongs(
     block.countryTracks,
@@ -485,7 +474,6 @@ function appendMusicOnlyBlock(
     }
   });
 
-  // 10. Separador que invita a hacer girar la ruleta antes del próximo pódcast
   if (includeRouletteOutro) {
     const rouletteBumper =
       bumpers.find((b) => b.id === "sep-ruleta") ||
@@ -674,6 +662,7 @@ export function RadioProvider({
   const ytPlayerRef = useRef<YTPlayerInstance | null>(null);
   const videoSlotRef = useRef<HTMLDivElement | null>(null);
   const wakeLockRef = useRef<{ release: () => Promise<void> } | null>(null);
+  const originalTitleRef = useRef<string>("");
 
   const currentIndexRef = useRef(currentIndex);
   const queueRef = useRef(queue);
@@ -701,6 +690,16 @@ export function RadioProvider({
     currentItem?.kind === "country-track";
   isYouTubeItemRef.current = isYouTubeItem;
 
+  const restoreTabTitle = useCallback(() => {
+    if (
+      typeof document !== "undefined" &&
+      originalTitleRef.current &&
+      document.title.startsWith("▶ Volvé")
+    ) {
+      document.title = originalTitleRef.current;
+    }
+  }, []);
+
   const advanceNext = useCallback(() => {
     if (advancingRef.current) return;
     advancingRef.current = true;
@@ -714,6 +713,7 @@ export function RadioProvider({
     setCurrentTime(0);
     setDuration(0);
     setStatusNotice(null);
+    restoreTabTitle();
 
     if (nextIdx >= q.length) {
       const rebuilt = buildQueueFromProgram(program);
@@ -728,7 +728,7 @@ export function RadioProvider({
     if (nextItem) {
       setSelectedBlockKey(nextItem.blockKey);
     }
-  }, [program]);
+  }, [program, restoreTabTitle]);
 
   const advanceRef = useRef(advanceNext);
   advanceRef.current = advanceNext;
@@ -739,10 +739,11 @@ export function RadioProvider({
     setCurrentTime(0);
     setDuration(0);
     setStatusNotice(null);
+    restoreTabTitle();
     setCurrentIndex(prevIdx);
     const item = queueRef.current[prevIdx];
     if (item) setSelectedBlockKey(item.blockKey);
-  }, []);
+  }, [restoreTabTitle]);
 
   const registerVideoSlot = useCallback((el: HTMLDivElement | null) => {
     videoSlotRef.current = el;
@@ -792,28 +793,30 @@ export function RadioProvider({
 
   useEffect(() => {
     const onVisChange = () => {
-      if (
-        document.visibilityState === "visible" &&
-        isPlayingRef.current &&
-        isYouTubeItemRef.current &&
-        ytReadyRef.current &&
-        ytPlayerRef.current
-      ) {
-        ytWatchdogRef.current.lastProgressAt = Date.now();
-        ytWatchdogRef.current.nudgeDone = false;
-        try {
-          const st = ytPlayerRef.current.getPlayerState?.();
-          if (st !== 1) {
-            ytPlayerRef.current.playVideo();
+      if (document.visibilityState === "visible") {
+        restoreTabTitle();
+        if (
+          isPlayingRef.current &&
+          isYouTubeItemRef.current &&
+          ytReadyRef.current &&
+          ytPlayerRef.current
+        ) {
+          ytWatchdogRef.current.lastProgressAt = Date.now();
+          ytWatchdogRef.current.nudgeDone = false;
+          try {
+            const st = ytPlayerRef.current.getPlayerState?.();
+            if (st !== 1) {
+              ytPlayerRef.current.playVideo();
+            }
+          } catch {
+            // Ignorar
           }
-        } catch {
-          // Ignorar
         }
       }
     };
     document.addEventListener("visibilitychange", onVisChange);
     return () => document.removeEventListener("visibilitychange", onVisChange);
-  }, []);
+  }, [restoreTabTitle]);
 
   useEffect(() => {
     if (typeof navigator === "undefined") return;
@@ -1013,6 +1016,19 @@ export function RadioProvider({
           else yt.unMute();
           if (isPlaying) {
             yt.loadVideoById(currentItem.videoId);
+            window.setTimeout(() => {
+              try {
+                if (
+                  isPlayingRef.current &&
+                  currentIndexRef.current === currentIndex &&
+                  ytPlayerRef.current?.getPlayerState?.() !== 1
+                ) {
+                  ytPlayerRef.current?.playVideo();
+                }
+              } catch {
+                // Ignorar
+              }
+            }, 900);
           } else {
             yt.cueVideoById(currentItem.videoId);
           }
@@ -1037,10 +1053,24 @@ export function RadioProvider({
           try {
             const st = yt.getPlayerState?.();
             if (st !== 1) {
-              ytWatchdogRef.current.lastProgressAt = Date.now();
-              setStatusNotice(
-                "El navegador pausó la música en segundo plano; volvé a la pestaña para continuar."
-              );
+              const hiddenElapsed =
+                Date.now() - ytWatchdogRef.current.lastProgressAt;
+              if (!ytWatchdogRef.current.nudgeDone && hiddenElapsed > 1200) {
+                ytWatchdogRef.current.nudgeDone = true;
+                yt.playVideo();
+                return;
+              }
+              if (hiddenElapsed > 3500) {
+                ytWatchdogRef.current.lastProgressAt = Date.now();
+                if (!document.title.startsWith("▶ Volvé")) {
+                  originalTitleRef.current = document.title;
+                  document.title =
+                    "▶ Volvé para seguir | Jackpot Cultural Radio";
+                }
+                setStatusNotice(
+                  "El navegador pausó la música en otra pestaña; volvé a esta ventana o abrila aparte para que no se corte."
+                );
+              }
               return;
             }
           } catch {
@@ -1061,6 +1091,7 @@ export function RadioProvider({
           if (t > wd.lastTime + 0.15) {
             wd.lastTime = t;
             wd.lastProgressAt = Date.now();
+            restoreTabTitle();
             if (statusNotice) setStatusNotice(null);
           } else {
             const elapsed = Date.now() - wd.lastProgressAt;
@@ -1095,10 +1126,11 @@ export function RadioProvider({
     }, 600);
 
     return () => window.clearInterval(timer);
-  }, [isPlaying, isYouTubeItem, ytReady, statusNotice]);
+  }, [isPlaying, isYouTubeItem, ytReady, statusNotice, restoreTabTitle]);
 
   const togglePlay = useCallback(() => {
     setStatusNotice(null);
+    restoreTabTitle();
     setHasStarted(true);
     setIsPlaying((prev) => {
       const next = !prev;
@@ -1117,11 +1149,12 @@ export function RadioProvider({
       }
       return next;
     });
-  }, [isYouTubeItem, ytReady]);
+  }, [isYouTubeItem, ytReady, restoreTabTitle]);
 
   const nextCountry = useCallback(() => {
     if (queue.length === 0) return;
     setStatusNotice(null);
+    restoreTabTitle();
     setHasStarted(true);
     const currentKey = currentItem?.blockKey;
     const nextCountryIdx = queue.findIndex(
@@ -1139,7 +1172,7 @@ export function RadioProvider({
       setCurrentIndex(0);
       setSelectedBlockKey(rebuilt[0]?.blockKey || "");
     }
-  }, [currentIndex, currentItem, program, queue]);
+  }, [currentIndex, currentItem, program, queue, restoreTabTitle]);
 
   const selectBlock = useCallback(
     (blockKey: string) => {
@@ -1151,10 +1184,11 @@ export function RadioProvider({
       setCurrentTime(0);
       setDuration(0);
       setStatusNotice(null);
+      restoreTabTitle();
       setHasStarted(true);
       setIsPlaying(true);
     },
-    [program]
+    [program, restoreTabTitle]
   );
 
   const playArchiveEpisode = useCallback(
@@ -1207,21 +1241,26 @@ export function RadioProvider({
       setCurrentTime(0);
       setDuration(0);
       setStatusNotice(null);
+      restoreTabTitle();
       setHasStarted(true);
       setIsPlaying(true);
     },
-    [program, selectBlock]
+    [program, selectBlock, restoreTabTitle]
   );
 
-  const playQueueIndex = useCallback((idx: number) => {
-    if (idx < 0 || idx >= queueRef.current.length) return;
-    setCurrentTime(0);
-    setDuration(0);
-    setStatusNotice(null);
-    setCurrentIndex(idx);
-    setHasStarted(true);
-    setIsPlaying(true);
-  }, []);
+  const playQueueIndex = useCallback(
+    (idx: number) => {
+      if (idx < 0 || idx >= queueRef.current.length) return;
+      setCurrentTime(0);
+      setDuration(0);
+      setStatusNotice(null);
+      restoreTabTitle();
+      setCurrentIndex(idx);
+      setHasStarted(true);
+      setIsPlaying(true);
+    },
+    [restoreTabTitle]
+  );
 
   const seek = useCallback(
     (newTime: number) => {
