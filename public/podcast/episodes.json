@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W51-argentina",
+    "key": "argentina",
+    "week": "2026-W51",
+    "title": "Jackpot Cultural · Argentina (2026-W51)",
+    "subtitle": "Argentina",
+    "description": "Adiós a Vitico y doble fecha de Dillom con \"La nueva violencia\" en La Paternal, junto a Nicolás Francella en \"En nombre de otro\" y los 80 años de Tomás Abraham.",
+    "pubDate": "2026-12-14T04:27:56.520Z",
+    "fileName": "episodio-2026-W51-argentina.mp3",
+    "cardFileName": "podcast-argentina.jpg",
+    "bytes": 3502541,
+    "durationSec": 218.830635,
+    "countries": [
+      "argentina"
+    ],
+    "headlines": [
+      "Música y Rock — Despedida a Vitico y doble fecha de Dillom en La Paternal",
+      "Cine y Series — Nicolás Francella en Netflix y nueva mirada sobre los Andes",
+      "Debates artísticos — Tomás Abraham a los 80 años y los libros elegidos del año"
+    ]
+  },
+  {
     "id": "jackpot-2026-W50-resto-del-mundo",
     "key": "resto-del-mundo",
     "week": "2026-W50",
@@ -273,27 +294,6 @@
       "Música — Pairi Daeza y el catálogo de Moli Del Tro",
       "Cine — Day for Night rescata Hero en París",
       "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W48-estados-unidos",
-    "key": "estados-unidos",
-    "week": "2026-W48",
-    "title": "Jackpot Cultural · Estados Unidos (2026-W48)",
-    "subtitle": "Estados Unidos",
-    "description": "Armand Hammer edita Snakes & Ladders, Bob Dylan abre su archivo de 1976 y Annie Proulx reúne sus cuentos mientras el Whitney desata debate por un De Kooning.",
-    "pubDate": "2026-11-25T11:26:28.893Z",
-    "fileName": "episodio-2026-W48-estados-unidos.mp3",
-    "cardFileName": "podcast-estados-unidos.jpg",
-    "bytes": 3439847,
-    "durationSec": 214.934898,
-    "countries": [
-      "estados-unidos"
-    ],
-    "headlines": [
-      "Música — Armand Hammer y el archivo de Bob Dylan",
-      "Festivales y giras — Interpol en Los Ángeles y la curaduría de Hayley Williams",
-      "Libros — Annie Proulx vuelve al relato corto"
     ]
   }
 ]

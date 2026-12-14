@@ -3,58 +3,74 @@
   "country": "Argentina",
   "continent": "América",
   "flag": "🇦🇷",
-  "updated_at": "2026-12-08T16:47:16.452Z",
-  "edition_week": "2026-W50",
-  "intro": "El legado del cineasta Raúl Perrone, el rock de Don Osvaldo en Huracán y las novedades teatrales en El Galpón de Guevara marcan la semana.",
-  "cultural_pulse": "La muerte del cineasta [Raúl Perrone](https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjlQbFVFaC1pdm1LQ3N3V045ZnVfYk1PN3R3eWdVSFQxYzJVakc1Q21JWDlHS2d6WldRRGZ2ejhkbmR4MXdDeWtKaTZlNW0ySmQyU2UyM1oxNmZFVXpuUk9GNXA0VlNfdVktTmQ1TUtfeEpoTDltMzNlYmxyTml1OHA3M1lqVFJrWURvOUtjbm9VSngzZXlUSkhSWTJEYkdnYm9wbVU4cGdBa05nTVU5STFCcw?oc=5) conmueve al **cine independiente argentino**, despidiendo a un realizador artesanal de culto que erigió en Ituzaingó un territorio estético propio al margen de la industria comercial. En el circuito musical porteño, la banda [Don Osvaldo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNanN0RkpDWWVUMlF6OHY4NkpJTldIX29zRjhUX2ZFSE9EX2sxaDNSX1FYekx0bG1CMFZfTmlseHc3S0ZFd1l1ODh5cW5SU0huTjlfLW5KTXl3eDk0dWJ2cmFZaEFmbk9aTnBtcGg5UGRoQ2d4SjRQZzk0SU1sUDVPekZjQXEyNF9IaEpNSWctSnhHdGJBSjV5cUtybXpmQ0preWNraVc1dURQVUQ4cHFxbS1lX0h1VjNLaW1qT0JBeE9pUVF1UUlrMFpsUUhpRVJfSUJaUGN4TG1qUHptbDMwVVNhTTRXVTZXcllKUw?oc=5) llenó el estadio de Huracán en una auténtica fiesta de rock barrial que incluyó un homenaje manifiesto a la figura de [Indio Solari](https://es.wikipedia.org/wiki/Indio_Solari), mientras que en el recinto del Movistar Arena la agrupación japonesa [Babymetal](https://www.pagina12.com.ar/2026/12/03/dulzura-y-distorsion-con-babymetal-en-el-movistar-arena/) concretó su primer show propio en Argentina con un despliegue de distorsión y pop.\n\nEn el panorama de las artes escénicas, el espacio alternativo [El Galpón de Guevara](https://www.pagina12.com.ar/2026/12/06/inevitables/) abre sus puertas a la propuesta teatral *Hôtel Buenos Aires*, reforzando el protagonismo del **teatro independiente** en la cartelera nocturna de la ciudad. En el terreno de las letras, el suplemento Revista Ñ de Clarín revisa la producción narrativa del año destacando la más reciente obra de [César Aira](https://www.clarin.com/revista-n/viajes-ida-cesar-aira-mary-gaitskill-adam-phillips_0_65vfosY5yl.html), confirmando el vigor y la excentricidad formal de un autor clave en las letras hispanoamericanas.",
+  "updated_at": "2026-12-14T04:25:16.089Z",
+  "edition_week": "2026-W51",
+  "intro": "Adiós a Vitico y doble fecha de Dillom con \"La nueva violencia\" en La Paternal, junto a Nicolás Francella en \"En nombre de otro\" y los 80 años de Tomás Abraham.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Malvinas_Argentinas.JPG/1280px-Estadio_Malvinas_Argentinas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Estadio Malvinas Argentinas, en La Paternal, escenario del doble concierto de Dillom para presentar La nueva violencia.",
+    "credit": "Foto: Dr.Haus · CC BY-SA 3.0"
+  },
+  "cultural_pulse": "La muerte de [Vitico](https://es.wikipedia.org/wiki/V%C3%ADctor_Bereciart%C3%BAa), apodado el Canciller del rock argentino y fundador de **Riff** junto a [Pappo](https://es.wikipedia.org/wiki/Pappo), sacudió la semana musical local según recordaron FM Rock & Pop 95.9 y Clarín. Mientras el rock pesado despide a uno de sus bajistas históricos, la escena urbana pasó por La Paternal: Dillom presentó *La nueva violencia* en el Estadio Malvinas Argentinas con un espectáculo armado \"a la medida de los caprichos del niño interior\", reseñado por el suplemento No, antes de repetir fecha el domingo. En Neuquén, la Fundación BPN llevará la *Misa Criolla* al Cine Teatro Español.\n\nEn cine y plataformas, **Nicolás Francella** comparte elenco con Eduard Fernández, Mario Casas y Blanca Suárez en *En nombre de otro*, largometraje de Oriol Paulo para Netflix analizado por Otros Cines. En el catálogo de esa misma plataforma, el medio argentino Micropsia dedicó su crítica a *Más allá de la sociedad*, documental codirigido por **J.A. Bayona** y Carlos Torres con estreno el 18 de diciembre, que contrasta las vidas posteriores de sobrevivientes y familiares tras la caída del avión en la cordillera en 1972.\n\nEl pensamiento y la lectura cerraron la agenda con **Tomás Abraham**, quien al cumplir 80 años dialogó con Revista Ñ sobre la vejez, la muerte, la política argentina, Gaza y sus charlas diarias con la inteligencia artificial, reivindicando \"el oficio artesanal de pensar sin consuelos prefabricados\". En el terreno editorial, escritores, editores y críticos locales convocados por Infobae eligieron a *Koljós*, de **Emmanuel Carrère**, como el libro más votado del año.",
   "topics": [
     {
-      "category": "Música",
-      "title": "Don Osvaldo en Huracán y Babymetal en Villa Crespo",
-      "summary": "El grupo Don Osvaldo debutó en el estadio del Globo con un recital de rock barrial y guiños a Patricio Rey, al tiempo que las japonesas Babymetal tuvieron su primer show en solitario en el Movistar Arena."
+      "category": "Música y Rock",
+      "title": "Despedida a Vitico y doble fecha de Dillom en La Paternal",
+      "summary": "El rock argentino despidió a **Vitico**, fundador de Riff junto a Pappo y bajista histórico de la escena local. En el circuito urbano actual, **Dillom** llevó *La nueva violencia* al Estadio Malvinas Argentinas de La Paternal, en un concierto reseñado por No, mientras la Fundación BPN anunció la *Misa Criolla* en el Cine Teatro Español de Neuquén."
     },
     {
       "category": "Cine y Series",
-      "title": "Adiós a Raúl Perrone, pionero del cine de autor independiente",
-      "summary": "Falleció [Raúl Perrone](https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjlQbFVFaC1pdm1LQ3N3V045ZnVfYk1PN3R3eWdVSFQxYzJVakc1Q21JWDlHS2d6WldRRGZ2ejhkbmR4MXdDeWtKaTZlNW0ySmQyU2UyM1oxNmZFVXpuUk9GNXA0VlNfdVktTmQ1TUtfeEpoTDltMzNlYmxyTml1OHA3M1lqVFJrWURvOUtjbm9VSngzZXlUSkhSWTJEYkdnYm9wbVU4cGdBa05nTVU5STFCcw?oc=5), el prolífico director de Ituzaingó que moldeó durante décadas la identidad del cine independiente argentino sin someterse a las exigencias comerciales."
+      "title": "Nicolás Francella en Netflix y nueva mirada sobre los Andes",
+      "summary": "El actor argentino **Nicolás Francella** integra el reparto de *En nombre de otro*, largometraje de Oriol Paulo para Netflix junto a Eduard Fernández, Mario Casas y Blanca Suárez que analizó Otros Cines. En la misma plataforma, *Micropsia* reseñó *Más allá de la sociedad*, documental de J.A. Bayona y Carlos Torres que reconstruye desde el 18 de diciembre las vidas de sobrevivientes y familiares del accidente cordillerano de 1972."
     },
     {
-      "category": "Libros",
-      "title": "Las ficciones de César Aira y el balance del año",
-      "summary": "El suplemento Revista Ñ analiza la nueva novela de [César Aira](https://www.clarin.com/revista-n/viajes-ida-cesar-aira-mary-gaitskill-adam-phillips_0_65vfosY5yl.html), reafirmando su método ininterrumpido de escritura y su lugar singular en las letras del país."
+      "category": "Debates artísticos",
+      "title": "Tomás Abraham a los 80 años y los libros elegidos del año",
+      "summary": "Al cumplir 80 años, el filósofo **Tomás Abraham** conversó con Revista Ñ sobre la muerte, la vejez, la política argentina, Gaza y su diálogo cotidiano con la inteligencia artificial. En el balance editorial de cierre de año, escritores, editores y críticos consultados por *Infobae* votaron a *Koljós*, de Emmanuel Carrère, como el título más destacado de la temporada."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "Cine independiente de Raúl Perrone",
-    "creator": "Raúl Perrone",
-    "context": "Una obra imprescindible para entender el cine de autor hecho desde Ituzaingó con espíritu libre.",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjlQbFVFaC1pdm1LQ3N3V045ZnVfYk1PN3R3eWdVSFQxYzJVakc1Q21JWDlHS2d6WldRRGZ2ejhkbmR4MXdDeWtKaTZlNW0ySmQyU2UyM1oxNmZFVXpuUk9GNXA0VlNfdVktTmQ1TUtfeEpoTDltMzNlYmxyTml1OHA3M1lqVFJrWURvOUtjbm9VSngzZXlUSkhSWTJEYkdnYm9wbVU4cGdBa05nTVU5STFCcw?oc=5"
+    "type": "Artista",
+    "title": "Vitico (Víctor Bereciartúa) en Riff",
+    "creator": "Vitico",
+    "context": "Histórico bajista del rock argentino y fundador de Riff junto a Pappo, cuya partida motivó homenajes en toda la escena local.",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLW0takpUdTk1QnhERWN3R3NaMGJkcE90TERrU2xwN1V2bllfRExfZnJSbHEybnRUdzA5bF9rLXhZdGJteEJjOFJMNk04Yl8zOHRWMlJXQzk5WTlDSk5FV2tVUk1HVkdnZ0tZZVBlZkdPTUZmeG9KRWxBUUJ3TEpua1ZWdUJ4MjdCVlA2LQ?oc=5"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SC_Wiener_Neustadt_vs._FC_Wacker_Innsbruck_20120225_%2802%29.jpg/960px-SC_Wiener_Neustadt_vs._FC_Wacker_Innsbruck_20120225_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El filósofo argentino Tomás Abraham, quien cumplió 80 años y repasó en Revista Ñ temas de vejez, política e inteligencia artificial.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Página|12",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjlQbFVFaC1pdm1LQ3N3V045ZnVfYk1PN3R3eWdVSFQxYzJVakc1Q21JWDlHS2d6WldRRGZ2ejhkbmR4MXdDeWtKaTZlNW0ySmQyU2UyM1oxNmZFVXpuUk9GNXA0VlNfdVktTmQ1TUtfeEpoTDltMzNlYmxyTml1OHA3M1lqVFJrWURvOUtjbm9VSngzZXlUSkhSWTJEYkdnYm9wbVU4cGdBa05nTVU5STFCcw?oc=5",
+      "name": "No | Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/13/dillom-en-el-estadio-malvinas-argentinas-un-show-a-la-medida-de-los-caprichos-del-nino-interior/",
       "paywalled": false
     },
     {
-      "name": "Filo News",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNanN0RkpDWWVUMlF6OHY4NkpJTldIX29zRjhUX2ZFSE9EX2sxaDNSX1FYekx0bG1CMFZfTmlseHc3S0ZFd1l1ODh5cW5SU0huTjlfLW5KTXl3eDk0dWJ2cmFZaEFmbk9aTnBtcGg5UGRoQ2d4SjRQZzk0SU1sUDVPekZjQXEyNF9IaEpNSWctSnhHdGJBSjV5cUtybXpmQ0preWNraVc1dURQVUQ4cHFxbS1lX0h1VjNLaW1qT0JBeE9pUVF1UUlrMFpsUUhpRVJfSUJaUGN4TG1qUHptbDMwVVNhTTRXVTZXcllKUw?oc=5",
+      "name": "FM Rock & Pop 95.9",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLW0takpUdTk1QnhERWN3R3NaMGJkcE90TERrU2xwN1V2bllfRExfZnJSbHEybnRUdzA5bF9rLXhZdGJteEJjOFJMNk04Yl8zOHRWMlJXQzk5WTlDSk5FV2tVUk1HVkdnZ0tZZVBlZkdPTUZmeG9KRWxBUUJ3TEpua1ZWdUJ4MjdCVlA2LQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "Revista Ñ",
-      "url": "https://www.clarin.com/revista-n/viajes-ida-cesar-aira-mary-gaitskill-adam-phillips_0_65vfosY5yl.html",
+      "name": "Otros Cines",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQTgySjBuRnJlU2RsQVlWQ1hkSnhPSTRwVHMxV3ZkV25TXzZxRkYzX1g4UDJ4SHNBNXh6eG1IeG9jZEx4UWk1a18wdV96VGJBTTZIa2laRVQwVXBGQUU0SG4zLXNGaTJpcUxrQnNaN2RVd3FBY3FwQTlNZ1ZoZVVfdjVzVEw3OVU3VW15LXpsTXRWVTB4Y3BzLW9WSVhfTHJBQy1odjhOTkdTRUlJMWJSUE15UG0xS05OOU8wdllSWGoydTVEYWd5VHB5b2djclN2SnB0VEVjQmpkc3VSTFJ0V2hmSTlNLTVOYVlFZTFodzI?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Micropsia",
+      "url": "https://www.micropsiacine.com/2026/12/series-critica-de-mas-alla-de-la-sociedad-de-j-a-bayona-y-carlos-torres-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=series-critica-de-mas-alla-de-la-sociedad-de-j-a-bayona-y-carlos-torres-netflix",
+      "paywalled": false
+    },
+    {
+      "name": "Revista Ñ (Clarín.com - Home - Revista Ñ)(Clarín.com - Home - Revista Ñ)(Clarín.com - Ho",
+      "url": "https://www.clarin.com/revista-n/tomas-abraham-filosofia-entiende-pomo-muerte_0_fZmDPp3tAA.html",
       "paywalled": true
     },
     {
-      "name": "Radar | Página|12",
-      "url": "https://www.pagina12.com.ar/2026/12/06/inevitables/",
-      "paywalled": false
-    },
-    {
-      "name": "No | Página|12",
-      "url": "https://www.pagina12.com.ar/2026/12/03/dulzura-y-distorsion-con-babymetal-en-el-movistar-arena/",
+      "name": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmtYVWZJSUVlWUc2NFNETVItTVppcXM4TEptNldkOXduZnVGM241ck1VOTVhUXpqamlrSEtaYURvb3MyeEZKRUFSTl93ZGN4RUF5OU5JV003X3pkakFkc3ZyVmNoazN2alQtUS1vOVBpVWVVRGkzNUJET1FXUGNrY0lkMzJhZWJGbzl3aVNkYjdjTXBmZEdEMUVSNXlSbGtYYWdWaGZ6RnBRam1xNkdHRGJHWng3cW04ZWFHSkdrcnZDZDVVUlluN0toeW1pMkdUXzF6NVlyRzHSAfMBQVVfeXFMUHlrc2FWQ0prNjROcVZtb3dsSHNQRkp1WXBlb0I0bjlDMnBvc2tWX1hfald4N29tcnpTX2lUeUZSYXdSTjNSQ2tWYVBwTE4tR0txUi1kUHY2NTI2ek5fY0dDLUMyOVI3NjhCN1NVZFRWN1NGV3ZaVXJ3NVQwdHVRWGRjMUtuQ29tc0FIUXRSSTFqX0ZJekJ6aF9LZkFPRWJSTzFlWFZxR081am5IakxPNnZ3M2UyZTI1dlo0cWw3RUNCbm1QXzVGckpPMjYwbHllQ09MSndQUDJzaThFcnM2SjRuYzlCOUk3SzRFNmJsTndUWFpz?oc=5",
       "paywalled": false
     }
   ]
