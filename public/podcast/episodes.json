@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W51-brasil",
+    "key": "brasil",
+    "week": "2026-W51",
+    "title": "Jackpot Cultural · Brasil (2026-W51)",
+    "subtitle": "Brasil",
+    "description": "El ensayo sobre Glauber Rocha en Revista Cult, el festival Rock Sertão en Sergipe y las nuevas librerías de São Paulo marcan la pauta cultural.",
+    "pubDate": "2026-12-15T07:47:57.010Z",
+    "fileName": "episodio-2026-W51-brasil.mp3",
+    "cardFileName": "podcast-brasil.jpg",
+    "bytes": 2771948,
+    "durationSec": 173.177664,
+    "countries": [
+      "brasil"
+    ],
+    "headlines": [
+      "Música — Heavy metal y hardcore en el interior de Sergipe",
+      "Cine y Series — Gonzaguinha y la memoria del cine al aire libre",
+      "Libros — Nuevos refugios para el papel en São Paulo"
+    ]
+  },
+  {
     "id": "jackpot-2026-W51-argentina",
     "key": "argentina",
     "week": "2026-W51",
@@ -273,27 +294,6 @@
     "headlines": [
       "Música — Electrónica de club y lírica urbana",
       "Cine y Series — Adiós a un maestro de la DEFA"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W48-francia",
-    "key": "francia",
-    "week": "2026-W48",
-    "title": "Jackpot Cultural · Francia (2026-W48)",
-    "subtitle": "Francia",
-    "description": "El sello Moli Del Tro edita a Pairi Daeza, París rescata Hero y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.",
-    "pubDate": "2026-11-26T11:23:51.276Z",
-    "fileName": "episodio-2026-W48-francia.mp3",
-    "cardFileName": "podcast-francia.jpg",
-    "bytes": 3257198,
-    "durationSec": 203.494943,
-    "countries": [
-      "francia"
-    ],
-    "headlines": [
-      "Música — Pairi Daeza y el catálogo de Moli Del Tro",
-      "Cine — Day for Night rescata Hero en París",
-      "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
     ]
   }
 ]

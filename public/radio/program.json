@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:21:17.247Z",
+  "generatedAt": "2026-12-15T07:48:47.575Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,298 @@
     }
   ],
   "blocks": [
+    {
+      "key": "brasil",
+      "label": "Brasil",
+      "flag": "🇧🇷",
+      "week": "2026-W51",
+      "isWorldRoundup": false,
+      "countries": [
+        "brasil"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg/1280px-Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Vista de la histórica plaza de Cinelândia en Río de Janeiro, escenario de proyecciones al aire libre.",
+      "episode": {
+        "id": "jackpot-2026-W51-brasil",
+        "key": "brasil",
+        "week": "2026-W51",
+        "title": "Jackpot Cultural · Brasil (2026-W51)",
+        "subtitle": "Brasil",
+        "description": "El ensayo sobre Glauber Rocha en Revista Cult, el festival Rock Sertão en Sergipe y las nuevas librerías de São Paulo marcan la pauta cultural.",
+        "pubDate": "2026-12-15T07:47:57.010Z",
+        "fileName": "episodio-2026-W51-brasil.mp3",
+        "cardFileName": "podcast-brasil.jpg",
+        "bytes": 2771948,
+        "durationSec": 173.177664,
+        "countries": [
+          "brasil"
+        ],
+        "headlines": [
+          "Música — Heavy metal y hardcore en el interior de Sergipe",
+          "Cine y Series — Gonzaguinha y la memoria del cine al aire libre",
+          "Libros — Nuevos refugios para el papel en São Paulo"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-brasil",
+        "label": "Presentación · Música de Brasil",
+        "audioUrl": "/audio/sep-musica-brasil.mp3"
+      },
+      "episodeTrack": {
+        "id": "rec-brasil-2026-W51-0",
+        "videoId": "X4sWGjsD2dA",
+        "artist": "Rock Sertão",
+        "title": "O Brasil Virou Sertão",
+        "youtubeTitle": "O Brasil Virou Sertão",
+        "channelName": "Seu Silva - Topic",
+        "countrySlug": "brasil",
+        "countryName": "Brasil",
+        "countryFlag": "🇧🇷",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Rock Sertão"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-brasil-2026-W51-2",
+          "videoId": "rfc20QUCk3w",
+          "artist": "Nossa Senhora",
+          "title": "Nossa Senhora do Brasil",
+          "youtubeTitle": "Nossa Senhora do Brasil",
+          "channelName": "Padre Juarez de Castro - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Nossa Senhora"
+        },
+        {
+          "id": "rec-brasil-2026-W51-3",
+          "videoId": "o1D0wo0aUbQ",
+          "artist": "Glória",
+          "title": "Glória Aleluia (Ao Vivo)",
+          "youtubeTitle": "Glória Aleluia (Ao Vivo)",
+          "channelName": "Aviva Brasil - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Glória"
+        },
+        {
+          "id": "rec-brasil-2026-W50-0",
+          "videoId": "gGlYHIki0Mo",
+          "artist": "Circuito Rock 2000",
+          "title": "Rock Das Aranhas",
+          "youtubeTitle": "Rock Das Aranhas",
+          "channelName": "Release - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Circuito Rock 2000"
+        },
+        {
+          "id": "rec-brasil-2026-W50-2",
+          "videoId": "Mt-xG6GO848",
+          "artist": "Paulo",
+          "title": "The Weeknd - São Paulo (Audio)",
+          "youtubeTitle": "The Weeknd - São Paulo (Audio)",
+          "channelName": "TheWeekndVEVO",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Paulo"
+        },
+        {
+          "id": "rec-brasil-2026-W50-3",
+          "videoId": "pYojVoLkEeQ",
+          "artist": "Pitty",
+          "title": "Pitty - Pulsos (Áudio)",
+          "youtubeTitle": "Pitty - Pulsos (Áudio)",
+          "channelName": "Menino de Ouro 🎗️👑",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Pitty"
+        },
+        {
+          "id": "cat-brasil-0",
+          "videoId": "ETqMNQw-a9M",
+          "artist": "Os Mutantes",
+          "title": "Panis et Circenses",
+          "youtubeTitle": "Panis Et Circenses",
+          "channelName": "Os Mutantes - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-1",
+          "videoId": "lp9uZKy6H7Y",
+          "artist": "Jorge Ben Jor",
+          "title": "Ponta de Lança Africano",
+          "youtubeTitle": "Jorge Ben - Ponta de Lança Africano (Umbabarauma)",
+          "channelName": "maxitaxiphone",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-2",
+          "videoId": "jeq-LMKBdUY",
+          "artist": "Cartola",
+          "title": "As Rosas Não Falam",
+          "youtubeTitle": "As Rosas Não Falam",
+          "channelName": "Cartola - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-3",
+          "videoId": "aKvwnHiJSdk",
+          "artist": "Elis Regina & Tom Jobim",
+          "title": "Águas de Março",
+          "youtubeTitle": "Águas de Março - Elis Regina e Tom Jobim (Áudio Perfeito)",
+          "channelName": "SuperSucata",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-4",
+          "videoId": "ZzaqnOmV2fw",
+          "artist": "Boogarins",
+          "title": "Foimal",
+          "youtubeTitle": "FOIMAL",
+          "channelName": "Boogarins - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-5",
+          "videoId": "d4rx08YVZQs",
+          "artist": "Liniker",
+          "title": "Baby 95",
+          "youtubeTitle": "Baby 95",
+          "channelName": "Liniker - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-6",
+          "videoId": "ne7E5geBMWE",
+          "artist": "BaianaSystem",
+          "title": "Playsom",
+          "youtubeTitle": "BaianaSystem - PLAYSOM (LYRIC VIDEO)",
+          "channelName": "BaianaSystem",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-7",
+          "videoId": "qeO5EBBCPm0",
+          "artist": "Baco Exu do Blues",
+          "title": "Te Amo Disgraça",
+          "youtubeTitle": "Baco Exu do Blues - Te Amo Disgraça (Faixa 09)",
+          "channelName": "BACO EXU DO BLUES",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-8",
+          "videoId": "Gz_UhqIeMPQ",
+          "artist": "Ana Frango Elétrico",
+          "title": "Electric Fish",
+          "youtubeTitle": "Electric Fish",
+          "channelName": "Ana Frango Eletrico - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-9",
+          "videoId": "GWblvRw00kc",
+          "artist": "Terno Rei",
+          "title": "Solidão de Volta",
+          "youtubeTitle": "Solidão de Volta",
+          "channelName": "Terno Rei - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-10",
+          "videoId": "OyWKB-2XWb8",
+          "artist": "Céu",
+          "title": "Varanda Suspensa",
+          "youtubeTitle": "Varanda Suspensa",
+          "channelName": "Céu - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-brasil-11",
+          "videoId": "0D84LFKiGbo",
+          "artist": "Djonga",
+          "title": "Olho de Tigre",
+          "youtubeTitle": "Perfil #22 - Djonga - Olho de Tigre (Prod. Malive/Slim)",
+          "channelName": "PineappleStormTV",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "argentina",
       "label": "Argentina",
@@ -1907,191 +2199,6 @@
     }
   ],
   "musicOnlyBlocks": [
-    {
-      "key": "brasil",
-      "label": "Brasil",
-      "flag": "🇧🇷",
-      "week": "2026-W51",
-      "countrySlug": "brasil",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg/1280px-Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Vista de la histórica plaza de Cinelândia en Río de Janeiro, escenario de proyecciones al aire libre.",
-      "musicBumper": {
-        "id": "sep-musica-brasil",
-        "label": "Presentación · Música de Brasil",
-        "audioUrl": "/audio/sep-musica-brasil.mp3"
-      },
-      "episodeTrack": null,
-      "countryTracks": [
-        {
-          "id": "cat-brasil-0",
-          "videoId": "ETqMNQw-a9M",
-          "artist": "Os Mutantes",
-          "title": "Panis et Circenses",
-          "youtubeTitle": "Panis Et Circenses",
-          "channelName": "Os Mutantes - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-1",
-          "videoId": "lp9uZKy6H7Y",
-          "artist": "Jorge Ben Jor",
-          "title": "Ponta de Lança Africano",
-          "youtubeTitle": "Jorge Ben - Ponta de Lança Africano (Umbabarauma)",
-          "channelName": "maxitaxiphone",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-2",
-          "videoId": "jeq-LMKBdUY",
-          "artist": "Cartola",
-          "title": "As Rosas Não Falam",
-          "youtubeTitle": "As Rosas Não Falam",
-          "channelName": "Cartola - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-3",
-          "videoId": "aKvwnHiJSdk",
-          "artist": "Elis Regina & Tom Jobim",
-          "title": "Águas de Março",
-          "youtubeTitle": "Águas de Março - Elis Regina e Tom Jobim (Áudio Perfeito)",
-          "channelName": "SuperSucata",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-4",
-          "videoId": "ZzaqnOmV2fw",
-          "artist": "Boogarins",
-          "title": "Foimal",
-          "youtubeTitle": "FOIMAL",
-          "channelName": "Boogarins - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-5",
-          "videoId": "d4rx08YVZQs",
-          "artist": "Liniker",
-          "title": "Baby 95",
-          "youtubeTitle": "Baby 95",
-          "channelName": "Liniker - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-6",
-          "videoId": "ne7E5geBMWE",
-          "artist": "BaianaSystem",
-          "title": "Playsom",
-          "youtubeTitle": "BaianaSystem - PLAYSOM (LYRIC VIDEO)",
-          "channelName": "BaianaSystem",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-7",
-          "videoId": "qeO5EBBCPm0",
-          "artist": "Baco Exu do Blues",
-          "title": "Te Amo Disgraça",
-          "youtubeTitle": "Baco Exu do Blues - Te Amo Disgraça (Faixa 09)",
-          "channelName": "BACO EXU DO BLUES",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-8",
-          "videoId": "Gz_UhqIeMPQ",
-          "artist": "Ana Frango Elétrico",
-          "title": "Electric Fish",
-          "youtubeTitle": "Electric Fish",
-          "channelName": "Ana Frango Eletrico - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-9",
-          "videoId": "GWblvRw00kc",
-          "artist": "Terno Rei",
-          "title": "Solidão de Volta",
-          "youtubeTitle": "Solidão de Volta",
-          "channelName": "Terno Rei - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-10",
-          "videoId": "OyWKB-2XWb8",
-          "artist": "Céu",
-          "title": "Varanda Suspensa",
-          "youtubeTitle": "Varanda Suspensa",
-          "channelName": "Céu - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-brasil-11",
-          "videoId": "0D84LFKiGbo",
-          "artist": "Djonga",
-          "title": "Olho de Tigre",
-          "youtubeTitle": "Perfil #22 - Djonga - Olho de Tigre (Prod. Malive/Slim)",
-          "channelName": "PineappleStormTV",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
     {
       "key": "mexico",
       "label": "México",
@@ -5284,6 +5391,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W51-brasil",
+      "key": "brasil",
+      "week": "2026-W51",
+      "title": "Jackpot Cultural · Brasil (2026-W51)",
+      "subtitle": "Brasil",
+      "description": "El ensayo sobre Glauber Rocha en Revista Cult, el festival Rock Sertão en Sergipe y las nuevas librerías de São Paulo marcan la pauta cultural.",
+      "pubDate": "2026-12-15T07:47:57.010Z",
+      "fileName": "episodio-2026-W51-brasil.mp3",
+      "cardFileName": "podcast-brasil.jpg",
+      "bytes": 2771948,
+      "durationSec": 173.177664,
+      "countries": [
+        "brasil"
+      ],
+      "headlines": [
+        "Música — Heavy metal y hardcore en el interior de Sergipe",
+        "Cine y Series — Gonzaguinha y la memoria del cine al aire libre",
+        "Libros — Nuevos refugios para el papel en São Paulo"
+      ]
+    },
+    {
       "id": "jackpot-2026-W51-argentina",
       "key": "argentina",
       "week": "2026-W51",
@@ -5557,27 +5685,6 @@
       "headlines": [
         "Música — Electrónica de club y lírica urbana",
         "Cine y Series — Adiós a un maestro de la DEFA"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W48-francia",
-      "key": "francia",
-      "week": "2026-W48",
-      "title": "Jackpot Cultural · Francia (2026-W48)",
-      "subtitle": "Francia",
-      "description": "El sello Moli Del Tro edita a Pairi Daeza, París rescata Hero y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.",
-      "pubDate": "2026-11-26T11:23:51.276Z",
-      "fileName": "episodio-2026-W48-francia.mp3",
-      "cardFileName": "podcast-francia.jpg",
-      "bytes": 3257198,
-      "durationSec": 203.494943,
-      "countries": [
-        "francia"
-      ],
-      "headlines": [
-        "Música — Pairi Daeza y el catálogo de Moli Del Tro",
-        "Cine — Day for Night rescata Hero en París",
-        "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
       ]
     }
   ],
@@ -10093,6 +10200,48 @@
       }
     ],
     "brasil": [
+      {
+        "id": "rec-brasil-2026-W51-0",
+        "videoId": "X4sWGjsD2dA",
+        "artist": "Rock Sertão",
+        "title": "O Brasil Virou Sertão",
+        "youtubeTitle": "O Brasil Virou Sertão",
+        "channelName": "Seu Silva - Topic",
+        "countrySlug": "brasil",
+        "countryName": "Brasil",
+        "countryFlag": "🇧🇷",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Rock Sertão"
+      },
+      {
+        "id": "rec-brasil-2026-W51-2",
+        "videoId": "rfc20QUCk3w",
+        "artist": "Nossa Senhora",
+        "title": "Nossa Senhora do Brasil",
+        "youtubeTitle": "Nossa Senhora do Brasil",
+        "channelName": "Padre Juarez de Castro - Topic",
+        "countrySlug": "brasil",
+        "countryName": "Brasil",
+        "countryFlag": "🇧🇷",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Nossa Senhora"
+      },
+      {
+        "id": "rec-brasil-2026-W51-3",
+        "videoId": "o1D0wo0aUbQ",
+        "artist": "Glória",
+        "title": "Glória Aleluia (Ao Vivo)",
+        "youtubeTitle": "Glória Aleluia (Ao Vivo)",
+        "channelName": "Aviva Brasil - Topic",
+        "countrySlug": "brasil",
+        "countryName": "Brasil",
+        "countryFlag": "🇧🇷",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Glória"
+      },
       {
         "id": "rec-brasil-2026-W50-0",
         "videoId": "gGlYHIki0Mo",
