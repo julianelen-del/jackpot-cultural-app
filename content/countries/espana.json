@@ -3,69 +3,58 @@
   "country": "España",
   "continent": "Europa",
   "flag": "🇪🇸",
-  "updated_at": "2026-12-08T16:57:07.368Z",
-  "edition_week": "2026-W50",
-  "intro": "El pop de dormitorio de PRENDA, la correspondencia epistolar entre Jünger y Schmitt y la despedida del viñetista Frank Miller marcan la agenda cultural.",
-  "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Robert_Rodriguez_%26_Frank_Miller_SDCC_2014.jpg/1280px-Robert_Rodriguez_%26_Frank_Miller_SDCC_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El autor de cómic Frank Miller, fallecido a los 69 años, revolucionó la narrativa gráfica moderna.",
-    "credit": "Foto: Gage Skidmore · CC BY-SA 2.0"
-  },
-  "cultural_pulse": "La escena independiente estatal encuentra un nuevo canal de intimidad sonora en el pop casero del proyecto [PRENDA](https://en.wikipedia.org/wiki/Prenda_Law). Con el lanzamiento de su sencillo *Mucho Mejor*, la propuesta explora melodías lo-fi y letras costumbristas que revitalizan la producción de dormitorio en España, según destaca Jenesaispop. Este enfoque artesanal reafirma la vitalidad de las producciones autoproducidas al margen de las grandes corrientes comerciales.\n\nEn el terreno del ensayo histórico, Babelia aborda la correspondencia entre el jurista [Carl Schmitt](https://es.wikipedia.org/wiki/Carl_Schmitt) y el escritor **Ernst Jünger**. Las cartas cruzadas entre ambos pensadores alemanes trazan un recorrido incisivo por el colapso de la República de Weimar y la transformación europea de posguerra. Esta revisión del pensamiento conservador del siglo XX dialoga con las reflexiones de Juan José Gómez Cadenas en Jot Down sobre los límites de la **inteligencia artificial** y la condición humana.\n\nEl ámbito de la historieta despide al influyente dibujante Frank Miller, autor de novelas gráficas decisivas como **Sin City** y *300*, cuyo fallecimiento a los 69 años sacude al mundo del cómic. La edición de manga en España cobra impulso tras confirmarse a través de Maria Parra en Zona Negativa la publicación en castellano de clásicos como *Las crónicas de Kamui*.",
+  "updated_at": "2026-12-15T07:06:04.132Z",
+  "edition_week": "2026-W51",
+  "intro": "Los cortos inéditos de Manolo Millares llegan al Reina Sofía mientras No Quiero presenta 'Tóxico' en Bilborock y Camila Fabbri destaca en literatura.",
+  "cultural_pulse": "El sexteto bilbaíno [No Quiero](https://es.wikipedia.org/wiki/S%C3%AD%2C_quiero...) vuelve al escenario de Bilborock en Bilbao para presentar *Tóxico*, tema insignia de su segundo trabajo discográfico tras su rodaje estival en festivales de la península. En el terreno de los ensayos sobre cultura musical, el escritor Pablo García Díaz analiza en el libro **Música de carne. Pop, seducción y sacrificio** MondoSonoro la relación entre el cuerpo, el deseo y la devoción en la canción pop actual. El circuito de salas recibe una novedad patrimonial con la reapertura del histórico Cine Víctor en Santa Cruz de Tenerife, adaptado como recinto para conciertos y actuaciones en vivo. En las artes visuales y la cinematografía de archivo, el Museo Reina Sofía expone por primera vez los cortometrajes inéditos y restaurados del creador canario **Manolo Millares**. La muestra saca a la luz piezas audiovisuales grabadas entre el impacto del franquismo, la rápida invasión turística en la costa y resonancias estéticas tomadas del cine de [Michelangelo Antonioni](https://es.wikipedia.org/wiki/Michelangelo_Antonioni), complementando la ferocidad táctil de sus célebres homúnculos de arpillera. En la narrativa contemporánea, la autora **Camila Fabbri** destaca en las páginas de Babelia con *El año de la serpiente*, novela que convierte el terror doméstico en un enigma sobre los vínculos familiares.",
   "topics": [
     {
-      "category": "Música",
-      "title": "El pop lo-fi de PRENDA",
-      "summary": "El proyecto musical **PRENDA** presenta 'Mucho Mejor', un sencillo de pop casero centrado en composiciones de dormitorio y texturas independientes según reseña Jenesaispop."
+      "category": "Música y Rock",
+      "title": "No Quiero presenta 'Tóxico' en Bilbao",
+      "summary": "El sexteto bilbaíno No Quiero regresa al escenario de Bilborock para interpretar los temas de su segundo álbum de estudio tras su gira estival."
+    },
+    {
+      "category": "Exhibiciones y Cine",
+      "title": "El cine desconocido de Manolo Millares",
+      "summary": "El Museo Reina Sofía exhibe cortos inéditos del artista canario Manolo Millares, grabados bajo el prisma de la Guerra Civil y la llegada del turismo masivo."
     },
     {
       "category": "Libros",
-      "title": "Cartas entre Jünger y Schmitt",
-      "summary": "El epistolario entre [Ernst Jünger](https://es.wikipedia.org/wiki/Ernst_J%C3%BCnger) y Carl Schmitt expone las tensiones filosóficas y políticas del siglo XX europeo a través del análisis publicado en Babelia."
-    },
-    {
-      "category": "Cómics",
-      "title": "Legado gráfico y licencias de manga",
-      "summary": "Tras la muerte del dibujante Frank Miller, la industria de la historieta en España rescata clásicos como 'Las crónicas de Kamui', cuya edición confirma Devir Manga en Zona Negativa."
+      "title": "El terror doméstico de Camila Fabbri",
+      "summary": "La escritora Camila Fabbri indaga en las verdades familiares y el enigma de la memoria personal en su nueva novela 'El año de la serpiente'."
     }
   ],
   "recommendation": {
-    "type": "Libro",
-    "title": "Correspondencia (Ernst Jünger - Carl Schmitt)",
-    "creator": "Ernst Jünger y Carl Schmitt",
-    "context": "Un intercambio epistolar fundamental para comprender las grietas ideológicas y las tensiones del pensamiento europeo del siglo XX.",
-    "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg/960px-Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Frank Miller, renovador de la novela gráfica moderna y autor de obras fundamentales como Sin City y Batman: The Dark Knight Returns.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Exposición",
+    "title": "Cine inédito de Manolo Millares",
+    "creator": "Manolo Millares",
+    "context": "Una revisión indispensable del trabajo audiovisual del artista canario, atravesado por la huella de la Guerra Civil.",
+    "url": "https://www.eldiario.es/cultura/cine/guerra-civil-invasion-turista-ecos-antonioni-peliculas-ineditas-manolo-millares-ven-luz_1_13734961.html"
   },
   "sources": [
     {
-      "name": "jenesaispop.com",
-      "url": "https://jenesaispop.com/2026/12/08/534984/prenda-mucho-mejor/",
+      "name": "MondoSonoro",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/no-quiero-bilborock-toxico/",
       "paywalled": false
     },
     {
-      "name": "Zona Negativa",
-      "url": "https://www.zonanegativa.com/devir-manga-publicara-las-cronicas-de-kamui-y-nippon-sangoku/",
-      "paywalled": false
-    },
-    {
-      "name": "Babelia (El País)",
-      "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html",
-      "paywalled": false
-    },
-    {
-      "name": "Jot Down Cultural Magazine",
-      "url": "https://www.jotdown.es/2026/12/las-lagrimas-son-computables/",
+      "name": "Babelia en EL PAÍS",
+      "url": "https://elpais.com/babelia/2026-12-15/el-ano-de-la-serpiente-de-camila-fabbri-las-verdades-que-nos-hacen-enigma.html",
       "paywalled": false
     },
     {
       "name": "elDiario.es - Cultura",
-      "url": "https://www.eldiario.es/cultura/muere-69-anos-frank-miller-dibujante-300-city-batman-retorno-caballero-oscuro_1_13722841.html",
+      "url": "https://www.eldiario.es/cultura/cine/guerra-civil-invasion-turista-ecos-antonioni-peliculas-ineditas-manolo-millares-ven-luz_1_13734961.html",
+      "paywalled": false
+    },
+    {
+      "name": "Diario de Avisos",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONV8zOHRFREYwUHV4aEhYVVVnTHNDejNNMExMWFFtVEtSTGhFeGstR29HTmdzM01HSjlPdGp2WTBqWmE2MU1EdlR1R0tvdW9Yb1RuampmeTNKQlFOUUxuOXUxMUwzUk1WSzRIYjVkN2ZQOWNhZlZlejlGa2NvdVNVUV9lSVRiUdIBiwFBVV95cUxPRllNdGxaM1hVTThGNmNzaXZWR1hhV1hlbEkzMVhJMVlNWnAtSVdMMjMzMjFfVElBQy1kV0t5SDV2Qm9uRGF5VXRfR2paM3IyN2VublZjeGQzbWxzemVSaS1hUXJrWUMtWm94ZVpvYU9WVkRmQWtDdVNCWUprN2w4ZmxnS2NUMHdGQURJ?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "MondoSonoro (Libros)",
+      "url": "https://www.mondosonoro.com/criticas/libros-novedades/musica-de-carne-pop-seduccion-y-sacrificio/",
       "paywalled": false
     }
   ]

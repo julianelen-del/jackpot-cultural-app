@@ -3,74 +3,53 @@
   "country": "Japón",
   "continent": "Asia",
   "flag": "🇯🇵",
-  "updated_at": "2026-12-04T04:14:40.543Z",
-  "edition_week": "2026-W49",
-  "intro": "Junko Onishi revisa el rigor del jazz, Sakichi Sato estrena The Chain of Roses y Tokio exhibe a Mariko Mori y Yoshirotten.",
+  "updated_at": "2026-12-15T07:17:23.551Z",
+  "edition_week": "2026-W51",
+  "intro": "Tokio se sacude con el décimo aniversario de su gran convención friki y el auge del manga de Eiichiro Oda.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Shin-Osaka_Station_Sign_%28Midosuji_Line%29.jpg/1280px-Shin-Osaka_Station_Sign_%28Midosuji_Line%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El bulevar Midosuji en Osaka, escenario del festival anual Midosuji Runway con desfiles y música en vivo.",
-    "credit": "Foto: そらみみ · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tokyo_Skyline20210123.jpg/960px-Tokyo_Skyline20210123.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vista panorámica de Tokio, escenario central de los debates culturales y artísticos de la semana.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "En el frente musical, la pianista de jazz [Junko Onishi](https://es.wikipedia.org/wiki/Junko_Onishi) revisa en [The Japan Times] las tensiones económicas y los sacrificios personales que exige sostener una carrera sin concesiones comerciales. En una órbita eléctrica distinta, [Kisida Kyodan & The Akebosi Rockets] entrega el trabajo *原子崩し [Meltdowner]* bajo Warner Music Japan, mientras **Kenshi Yonezu** firma el tema central de *Chainsaw Man – The Movie: Reze Arc* y Masayoshi Ōishi adelanta la canción *\"Giant Heroine\"* para la serie animada *Giant Ojō-sama*.\n\nLa cartelera cinematográfica suma ritmo y filo con *The Chain of Roses*, comedia de acción dirigida por **Sakichi Sato** donde [Erika Sawajiri](https://es.wikipedia.org/wiki/Erika_Sawajiri) y **Ryuhei Maruyama** encarnan a una pareja amnésica de destinos entrelazados. A su vez, el actor Ryōhei Ōtani analiza en [Nippon.com] el salto a la pantalla del clásico manga de viajes en el tiempo *A Distant Neighborhood*, y la autora [Izumi Takemoto] —diseñadora de *Apocalypse Hotel*— prepara la adaptación televisiva de su historieta *Kuru Hi mo Neko Meewaku* sobre un estudiante y gatos del futuro.\n\nAntes del cierre de fin de año en los museos de Tokio, [Tokyo Weekender] reúne las muestras vigentes de **Mariko Mori** y **Yoshirotten**, dos miradas contrastantes sobre tecnología, espacio e imagen contemporánea. Ese circuito expositivo convive con los recorridos por la historia gráfica del edificio Tokiwaso, cuna del manga moderno, y con la cita anual de Midosuji Runway en Osaka, que desde 2015 transforma el principal bulevar de la ciudad en un corredor de desfiles y música en vivo.",
+  "cultural_pulse": "La semana cultural japonesa arranca con el impacto de hitos editoriales y audiovisuales de alto vuelo. One Piece vuelve a acaparar todas las miradas tras dominar las listas de ventas globales y locales con la llegada de su volumen 116, reafirmando la vigencia absoluta del trazo y la narrativa de [Eiichiro Oda](https://es.wikipedia.org/wiki/Eiichir%C5%8D_Oda) en la industria del cómic contemporáneo. Las salas de cine celebran el éxito de taquilla de **Rascal Does Not Dream** of a **Dear Friend**, el filme de animación que marca el pico más alto de recaudación para toda la franquicia, demostrando que el público responde con fervor a las adaptaciones de historias intimistas.\n\nEn el terreno de la ficción televisiva y el documental, la agenda también se mueve con pulso firme. El director [Shinichiro Ueda](https://es.wikipedia.org/wiki/Kamera_o_Tomeru_na!) regresa con el estreno en formato vertical de *Earthlings in Love*, un experimento narrativo fragmentado en treinta episodios breves que redefine la manera de consumir microdramas en pantallas portátiles con una energía desbordante. El documental *Revolving Lanterns* de **Itaru Matsui** ofrece una mirada rigurosa y melancólica sobre la despoblación de una aldea rural en Fukushima, alejándose de cualquier artificio comercial para registrar un territorio que se desvanece lentamente ante los ojos del espectador.",
   "topics": [
     {
-      "category": "Música",
-      "title": "Junko Onishi y la trinchera eléctrica de Kisida Kyodan",
-      "summary": "La pianista de jazz [Junko Onishi] desgrana los sacrificios personales que implica sostener una obra exigente al margen del mercado. En el terreno del rock japonés, Kisida Kyodan & The Akebosi Rockets lanza 原子崩し [Meltdowner] bajo Warner Music Japan y Masayoshi Ōishi presenta Giant Heroine."
+      "category": "Cine y Series",
+      "title": "El formato vertical y la memoria rural",
+      "summary": "Shinichiro Ueda estrena Earthlings in Love, una ficción concebida originalmente para dispositivos móviles, mientras que el realizador Itaru Matsui retrata el declive de un pueblo en Fukushima a través del documental Revolving Lanterns."
     },
     {
-      "category": "Cine",
-      "title": "Sakichi Sato cruza comedia y amnesia en The Chain of Roses",
-      "summary": "Erika Sawajiri y Ryuhei Maruyama protagonizan The Chain of Roses, comedia de acción dirigida por Sakichi Sato que combina réplicas ágiles con tensión física entre dos desconocidos sin memoria. Además, Ryōhei Ōtani repasa en [Nippon.com] la adaptación fílmica del manga A Distant Neighborhood."
-    },
-    {
-      "category": "Exhibiciones",
-      "title": "Mariko Mori, Yoshirotten y la memoria de Tokiwaso en Tokio",
-      "summary": "Antes de los cierres de diciembre en los museos de Tokio, las exposiciones de Mariko Mori y Yoshirotten marcan el tramo final del calendario artístico de la capital. El circuito dialoga con el recorrido histórico por [Tokiwaso], edificio emblemático en el desarrollo del manga japonés."
+      "category": "Manga y Cómic",
+      "title": "El dominio absoluto de Eiichiro Oda",
+      "summary": "El volumen 116 de One Piece lidera con fuerza los listados de Billboard Japan y consolida su presencia internacional en los registros editoriales de ventas mensuales de la temporada."
     }
   ],
   "recommendation": {
-    "type": "Artista",
-    "title": "Junko Onishi",
-    "creator": "Junko Onishi",
-    "context": "Pianista fundamental del jazz japonés contemporáneo que expone sin rodeos las exigencias artísticas y personales de sostener una obra independiente.",
-    "url": "https://www.japantimes.co.jp/culture/2026/12/04/music/junko-onishi-jazz-pianist/"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mori_Mariko_at_the_Japan_Society_Panel_on_Art_%26_Nature_2010.jpg/960px-Mori_Mariko_at_the_Japan_Society_Panel_on_Art_%26_Nature_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La artista visual Mariko Mori, cuya obra integra el circuito de exhibiciones de diciembre en los museos de Tokio.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Película",
+    "title": "Rascal Does Not Dream of a Dear Friend",
+    "creator": "CloverWorks",
+    "context": "La película de animación conquista la cartelera japonesa y rompe récords históricos para la taquilla de la querida franquicia.",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5"
   },
   "sources": [
     {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/04/music/junko-onishi-jazz-pianist/",
-      "paywalled": true
-    },
-    {
-      "name": "Dead Rhetoric",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZUFaSlVRVEpRc204aVdTeWJmVDhES0NzbE9EZjRPS2JqeE1YTG9OUk03OGswSlVXRE0zMEViVVUySUVybUNHTFlEc0IteWUza2M5S2t4a2RhZ0xBczZoZEd1enhFUWVtRFBtNndyMExOeEhlZVpBREZ4dUdqM3J1eWxTMTM2TmpVQTRCTThQMkIxTE1LYkJhd2Y2RUp0aXozTWstUXhndnJyWERtNGZHNTA2eVFoSG1XSy1kaVBKdGpHVVQ4QmpNYURsUnhFUVE?oc=5",
+      "name": "IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdV83NUlZVVotdDEwdThhOEFuRUl6MDZ2Z0NyUGFabkpBZGF0YmNoR1hBUzdiVnN2cVAzSEhjam5VV0dydkk1NXdXYXdrZ1o0Snl4cVBkSXl3UElqYl9LNkJxOWtzZkk?oc=5",
       "paywalled": false
     },
     {
-      "name": "Stripes Japan",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ENXBRNEJuM0dDNUpBVU9ONE41cjlxeHVPWnFHcU43N0lIR015VTdPZUYtUTV4bEdydmV3SDA0YVFmUmZDMkwtbzV2NE9ucE9KVHU1VUU2WlVfN21fMzlSTjN6bFpudkRqS3VCeXFfb0V2aGZh?oc=5",
+      "name": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDJJQ0JzRkNXZndJd3l2eU5fVFFFZmlNaDVfa19RcXNTTHVhaVl0MDU4UXdpR3o5bnU4VFVlU3RRNGg5SkJLUFd2QTA5RUVYVDNMNjhXbmw4VllNcDhXMHVhQ25zYlhkVndERXBRVmZoNnlHZDVQTTIxSUJ0M1RpZmYwWnk0X3d5Vk9leVd2Qmx4YzgtQUpXcVc4YVV1ZWVRTWY1dXJ1Qmk0cEVUeUVrYndyTHI?oc=5",
       "paywalled": false
     },
     {
-      "name": "Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05c01BclZOeTFvdUhZcFdhSWJrd2pjRjRHM2tUZjZ6QVZ2cXVNNzhZNmVUYkVPUVF1SnJyc1lad1dVVkpGV3ZTdUhCTm1qdmwwUTVCRg?oc=5",
+      "name": "Culture - The Japan Times",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/15/film/earthlings-in-love/",
       "paywalled": false
     },
     {
-      "name": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
-      "paywalled": false
-    },
-    {
-      "name": "Tokyo Weekender",
-      "url": "https://www.tokyoweekender.com/art_and_culture/best-art-exhibitions-in-tokyo-december-2026/",
+      "name": "Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5",
       "paywalled": false
     }
   ]

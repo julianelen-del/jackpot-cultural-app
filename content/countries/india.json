@@ -3,59 +3,54 @@
   "country": "India",
   "continent": "Asia",
   "flag": "🇮🇳",
-  "updated_at": "2026-12-04T04:15:32.309Z",
-  "edition_week": "2026-W49",
-  "intro": "El EP *25 In 26* de Reble, la crítica de Anurag Kashyap a Bollywood, el regreso de *Panchayat* y el centenario de Rahi Masoom Reza marcan la semana en India.",
+  "updated_at": "2026-12-15T07:18:12.496Z",
+  "edition_week": "2026-W51",
+  "intro": "El debate cinematográfico y la memoria sonora marcan el pulso cultural de la India, entre la mirada crítica de Aparna Sen y el legado eterno de Ilaiyaraaja.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Himalayas.jpg/1280px-Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Cordillera del Himalaya en India, eje musical del festival Journeying Across The Himalayas 2026 en Delhi.",
-    "credit": "Foto: NASA · Public domain"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Street_scene%2C_Kalighat%2C_Kolkata_02.jpg/1280px-Street_scene%2C_Kalighat%2C_Kolkata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Calles de Calcuta, epicentro de la agitada agenda cultural y los festivales de cine en la India.",
+    "credit": "Foto: Bernard Gagnon · CC BY-SA 3.0"
   },
-  "cultural_pulse": "Desde Meghalaya, **Reble** marca la semana musical con su nuevo EP *[25 In 26](https://rollingstoneindia.com/reble-interview-25-in-26-ep-new-music/)*, un paso más allá de su irrupción en Bollywood que apuesta por sintetizadores distorsionados, colaboradores de Texas y Corea del Sur y un tema de apertura de cinco minutos. En Delhi, el encuentro [Journeying Across The Himalayas 2026] reúne estos días a ocho proyectos de **raíz himalaya** que cruzan el indie, el rock alternativo y el folk-rock lejos de las bandas sonoras convencionales.\n\nEn el terreno audiovisual, [Anurag Kashyap] volvió a cargar contra las películas de fórmula de Bollywood y reclamó **respaldo institucional** para los proyectos independientes, señalando la producción colaborativa del cine malayalam como modelo a seguir. La conversación se cruza con el desgaste de *[Panchayat](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdThySFNkUExWY0xpVHY5T3hpTEYzNG0zVzdnbDBEOWpoNXBoY2JvUW5uTjFrcjFjdmRkNXVRMGJCOXdrSjN4cHlHWFlzM3k2ZGpvMVdMSm5ONEpvLUFON0RTM2NpTFAzSi1STUFrbFY0RGhJX1ByVi1QaUxpNVdFSlVRMFNWcUlaeUHSAY8BQVVfeXFMUFNXalZBLS1rdk1udFZRckRHQWRkcDQwQTVCQk5xMGpoMGFiRVBJVU9WZUg2UGZ5cGhxMk9Udm5TcmhmeW9XMFFiTmNIalpQMzdkVTdhaWZKamR2Y0hVdWtsTlA1ODJDQVlzS1VEd21RX1JOMjBaMExCWjJiTHlOejBkVTJPanRhZzhPZFNITGM?oc=5)* en su quinta temporada, dominada por su arco narrativo más flojo según la crítica local, y con el anuncio de que [Werner Herzog] visitará India en 2027 para una **retrospectiva de 23 películas** dedicada a su filmografía.\n\nEl centenario de **Rahi Masoom Reza** devuelve al primer plano a un autor clave que desafió el comunalismo, las jerarquías de casta y las fracturas lingüísticas entre novelas, ensayos y guiones cinematográficos, según recuerda [The Hindu]. Esa relación entre literatura regional y pantalla también asoma en *Mayan: Chapter 1*, cinta que intenta capitalizar el interés por el folclore de Karuthachan —avivado por novelas como *Francis Itty Cora*, *Karuthachan* y *Korapappanu Sthuthiyayirikatte*—, aunque su **puesta en escena** anticuada frena la historia.",
+  "cultural_pulse": "El pulso cinematográfico de la India profundiza este mes en las tensiones creativas y el rigor autoral frente a las demandas del público masivo. En una reciente entrevista con Scroll.in, la directora [Aparna Sen](https://es.wikipedia.org/wiki/Aparna_Sen) cuestionó con firmeza el miedo contemporáneo a incomodar a la audiencia, una deriva que empobrece el lenguaje visual en el circuito independiente y comercial. El **Kolkata International Film Festival** convoca a cinéfilos y realizadores alrededor de retrospectivas monumentales que cruzan el cine iraní de **Abbas Kiarostami** con los clásicos indiscutidos de **Satyajit Ray**.\n\nEn el plano musical, la acústica interior y las texturas del sur del país vuelven al centro de la escucha analítica gracias a un exhaustivo análisis sobre la obra del compositor [Ilaiyaraaja](https://es.wikipedia.org/wiki/Ilaiyaraaja), publicada por Scroll.in. Su manera de orquestar la brisa y los silencios en los paisajes sonoros de la cultura tamil demuestra que la música de archivo y las bandas sonoras clásicas conservan una vigencia inalterable frente a las fórmulas algorítmicas que dominan la industria actual.",
   "topics": [
     {
+      "category": "Cine",
+      "title": "Aparna Sen y la exigencia del espectador",
+      "summary": "La directora de cine cuestiona la autocensura en la industria actual y aboga por un riesgo narrativo genuino que no subestime la inteligencia del público."
+    },
+    {
       "category": "Música",
-      "title": "Reble expande su sonido con 25 In 26 y el Himalaya suena en Delhi",
-      "summary": "Tras su irrupción en Bollywood, desde Meghalaya Reble lanza el EP *[25 In 26](https://rollingstoneindia.com/reble-interview-25-in-26-ep-new-music/)* con sintetizadores distorsionados y cruces con Texas y Corea del Sur, mientras Delhi reúne a ocho artistas de indie y folk-rock en *Journeying Across The Himalayas 2026*."
-    },
-    {
-      "category": "Cine y Series",
-      "title": "Anurag Kashyap cuestiona Bollywood y vuelve Panchayat",
-      "summary": "[Anurag Kashyap] reclama apoyo institucional tomando al cine malayalam como ejemplo frente al molde comercial, al tiempo que la quinta temporada de *Panchayat* acusa su arco más débil y Werner Herzog anuncia una retrospectiva de 23 títulos en India para 2027."
-    },
-    {
-      "category": "Libros",
-      "title": "Cien años de Rahi Masoom Reza y vigencia del folclore narrativo",
-      "summary": "En su centenario, [The Hindu] reivindica la escritura de Rahi Masoom Reza contra el comunalismo, la casta y las barreras lingüísticas en novelas y ensayos, mientras títulos como *Francis Itty Cora* y *Karuthachan* sostienen el interés por el relato folclórico."
+      "title": "Las acústicas de Ilaiyaraaja",
+      "summary": "Un recorrido por el universo sonoro del legendario compositor tamil y su capacidad para capturar la atmósfera íntima de la vida cotidiana en el sur de la India."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "25 In 26 (EP)",
-    "creator": "Reble",
-    "context": "El salto de Meghalaya al circuito internacional con sintetizadores distorsionados, invitados de Texas y Corea del Sur y un corte inicial de cinco minutos.",
-    "url": "https://rollingstoneindia.com/reble-interview-25-in-26-ep-new-music/"
+    "type": "Película",
+    "title": "Kolkata International Film Festival",
+    "creator": "Satyajit Ray",
+    "context": "Un encuentro indispensable para redescubrir las obras maestras que fundaron la modernidad cinematográfica en Asia.",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVdCcXlEZm1PeU5GX21EdzFHcGhzcUtCZ2tWeHVHMDNfTVAtVElZcHlHbVl0eVU4dTFpNlRqbWhCLVZLZUU2cUVBeGdiV05GVmlrbFQ0QlcwajlJNm5ScVFJaks5bXh2anJ6dFppX2VTVDBpcFdQWlJvNXJONGN5cm8xREZEdm1qNnpGYVl6dUowa2Vqa1lqYTFyNmg4MDZNT1U5OC1xdGZGMV9WWFVCLWZqdmptWjBxblgyNUxDYjR6dnlpR2tNOGYxTUdudVVCbk1vMDNFVG1vTGUxTDRCUUYxVHhFOUhvWHNpcmtITTFXVGw0aWJiUVhya9IBggJBVV95cUxNNzlBbU1SSm9iVTl0eTZGWXdMQXhRZmI4VXhEMWFKUEpjUktOME9zWGFxalRjYmFVbjZDSXU4SnBXYXhpT3FFVUpFaGdJSXl4a1RXVlRTOVZTOVZNMThGYWJKeEg5bEpyZmV4Mm1RWVBTVkZ5eGRBRTdBbG1PeDVSMHI3V0RNQnNzcFBONEJGVEFEWS02eWJtQ0tfYlRyem9qNkhpSVNFMGJpSl9QMUVSWEI3V2c5azRtTmdpSUdGaXQzdHZmeDdrVlZubXM2a09EUW9xNlN3NjFoVl96NDZIb0tYQWJ2NGlEVTZ4WEJTcno2ZlhaUnJNQjB3UzByQkpISlE?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anurag_Kashyap_02.jpg/960px-Anurag_Kashyap_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El cineasta Anurag Kashyap, protagonista esta semana del debate sobre el cine independiente frente a las fórmulas de Bollywood.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Satyajit_Ray_in_New_York.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Retrato de Satyajit Ray, referente fundamental del cine de la India homenajeado en los festivales de la temporada.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
   },
   "sources": [
     {
-      "name": "Rolling Stone India",
-      "url": "https://rollingstoneindia.com/reble-interview-25-in-26-ep-new-music/",
+      "name": "Scroll.in",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXBNWXFnTTFSZ28wYk5wZTRBTl95MHV5RHIwZC1waE1ETXR2MU9DMUJkS19kNXhyWkhhcXk2RVBQc3I3YWRSQjVTaFpqM1Rsdmoyek9sdlNVUXBRa2JIdjNFcWUzRmFhdGRwaUxMM19ZRHljM0MzV2steVlNX0hkVzZFS1VSS0p2YjV5WWEzeEo1OFYyMFE3UXhCLWtvMzZJc1Y0R0h0eno?oc=5",
       "paywalled": false
     },
     {
       "name": "The Hindu",
-      "url": "https://www.thehindu.com/entertainment/rahi-masoom-reza-at-100-the-pen-that-refused-to-yield/article71773111.ece",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVdCcXlEZm1PeU5GX21EdzFHcGhzcUtCZ2tWeHVHMDNfTVAtVElZcHlHbVl0eVU4dTFpNlRqbWhCLVZLZUU2cUVBeGdiV05GVmlrbFQ0QlcwajlJNm5ScVFJaks5bXh2anJ6dFppX2VTVDBpcFdQWlJvNXJONGN5cm8xREZEdm1qNnpGYVl6dUowa2Vqa1lqYTFyNmg4MDZNT1U5OC1xdGZGMV9WWFVCLWZqdmptWjBxblgyNUxDYjR6dnlpR2tNOGYxTUdudVVCbk1vMDNFVG1vTGUxTDRCUUYxVHhFOUhvWHNpcmtITTFXVGw0aWJiUVhya9IBggJBVV95cUxNNzlBbU1SSm9iVTl0eTZGWXdMQXhRZmI4VXhEMWFKUEpjUktOME9zWGFxalRjYmFVbjZDSXU4SnBXYXhpT3FFVUpFaGdJSXl4a1RXVlRTOVZTOVZNMThGYWJKeEg5bEpyZmV4Mm1RWVBTVkZ5eGRBRTdBbG1PeDVSMHI3V0RNQnNzcFBONEJGVEFEWS02eWJtQ0tfYlRyem9qNkhpSVNFMGJpSl9QMUVSWEI3V2c5azRtTmdpSUdGaXQzdHZmeDdrVlZubXM2a09EUW9xNlN3NjFoVl96NDZIb0tYQWJ2NGlEVTZ4WEJTcno2ZlhaUnJNQjB3UzByQkpISlE?oc=5",
       "paywalled": false
     },
     {
       "name": "Scroll.in",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdThySFNkUExWY0xpVHY5T3hpTEYzNG0zVzdnbDBEOWpoNXBoY2JvUW5uTjFrcjFjdmRkNXVRMGJCOXdrSjN4cHlHWFlzM3k2ZGpvMVdMSm5ONEpvLUFON0RTM2NpTFAzSi1STUFrbFY0RGhJX1ByVi1QaUxpNVdFSlVRMFNWcUlaeUHSAY8BQVVfeXFMUFNXalZBLS1rdk1udFZRckRHQWRkcDQwQTVCQk5xMGpoMGFiRVBJVU9WZUg2UGZ5cGhxMk9Udm5TcmhmeW9XMFFiTmNIalpQMzdkVTdhaWZKamR2Y0hVdWtsTlA1ODJDQVlzS1VEd21RX1JOMjBaMExCWjJiTHlOejBkVTJPanRhZzhPZFNITGM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSG5kb2NMckdyWEMtUzVvWGpEZjhOSDdmSzhRbkg2cUU4bHpGLWV2cUp2VEp4dWMzVWhLbHRvTlYxNVRYTGZrY25ySnpCaG8ycjZtcHBIc296TjZaMzFYYlA5eGJKU2RJeWN5NjdmR21jbm5yNzZFdUZ0RndoVmw0TDlJdUdGUUg4TXdra1Z3aVFmX2FIRXNVcTZLTFFzNVhm0gGmAUFVX3lxTE1TVW5xMkc1S2JfNDlvcFdLZ19uTlJsa2ZlTkRDRmJRQ1h3NVRHZzZVcEpBeFVmanBBTTU0MF9wRkxxcm4xcVlIbFpnN3V0enkzSkw0a3Eydmw0c2dYa3JtNmxtUTFzcFZrOWNsbnNtVm14UkNJbXRFVngwemZOOHc3Vlh3OWZKY3R4bDhfN3hzd1psN2EwcTRIakg4UjlBVE1ZQS1QSWc?oc=5",
       "paywalled": false
     }
   ]

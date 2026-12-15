@@ -3,64 +3,69 @@
   "country": "Reino Unido",
   "continent": "Europa",
   "flag": "🇬🇧",
-  "updated_at": "2026-12-08T16:55:56.005Z",
-  "edition_week": "2026-W50",
-  "intro": "El adiós definitivo del festival TRNSMT en Glasgow, la muestra Magic and Mess en Londres y el musical Fourteen Again marcan la semana cultural británica.",
+  "updated_at": "2026-12-15T07:02:29.844Z",
+  "edition_week": "2026-W51",
+  "intro": "Nik Cohn reúne seis décadas de crónica musical en 'Corner Boy', Sir Ian McKellen reinventa 'Lear' en Londres y el pop británico explora giros experimentales en el cine.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Glasgow_Green_oct_19.png/1280px-Glasgow_Green_oct_19.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Parque Glasgow Green, en Escocia, sede histórica de las nueve ediciones del festival TRNSMT.",
-    "credit": "Foto: Pampuco · CC BY-SA 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Royal_Festival_Hall_%281951%29%2C_London_-_geograph.org.uk_-_1752283.jpg/1280px-Royal_Festival_Hall_%281951%29%2C_London_-_geograph.org.uk_-_1752283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "El Royal Festival Hall de Londres, centro neurálgico de la programación musical y escénica británica.",
+    "credit": "Foto: Julian Osley · CC BY-SA 2.0"
   },
-  "cultural_pulse": "El panorama musical británico cierra el año con el anuncio definitivo del fin de TRNSMT Festival. Tras semanas de especulaciones, los organizadores confirmaron el 8 de diciembre que el mayor festival de Escocia no regresará luego de su 9.ª edición, celebrada del 19 al 21 de junio en **Glasgow Green** con Richard Ashcroft, **Kasabian** y Lewis Capaldi al frente del cartel. Nacido en 2017 como relevo tras la cancelación de T In The Park, el encuentro cierra así casi una década de convocatorias en Glasgow. En el debate sobre la escucha digital, un informe sectorial recogido por The Guardian advirtió además que la música generada mediante inteligencia artificial continúa circulando sin etiquetado en las principales plataformas de streaming.\n\nEn Londres, las artes visuales ponen el foco en el proceso creativo con **Magic and Mess: The Artist’s Studio Revealed**, la exposición de [Leighton House](https://es.wikipedia.org/wiki/Frederic_Leighton) que reúne más de cincuenta obras —entre ellas piezas de Lawrence Alma-Tadema, Paul Cézanne y Henri Matisse— dedicadas a retratar a los artistas dentro de sus propios talleres. La agenda teatral suma también el estreno de *Fourteen Again*, el nuevo musical escrito por **Tom MacRae** a partir de las canciones de [Victoria Wood](https://es.wikipedia.org/wiki/Bobby_Wood) para revisitar su legado escénico.\n\nLa programación dramática londinense centró la mesa crítica de Front Row, donde la novelista Tahmima Anam y el crítico **Peter Bradshaw** analizaron junto a Tom Sutcliffe la adaptación de *The Jungle Book* firmada por Anupama Chandrasekhar para el National Theatre, además de la película *Behemoth!* con Pedro Pascal como violonchelista de sesión, las memorias *Look At Me* de Dustin Hoffman y la intervención del historiador Bendor Grosvenor sobre la disputa judicial de Italia contra Netflix por el *David* de Miguel Ángel. En la televisión británica, la BBC confirmó que Michael Sheen interpretará al rey **Enrique VIII** en una nueva serie dramática.",
+  "cultural_pulse": "El legendario cronista musical Nik Cohn reúne seis décadas de periodismo cultural en su libro ***Corner Boy - Loiterings New and Old***, una obra que traza una línea continua desde sus primeros artículos en Irlanda del Norte hasta sus influyentes textos en Nueva York. Al mismo tiempo, el análisis sonoro del año destaca cómo artistas británicas como [FKA twigs](https://es.wikipedia.org/wiki/FKA_Twigs) han transformado la música cinematográfica reciente en proyectos como ***Mother Mary***, el largometraje de David Lowery donde el pop adopta estructuras arriesgadas e inusuales.\n\nEn el panorama teatral de Londres, el veterano actor [Ian McKellen](https://es.wikipedia.org/wiki/Ian_McKellen) protagoniza una versión íntima de ***Lear*** que incorpora pasajes de su propia biografía y reflexiones sobre la vejez. Esta producción coincide con el debate impulsado por el intérprete Michael Sheen respecto a la **crisis de financiación** del teatro público en Gales, al tiempo que la creadora Francesca Gardiner prepara la nueva adaptación televisiva de *Harry Potter*.",
   "topics": [
     {
-      "category": "Música y Festivales",
-      "title": "Despedida definitiva del TRNSMT Festival en Glasgow",
-      "summary": "La organización confirmó el 8 de diciembre que el festival escocés no volverá tras su 9.ª edición, celebrada en junio en Glasgow Green con Richard Ashcroft, Kasabian y Lewis Capaldi. Surgido en 2017 luego de la cancelación de T In The Park, TRNSMT Festival cierra un ciclo central del directo británico."
+      "category": "Libros y Crónica",
+      "title": "Seis décadas de periodismo pop con Nik Cohn",
+      "summary": "La antología Corner Boy recopila las mejores crónicas de Nik Cohn, desde la escena musical de Derry hasta el ensayo neoyorquino que dio origen al filme *Fiebre del sábado noche*."
     },
     {
-      "category": "Exhibiciones",
-      "title": "Talleres de artistas en Leighton House con Alma-Tadema, Cézanne y Matisse",
-      "summary": "La muestra Magic and Mess: The Artist’s Studio Revealed reúne en Londres más de cincuenta obras que observan a los creadores en sus espacios de trabajo. La exposición de [Leighton House](https://es.wikipedia.org/wiki/Frederic_Leighton) incluye piezas de Lawrence Alma-Tadema, Paul Cézanne y Henri Matisse."
+      "category": "Teatro y Escena",
+      "title": "Ian McKellen reescribe la vejez en 'Lear'",
+      "summary": "La nueva producción británica de Lear entrelaza la tragedia de Shakespeare con pasajes autobiográficos del propio Ian McKellen tras su recuperación física."
     },
     {
-      "category": "Teatro y Series",
-      "title": "Victoria Wood en musical, The Jungle Book y Michael Sheen como Enrique VIII",
-      "summary": "Tom MacRae presentó en Front Row su musical Fourteen Again basado en el repertorio de Victoria Wood, mientras Anupama Chandrasekhar lleva su versión de The Jungle Book al National Theatre. En televisión, la BBC anunció a Michael Sheen en el papel de Enrique VIII."
+      "category": "Música y Bandas Sonoras",
+      "title": "El pop británico explora la disonancia en el cine",
+      "summary": "Un análisis de la revista Notebook destaca la participación de [FKA twigs](https://es.wikipedia.org/wiki/FKA_Twigs) en la banda sonora del filme *Mother Mary*, consolidando un año de giros experimentales."
     }
   ],
   "recommendation": {
-    "type": "Obra teatral",
-    "title": "Fourteen Again",
-    "creator": "Tom MacRae",
-    "context": "El nuevo musical de Tom MacRae retoma las canciones de Victoria Wood para celebrar su legado en la comedia y el teatro británicos.",
-    "url": "https://www.bbc.co.uk/programmes/m003589p"
+    "type": "Libro",
+    "title": "Corner Boy - Loiterings New and Old",
+    "creator": "Nik Cohn",
+    "context": "Una antología indispensable que repasa seis décadas de periodismo musical y cultura pop británica e internacional.",
+    "url": "https://www.bbc.co.uk/programmes/m00358kg"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Casa_de_Leighton%2C_Londres%2C_Inglaterra%2C_2022-11-26%2C_DD_40.jpg/960px-Casa_de_Leighton%2C_Londres%2C_Inglaterra%2C_2022-11-26%2C_DD_40.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Museo Leighton House, en Londres, sede de la exposición Magic and Mess: The Artist’s Studio Revealed.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SDCC13_-_Ian_McKellen.jpg/960px-SDCC13_-_Ian_McKellen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El actor británico Ian McKellen durante una producción teatral en el West End de Londres.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "NME",
-      "url": "https://www.nme.com/news/music/trnsmt-festival-announces-that-it-will-not-return-3978118",
+      "name": "BBC Radio 4 Front Row",
+      "url": "https://www.bbc.co.uk/programmes/m00358kg",
+      "paywalled": false
+    },
+    {
+      "name": "BBC Radio 4 Front Row Review Show",
+      "url": "https://www.bbc.co.uk/programmes/m00358hp",
+      "paywalled": false
+    },
+    {
+      "name": "The Daily Notebook",
+      "url": "https://mubi.com/en/notebook/posts/pop-goes-weird-2026-in-movie-soundtracks",
+      "paywalled": false
+    },
+    {
+      "name": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxc1VxWmNyT0U0bnJFa21Oc0FiOFFjaE0wdkhSYlRxUk5XRTFiVjVvRU8yRVZoR0ZPUm5NRUdDcGRLdXRSZUcxMzNJdkNuWkgxTVBmODRJN0V0WlE?oc=5",
       "paywalled": false
     },
     {
       "name": "BBC Radio 4 Front Row",
-      "url": "https://www.bbc.co.uk/programmes/m003589p",
-      "paywalled": false
-    },
-    {
-      "name": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGRveGlLaGtWUjRIX01iQ3kxOVV5c05FTEJTeXVyUWhiTExoaERCLUMyRGUxYXJaNmVwWEZJVlhXcUxMYVJJOWo2bW56b1d3NjkxcEN1bmRUN3pKcVFRR3d3OERuMTgzVGhfRjRoMmRTSkZaUkJTTHkwUl9EdnBjVXU5bmk0ejJGX29DdEhxUWlfYmJMYkkyVTlGclBaLUNXN3VzUV9iRFdMdXY1aVFtMXlXWldnRGg0OGxtYjB0VDVGeDg?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYMUF2d1pWMUNsNVBCdzdYdDdjWmRxeWE0TTV6dnBvYnRWZHFoR3FYTHlLN1dYZmNCN0tuOGpjUzE1NDcyQ0VYUnFKVU1oX1pqc3N0LUZyQjhUUWs?oc=5",
+      "url": "https://www.bbc.co.uk/programmes/m0035j7s",
       "paywalled": false
     }
   ]

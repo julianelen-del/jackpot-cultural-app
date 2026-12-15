@@ -3,49 +3,44 @@
   "country": "Sudáfrica",
   "continent": "África",
   "flag": "🇿🇦",
-  "updated_at": "2026-12-08T17:05:59.970Z",
-  "edition_week": "2026-W50",
-  "intro": "El regreso de Ecca Vandal a Soweto y los debates sobre la educación musical redefinen el pulso cultural sudafricano.",
-  "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Soweto_Cooling_Towers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "caption": "Las icónicas torres de enfriamiento en Soweto, epicentro del show de Ecca Vandal.",
-    "credit": "Foto: Tim giddings · Public domain"
-  },
-  "cultural_pulse": "La escena musical sudafricana atraviesa un momento de intensa revisión identitaria y territorial. Ecca Vandal regresa a su lugar de nacimiento para presentarse en las históricas [Soweto Towers](https://es.wikipedia.org/wiki/Soweto), compartiendo escenario con la banda local [Twenty One Children](https://es.wikipedia.org/wiki/Brotherhood_of_Man) en una apuesta por conectar directamente con las bases musicales comunitarias. Este movimiento coincide con la atención prestada al nuevo videoclip del sencillo *African Child* de **Tatum Tides**, una pieza audiovisual que pone el foco en la conservación ambiental y la identidad continental.\n\nEl sector educativo enfrenta turbulencias institucionales a raíz de la decisión del **DBE** de suprimir el reconocimiento de la música en los exámenes externos de matriculación. Esta medida pone en jaque la continuidad formal de la **formación musical** en las escuelas del país, generando preocupación entre docentes y creadores independientes que dependen del semillero institucional para sostener el tejido cultural a largo plazo.",
+  "updated_at": "2026-12-15T07:18:29.522Z",
+  "edition_week": "2026-W51",
+  "intro": "El Milk + Cookies Festival revela sus nuevas apuestas en Johannesburgo y Ciudad del Cabo, mientras Dodo Nyoka agita la escena sonora local.",
+  "cultural_pulse": "La temporada estival en Sudáfrica trae consigo un movimiento incesante en los escenarios y estudios del circuito independiente. [El Milk](https://es.wikipedia.org/wiki/Milk_%28pel%C3%ADcula%29) + [Cookies Festival](https://es.wikipedia.org/wiki/The_Cookie_Carnival) ha anunciado formalmente a los ganadores de su rigurosa búsqueda de talentos para la próxima edición, consagrando a **Teagan and Nalu** en **Ciudad del Cabo** y a Hanna junto a Sauwcy en Johannesburgo. Estos nombres se integrarán al cartel definitivo que sacudirá ambas metrópolis a finales de enero.\n\nLas coordenadas sonoras se expanden con la reciente publicación de nuevo material por parte de **Dodo Nyoka**, un lanzamiento reseñado por el Mail & Guardian que confirma la vitalidad creativa de la nueva guardia. Iniciativas como Kwangamt Radio continúan descentralizando la curaduría musical al apostar de lleno por las producciones electrónicas de origen local, alejándose de los circuitos convencionales y fortaleciendo el pulso de las comunidades urbanas.",
   "topics": [
     {
-      "category": "Música y Rock",
-      "title": "El esperado regreso de Ecca Vandal a Soweto",
-      "summary": "La cantautora nacida en Sudáfrica regresa al país para ofrecer un concierto en las Soweto Towers junto a Twenty One Children, consolidando un puente creativo con la escena comunitaria local."
+      "category": "Música",
+      "title": "Nuevas voces para el Milk + Cookies Festival 2027",
+      "summary": "El festival confirmó tras una exhaustiva convocatoria a Teagan, Nalu, Hanna y Sauwcy como los artistas emergentes que encabezarán los escenarios de Ciudad del Cabo y Johannesburgo."
     },
     {
-      "category": "Educación y Debate Artístico",
-      "title": "Incertidumbre ante el fin de la música en los exámenes de matriculación",
-      "summary": "La decisión del Departamento de Educación Básica de eliminar el reconocimiento externo de la materia musical amenaza el futuro de la enseñanza artística formal en el país."
+      "category": "Cultura Urbana",
+      "title": "Expansión sonora en el circuito de Ciudad del Cabo",
+      "summary": "El lanzamiento de material reciente por parte de Dodo Nyoka convive con la llegada de experiencias estéticas globales a la península, redefiniendo el pulso cultural de la temporada."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "LOOKING FOR PEOPLE TO UNFOLLOW",
-    "creator": "Ecca Vandal",
-    "context": "El segundo álbum de la artista marca su madurez sonora antes de su esperado reencuentro en vivo con el público sudafricano.",
-    "url": "https://texxandthecity.com/2026/12/ecca-vandal-is-coming-home-for-a-special-show-in-soweto/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandal-is-coming-home-for-a-special-show-in-soweto"
+    "title": "Nuevos sencillos y proyectos de Dodo Nyoka",
+    "creator": "Dodo Nyoka",
+    "context": "Una exploración sonora profunda que marca el pulso actual de la vanguardia musical sudafricana.",
+    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaHVyMm12SjhwT05lOGZMUFVrdmtVOFRTcUNTNTJYTEc5elFWUWM4aXJCdlB2d0JOQkVkZ0JxV05DNzFYcmtCREVlQ0t1Sk85V2k0dVNrdE1JV2Q5NTh3TXd1eTBwUU1fdm4tMUFHZVh6V2pjbVlLV1dSenBNWXlVNENIakpNT3hEMXV1Snc3ZjFvT2FkYXNMRVRreFNwaDNUeWFDM0pkUHNhMmpvZDNMUi1SQXBmNEZvTEZKY1NaQnotckoxMHhCUjhNc240dUs1cjNKNUp4SmZqZkFvc2dsSkZ1NUMySTBaQkY1bTNYMVVqdHZ1UFZHTWJMRHVJSWNNak1lYlRLVDlkRmw5VGp3RUVGNkJZdzZWZlppQVlfcVlBNXBwcFE?oc=5"
   },
   "sources": [
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/12/ecca-vandal-is-coming-home-for-a-special-show-in-soweto/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandal-is-coming-home-for-a-special-show-in-soweto",
-      "paywalled": false
-    },
-    {
-      "name": "Music In Africa",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXlISkwxZnlsWGc3cXNJVW43NDAwUnpfNU9JVENNVU9wNXpqM0wwYlg4MVJWVkpiY1A4a1RDSXRabk5Ueng3QjZOVjNuS0VlZTQ3N20yNlNaYWpUZGxkX1lEd0k4MUZKaVU1RGt1Z1Z3NlVnaXd2Mm5KcFZBVll5NnZ4OTFtVFpaTV9iOW5pUk9YNDJQYmlVWXdJUDVQSF9xYk9WWnFRbTIybmVqZ1B4bTRFV21CZkFHV3I0OXRpOVF2UGFr?oc=5",
+      "url": "https://texxandthecity.com/2026/12/milk-cookies-festival-announces-2027-artist-search-winners/?utm_source=rss&utm_medium=rss&utm_campaign=milk-cookies-festival-announces-2027-artist-search-winners",
       "paywalled": false
     },
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/12/tatum-tides-celebrates-african-identity-and-conservation-in-new-music-video/?utm_source=rss&utm_medium=rss&utm_campaign=tatum-tides-celebrates-african-identity-and-conservation-in-new-music-video",
+      "url": "https://texxandthecity.com/2026/12/kwantam-radiois-putting-local-music-in-the-drivers-seat/?utm_source=rss&utm_medium=rss&utm_campaign=kwantam-radiois-putting-local-music-in-the-drivers-seat",
       "paywalled": false
+    },
+    {
+      "name": "Mail & Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaHVyMm12SjhwT05lOGZMUFVrdmtVOFRTcUNTNTJYTEc5elFWUWM4aXJCdlB2d0JOQkVkZ0JxV05DNzFYcmtCREVlQ0t1Sk85V2k0dVNrdE1JV2Q5NTh3TXd1eTBwUU1fdm4tMUFHZVh6V2pjbVlLV1dSenBNWXlVNENIakpNT3hEMXV1Snc3ZjFvT2FkYXNMRVRreFNwaDNUeWFDM0pkUHNhMmpvZDNMUi1SQXBmNEZvTEZKY1NaQnotckoxMHhCUjhNc240dUs1cjNKNUp4SmZqZkFvc2dsSkZ1NUMySTBaQkY1bTNYMVVqdHZ1UFZHTWJMRHVJSWNNak1lYlRLVDlkRmw5VGp3RUVGNkJZdzZWZlppQVlfcVlBNXBwcFE?oc=5",
+      "paywalled": true
     }
   ]
 }

@@ -3,64 +3,69 @@
   "country": "Suecia",
   "continent": "Europa",
   "flag": "🇸🇪",
-  "updated_at": "2026-11-30T10:51:30.075Z",
-  "edition_week": "2026-W49",
-  "intro": "Gustaf Hammarsten encabezará la tradición de fin de año en Skansen mientras Pustervik lidera el debate sobre la supervivencia de los clubes de música en Suecia.",
+  "updated_at": "2026-12-15T07:13:58.931Z",
+  "edition_week": "2026-W51",
+  "intro": "Henrik Norlén asumirá la conducción de los premios Guldbagge, mientras Marie-Louise Ekman adapta su clásico filme Stilleben al teatro y Way Out West añade nombres a su cartel.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Skansen%2C_Stockholm_%28by_Pudelek%29_1.JPG/1280px-Skansen%2C_Stockholm_%28by_Pudelek%29_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El parque histórico de Skansen en Estocolmo, escenario del tradicional recital de fin de año.",
-    "credit": "Foto: Pudelek · CC BY-SA 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Royal_Dramatic_Theatre_in_Stockholm.jpg/960px-The_Royal_Dramatic_Theatre_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El Real Teatro Dramático de Estocolmo, institución insigne de las artes escénicas de Suecia.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La encrucijada financiera de las salas de conciertos independientes en Suecia reabre el debate sobre la sostenibilidad del circuito musical alternativo. Valter Nilsson, desde el histórico escenario de [Pustervik](http://api.sr.se/api/radio/radio.aspx?type=db&id=10363006&codingformat=.m4a&metafile=m3u) en Gotemburgo, advierte sobre la **concentración de audiencias** en estadios masivos y macroeventos, una dinámica que estrangula los pequeños clubes de música en vivo. Al mismo tiempo, la organización de derechos de autor [STIM](https://www.svt.se/kultur/nu-kommer-alla-jullatar-stims-lista-pa-de-mest-populara) publicó su balance festivo anual, ratificando el alcance internacional del pop nórdico gracias al éxito del productor **Ilya Salmanzadeh**, coautor de *Santa Tell Me*.\n\nEn el terreno de las artes escénicas y la tradición nacional, el actor [Gustaf Hammarsten](https://es.wikipedia.org/wiki/Gustaf_Hammarsten) —reconocido por su trayectoria en largometrajes como *Tillsammans* de Lukas Moodysson y producciones como *Våra vänners liv*— ha sido confirmado por la cadena pública [SVT Nyheter](https://www.svt.se/kultur/han-ringer-in-nyaret-pa-skansen) para dar lectura al poema clásico *Nyårsklockan* en el parque histórico de [Skansen](https://es.wikipedia.org/wiki/Skansen). En las artes visuales, la fotógrafa [Julia Fullerton-Batten](http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u) contrapone su célebre obra *Cadillac* a la automatización digital, defendiendo la **narrativa visual compleja** y la escenografía física construida a lo largo de meses.",
+  "cultural_pulse": "La cinematografía y las artes escénicas suecas perfilan su cierre de temporada con movimientos significativos. El actor [Henrik Norlén](https://www.svt.se/kultur/henrik-norlen-leder-guldbaggegalan) fue designado para conducir la gala de los **Premios Guldbagge**, el máximo reconocimiento cinematográfico del país. El Festival de Cine de Gotemburgo refuerza la producción audiovisual a través de la competencia [Startsladden](https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaEVCRXhaeHRuUnJFZUlETGlIb0JTZ0xEQy1NNHI4bmVod0tfYlAtdU9VQW53QlF6d1ZjRWlmTVk2SC1fTmZXejFMMC1MOXVVekMxd1V4UlQzMExjaWRNbjliNWsxUWFfeFlpbktKWU0?oc=5), que reunirá a ocho cortometrajes disputándose un fondo de 600.000 coronas suecas gracias al impulso de la entidad **Film i Väst**. En la escena teatral, la polifacética creadora **Marie-Louise Ekman** ha trasladado su largometraje de 1985 *Stilleben* a las tablas teatrales, en una producción aplaudida por la crítica y coprotagonizada por [Lena Endre](http://api.sr.se/api/radio/radio.aspx?type=db&id=10377329&codingformat=.m4a&metafile=m3u).\n\nEn la escena musical, el festival **Way Out West** expande su programación para la próxima temporada en Gotemburgo con la incorporación de nueve nuevos nombres a su cartel, según reporta la publicación especializadada [GAFFA Sweden](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUJqWmpWdlhGaVlhSmswQTVZUjk0Qm9WR25VcEplWjdUb0dtQkR1M3daalBtbktCcE5nZ0xwcmxMRldhdFJEblUxZ2hrcUo4SzBWREJKeng4bTV2UXVGcHZObTIxOE1sa2V0OVl6RmRUY0p6QmpoOGdHQ3NacllscWJB?oc=5). En la sintonía radial, la cadena pública Sveriges Radio P1 inaugura sus tradicionales sesiones invernales de *Vinterpratare*, abriendo micrófonos con la popular chef y divulgadora [Tina Nordström](https://www.svt.se/kultur/har-ar-arets-vinterpratare-i-p1-z9ka7o). En el plano de los debates culturales, la ensayista **Ulrika Knutson** reinterpreta la fascinación del dramaturgo August Strindberg por la música dramática en el marco del programa especial de la ciudad de Öregrund.",
   "topics": [
     {
+      "category": "Cine y Teatro",
+      "title": "Henrik Norlén a los Guldbagge y el estreno teatral de Stilleben",
+      "summary": "El actor Henrik Norlén liderará la ceremonia del cine sueco, al tiempo que la competencia de cortos [Startsladden](https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaEVCRXhaeHRuUnJFZUlETGlIb0JTZ0xEQy1NNHI4bmVod0tfYlAtdU9VQW53QlF6d1ZjRWlmTVk2SC1fTmZXejFMMC1MOXVVekMxd1V4UlQzMExjaWRNbjliNWsxUWFfeFlpbktKWU0?oc=5) amplía sus premios y Lena Endre brilla en la adaptación de Marie-Louise Ekman."
+    },
+    {
       "category": "Música",
-      "title": "La encrucijada del circuito en vivo",
-      "summary": "El programador Valter Nilsson del club [Pustervik](http://api.sr.se/api/radio/radio.aspx?type=db&id=10363006&codingformat=.m4a&metafile=m3u) plantea soluciones urgentes ante la migración masiva de público hacia grandes estadios."
+      "title": "El festival Way Out West suma artistas y arranca Vinterpratare",
+      "summary": "La gran cita de Gotemburgo anuncia nueve nombres en [GAFFA Sweden](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUJqWmpWdlhGaVlhSmswQTVZUjk0Qm9WR25VcEplWjdUb0dtQkR1M3daalBtbktCcE5nZ0xwcmxMRldhdFJEblUxZ2hrcUo4SzBWREJKeng4bTV2UXVGcHZObTIxOE1sa2V0OVl6RmRUY0p6QmpoOGdHQ3NacllscWJB?oc=5), mientras Sveriges Radio P1 estrena sus monólogos estivales e invernales de cultura y gastronomía."
     },
     {
-      "category": "Exhibiciones",
-      "title": "Fotografía escenificada vs. IA",
-      "summary": "La fotógrafa [Julia Fullerton-Batten](http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u) expone el proceso artesanal tras obras como 'Cadillac' frente a la inmediatez algorítmica."
-    },
-    {
-      "category": "Cine y Series",
-      "title": "El catálogo sonoro de 007",
-      "summary": "La publicación cultural [GAFFA](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzNqZ0tNXzZ2YnI5Z25tVnNjU2NvUFRqZkVmZFhXUk9jNk1TOUVkZW1NSU1aNTRhSW1oRVp3QTFHYWRtdU5IWWNtLTZvcXlMb0FTb3ltYklEZFlmdEdIZmhxaGJNbXB6b054RGpqVjNDa1AwWldWd1dsUkVxYndkNjN1Q1dtOFFNRVJmVzlMSmI0a0p5Z1hLRE0wMTc?oc=5) clasifica y analiza de la peor a la mejor las 25 canciones originales de la saga cinematográfica de James Bond."
+      "category": "Libros y Debates",
+      "title": "Ulrika Knutson analiza la faceta musical de August Strindberg",
+      "summary": "La ensayista [Ulrika Knutson](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkkzajRlcmlqY3VnRFhFbWFYZ3gwYndrVG1LSUJHRHQwQjNSNUdHZlFVV041UFFDWjd4U0xkbHAta1ZxV19fSko1OTBaUnkxeWk0UWFvTThUTlA1X3Z6ajh4R3FMdmRZRzhod2hNa19RX0xyNjRqNHpjMF9XVHFyTWZsREpkZW1nY3hqeV9hci1BTXRNNFVIUGVEVkVLT184MEtqU21FU0ZOZ2tidzdNcHMzYlNMbVU?oc=5) examina el impacto de las partituras en la dramaturgia de Strindberg en coincidencia con los balances literarios del año en la prensa sueca."
     }
   ],
   "recommendation": {
-    "type": "Exposición",
-    "title": "Cadillac",
-    "creator": "Julia Fullerton-Batten",
-    "context": "Una ambiciosa composición fotográfica que reivindica la producción escénica física y minuciosa.",
-    "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u"
+    "type": "Obra teatral",
+    "title": "Stilleben",
+    "creator": "Marie-Louise Ekman",
+    "context": "La traslación a los escenarios del filme de 1985, dirigida por Ekman y protagonizada por Lena Endre.",
+    "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10377329&codingformat=.m4a&metafile=m3u"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Gustaf_Hammarsten_in_Aug_2014-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "El actor sueco Gustaf Hammarsten, seleccionado para recitar el tradicional poema Nyårsklockan en Skansen.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marie-Louise_Ekman_03.jpg/960px-Marie-Louise_Ekman_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "La cineasta y artista visual Marie-Louise Ekman, de actualidad por la adaptación teatral de su película Stilleben.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Kultur | SVT Nyheter",
-      "url": "https://www.svt.se/kultur/han-ringer-in-nyaret-pa-skansen",
+      "name": "SVT Nyheter Kultur",
+      "url": "https://www.svt.se/kultur/henrik-norlen-leder-guldbaggegalan",
       "paywalled": false
     },
     {
-      "name": "GAFFA Sverige",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzNqZ0tNXzZ2YnI5Z25tVnNjU2NvUFRqZkVmZFhXUk9jNk1TOUVkZW1NSU1aNTRhSW1oRVp3QTFHYWRtdU5IWWNtLTZvcXlMb0FTb3ltYklEZFlmdEdIZmhxaGJNbXB6b054RGpqVjNDa1AwWldWd1dsUkVxYndkNjN1Q1dtOFFNRVJmVzlMSmI0a0p5Z1hLRE0wMTc?oc=5",
+      "name": "Göteborg Film Festival",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaEVCRXhaeHRuUnJFZUlETGlIb0JTZ0xEQy1NNHI4bmVod0tfYlAtdU9VQW53QlF6d1ZjRWlmTVk2SC1fTmZXejFMMC1MOXVVekMxd1V4UlQzMExjaWRNbjliNWsxUWFfeFlpbktKWU0?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "GAFFA Sweden",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUJqWmpWdlhGaVlhSmswQTVZUjk0Qm9WR25VcEplWjdUb0dtQkR1M3daalBtbktCcE5nZ0xwcmxMRldhdFJEblUxZ2hrcUo4SzBWREJKeng4bTV2UXVGcHZObTIxOE1sa2V0OVl6RmRUY0p6QmpoOGdHQ3NacllscWJB?oc=5",
       "paywalled": false
     },
     {
       "name": "Sveriges Radio Kulturnytt",
-      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10362861&codingformat=.m4a&metafile=m3u",
+      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10377329&codingformat=.m4a&metafile=m3u",
       "paywalled": false
     },
     {
-      "name": "Sveriges Radio Kulturnytt",
-      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10363006&codingformat=.m4a&metafile=m3u",
+      "name": "Östhammars kommun",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkkzajRlcmlqY3VnRFhFbWFYZ3gwYndrVG1LSUJHRHQwQjNSNUdHZlFVV041UFFDWjd4U0xkbHAta1ZxV19fSko1OTBaUnkxeWk0UWFvTThUTlA1X3Z6ajh4R3FMdmRZRzhod2hNa19RX0xyNjRqNHpjMF9XVHFyTWZsREpkZW1nY3hqeV9hci1BTXRNNFVIUGVEVkVLT184MEtqU21FU0ZOZ2tidzdNcHMzYlNMbVU?oc=5",
       "paywalled": false
     }
   ]

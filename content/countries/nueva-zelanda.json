@@ -3,48 +3,59 @@
   "country": "Nueva Zelanda",
   "continent": "Oceanía",
   "flag": "🇳🇿",
-  "updated_at": "2026-12-08T17:07:37.380Z",
-  "edition_week": "2026-W50",
-  "intro": "El debate tecnológico y la cartelera escénica de Auckland marcan el pulso cultural de la semana.",
+  "updated_at": "2026-12-15T07:19:30.862Z",
+  "edition_week": "2026-W51",
+  "intro": "Nueva Zelanda cierra el año cultural con los tramos memorables de Tami Neilson, el desembarco en vivo de A Perfect Circle en Auckland y el orgullo digital por Letterboxd.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AucklandPano_MC.jpg/1280px-AucklandPano_MC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Vista panorámica de Auckland, el epicentro de la actividad escénica y musical en Nueva Zelanda.",
-    "credit": "Foto: Christian Mehlführer, User:Chmehl · CC BY 2.5"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Auckland_skyline_-_May_2024_%282%29.jpg/960px-Auckland_skyline_-_May_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Panorámica nocturna de Auckland, epicentro de las principales giras internacionales y del debate cultural en Nueva Zelanda.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La discusión en torno a la inteligencia artificial y su impacto en las emociones humanas llega a los escenarios de Auckland con la puesta de [I Can Not Give Hugs](https://es.wikipedia.org/wiki/Debbie_Gibson) en el TAPAC Theatre. La obra, estructurada como un cruce entre un episodio de televisión distópico y el cine de ciencia ficción clásico, expone las tensiones contemporáneas entre los vínculos afectivos y la automatización digital. La escena musical en vivo se prepara para recibir al compositor de música country [Nate Smith](https://es.wikipedia.org/wiki/Nate_Smith), quien confirmó una fecha exclusiva en el **Powerstation de Auckland** para marzo de 2027.\n\nEn el terreno del diseño y la cinematografía local, trayectorias marcadas por colaboraciones con cineastas fundamentales como **Jane Campion** continúan expandiéndose hacia proyectos artísticos y arquitectónicos de perfil independiente. Estos movimientos demuestran que la infraestructura creativa de **Nueva Zelanda** mantiene su dinamismo a pesar de los vaivenes comerciales que afectan a las salas de exhibición tradicionales en las principales ciudades del país.",
+  "cultural_pulse": "El circuito de conciertos en vivo tuvo uno de sus puntos más altos sobre el cierre del año con el paso de **A Perfect Circle** por la **[Spark Arena](https://13thfloor.co.nz/a-perfect-circle-spark-arena-december-13-2026-13th-floor-concert-review/)** en Auckland. La banda de **Maynard James Keenan** entregó una descarnada performance que marcó su primera visita al país desde 2004, alejándose de los recintos medianos del pasado para ocupar un estadio masivo con un repertorio filoso y de densas texturas instrumentales. La escena de directos también anticipa grandes hitos para los próximos meses con la confirmación de la gira regional que traerá al productor y referente de la electrónica **[Paul van Dyk](https://13thfloor.co.nz/paul-van-dyk-returns-to-australia-new-zealand-in-april-2027-for-five-date-tour/)** en abril de 2027, con paradas programadas en los escenarios neozelandeses más importantes.\n\nEl pulso discográfico y literario local late al ritmo de figuras consolidadas como **[Tami Neilson](https://13thfloor.co.nz/tami-neilson-on-writing-her-memoir-and-singing-with-family-13th-floor-musictalk-interview/)**, quien divide sus semanas entre la composición de su nuevo álbum, colaboraciones internacionales en el circuito de Nashville y la escritura de sus memorias personales. Lejos de los circuitos tradicionales, la vitalidad de la crítica cinematográfica global encuentra en el país una de sus herramientas más influyentes: la plataforma social de cine **[Letterboxd](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5)**, diseñada y desarrollada en el país, consolidándose como la exportación cultural moderna más influyente de la industria audiovisual contemporánea.",
   "topics": [
     {
-      "category": "Teatro",
-      "title": "Debates tecnológicos sobre las tablas de Auckland",
-      "summary": "El TAPAC Theatre acoge la obra I Can Not Give Hugs, una exploración escénica centrada en los dilemas emocionales que plantea la inteligencia artificial en la vida cotidiana."
+      "category": "Música",
+      "title": "A Perfect Circle en la Spark Arena",
+      "summary": "El influyente proyecto de rock alternativo liderado por Maynard James Keenan desembarcó en Auckland para ofrecer un contundente concierto en la **[Spark Arena](https://13thfloor.co.nz/a-perfect-circle-spark-arena-december-13-2026-13th-floor-concert-review/)**, rompiendo más de dos décadas de ausencia en los escenarios locales desde su lejana presentación de 2004."
     },
     {
-      "category": "Música",
-      "title": "Giras internacionales rumbo a 2027",
-      "summary": "El intérprete de country Nate Smith anunció un concierto exclusivo en el Powerstation de Auckland, consolidando a la capital neozelandesa como parada clave para artistas de proyección global."
+      "category": "Cultura Digital y Cine",
+      "title": "El fenómeno global de Letterboxd",
+      "summary": "Analizada como la gran plataforma moderna de catalogación y crítica cinematográfica, la herramienta nacida en Nueva Zelanda **[Letterboxd](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5)** redefine el consumo cinéfilo global y las conversaciones sobre la historia del séptimo arte."
     }
   ],
   "recommendation": {
-    "type": "Obra teatral",
-    "title": "I Can Not Give Hugs",
-    "creator": "TAPAC Theatre",
-    "context": "Una inmersión teatral aguda sobre la dependencia emocional de la tecnología y los bots de inteligencia artificial.",
-    "url": "https://13thfloor.co.nz/i-can-not-give-hugs-tapac-theatre-december-8-2026-13th-floor-theatre-review/"
+    "type": "Álbum",
+    "title": "Catálogo y actuaciones recientes",
+    "creator": "Tami Neilson",
+    "context": "Una de las voces más potentes de la raíz americana y el soul contemporáneo hecho en Nueva Zelanda.",
+    "url": "https://13thfloor.co.nz/tami-neilson-on-writing-her-memoir-and-singing-with-family-13th-floor-musictalk-interview/"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tami_Neilson.jpg/960px-Tami_Neilson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de Tami Neilson, referente ineludible de la música de raíces en Nueva Zelanda.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "The 13th Floor",
-      "url": "https://13thfloor.co.nz/i-can-not-give-hugs-tapac-theatre-december-8-2026-13th-floor-theatre-review/",
+      "url": "https://13thfloor.co.nz/paul-van-dyk-returns-to-australia-new-zealand-in-april-2027-for-five-date-tour/",
       "paywalled": false
     },
     {
-      "name": "OneRoof",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZS1WeFNJRVJzZWlnRjltamlKdEhTRnRZN1lHcFlSdEdWb2JXT0JGWjVkb2JkV1pIcG1Ja1NfTW1iNkV6dFFrMGY4YVNMTDcyclhZNl9wd095eDNiUzBmeXpYSFlIWE9sMTlnR0pyUlNIQ3hFWXVUb1Btak52RE5vQXgtdXlLQ0dkNERSbkh5bzJHdFlGUXR4cjdqMmZJdDdpcHExMEpYOVlQQzA2SmdmN25vbzJfaUt2VFVqVUNkZVlWR0l3ZUE?oc=5",
+      "name": "The Spinoff",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5",
       "paywalled": false
     },
     {
       "name": "The 13th Floor",
-      "url": "https://13thfloor.co.nz/multi-platinum-country-star-nate-smith-announces-exclusive-auckland-show-for-march-2027/",
+      "url": "https://13thfloor.co.nz/tami-neilson-on-writing-her-memoir-and-singing-with-family-13th-floor-musictalk-interview/",
+      "paywalled": false
+    },
+    {
+      "name": "The 13th Floor",
+      "url": "https://13thfloor.co.nz/a-perfect-circle-spark-arena-december-13-2026-13th-floor-concert-review/",
       "paywalled": false
     }
   ]

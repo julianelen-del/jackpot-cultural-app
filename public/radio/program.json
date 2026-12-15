@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:33:34.283Z",
+  "generatedAt": "2026-12-15T07:21:17.247Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -32,8 +32,8 @@
       "countries": [
         "argentina"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Malvinas_Argentinas.JPG/1280px-Estadio_Malvinas_Argentinas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Estadio Malvinas Argentinas, en La Paternal, escenario del doble concierto de Dillom para presentar La nueva violencia.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Museo_Nacional_de_Bellas_Artes_%2812407%29.jpg/1280px-Museo_Nacional_de_Bellas_Artes_%2812407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Fachada del Museo Nacional de Bellas Artes en Buenos Aires, sede de la retrospectiva dedicada a Leandro Katz.",
       "episode": {
         "id": "jackpot-2026-W51-argentina",
         "key": "argentina",
@@ -75,20 +75,6 @@
         "episodeContext": "2026-W51 · En la edición: Vitico Vitico (Víctor Bereciartúa) en Riff"
       },
       "countryTracks": [
-        {
-          "id": "rec-argentina-2026-W51-1",
-          "videoId": "BzDXXuToN5M",
-          "artist": "Riff",
-          "title": "Carls riff",
-          "youtubeTitle": "Carls riff",
-          "channelName": "Release - Topic",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W51 · En la edición: Riff"
-        },
         {
           "id": "rec-argentina-2026-W51-2",
           "videoId": "FnuO5yP9OVg",
@@ -144,6 +130,20 @@
           "role": "modern",
           "embedV3Verified": true,
           "episodeContext": "2026-W49 · En la edición: Alejandro Terán Hola dulce viento"
+        },
+        {
+          "id": "rec-argentina-2026-W49-2",
+          "videoId": "fOSTRfDfRTQ",
+          "artist": "Fernando Samalea",
+          "title": "Plaza de Mayo / Primera Junta",
+          "youtubeTitle": "Plaza de Mayo / Primera Junta",
+          "channelName": "Fernando Samalea - Topic",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Fernando Samalea"
         },
         {
           "id": "cat-argentina-0",
@@ -326,8 +326,8 @@
         "espana",
         "belgica"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Vicar_Street.JPG/1280px-Vicar_Street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El histórico escenario de Vicar Street en Dublín, cita de las actuaciones navideñas de The Scratch.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Abbey_Theatre_exterior.jpg/960px-Abbey_Theatre_exterior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "El emblemático Abbey Theatre de Dublín, escenario histórico de la dramaturgia irlandesa.",
       "episode": {
         "id": "jackpot-2026-W50-resto-del-mundo",
         "key": "resto-del-mundo",
@@ -357,20 +357,48 @@
         "audioUrl": "/audio/sep-musica-resto-del-mundo.mp3"
       },
       "episodeTrack": {
-        "id": "rec-irlanda-2026-W50-1",
-        "videoId": "IeW9F4sGzf0",
-        "artist": "Steve Earle",
-        "title": "The Galway Girl",
-        "youtubeTitle": "The Galway Girl",
-        "channelName": "Steve Earle - Topic",
+        "id": "rec-irlanda-2026-W51-1",
+        "videoId": "sde3peAg2T4",
+        "artist": "Bray Florence Road",
+        "title": "Florence Road - Storm Warnings (lyric video)",
+        "youtubeTitle": "Florence Road - Storm Warnings (lyric video)",
+        "channelName": "Florence Road",
         "countrySlug": "irlanda",
         "countryName": "Irlanda",
         "countryFlag": "🇮🇪",
         "role": "episode",
         "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Steve Earle"
+        "episodeContext": "2026-W51 · En la edición: Bray Florence Road"
       },
       "countryTracks": [
+        {
+          "id": "rec-irlanda-2026-W51-3",
+          "videoId": "AnEDJo-Nnqc",
+          "artist": "Limerick",
+          "title": "Limerick You're A Lady",
+          "youtubeTitle": "Limerick You're A Lady",
+          "channelName": "Paddy Kelly - Topic",
+          "countrySlug": "irlanda",
+          "countryName": "Irlanda",
+          "countryFlag": "🇮🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Limerick"
+        },
+        {
+          "id": "rec-irlanda-2026-W50-1",
+          "videoId": "IeW9F4sGzf0",
+          "artist": "Steve Earle",
+          "title": "The Galway Girl",
+          "youtubeTitle": "The Galway Girl",
+          "channelName": "Steve Earle - Topic",
+          "countrySlug": "irlanda",
+          "countryName": "Irlanda",
+          "countryFlag": "🇮🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Steve Earle"
+        },
         {
           "id": "rec-irlanda-2026-W50-2",
           "videoId": "rhjZCJbIIRk",
@@ -914,8 +942,8 @@
       "countries": [
         "alemania"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlin%2C_Mitte%2C_Friedrichstrasse_101-102%2C_Admiralspalast_01.jpg/1280px-Berlin%2C_Mitte%2C_Friedrichstrasse_101-102%2C_Admiralspalast_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Fachada histórica del teatro Admiralspalast en Berlín, recinto donde Nick Cave agotó tres veladas acústicas.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Sede del canal público 3sat en Mainz, emisor de la tradicional maratón televisiva de fin de año en Alemania.",
       "episode": {
         "id": "jackpot-2026-W50-alemania",
         "key": "alemania",
@@ -942,20 +970,48 @@
         "audioUrl": "/audio/sep-musica-alemania.mp3"
       },
       "episodeTrack": {
-        "id": "rec-alemania-2026-W50-0",
-        "videoId": "bjgXwIWM3vQ",
-        "artist": "Blumfeld Testament der Angst",
-        "title": "Testament der Angst",
-        "youtubeTitle": "Testament der Angst",
-        "channelName": "Blumfeld - Topic",
+        "id": "rec-alemania-2026-W51-2",
+        "videoId": "-fWw7FE9tTo",
+        "artist": "Iggy Pop",
+        "title": "Iggy Pop - The Passenger (Official Video)",
+        "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
+        "channelName": "Iggy Pop Official",
         "countrySlug": "alemania",
         "countryName": "Alemania",
         "countryFlag": "🇩🇪",
         "role": "episode",
         "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
+        "episodeContext": "2026-W51 · En la edición: Iggy Pop"
       },
       "countryTracks": [
+        {
+          "id": "rec-alemania-2026-W51-3",
+          "videoId": "RcmzBB_K4bs",
+          "artist": "Oklou",
+          "title": "entertnmt - A COLORS ENCORE",
+          "youtubeTitle": "entertnmt - A COLORS ENCORE",
+          "channelName": "Oklou - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Oklou"
+        },
+        {
+          "id": "rec-alemania-2026-W50-0",
+          "videoId": "bjgXwIWM3vQ",
+          "artist": "Blumfeld Testament der Angst",
+          "title": "Testament der Angst",
+          "youtubeTitle": "Testament der Angst",
+          "channelName": "Blumfeld - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
+        },
         {
           "id": "ep-alemania-2026-W49-0",
           "videoId": "mtb3NAlKwQk",
@@ -1149,8 +1205,8 @@
       "countries": [
         "reino-unido"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Glasgow_Green_oct_19.png/1280px-Glasgow_Green_oct_19.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Parque Glasgow Green, en Escocia, sede histórica de las nueve ediciones del festival TRNSMT.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Royal_Festival_Hall_%281951%29%2C_London_-_geograph.org.uk_-_1752283.jpg/1280px-Royal_Festival_Hall_%281951%29%2C_London_-_geograph.org.uk_-_1752283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El Royal Festival Hall de Londres, centro neurálgico de la programación musical y escénica británica.",
       "episode": {
         "id": "jackpot-2026-W50-reino-unido",
         "key": "reino-unido",
@@ -1178,19 +1234,18 @@
         "audioUrl": "/audio/sep-musica-reino-unido.mp3"
       },
       "episodeTrack": {
-        "id": "ep-fallback-jackpot-2026-W50-reino-unido",
-        "videoId": "hxfGQ2AJHGk",
-        "artist": "Little Simz",
-        "title": "Introvert",
-        "youtubeTitle": "Little Simz - Introvert (Official Video)",
-        "channelName": "Little Simz",
+        "id": "rec-reino-unido-2026-W51-0",
+        "videoId": "WyWoX61_pB4",
+        "artist": "Mother Mary",
+        "title": "Mary Goes to Jesus",
+        "youtubeTitle": "Mary Goes to Jesus",
+        "channelName": "Ron Allen  - Topic",
         "countrySlug": "reino-unido",
         "countryName": "Reino Unido",
         "countryFlag": "🇬🇧",
         "role": "episode",
-        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W50 · Selección de escena para Reino Unido"
+        "episodeContext": "2026-W51 · En la edición: Mother Mary"
       },
       "countryTracks": [
         {
@@ -1246,6 +1301,20 @@
           "countryName": "Reino Unido",
           "countryFlag": "🇬🇧",
           "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-4",
+          "videoId": "hxfGQ2AJHGk",
+          "artist": "Little Simz",
+          "title": "Introvert",
+          "youtubeTitle": "Little Simz - Introvert (Official Video)",
+          "channelName": "Little Simz",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -1358,8 +1427,8 @@
       "countries": [
         "estados-unidos"
       ],
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ariel_Pink_performs_at_Pioneer_Works_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "coverCaption": "Sede de Pioneer Works en Red Hook, Brooklyn, escenario del polémico evento tecnológico denunciado por el medio Hell Gate.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Library_of_Congress_Great_Hall_-_Jan_2006.jpg/1280px-Library_of_Congress_Great_Hall_-_Jan_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Edificio Thomas Jefferson de la Biblioteca del Congreso en Washington D. C.",
       "episode": {
         "id": "jackpot-2026-W50-estados-unidos",
         "key": "estados-unidos",
@@ -1387,19 +1456,18 @@
         "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
       },
       "episodeTrack": {
-        "id": "ep-fallback-jackpot-2026-W50-estados-unidos",
-        "videoId": "RnatkV_92Bw",
-        "artist": "Big Thief",
-        "title": "Simulation Swarm",
-        "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
-        "channelName": "Big Thief",
+        "id": "rec-estados-unidos-2026-W51-0",
+        "videoId": "TP7FTdx-ywA",
+        "artist": "Able Baker",
+        "title": "Anita Baker - I Apologize (Official Music Video)",
+        "youtubeTitle": "Anita Baker - I Apologize (Official Music Video)",
+        "channelName": "Anita Baker",
         "countrySlug": "estados-unidos",
         "countryName": "Estados Unidos",
         "countryFlag": "🇺🇸",
         "role": "episode",
-        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W50 · Selección de escena para Estados Unidos"
+        "episodeContext": "2026-W51 · En la edición: Able Baker"
       },
       "countryTracks": [
         {
@@ -1469,6 +1537,20 @@
           "countryName": "Estados Unidos",
           "countryFlag": "🇺🇸",
           "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-4",
+          "videoId": "RnatkV_92Bw",
+          "artist": "Big Thief",
+          "title": "Simulation Swarm",
+          "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
+          "channelName": "Big Thief",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -1567,8 +1649,8 @@
       "countries": [
         "francia"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Palais_Luxembourg_Sunset_Edit.JPG/1280px-Palais_Luxembourg_Sunset_Edit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Cine Les 3 Luxembourg en el Barrio Latino de París, sede del cineclub Critikat.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Les_3_Luxembourg.JPG/1280px-Les_3_Luxembourg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Fachada del cine Les 3 Luxembourg en París, sede habitual de debates y proyecciones de cine-club.",
       "episode": {
         "id": "jackpot-2026-W49-francia",
         "key": "francia",
@@ -1596,20 +1678,35 @@
         "audioUrl": "/audio/sep-musica-francia.mp3"
       },
       "episodeTrack": {
-        "id": "rec-francia-2026-W50-0",
-        "videoId": "GOkkOtnjM4U",
-        "artist": "Romance Promis ce soir",
-        "title": "Encore un soir (Radio Edit)",
-        "youtubeTitle": "Encore un soir (Radio Edit)",
-        "channelName": "Céline Dion - Topic",
+        "id": "ep-fallback-jackpot-2026-W49-francia",
+        "videoId": "ElGOGTZ6ax8",
+        "artist": "L'Impératrice",
+        "title": "Peur des filles",
+        "youtubeTitle": "Peur des filles",
+        "channelName": "L'Impératrice - Topic",
         "countrySlug": "francia",
         "countryName": "Francia",
         "countryFlag": "🇫🇷",
         "role": "episode",
+        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Romance Promis ce soir"
+        "episodeContext": "2026-W49 · Selección de escena para Francia"
       },
       "countryTracks": [
+        {
+          "id": "rec-francia-2026-W50-0",
+          "videoId": "GOkkOtnjM4U",
+          "artist": "Romance Promis ce soir",
+          "title": "Encore un soir (Radio Edit)",
+          "youtubeTitle": "Encore un soir (Radio Edit)",
+          "channelName": "Céline Dion - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Romance Promis ce soir"
+        },
         {
           "id": "rec-francia-2026-W50-1",
           "videoId": "cQnbV8BhHig",
@@ -1705,20 +1802,6 @@
           "countryName": "Francia",
           "countryFlag": "🇫🇷",
           "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-4",
-          "videoId": "ElGOGTZ6ax8",
-          "artist": "L'Impératrice",
-          "title": "Peur des filles",
-          "youtubeTitle": "Peur des filles",
-          "channelName": "L'Impératrice - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -1828,29 +1911,16 @@
       "key": "brasil",
       "label": "Brasil",
       "flag": "🇧🇷",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "brasil",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Aut%C3%B3dromo_de_Interlagos_em_Dezembro_de_2023.jpg/1280px-Aut%C3%B3dromo_de_Interlagos_em_Dezembro_de_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Autódromo de Interlagos en São Paulo, escenario del Primavera Sound São Paulo 2026.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg/1280px-Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Vista de la histórica plaza de Cinelândia en Río de Janeiro, escenario de proyecciones al aire libre.",
       "musicBumper": {
         "id": "sep-musica-brasil",
         "label": "Presentación · Música de Brasil",
         "audioUrl": "/audio/sep-musica-brasil.mp3"
       },
-      "episodeTrack": {
-        "id": "rec-brasil-2026-W50-0",
-        "videoId": "gGlYHIki0Mo",
-        "artist": "Circuito Rock 2000",
-        "title": "Rock Das Aranhas",
-        "youtubeTitle": "Rock Das Aranhas",
-        "channelName": "Release - Topic",
-        "countrySlug": "brasil",
-        "countryName": "Brasil",
-        "countryFlag": "🇧🇷",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Circuito Rock 2000"
-      },
+      "episodeTrack": null,
       "countryTracks": [
         {
           "id": "cat-brasil-0",
@@ -2026,10 +2096,10 @@
       "key": "mexico",
       "label": "México",
       "flag": "🇲🇽",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "mexico",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cineteca_Nacional_Bodega_de_Arte_-_L%C3%ADnea_3_del_Cableb%C3%BAs_-_1.jpg/1280px-Cineteca_Nacional_Bodega_de_Arte_-_L%C3%ADnea_3_del_Cableb%C3%BAs_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Instalaciones y salas de proyección de la Cineteca Nacional en la Ciudad de México.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vista_a%C3%A9rea_del_Palacio_de_los_Deportes_06.jpg/960px-Vista_a%C3%A9rea_del_Palacio_de_los_Deportes_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "El Palacio de los Deportes en la Ciudad de México, escenario del cierre del tour latinoamericano de Gorillaz.",
       "musicBumper": {
         "id": "sep-musica-mexico",
         "label": "Presentación · Música de México",
@@ -2211,10 +2281,10 @@
       "key": "canada",
       "label": "Canadá",
       "flag": "🇨🇦",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "canada",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Massey_Hall%2C_Video_Games_Live%2C_Toronto.jpg/1280px-Massey_Hall%2C_Video_Games_Live%2C_Toronto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El histórico Concert Hall de Toronto, sede del esperado reencuentro de Slaughter.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Parliament-Ottawa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "Edificio del Musée des beaux-arts du Canada en Ottawa, sede de la muestra sobre fotografía de estudio Postures.",
       "musicBumper": {
         "id": "sep-musica-canada",
         "label": "Presentación · Música de Canadá",
@@ -2396,10 +2466,10 @@
       "key": "chile",
       "label": "Chile",
       "flag": "🇨🇱",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "chile",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/EstadioMonumental.jpg/1280px-EstadioMonumental.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Estadio Monumental de Santiago, escenario de los hitos recientes de la música en vivo.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Inicio_del_partido_Chile_-_Uruguay%2C_Copa_Am%C3%A9rica_Chile_2015.jpg/960px-Inicio_del_partido_Chile_-_Uruguay%2C_Copa_Am%C3%A9rica_Chile_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "El Estadio Nacional de Chile en Santiago, escenario de la doble presentación de El Bloque Depresivo.",
       "musicBumper": {
         "id": "sep-musica-chile",
         "label": "Presentación · Música de Chile",
@@ -2553,10 +2623,10 @@
       "key": "colombia",
       "label": "Colombia",
       "flag": "🇨🇴",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "colombia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Teatro_Col%C3%B3n_%28Bogot%C3%A1%29_01.JPG/1280px-Teatro_Col%C3%B3n_%28Bogot%C3%A1%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Teatro Colón de Bogotá, referente arquitectónico y escénico en el centro de la capital colombiana.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Lateral_Virgilio_Barco_d%C3%ADa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "La Biblioteca Virgilio Barco de Bogotá, escenario clave del sistema público de la capital colombiana.",
       "musicBumper": {
         "id": "sep-musica-colombia",
         "label": "Presentación · Música de Colombia",
@@ -2724,10 +2794,10 @@
       "key": "uruguay",
       "label": "Uruguay",
       "flag": "🇺🇾",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "uruguay",
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Teatro_Solis_-_Montevideo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "coverCaption": "El Teatro Solís en Montevideo, punto de referencia emblemático para la actividad artística y escénica en Uruguay.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Teatro_Sol%C3%ADs_01.jpg/960px-Teatro_Sol%C3%ADs_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Fachada del Teatro Solís de Montevideo, emblema de las artes escénicas y la vida cultural uruguaya.",
       "musicBumper": {
         "id": "sep-musica-uruguay",
         "label": "Presentación · Música de Uruguay",
@@ -2839,10 +2909,10 @@
       "key": "italia",
       "label": "Italia",
       "flag": "🇮🇹",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "italia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/ADI_Design_Museum.jpg/1280px-ADI_Design_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Instalación y tipografía en el ADI Design Museum de Milán durante la exhibición dedicada al lenguaje gráfico.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Indigenidad_histri%C3%B3nica_versus_indigenidad_sint%C3%B3nica_en_el_cine_latinoamericano._El_caso_de_Roma_%28M%C3%A9xico%2C_2018%29_del_director_Alfonso_Cuar%C3%B3n.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "La fachada histórica del Cinema America en el barrio de Trastevere en Roma.",
       "musicBumper": {
         "id": "sep-musica-italia",
         "label": "Presentación · Música de Italia",
@@ -3024,29 +3094,16 @@
       "key": "suecia",
       "label": "Suecia",
       "flag": "🇸🇪",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "suecia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Skansen%2C_Stockholm_%28by_Pudelek%29_1.JPG/1280px-Skansen%2C_Stockholm_%28by_Pudelek%29_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El parque histórico de Skansen en Estocolmo, escenario del tradicional recital de fin de año.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Royal_Dramatic_Theatre_in_Stockholm.jpg/960px-The_Royal_Dramatic_Theatre_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "El Real Teatro Dramático de Estocolmo, institución insigne de las artes escénicas de Suecia.",
       "musicBumper": {
         "id": "sep-musica-suecia",
         "label": "Presentación · Música de Suecia",
         "audioUrl": "/audio/sep-musica-suecia.mp3"
       },
-      "episodeTrack": {
-        "id": "rec-suecia-2026-W49-0",
-        "videoId": "Ef1Bbcujf2Q",
-        "artist": "Valter Nilsson",
-        "title": "Space – 1996",
-        "youtubeTitle": "Space – 1996",
-        "channelName": "Hans & Valter - Topic",
-        "countrySlug": "suecia",
-        "countryName": "Suecia",
-        "countryFlag": "🇸🇪",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W49 · En la edición: Valter Nilsson"
-      },
+      "episodeTrack": null,
       "countryTracks": [
         {
           "id": "cat-suecia-0",
@@ -3222,16 +3279,29 @@
       "key": "paises-bajos",
       "label": "Países Bajos",
       "flag": "🇳🇱",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "paises-bajos",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Amsterdam_Light_Festival_2020%2C_Entrepotdok_foto_1.JPG/1280px-Amsterdam_Light_Festival_2020%2C_Entrepotdok_foto_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Instalación de arte lumínico sobre los canales de la capital durante la edición del Amsterdam Light Festival.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png/960px-Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Canales de Ámsterdam, epicentro del pulso cultural contemporáneo en los Países Bajos.",
       "musicBumper": {
         "id": "sep-musica-paises-bajos",
         "label": "Presentación · Música de Países Bajos",
         "audioUrl": "/audio/sep-musica-paises-bajos.mp3"
       },
-      "episodeTrack": null,
+      "episodeTrack": {
+        "id": "ep-paises-bajos-2026-W51-0",
+        "videoId": "SE7lRQuj6mk",
+        "artist": "I BELIEVE IN MY MESS",
+        "title": "I Believe In My Mess - Wipe Out The 60's",
+        "youtubeTitle": "I Believe In My Mess - Wipe Out The 60's",
+        "channelName": "I BELIEVE IN MY MESS",
+        "countrySlug": "paises-bajos",
+        "countryName": "Países Bajos",
+        "countryFlag": "🇳🇱",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · Videoclip oficial y actuaciones en vivo del proyecto sonoro independiente I Believe In My Mess."
+      },
       "countryTracks": [
         {
           "id": "cat-paises-bajos-0",
@@ -3379,10 +3449,10 @@
       "key": "portugal",
       "label": "Portugal",
       "flag": "🇵🇹",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "portugal",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lisboa_DSC_0038_%2837519982741%29.jpg/1280px-Lisboa_DSC_0038_%2837519982741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Fachada del Teatro Nacional D. Maria II en Lisboa, epicentro de la actividad cultural y escénica portuguesa.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Lisboa_-_Panorama_-_06_-_Vista_desde_el_Jard%C3%ADn_de_San_Pedro_de_Alc%C3%A1ntara_%28cropped%29_Coliseu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "El emblemático Coliseu dos Recreios en Lisboa, epicentro de la música y la cultura en Portugal.",
       "musicBumper": {
         "id": "sep-musica-portugal",
         "label": "Presentación · Música de Portugal",
@@ -3735,10 +3805,10 @@
       "key": "islandia",
       "label": "Islandia",
       "flag": "🇮🇸",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "islandia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Harpa_harpa_01.jpg/1280px-Harpa_harpa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El centro de conciertos Harpa en Reikiavik, sede del programa familiar y ciclos musicales de invierno.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tj%C3%B6rnin%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "Reikiavik bajo la luz invernal durante la temporada de festividades y publicaciones.",
       "musicBumper": {
         "id": "sep-musica-islandia",
         "label": "Presentación · Música de Islandia",
@@ -3920,10 +3990,10 @@
       "key": "japon",
       "label": "Japón",
       "flag": "🇯🇵",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "japon",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Shin-Osaka_Station_Sign_%28Midosuji_Line%29.jpg/1280px-Shin-Osaka_Station_Sign_%28Midosuji_Line%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El bulevar Midosuji en Osaka, escenario del festival anual Midosuji Runway con desfiles y música en vivo.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tokyo_Skyline20210123.jpg/960px-Tokyo_Skyline20210123.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Vista panorámica de Tokio, escenario central de los debates culturales y artísticos de la semana.",
       "musicBumper": {
         "id": "sep-musica-japon",
         "label": "Presentación · Música de Japón",
@@ -3994,6 +4064,20 @@
           "title": "Dripping Sun",
           "youtubeTitle": "Dripping Sun",
           "channelName": "Kikagaku Moyo - Topic",
+          "countrySlug": "japon",
+          "countryName": "Japón",
+          "countryFlag": "🇯🇵",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-japon-5",
+          "videoId": "RPsk2qtiG_s",
+          "artist": "Otoboke Beaver",
+          "title": "Pardon?",
+          "youtubeTitle": "PARDON? [OFFICIAL PV]",
+          "channelName": "Otoboke Beaver おとぼけビ～バ～",
           "countrySlug": "japon",
           "countryName": "Japón",
           "countryFlag": "🇯🇵",
@@ -4091,10 +4175,10 @@
       "key": "corea-del-sur",
       "label": "Corea del Sur",
       "flag": "🇰🇷",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "corea-del-sur",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Front_view_of_national_museum_of_korea.jpg/1280px-Front_view_of_national_museum_of_korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Exhibición en el Museo Nacional de Corea, epicentro del diseño contemporáneo de objetos patrimoniales.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "El pop coreano y el cine independiente sacuden la agenda con el nuevo álbum de IU, el regreso de NewJeans y la histórica muestra del MMCA en París.",
       "musicBumper": {
         "id": "sep-musica-corea-del-sur",
         "label": "Presentación · Música de Corea del Sur",
@@ -4276,10 +4360,10 @@
       "key": "india",
       "label": "India",
       "flag": "🇮🇳",
-      "week": "2026-W49",
+      "week": "2026-W51",
       "countrySlug": "india",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Himalayas.jpg/1280px-Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Cordillera del Himalaya en India, eje musical del festival Journeying Across The Himalayas 2026 en Delhi.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Street_scene%2C_Kalighat%2C_Kolkata_02.jpg/1280px-Street_scene%2C_Kalighat%2C_Kolkata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Calles de Calcuta, epicentro de la agitada agenda cultural y los festivales de cine en la India.",
       "musicBumper": {
         "id": "sep-musica-india",
         "label": "Presentación · Música de India",
@@ -4461,10 +4545,10 @@
       "key": "sudafrica",
       "label": "Sudáfrica",
       "flag": "🇿🇦",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "sudafrica",
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Soweto_Cooling_Towers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "coverCaption": "Las icónicas torres de enfriamiento en Soweto, epicentro del show de Ecca Vandal.",
+      "coverImageUrl": "/podcast-cover.png",
+      "coverCaption": "El Milk + Cookies Festival revela sus nuevas apuestas en Johannesburgo y Ciudad del Cabo, mientras Dodo Nyoka agita la escena sonora local.",
       "musicBumper": {
         "id": "sep-musica-sudafrica",
         "label": "Presentación · Música de Sudáfrica",
@@ -4646,29 +4730,16 @@
       "key": "nigeria",
       "label": "Nigeria",
       "flag": "🇳🇬",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "nigeria",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagos_skyline.jpg/1280px-Lagos_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Vista panorámica de Lagos, el epicentro de la industria cultural y audiovisual de Nigeria.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2009_National_Arts_Theatre_Lagos_Nigeria_6350723082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "El Teatro Nacional en Lagos, epicentro histórico de las artes escénicas en Nigeria.",
       "musicBumper": {
         "id": "sep-musica-nigeria",
         "label": "Presentación · Música de Nigeria",
         "audioUrl": "/audio/sep-musica-nigeria.mp3"
       },
-      "episodeTrack": {
-        "id": "rec-nigeria-2026-W50-0",
-        "videoId": "9WBABEUlesg",
-        "artist": "Zinoleesky Euphoria",
-        "title": "Zinoleesky - Omo Ologo (Official Video)",
-        "youtubeTitle": "Zinoleesky - Omo Ologo (Official Video)",
-        "channelName": "Zinoleesky",
-        "countrySlug": "nigeria",
-        "countryName": "Nigeria",
-        "countryFlag": "🇳🇬",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Zinoleesky Euphoria"
-      },
+      "episodeTrack": null,
       "countryTracks": [
         {
           "id": "cat-nigeria-0",
@@ -4844,10 +4915,10 @@
       "key": "australia",
       "label": "Australia",
       "flag": "🇦🇺",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "australia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "La Ópera de Sídney, epicentro de la actividad cultural y escénica en Australia.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "La Ópera de Sídney frente a la bahía, símbolo cultural de Australia.",
       "musicBumper": {
         "id": "sep-musica-australia",
         "label": "Presentación · Música de Australia",
@@ -5029,10 +5100,10 @@
       "key": "nueva-zelanda",
       "label": "Nueva Zelanda",
       "flag": "🇳🇿",
-      "week": "2026-W50",
+      "week": "2026-W51",
       "countrySlug": "nueva-zelanda",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AucklandPano_MC.jpg/1280px-AucklandPano_MC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Vista panorámica de Auckland, el epicentro de la actividad escénica y musical en Nueva Zelanda.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Auckland_skyline_-_May_2024_%282%29.jpg/960px-Auckland_skyline_-_May_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Panorámica nocturna de Auckland, epicentro de las principales giras internacionales y del debate cultural en Nueva Zelanda.",
       "musicBumper": {
         "id": "sep-musica-nueva-zelanda",
         "label": "Presentación · Música de Nueva Zelanda",
@@ -8815,6 +8886,20 @@
         "embedV3Verified": true
       },
       {
+        "id": "cat-japon-5",
+        "videoId": "RPsk2qtiG_s",
+        "artist": "Otoboke Beaver",
+        "title": "Pardon?",
+        "youtubeTitle": "PARDON? [OFFICIAL PV]",
+        "channelName": "Otoboke Beaver おとぼけビ～バ～",
+        "countrySlug": "japon",
+        "countryName": "Japón",
+        "countryFlag": "🇯🇵",
+        "role": "modern",
+        "isClassic": false,
+        "embedV3Verified": true
+      },
+      {
         "id": "cat-japon-6",
         "videoId": "fZLlMIL8ceg",
         "artist": "Toe",
@@ -9937,20 +10022,6 @@
         "episodeContext": "2026-W51 · En la edición: Vitico Vitico (Víctor Bereciartúa) en Riff"
       },
       {
-        "id": "rec-argentina-2026-W51-1",
-        "videoId": "BzDXXuToN5M",
-        "artist": "Riff",
-        "title": "Carls riff",
-        "youtubeTitle": "Carls riff",
-        "channelName": "Release - Topic",
-        "countrySlug": "argentina",
-        "countryName": "Argentina",
-        "countryFlag": "🇦🇷",
-        "role": "modern",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W51 · En la edición: Riff"
-      },
-      {
         "id": "rec-argentina-2026-W51-2",
         "videoId": "FnuO5yP9OVg",
         "artist": "Vitico",
@@ -10082,6 +10153,20 @@
     "mexico": [],
     "estados-unidos": [
       {
+        "id": "rec-estados-unidos-2026-W51-0",
+        "videoId": "TP7FTdx-ywA",
+        "artist": "Able Baker",
+        "title": "Anita Baker - I Apologize (Official Music Video)",
+        "youtubeTitle": "Anita Baker - I Apologize (Official Music Video)",
+        "channelName": "Anita Baker",
+        "countrySlug": "estados-unidos",
+        "countryName": "Estados Unidos",
+        "countryFlag": "🇺🇸",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Able Baker"
+      },
+      {
         "id": "rec-estados-unidos-2026-W49-2",
         "videoId": "GANKx7XQWbg",
         "artist": "Liz Harris",
@@ -10100,8 +10185,51 @@
     "chile": [],
     "colombia": [],
     "uruguay": [],
-    "reino-unido": [],
+    "reino-unido": [
+      {
+        "id": "rec-reino-unido-2026-W51-0",
+        "videoId": "WyWoX61_pB4",
+        "artist": "Mother Mary",
+        "title": "Mary Goes to Jesus",
+        "youtubeTitle": "Mary Goes to Jesus",
+        "channelName": "Ron Allen  - Topic",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Mother Mary"
+      }
+    ],
     "irlanda": [
+      {
+        "id": "rec-irlanda-2026-W51-1",
+        "videoId": "sde3peAg2T4",
+        "artist": "Bray Florence Road",
+        "title": "Florence Road - Storm Warnings (lyric video)",
+        "youtubeTitle": "Florence Road - Storm Warnings (lyric video)",
+        "channelName": "Florence Road",
+        "countrySlug": "irlanda",
+        "countryName": "Irlanda",
+        "countryFlag": "🇮🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Bray Florence Road"
+      },
+      {
+        "id": "rec-irlanda-2026-W51-3",
+        "videoId": "AnEDJo-Nnqc",
+        "artist": "Limerick",
+        "title": "Limerick You're A Lady",
+        "youtubeTitle": "Limerick You're A Lady",
+        "channelName": "Paddy Kelly - Topic",
+        "countrySlug": "irlanda",
+        "countryName": "Irlanda",
+        "countryFlag": "🇮🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Limerick"
+      },
       {
         "id": "rec-irlanda-2026-W50-1",
         "videoId": "IeW9F4sGzf0",
@@ -10206,6 +10334,34 @@
     ],
     "alemania": [
       {
+        "id": "rec-alemania-2026-W51-2",
+        "videoId": "-fWw7FE9tTo",
+        "artist": "Iggy Pop",
+        "title": "Iggy Pop - The Passenger (Official Video)",
+        "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
+        "channelName": "Iggy Pop Official",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Iggy Pop"
+      },
+      {
+        "id": "rec-alemania-2026-W51-3",
+        "videoId": "RcmzBB_K4bs",
+        "artist": "Oklou",
+        "title": "entertnmt - A COLORS ENCORE",
+        "youtubeTitle": "entertnmt - A COLORS ENCORE",
+        "channelName": "Oklou - Topic",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Oklou"
+      },
+      {
         "id": "rec-alemania-2026-W50-0",
         "videoId": "bjgXwIWM3vQ",
         "artist": "Blumfeld Testament der Angst",
@@ -10251,7 +10407,22 @@
         "episodeContext": "2026-W49 · En la edición: Valter Nilsson"
       }
     ],
-    "paises-bajos": [],
+    "paises-bajos": [
+      {
+        "id": "ep-paises-bajos-2026-W51-0",
+        "videoId": "SE7lRQuj6mk",
+        "artist": "I BELIEVE IN MY MESS",
+        "title": "I Believe In My Mess - Wipe Out The 60's",
+        "youtubeTitle": "I Believe In My Mess - Wipe Out The 60's",
+        "channelName": "I BELIEVE IN MY MESS",
+        "countrySlug": "paises-bajos",
+        "countryName": "Países Bajos",
+        "countryFlag": "🇳🇱",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · Videoclip oficial y actuaciones en vivo del proyecto sonoro independiente I Believe In My Mess."
+      }
+    ],
     "portugal": [],
     "belgica": [],
     "polonia": [],

@@ -3,64 +3,53 @@
   "country": "Islandia",
   "continent": "Europa",
   "flag": "🇮🇸",
-  "updated_at": "2026-12-04T04:13:30.346Z",
-  "edition_week": "2026-W49",
-  "intro": "KALEO extiende su gira Way Down We Go Tour a 2027 mientras Harpa programa a Trio JAM y Supergirl suma locaciones en Islandia.",
+  "updated_at": "2026-12-15T07:17:07.424Z",
+  "edition_week": "2026-W51",
+  "intro": "La escena islandesa despide el año con el nuevo disco de JFDR, el incombustible imaginario de Grýla y el repaso a su tradición literaria.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Harpa_harpa_01.jpg/1280px-Harpa_harpa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El centro de conciertos Harpa en Reikiavik, sede del programa familiar y ciclos musicales de invierno.",
-    "credit": "Foto: H. Zell · CC BY-SA 3.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tj%C3%B6rnin%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Reikiavik bajo la luz invernal durante la temporada de festividades y publicaciones.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La agenda musical islandesa combina esta semana proyección internacional y actividad de cámara en la capital. La banda [KALEO] confirmó la extensión de su gira [Way Down We Go Tour](https://es.wikipedia.org/wiki/Kaleo) con una etapa europea prevista para 2027 según TicketNews, manteniendo vigente en los escenarios el repertorio del cuarteto. En [Reikiavik](https://es.wikipedia.org/wiki/Reikiavik), The Reykjavík Grapevine destaca dos citas de cercanía: el recital de [Trio JAM] dentro del ciclo *Sunday Classics* y el encuentro lúdico *Family Music Quiz* alojado en el programa familiar de [Harpa]. Fuera de la isla, el repertorio nórdico tuvo eco en Reino Unido con el concierto *Music from Iceland* que [Phaedra Ensemble] presentó en el Crucible Playhouse de Sheffield.\n\nEn el terreno audiovisual, la geografía de **Islandia** vuelve a operar como plató para producciones internacionales tras documentarse sus locaciones en el rodaje de [Supergirl], película de 2026 que compartió exteriores con los Cairngorms de las Tierras Altas de Escocia. El circuito de salas de música en vivo aparece además recopilado en la guía de Guide to Iceland, mientras la capital abrió el Adviento con el tradicional encendido del **Árbol de Oslo** reseñado por [Iceland Review], ceremonia que inaugura el calendario invernal de la ciudad.",
+  "cultural_pulse": "El panorama cultural en Reikiavik transita entre la vitalidad discográfica y el fervor por las letras durante estas semanas de diciembre. La cantautora **[JFDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5)** ha anunciado los detalles de su nuevo álbum titulado *Lachrimae*, un trabajo muy esperado dentro de la escena independiente local que profundiza en texturas frágiles y arreglos de cuerdas característicos de su sensibilidad compositiva. Jimmy LaVelle ofreció nuevas luces sobre su trayectoria y su relación creativa con la isla, recordando su paso por el país junto a [Damon Albarn](https://es.wikipedia.org/wiki/Damon_Albarn) y explorando texturas que entroncan con su paso por proyectos como [The Album Leaf](https://es.wikipedia.org/wiki/In_a_Safe_Place_%28%C3%A1lbum%29).\n\nLa tradición del *Jólabókaflóð* (el tradicional flujo navideño de libros) vuelve a inundar los hogares islandeses, reafirmando el peso indiscutible de la lectura y la edición en la vida cotidiana del país. A esto se suma el protagonismo de figuras del folclore como **Stúfur**, el tercer **Yule Lad** analizado por el ilustrador **Brian Pilkington** en The Reykjavík Grapevine, recordando cómo el imaginario de los troles de las montañas sigue vivo en la cultura popular contemporánea frente a cualquier estandarización comercial.",
   "topics": [
     {
       "category": "Música",
-      "title": "KALEO gira en 2027 y Trio JAM suena en Reikiavik",
-      "summary": "La banda islandesa [KALEO] anunció una etapa europea para 2027 de su gira Way Down We Go Tour, mientras en Reikiavik el grupo [Trio JAM] encabeza el ciclo Sunday Classics y el auditorio Harpa suma el encuentro Family Music Quiz."
+      "title": "El nuevo álbum de JFDR y la memoria sonora de Reikiavik",
+      "summary": "La artista [JFDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5) prepara el lanzamiento de su nuevo álbum *Lachrimae*, consolidando su posición como una de las voces más singulares del indie contemporáneo de la isla."
     },
     {
-      "category": "Cine",
-      "title": "Supergirl suma locaciones en Islandia para su estreno en 2026",
-      "summary": "El portal especializado The Worldwide Guide To Movie Locations incluyó a Islandia entre los escenarios de rodaje de [Supergirl] (2026), producción que alternó paisajes de la isla con los Cairngorms en las Tierras Altas de Escocia."
+      "category": "Libros",
+      "title": "La vigencia del Jólabókaflóð y el folclore navideño",
+      "summary": "La llegada de los Yule Lads como **Stúfur** y la ininterrumpida tradición del flujo de libros de invierno reafirman la vitalidad de la literatura islandesa en esta época del año."
     }
   ],
   "recommendation": {
-    "type": "Artista",
-    "title": "Way Down We Go Tour",
-    "creator": "KALEO",
-    "context": "La banda islandesa extiende su gira internacional con fechas europeas para 2027 y mantiene su rock de raíz en los escenarios.",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2M2cVBIaWNaMnFCeEhsbFloU2N3RnNSZks3WGJ3QU9lZ1VHTW45TVJlZUVnR1BVYkVwOW4tRUVsYTVZbC1mWVRJd3B1ZXlrSnRyNHpmQlI5UlUwcG00S3lsM245OEVVZUdOWXEyVmZCTkZRWUZXZ2NhNmhvODlWcVBQXzZ4N1BCZkZiRG5XeXltOWdYeWdv?oc=5"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/20180603_N%C3%BCrnberg_Rock_im_Park_Kaleo_0212.jpg/960px-20180603_N%C3%BCrnberg_Rock_im_Park_Kaleo_0212.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La banda islandesa KALEO, que extiende su gira Way Down We Go Tour con una etapa europea en 2027.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Álbum",
+    "title": "Lachrimae",
+    "creator": "JFDR",
+    "context": "El nuevo trabajo de la artista islandesa que redefine la delicadeza del folk alternativo contemporáneo.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5"
   },
   "sources": [
     {
-      "name": "TicketNews",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2M2cVBIaWNaMnFCeEhsbFloU2N3RnNSZks3WGJ3QU9lZ1VHTW45TVJlZUVnR1BVYkVwOW4tRUVsYTVZbC1mWVRJd3B1ZXlrSnRyNHpmQlI5UlUwcG00S3lsM245OEVVZUdOWXEyVmZCTkZRWUZXZ2NhNmhvODlWcVBQXzZ4N1BCZkZiRG5XeXltOWdYeWdv?oc=5",
+      "name": "The Reykjavík Grapevine",
+      "url": "https://grapevine.is/travel/2026/12/14/husafell-a-love-letter/",
+      "paywalled": false
+    },
+    {
+      "name": "Seattle's Child",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenlFQnR3d0pKV3FOVlhKQ05NTjEtSDQ5Qk4ycUFOWWs5YzdfaXhtSVpjNU5nTlpTdGdxYW9FNlN0Qkc1TDdleDM4cmRCSXA3RFJDOTFtODZnZTc4WEhSMlU1UjFvRTFwSDFMeWpLM2hlZzQ5SjdvZGhqcmE1blg5eEgyMlE2SjlESEZxQXN1TQ?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Clash Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5",
       "paywalled": false
     },
     {
       "name": "The Reykjavík Grapevine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YU3p0MkNxZW93YjFjcHJsUHF5OUJvN19SbV9RRTJMZFZScmdaalBjUXZWVlZrbWlGQnN2TjlZNEVjcGU4RXNDbGpFVVFnQ1VxRUhhZ3Q2Q0h3U25tMTNqY1pkRjRGZDQ5VllNQm8yTERqMTNKS0U4TEkzVTBSNVU?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "The Worldwide Guide To Movie Locations",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USUEwakZRMEFZQ09IMEw1eFVfdVBtRUhDZ3dJaWhlNlUtelFfQ1B4OXN2UVhTY0V5SzJpSmNJNXB3UFVlZE1UZ3hwVmJ5ZVk3bzRkVXE3aWxkREhEQVpHWVdvMFV0Zw?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Yorkshire Magazine",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGRjOFRGYTRZSFlSQTJUT1IyaXJHLUhsYzFGWDZacGVCdTlVSFhkVGd4eHdubjhDRjZ4VVBTSG9PREE1QWVtdnEzY0hKS1hxRk9sSjdsV0U2QmYxWGlpbTY1czFWS21FM3h2RG5MbTRFU3BmOXYxZmhkRnRPVVRQM2RoYTlhaEFOQ3dfZnEtbmpLdE0?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Iceland Review",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lY0VGa05xUzZSWVZka0hORGZQaktzeUI5dGtLN3Y0NVh6aXdUOUpmOW5lRWotd2hVS3dhZEtocHVXMDdWOXVZNmpjNUVmVW8xcHI4X3dIZ1FjcTBmWWJYNEdFYklvVDEyZFplVG14YUtqYThwRjRrdV90OA?oc=5",
+      "url": "https://grapevine.is/icelandic-culture/history-language/2026/12/14/stufur-the-third-yule-lad-arrives/",
       "paywalled": false
     }
   ]

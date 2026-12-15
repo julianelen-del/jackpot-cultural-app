@@ -3,54 +3,64 @@
   "country": "Alemania",
   "continent": "Europa",
   "flag": "🇩🇪",
-  "updated_at": "2026-12-12T03:29:40.482Z",
-  "edition_week": "2026-W50",
-  "intro": "Die Heiterkeit anticipa su próximo álbum doble, Blumfeld revive en el debate crítico y Bjarne Mädel estrena la comedia Prange 2 en los cines alemanes.",
+  "updated_at": "2026-12-15T07:09:33.464Z",
+  "edition_week": "2026-W51",
+  "intro": "La televisión pública alemana alista la maratón de conciertos Pop Around the Clock y la emisora NDR abre el debate editorial sobre el valor de los libros en el podcast eat.READ.sleep.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlin%2C_Mitte%2C_Friedrichstrasse_101-102%2C_Admiralspalast_01.jpg/1280px-Berlin%2C_Mitte%2C_Friedrichstrasse_101-102%2C_Admiralspalast_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Fachada histórica del teatro Admiralspalast en Berlín, recinto donde Nick Cave agotó tres veladas acústicas.",
-    "credit": "Foto: Jörg Zägel · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Sede del canal público 3sat en Mainz, emisor de la tradicional maratón televisiva de fin de año en Alemania.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El pop introspectivo y las guitarras independientes marcan la pauta del invierno alemán. El cuarteto [Die Heiterkeit](https://es.wikipedia.org/wiki/Karl_Farkas) presentó el corte Winter in Berlin, primer anticipo de su ambicioso disco doble *Ob wir noch zu retten sind*, donde las capas vocales de **Stella Sommer** y una instrumentación austera traducen con lucidez la penumbra vespertina de la capital. Al mismo tiempo, el rescate crítico en prensa especializada revivió el debate en torno a *Testament der Angst*, el cuarto trabajo de [Blumfeld](https://es.wikipedia.org/wiki/Hamburger_Schule): una obra angular analizada hoy por Musikexpress como un quiebre valiente entre el indie conceptual y el melodrama romántico.\n\nEn las salas de cine, la escena nacional celebra el estreno de Prange 2, comedia ácida protagonizada por **Bjarne Mädel** que renueva el humor seco y costumbrista característico de las producciones del norte germano. En el terreno del directo, Berlín experimentó dos hitos escénicos con enfoque analógico: la cantautora estadounidense convocó a miles de personas en el **Uber Arena** bajo una rigurosa prohibición de teléfonos móviles para favorecer una experiencia íntima sin pantallas, mientras que Nick Cave agotó en una sola hora las entradas para sus tres veladas íntimas en el emblemático teatro Admiralspalast.",
+  "cultural_pulse": "La cadena pública [3sat](https://www.musikexpress.de/pop-around-the-clock-2026-3272603/) presentó la programación de su tradicional maratón televisiva de fin de año Pop Around the Clock, que arrancará en Nochevieja con el estreno en la televisión alemana de Depeche Mode: M, el documental sobre **Depeche Mode** dirigido por el cineasta mexicano [Fernando Frías](https://es.wikipedia.org/wiki/Fernando_Fr%C3%ADas_de_la_Parra). La grilla audiovisual del canal incluye además conciertos restaurados de Queen y **Bruce Springsteen**, convirtiendo la señal pública en un refugio melómano indispensable.\n\nEn el ámbito del ensayo y la industria editorial, la emisora del norte NDR encendió la discusión cultural mediante su pódcast literario [eat.READ.sleep.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTTRrRS1UOF9QZHRfRFMwSGxfSTMzYjd1Sk0wUXRQQ3JpeGVOMmJTZXIwUHM4NkFOazRpcFRoWlBrdjRRdG1JWTJZWGsxTkVNUFFKbE1wMGdWMkc1RmI2VTRXNElzV0RTczlhNGFBaXR0a1pJUUZzYTZWcHpMblRDZVZHeENfZ1hVUHQtT3RNSnNldVBLSE1wOVAyaTJhTFpidmtrOVotU2dSZlE2TUY1aw?oc=5). A través del episodio «¿Por qué los libros deberían ser mucho más caros?», los críticos germánicos abordan la tensión financiera de los sellos independientes frente al aumento de costes de papel e imprenta. El debate dialoga con la cobertura especial de la cadena **SWR**, que destaca la ficción contemporánea frente a las fórmulas comerciales estandarizadas.\n\nEn la escena musical, la publicación digital [DIFFUS](https://diffus.de/p/album-der-woche-oklou-rob-in-waves-original-soundtrack/) situó como álbum destacado a In Waves, la obra ambiental creada de manera conjunta por la compositora Oklou y el creador de bandas sonoras **Rob** para el filme animado homónimo. La revista [Musikexpress](https://www.musikexpress.de/iggy-pop-2027-deutschland-konzerte-open-air-tickets-3272595/) confirmó el regreso del icónico **Iggy Pop** a los escenarios al aire libre de Alemania con seis actuaciones programadas para junio de 2027 en ciudades como Berlín, Hamburgo y Colonia.",
   "topics": [
     {
       "category": "Música",
-      "title": "El regreso sombrío de Die Heiterkeit",
-      "summary": "La banda berlinesa presenta el sencillo Winter in Berlin, adelanto de su próximo álbum doble con un sonido austero y melancólico."
+      "title": "Sonoridades cinemáticas e himnos de estadio",
+      "summary": "El dúo compuesto por [Oklou](https://diffus.de/p/album-der-woche-oklou-rob-in-waves-original-soundtrack/) y el compositor Rob firmó el álbum In Waves, mientras el veterano Iggy Pop anunció una extensa gira estival por estadios alemanes."
     },
     {
       "category": "Cine y Series",
-      "title": "Bjarne Mädel y la comedia seca de Prange 2",
-      "summary": "El actor Bjarne Mädel protagoniza la nueva entrega cinematográfica rodada en el norte germano, profundizando en la sátira costumbrista."
+      "title": "Documentales de culto en la pantalla pública",
+      "summary": "La señal [3sat](https://www.musikexpress.de/pop-around-the-clock-2026-3272603/) encabeza la oferta de Nochevieja con la emisión en primicia de Depeche Mode: M, filme dirigido por Fernando Frías sobre la devoción del público en México."
+    },
+    {
+      "category": "Podcasts",
+      "title": "El precio real de la página impresa",
+      "summary": "El espacio radiofónico [eat.READ.sleep.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTTRrRS1UOF9QZHRfRFMwSGxfSTMzYjd1Sk0wUXRQQ3JpeGVOMmJTZXIwUHM4NkFOazRpcFRoWlBrdjRRdG1JWTJZWGsxTkVNUFFKbE1wMGdWMkc1RmI2VTRXNElzV0RTczlhNGFBaXR0a1pJUUZzYTZWcHpMblRDZVZHeENfZ1hVUHQtT3RNSnNldVBLSE1wOVAyaTJhTFpidmtrOVotU2dSZlE2TUY1aw?oc=5) de la NDR abrió una necesaria controversia sobre los costes de producción editorial y el valor material del libro impreso."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Testament der Angst",
-    "creator": "Blumfeld",
-    "context": "Una obra imprescindible del pop alemán para redescubrir cómo el cuarteto de Hamburgo subvirtió el rock contestatario.",
-    "url": "https://www.musikexpress.de/testament-der-angst-von-blumfeld-vorsicht-weltschmerz-3270883/"
+    "title": "In Waves (Original Soundtrack)",
+    "creator": "Oklou & Rob",
+    "context": "Colaboración ambiental y electrónica que expande los límites de las bandas sonoras animadas contemporáneas.",
+    "url": "https://diffus.de/p/album-der-woche-oklou-rob-in-waves-original-soundtrack/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2021-09-16-Bjarne_M%C3%A4del_Deutscher_Fernsehpreis_2021_-3678.jpg/960px-2021-09-16-Bjarne_M%C3%A4del_Deutscher_Fernsehpreis_2021_-3678.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El actor alemán Bjarne Mädel durante la presentación de la comedia Prange 2.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Iggy_Pop_door_Dirk_Annemans_2025_03_%28cropped%29.png/960px-Iggy_Pop_door_Dirk_Annemans_2025_03_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El músico estadounidense Iggy Pop, quien confirmó seis recitales estivales en Alemania para 2027.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "DIFFUS",
-      "url": "https://diffus.de/p/empfehlung-des-tages-die-heiterkeit-winter-in-berlin/",
+      "name": "Musikexpress",
+      "url": "https://www.musikexpress.de/pop-around-the-clock-2026-3272603/",
       "paywalled": false
     },
     {
       "name": "Musikexpress",
-      "url": "https://www.musikexpress.de/testament-der-angst-von-blumfeld-vorsicht-weltschmerz-3270883/",
+      "url": "https://www.musikexpress.de/iggy-pop-2027-deutschland-konzerte-open-air-tickets-3272595/",
       "paywalled": false
     },
     {
       "name": "NDR.de",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUjR1YUpwbDhXSGtOOU1SM2VIb2FicEJLaDhFdWNteHp4TjhiYzc4VEVTYUliT3lDMThMeE1GYlc1YUpqdTRMMkZNZGs1VkIzZUhkWDBaQ245clVmRk9RZEE0QldvczdKaGpnRFJvWm1IQUVjRkJBUE5UbEI2OHd6eGlWYnBNZVdsdlg3QmFRU1NMbmFVNVFvT2QwVkY1alZDc0ZOLVZHX2t6WEt2X0pjN3VYcmhYX0ZFN1QyN0o3c2w2c29yTkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTTRrRS1UOF9QZHRfRFMwSGxfSTMzYjd1Sk0wUXRQQ3JpeGVOMmJTZXIwUHM4NkFOazRpcFRoWlBrdjRRdG1JWTJZWGsxTkVNUFFKbE1wMGdWMkc1RmI2VTRXNElzV0RTczlhNGFBaXR0a1pJUUZzYTZWcHpMblRDZVZHeENfZ1hVUHQtT3RNSnNldVBLSE1wOVAyaTJhTFpidmtrOVotU2dSZlE2TUY1aw?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "DIFFUS",
+      "url": "https://diffus.de/p/album-der-woche-oklou-rob-in-waves-original-soundtrack/",
       "paywalled": false
     }
   ]

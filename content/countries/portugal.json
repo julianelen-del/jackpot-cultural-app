@@ -3,69 +3,59 @@
   "country": "Portugal",
   "continent": "Europa",
   "flag": "🇵🇹",
-  "updated_at": "2026-11-30T10:52:23.632Z",
-  "edition_week": "2026-W49",
-  "intro": "El cine portugués brilla en el escenario internacional con el galardón a Tiago Guedes, mientras la escena independiente celebra aniversarios y debates.",
+  "updated_at": "2026-12-15T07:15:49.995Z",
+  "edition_week": "2026-W51",
+  "intro": "El Festival da Canção desvela su selección para 2027 mientras los escenarios independientes celebran el pulso del rock luso.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lisboa_DSC_0038_%2837519982741%29.jpg/1280px-Lisboa_DSC_0038_%2837519982741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Fachada del Teatro Nacional D. Maria II en Lisboa, epicentro de la actividad cultural y escénica portuguesa.",
-    "credit": "Foto: Michael Gaylard from Horsham, UK · CC BY 2.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Lisboa_-_Panorama_-_06_-_Vista_desde_el_Jard%C3%ADn_de_San_Pedro_de_Alc%C3%A1ntara_%28cropped%29_Coliseu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El emblemático Coliseu dos Recreios en Lisboa, epicentro de la música y la cultura en Portugal.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La semana cultural en Portugal deja importantes reconocimientos internacionales para el cine nacional y agita la discusión sobre el estado de las salas y los espacios alternativos. El cineasta [Tiago Guedes](https://es.wikipedia.org/wiki/Cristina_Cavalinhos) conquistó el premio a la **Mejor Película** en el **Festival de Cine de la India** con su obra *Aquí*, un reconocimiento que antecede a su esperada llegada a las salas comerciales portuguesas anunciada para comienzos de enero. Este hito se cruza con las tensiones estructurales del sector audiovisual, evidenciadas tras la autorización gubernamental de desafectación de varias salas de cine, un movimiento que reabre el debate sobre la supervivencia de los espacios culturales urbanos frente a la especulación inmobiliaria y los cambios de consumo.\n\nLa trastienda musical independiente demuestra una salud de hierro a través de iniciativas autogestionadas como la de [Ovo Estrelado Records](https://altamont.pt/ovo-estrelado-records-a-entrevista-de-aniversario/), un sello discográfico con base en Lisboa que celebró su primer año de vida con publicaciones en vinilo, curaduría de nuevos festivales y una celebración abierta en el [Teatro da Garagem](https://altamont.pt/ovo-estrelado-records-a-entrevista-de-aniversario/). La apuesta por formatos íntimos y propuestas de escucha detallada también tuvo su reflejo en la capital con actuaciones como la de [Maria BC](https://altamont.pt/maria-bc-galeria-ze-dos-bois-ou-como-a-musica-estica-o-tempo-e-o-espaco/) en la [Galeria Zé dos Bois](https://altamont.pt/maria-bc-galeria-ze-dos-bois-ou-como-a-musica-estica-o-tempo-e-o-espaco/), consolidando un circuito donde el tiempo y el espacio sonoro se expanden al margen de las grandes maquinarias comerciales.",
+  "cultural_pulse": "La temporada cultural lusa arranca con la mirada puesta en las 690 candidaturas recibidas por la RTP para el **[Festival da Canção](https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29IMzF2UUR5dHBMWWhSSzZHRlJ0VGVHd29iREVHYmNvN25OWm9hY1JueUZ1TUZBbXlqWWcxX0k3cXgyY29EdVZNak9XZEE0QVZ2MkhnSEJzRVpMOEdZeGdVWUE5Sm1aNk9ZN21MUEozRTNOVEZ2WFBWbWkzb25HNTQxLTg5RWsxR2JuRXZpVlBvSUJocGxCMF9TaDJRbjJVR3VXN0VEMTlSbU42?oc=5)** de 2027, cuya lista de 16 concursantes ya genera debate sobre el futuro eurovisivo del país. En el circuito independiente, el regreso de [Os Pontos Negros](https://es.wikipedia.org/wiki/Ponto) a la Casa Capitão demostró la vigencia de sus canciones generacionales, compartiendo espacio con la vitalidad underground que los **Belinda Rose** y Pangeia desplegaron en el ciclo Glória ao **Rock Fora** d’Horas en la región de Ribatejo.\n\nEl panorama cinematográfico se dinamiza con la iniciativa de **Castello Lopes** de asegurar la continuidad de las salas de proyección en el Alma Shopping de Coimbra, garantizando el acceso a producciones de autor y éxitos recientes. Esta apuesta por la exhibición pública converge con los nuevos fondos y medidas anunciadas para el sector audiovisual en el VI Fórum Cultura, consolidando un circuito alternativo frente a las grandes pantallas comerciales.",
   "topics": [
     {
-      "category": "Cine y Series",
-      "title": "El triunfo de Tiago Guedes",
-      "summary": "La película *Aquí*, dirigida por [Tiago Guedes](https://es.wikipedia.org/wiki/Cristina_Cavalinhos), fue distinguida como mejor filme en el Festival Internacional de Cinema da Índia, consolidando el reconocimiento internacional del director antes de su estreno en las salas de cine portuguesas."
+      "category": "Música",
+      "title": "El nuevo viaje sonoro de Salvador Sobral",
+      "summary": "El músico editó Flor do Recomeço, un álbum que profundiza con delicadeza en sus lazos con la música brasileña mediante arreglos acústicos y líricos de gran sensibilidad."
     },
     {
-      "category": "Música y Rock",
-      "title": "Un año de resistencia independiente",
-      "summary": "El sello discográfico independiente [Ovo Estrelado Records](https://altamont.pt/ovo-estrelado-records-a-entrevista-de-aniversario/) celebró su primer aniversario en Lisboa tras editar cuatro discos y expandir su curaduría hacia nuevos encuentros musicales en Marvão y recintos capitalinos."
+      "category": "Cine",
+      "title": "Cine clásico y contemporáneo en el Campo Alegre",
+      "summary": "Medeia Filmes impulsa la cartelera del Teatro Campo Alegre con un ciclo que recupera tanto piezas de culto imprescindibles como los estrenos más celebrados del circuito independiente."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Perfecth",
-    "creator": "Queens of the Stone Age",
-    "context": "Un groove magnético, sensual y de cadencia pausada que confirma el pulso inagotable de la banda estadounidense.",
-    "url": "https://altamont.pt/queens-of-the-stone-age-perfecth/"
+    "title": "Flor do Recomeço",
+    "creator": "Salvador Sobral",
+    "context": "Un disco luminoso y frágil que cruza la tradición lusa con la canción brasileña de autor.",
+    "url": "https://altamont.pt/salvador-sobral-flor-do-recomeco/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Seminci_2026_-_Tiago_Guedes_-_1_%28cropped%29.jpg/960px-Seminci_2026_-_Tiago_Guedes_-_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de Tiago Guedes, director de la galardonada película Aquí.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Salvador_Sobral_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Salvador Sobral en directo, artífice del celebrado álbum Flor do Recomeço.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Altamont",
-      "url": "https://altamont.pt/queens-of-the-stone-age-perfecth/",
+      "url": "https://altamont.pt/os-pontos-negros-casa-capitao-os-pontos-negros-e-a-arte-de-continuar-a-ser-magnifico/",
       "paywalled": false
     },
     {
-      "name": "Público",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVmFpVHZEdUZpYk5Xdnk5ellCcHIxcmQ3dzJFckJBYmtWdzY5WWJwb2JKSUpBSUlnYkRqZTVYTE1MbGs0dHlpOE9IeFlNTS1OMWJyZ0lHZUZ6Q3N1NFE5b3BkVWpFMEE0RERlOUg1eENiZDVvN25YQTd0SFc5dHZJUkVOaXhCcVVEaW04MlBza0RwX2xGREIxd2VJaENxdVJFY1psRjRyNER2SFVmOV85Zi1Nc3c2aDBqcndKR2NqYnRibDlCeEtoaWpR?oc=5",
-      "paywalled": true
-    },
-    {
-      "name": "Lusa",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNGl0RTRFQmxYUW5ET0kwZHdLRVBXN3NpTHU1RjZ0RDFycmFteF9IRGpUV3dLMkViWDI2LVdDQ2lQN2M2aExWbnZMcHA1NER2TnZield1MkNkZGpKblNOdzQ2ZUQyWGxLN3pOZ1RRVE1FXzFzdm1LbXZtUlJnd2c4cEk2YmpmTDJDcFBMdUFjemYwZ1YwYnZFTzlJN2gzbzh6bEFsQ3lDTWQxMkhQaWdCZUwxTXVFak1naHc2MElB?oc=5",
+      "name": "RTP",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29IMzF2UUR5dHBMWWhSSzZHRlJ0VGVHd29iREVHYmNvN25OWm9hY1JueUZ1TUZBbXlqWWcxX0k3cXgyY29EdVZNak9XZEE0QVZ2MkhnSEJzRVpMOEdZeGdVWUE5Sm1aNk9ZN21MUEozRTNOVEZ2WFBWbWkzb25HNTQxLTg5RWsxR2JuRXZpVlBvSUJocGxCMF9TaDJRbjJVR3VXN0VEMTlSbU42?oc=5",
       "paywalled": false
     },
     {
-      "name": "Altamont",
-      "url": "https://altamont.pt/ovo-estrelado-records-a-entrevista-de-aniversario/",
-      "paywalled": false
-    },
-    {
-      "name": "Comunidade Cultura e Arte",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZG9xYjZzM1JYT21UMnFiZndBNzVwTURBUVltMFhDbVQxR0I4LUtTQUg5YlY1bXpEWEU2QXZsVExhYUNEallhWV80NTJKR0xxUy0tbzM4c2M5RGFPZmN6TS1HQ1U1eWZwaFZSSWxROUdTb3VMX0hVZnRIN3c1Q3V3c0IwaUdJUHNEYlJ5UGdrc1FZaFFjbjM4YVZIUnJDVUZucTYxR29jcmVCRTYtTzk4aEVCcw?oc=5",
+      "name": "Ágora Cultura e Desporto",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVdJWDdkZjV1b00xdnI1YzZXZkFrSHh0VzNqYk9nM3daaF9MZmRPVzEyOGdQX3E0Z0VXUFc1eDFxQWtrZFZVRWFtMGphMHNsMG5kVnNFcHp0ZVFTcGRaNVZRYTd3VUVYdlJXbm1xdzVCQWVDVXptSmlxcHRGRXAwQXczLU1hZ25iRXNGUm5MOFB6ekNPS0JFNWZJQ1RVS1lDS2hwdWx2SjlvSGhsOEN0TG1KYm40ODJj?oc=5",
       "paywalled": false
     },
     {
       "name": "Altamont",
-      "url": "https://altamont.pt/maria-bc-galeria-ze-dos-bois-ou-como-a-musica-estica-o-tempo-e-o-espaco/",
+      "url": "https://altamont.pt/salvador-sobral-flor-do-recomeco/",
       "paywalled": false
     }
   ]

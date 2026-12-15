@@ -3,74 +3,63 @@
   "country": "Argentina",
   "continent": "América",
   "flag": "🇦🇷",
-  "updated_at": "2026-12-14T04:25:16.089Z",
+  "updated_at": "2026-12-15T06:48:36.351Z",
   "edition_week": "2026-W51",
-  "intro": "Adiós a Vitico y doble fecha de Dillom con \"La nueva violencia\" en La Paternal, junto a Nicolás Francella en \"En nombre de otro\" y los 80 años de Tomás Abraham.",
+  "intro": "La separación de los Redondos llevada al biodrama, la retrospectiva de Leandro Katz en el Bellas Artes y la revisión documental de la injerencia política en Sudamérica marcan la agenda.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Malvinas_Argentinas.JPG/1280px-Estadio_Malvinas_Argentinas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Estadio Malvinas Argentinas, en La Paternal, escenario del doble concierto de Dillom para presentar La nueva violencia.",
-    "credit": "Foto: Dr.Haus · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Museo_Nacional_de_Bellas_Artes_%2812407%29.jpg/1280px-Museo_Nacional_de_Bellas_Artes_%2812407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Fachada del Museo Nacional de Bellas Artes en Buenos Aires, sede de la retrospectiva dedicada a Leandro Katz.",
+    "credit": "Foto: Beatrice Murch · CC BY-SA 2.0"
   },
-  "cultural_pulse": "La muerte de [Vitico](https://es.wikipedia.org/wiki/V%C3%ADctor_Bereciart%C3%BAa), apodado el Canciller del rock argentino y fundador de **Riff** junto a [Pappo](https://es.wikipedia.org/wiki/Pappo), sacudió la semana musical local según recordaron FM Rock & Pop 95.9 y Clarín. Mientras el rock pesado despide a uno de sus bajistas históricos, la escena urbana pasó por La Paternal: Dillom presentó *La nueva violencia* en el Estadio Malvinas Argentinas con un espectáculo armado \"a la medida de los caprichos del niño interior\", reseñado por el suplemento No, antes de repetir fecha el domingo. En Neuquén, la Fundación BPN llevará la *Misa Criolla* al Cine Teatro Español.\n\nEn cine y plataformas, **Nicolás Francella** comparte elenco con Eduard Fernández, Mario Casas y Blanca Suárez en *En nombre de otro*, largometraje de Oriol Paulo para Netflix analizado por Otros Cines. En el catálogo de esa misma plataforma, el medio argentino Micropsia dedicó su crítica a *Más allá de la sociedad*, documental codirigido por **J.A. Bayona** y Carlos Torres con estreno el 18 de diciembre, que contrasta las vidas posteriores de sobrevivientes y familiares tras la caída del avión en la cordillera en 1972.\n\nEl pensamiento y la lectura cerraron la agenda con **Tomás Abraham**, quien al cumplir 80 años dialogó con Revista Ñ sobre la vejez, la muerte, la política argentina, Gaza y sus charlas diarias con la inteligencia artificial, reivindicando \"el oficio artesanal de pensar sin consuelos prefabricados\". En el terreno editorial, escritores, editores y críticos locales convocados por Infobae eligieron a *Koljós*, de **Emmanuel Carrère**, como el libro más votado del año.",
+  "cultural_pulse": "El suplemento NO rescata las grabaciones de la última entrevista colectiva concedida por [Patricio Rey y sus Redonditos de Ricota](https://es.wikipedia.org/wiki/Patricio_Rey_y_sus_Redonditos_de_Ricota) en 2001 a los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti para dar vida al biodrama ricotero “Una noche de cristal”. La propuesta escénica revive el diálogo inédito con el Indio Solari, Skay Beilinson y la Negra Poly previo al quiebre del grupo. El medio especializado Indie Hoy publicó su selección de los mejores álbumes de 2026, consolidando un mapeo de la producción independiente local.\n\nEn el ámbito de las artes visuales, el [Museo Nacional de Bellas Artes](https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_%28Argentina%29)) presenta la retrospectiva **La noche y las palabras**, un recorrido por más de seis décadas de trayectoria del artista argentino Leandro Katz. Con curaduría de Mariana Marchesi y Francisco Lemus, la exposición reúne sus tempranas intervenciones en las revistas literarias porteñas de los años 60, su vínculo con la escena *beat* neoyorquina y sus posteriores investigaciones antropológicas sobre la construcción del lenguaje y el paisaje en Mesoamérica.\n\nEn materia de crítica cinematográfica, la Revista Otra Parte aborda el documental **Caballo Salvaje Nueve**, enfocado en la injerencia de los servicios de inteligencia estadounidenses en Santiago de Chile durante 1973. La obra examina la perspectiva de los propios operadores sobre el terreno, cuestionando las narrativas occidentales sobre el intervencionismo político en América Latina a través de registros de época y análisis documental.",
   "topics": [
     {
-      "category": "Música y Rock",
-      "title": "Despedida a Vitico y doble fecha de Dillom en La Paternal",
-      "summary": "El rock argentino despidió a **Vitico**, fundador de Riff junto a Pappo y bajista histórico de la escena local. En el circuito urbano actual, **Dillom** llevó *La nueva violencia* al Estadio Malvinas Argentinas de La Paternal, en un concierto reseñado por No, mientras la Fundación BPN anunció la *Misa Criolla* en el Cine Teatro Español de Neuquén."
+      "category": "Música",
+      "title": "El adiós de Patricio Rey como obra de teatro documental",
+      "summary": "Martín Correa, Humphrey Inzillo y Pablo Marchetti estrenan el biodrama “Una noche de cristal”, elaborado a partir de las grabaciones reales de la entrevista colectiva realizada en 2001 a Indio Solari, Skay Beilinson y la Negra Poly."
     },
     {
-      "category": "Cine y Series",
-      "title": "Nicolás Francella en Netflix y nueva mirada sobre los Andes",
-      "summary": "El actor argentino **Nicolás Francella** integra el reparto de *En nombre de otro*, largometraje de Oriol Paulo para Netflix junto a Eduard Fernández, Mario Casas y Blanca Suárez que analizó Otros Cines. En la misma plataforma, *Micropsia* reseñó *Más allá de la sociedad*, documental de J.A. Bayona y Carlos Torres que reconstruye desde el 18 de diciembre las vidas de sobrevivientes y familiares del accidente cordillerano de 1972."
+      "category": "Exposiciones",
+      "title": "Seis décadas de arte conceptual y lenguaje en el MNBA",
+      "summary": "El [Museo Nacional de Bellas Artes](https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_%28Argentina%29)) presenta *La noche y las palabras*, la retrospectiva de Leandro Katz curada por Mariana Marchesi y Francisco Lemus que vincula la escena beat con Mesoamérica."
     },
     {
-      "category": "Debates artísticos",
-      "title": "Tomás Abraham a los 80 años y los libros elegidos del año",
-      "summary": "Al cumplir 80 años, el filósofo **Tomás Abraham** conversó con Revista Ñ sobre la muerte, la vejez, la política argentina, Gaza y su diálogo cotidiano con la inteligencia artificial. En el balance editorial de cierre de año, escritores, editores y críticos consultados por *Infobae* votaron a *Koljós*, de Emmanuel Carrère, como el título más destacado de la temporada."
+      "category": "Cine",
+      "title": "Intervencionismo y memoria en Santiago de Chile",
+      "summary": "La revista Otra Parte analiza el documental *Caballo Salvaje Nueve*, una indagación sobre las operaciones de la CIA en 1973 contada desde la perspectiva de sus propios agentes."
     }
   ],
   "recommendation": {
-    "type": "Artista",
-    "title": "Vitico (Víctor Bereciartúa) en Riff",
-    "creator": "Vitico",
-    "context": "Histórico bajista del rock argentino y fundador de Riff junto a Pappo, cuya partida motivó homenajes en toda la escena local.",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLW0takpUdTk1QnhERWN3R3NaMGJkcE90TERrU2xwN1V2bllfRExfZnJSbHEybnRUdzA5bF9rLXhZdGJteEJjOFJMNk04Yl8zOHRWMlJXQzk5WTlDSk5FV2tVUk1HVkdnZ0tZZVBlZkdPTUZmeG9KRWxBUUJ3TEpua1ZWdUJ4MjdCVlA2LQ?oc=5"
+    "type": "Exposición",
+    "title": "La noche y las palabras",
+    "creator": "Leandro Katz",
+    "context": "Una retrospectiva fundamental en el Bellas Artes que recorre más de sesenta años de investigación entre poesía beat, fotografía y etnografía.",
+    "url": "https://www.clarin.com/revista-n/visionario-pliegues-tiempo-retrospectiva-leandro-katz-mnba_0_mTK7XrszSL.html"
   },
   "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SC_Wiener_Neustadt_vs._FC_Wacker_Innsbruck_20120225_%2802%29.jpg/960px-SC_Wiener_Neustadt_vs._FC_Wacker_Innsbruck_20120225_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El filósofo argentino Tomás Abraham, quien cumplió 80 años y repasó en Revista Ñ temas de vejez, política e inteligencia artificial.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "video",
+    "url": "https://www.youtube-nocookie.com/embed/zsbdEFivPgo",
+    "caption": "Tráiler de Caballo Salvaje Nueve, documental analizado en Revista Otra Parte sobre la intervención de la CIA en Chile."
   },
   "sources": [
     {
-      "name": "No | Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/13/dillom-en-el-estadio-malvinas-argentinas-un-show-a-la-medida-de-los-caprichos-del-nino-interior/",
+      "name": "No | Página|12",
+      "url": "https://www.pagina12.com.ar/2026/12/14/una-noche-de-cristal-el-adios-de-los-redondos-en-modo-biodrama/",
       "paywalled": false
     },
     {
-      "name": "FM Rock & Pop 95.9",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLW0takpUdTk1QnhERWN3R3NaMGJkcE90TERrU2xwN1V2bllfRExfZnJSbHEybnRUdzA5bF9rLXhZdGJteEJjOFJMNk04Yl8zOHRWMlJXQzk5WTlDSk5FV2tVUk1HVkdnZ0tZZVBlZkdPTUZmeG9KRWxBUUJ3TEpua1ZWdUJ4MjdCVlA2LQ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Otros Cines",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQTgySjBuRnJlU2RsQVlWQ1hkSnhPSTRwVHMxV3ZkV25TXzZxRkYzX1g4UDJ4SHNBNXh6eG1IeG9jZEx4UWk1a18wdV96VGJBTTZIa2laRVQwVXBGQUU0SG4zLXNGaTJpcUxrQnNaN2RVd3FBY3FwQTlNZ1ZoZVVfdjVzVEw3OVU3VW15LXpsTXRWVTB4Y3BzLW9WSVhfTHJBQy1odjhOTkdTRUlJMWJSUE15UG0xS05OOU8wdllSWGoydTVEYWd5VHB5b2djclN2SnB0VEVjQmpkc3VSTFJ0V2hmSTlNLTVOYVlFZTFodzI?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Micropsia",
-      "url": "https://www.micropsiacine.com/2026/12/series-critica-de-mas-alla-de-la-sociedad-de-j-a-bayona-y-carlos-torres-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=series-critica-de-mas-alla-de-la-sociedad-de-j-a-bayona-y-carlos-torres-netflix",
-      "paywalled": false
-    },
-    {
-      "name": "Revista Ñ (Clarín.com - Home - Revista Ñ)(Clarín.com - Home - Revista Ñ)(Clarín.com - Ho",
-      "url": "https://www.clarin.com/revista-n/tomas-abraham-filosofia-entiende-pomo-muerte_0_fZmDPp3tAA.html",
+      "name": "Revista Ñ - Clarín",
+      "url": "https://www.clarin.com/revista-n/visionario-pliegues-tiempo-retrospectiva-leandro-katz-mnba_0_mTK7XrszSL.html",
       "paywalled": true
     },
     {
-      "name": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmtYVWZJSUVlWUc2NFNETVItTVppcXM4TEptNldkOXduZnVGM241ck1VOTVhUXpqamlrSEtaYURvb3MyeEZKRUFSTl93ZGN4RUF5OU5JV003X3pkakFkc3ZyVmNoazN2alQtUS1vOVBpVWVVRGkzNUJET1FXUGNrY0lkMzJhZWJGbzl3aVNkYjdjTXBmZEdEMUVSNXlSbGtYYWdWaGZ6RnBRam1xNkdHRGJHWng3cW04ZWFHSkdrcnZDZDVVUlluN0toeW1pMkdUXzF6NVlyRzHSAfMBQVVfeXFMUHlrc2FWQ0prNjROcVZtb3dsSHNQRkp1WXBlb0I0bjlDMnBvc2tWX1hfald4N29tcnpTX2lUeUZSYXdSTjNSQ2tWYVBwTE4tR0txUi1kUHY2NTI2ek5fY0dDLUMyOVI3NjhCN1NVZFRWN1NGV3ZaVXJ3NVQwdHVRWGRjMUtuQ29tc0FIUXRSSTFqX0ZJekJ6aF9LZkFPRWJSTzFlWFZxR081am5IakxPNnZ3M2UyZTI1dlo0cWw3RUNCbm1QXzVGckpPMjYwbHllQ09MSndQUDJzaThFcnM2SjRuYzlCOUk3SzRFNmJsTndUWFpz?oc=5",
+      "name": "Revista Otra Parte",
+      "url": "https://www.revistaotraparte.com/cine-y-tv/caballo-salvaje-nueve/?utm_source=rss&utm_medium=rss&utm_campaign=caballo-salvaje-nueve",
+      "paywalled": false
+    },
+    {
+      "name": "Indie Hoy",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IMmVsbVJnTGY4eTFZNmRGOW1aa01KUFFwcnhnM2xmSDRMSTFabDNOSmZPc2pOTmkyc3FGa0RfM1dsZHFSMzBiZVZ4RXpGTDc5VkV2QWZuZUY4enlyc1hVa1dJNmNaOW9TRXfSAXJBVV95cUxQSE5iTnRIdEJvQVNQVUtRZTBoRlNMdFhyVFhUR29hVWRQSnh1ME56eWkzZThuakxUUm4yQmVSSDY1MGdhTHJldExrS1pYUGtwS1pFNi1qcGxRUGk2Qkt0N1BEODhnWHhkT2Zib3F2Wl82MWc?oc=5",
       "paywalled": false
     }
   ]

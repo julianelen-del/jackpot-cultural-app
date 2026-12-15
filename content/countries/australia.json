@@ -3,48 +3,64 @@
   "country": "Australia",
   "continent": "Oceanía",
   "flag": "🇦🇺",
-  "updated_at": "2026-12-08T17:07:16.556Z",
-  "edition_week": "2026-W50",
-  "intro": "La agenda australiana de la semana trae el desembarco escénico de Skydance en la televisión y los debates literarios de Overland.",
+  "updated_at": "2026-12-15T07:19:18.598Z",
+  "edition_week": "2026-W51",
+  "intro": "El debate por los precios en la literatura y el balance del cine australiano marcan la agenda cultural de la semana.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "La Ópera de Sídney, epicentro de la actividad cultural y escénica en Australia.",
-    "credit": "Foto: Diliff · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "La Ópera de Sídney frente a la bahía, símbolo cultural de Australia.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El panorama cultural australiano se mueve entre la reconfiguración de sus pantallas y la agitación de sus páginas literarias más afiladas. La llegada de [Skydance](https://es.wikipedia.org/wiki/Skydance_Corporation) para producir series en el país marca un giro estratégico mientras el futuro de la cadena Network 10 sigue en la cuerda floja tras los movimientos de sus nuevos propietarios. Esta tensión industrial contrasta con la vitalidad analítica de publicaciones independientes que abordan los dilemas económicos y políticos de la creación contemporánea.\n\nEn el terreno de las letras y el pensamiento crítico, la vigesimosexta entrega de Overland consolida su peso específico al publicar a los galardonados de los prestigiosos premios de poesía [Judith Wright](https://es.wikipedia.org/wiki/Judith_Ezekiel) y el de relato corto **Neilma Sidney**. Lejos de la complacencia, el volumen incluye análisis incisivos sobre las contradicciones mercantiles del arte de las **Primeras Naciones** y reflexiones sobre la repetición como método poético y trinchera política. Este pulso demuestra que la escena cultural australiana prefiere debatir sus propias estructuras antes que refugiarse en fórmulas inanes.",
+  "cultural_pulse": "El debate cultural australiano de la semana gira en torno a la accesibilidad económica y los excesos de la industria del entretenimiento. El exjugador de rugby reconvertido en estrella de TikTok [Luke Bateman](https://es.wikipedia.org/wiki/The_Wizard_%28pel%C3%ADcula%29) debió posponer la gira de presentación de su novela de fantasía debut tras recibir duras críticas por fijar entradas a precios inalcanzables, incluido un paquete de encuentro con lectores por 250 dólares, lo que encendió una fuerte discusión sobre el beneficio de las plataformas digitales frente al acceso democrático a los libros. Las listas anuales de críticos y las programaciones de festivales como el **Meredith Music Festival** consolidan un mapa donde los creadores independientes locales buscan equilibrar la exposición masiva con la integridad artística.\n\nLa discusión regulatoria sobre las plataformas digitales avanza con medidas concretas tras la decisión de **Nueva Zelanda** de seguir los pasos de [Australia](https://es.wikipedia.org/wiki/Australia) al prohibir oficialmente la música generada íntegramente por inteligencia artificial en sus listas de éxitos, resguardando el trabajo humano en la composición. A su vez, los espacios de formación pública en cine como el estudio de producción virtual inaugurado en **St Leonards** con pantallas LED de nueve metros impulsan la experimentación visual de las nuevas camadas de realizadores locales fuera de las fórmulas comerciales tradicionales.",
   "topics": [
     {
-      "category": "Televisión e Industria",
-      "title": "La incertidumbre y los nuevos pactos en la pantalla local",
-      "summary": "Mientras el estudio **Skydance** sella alianzas para rodar ficción guionizada en territorio australiano, la continuidad de la señal Network 10 se debate entre la venta inminente o una reestructuración profunda que altera el mapa audiovisual."
+      "category": "Cine y Series",
+      "title": "Las diez mejores películas australianas de 2026",
+      "summary": "El crítico Luke Buckmaster seleccionó los diez largometrajes imprescindibles estrenados comercialmente o en streaming en el país durante el año, destacando un inusual predominio de comedias con enfoques oscuros y formales muy alejados del molde industrial."
     },
     {
-      "category": "Literatura y Ensayo",
-      "title": "Nuevas voces y debates críticos en Overland",
-      "summary": "El reciente número doble de la revista Overland reúne los textos premiados de los galardones Judith Wright y Neilma Sidney, poniendo el foco en los dilemas comerciales que enfrentan los artistas indígenas en un mercado regulado por el individualismo."
+      "category": "Libros y Ensayo",
+      "title": "Nuevas perspectivas críticas en Overland",
+      "summary": "La entrega número 261 de la revista Overland reúne ensayos políticos, ficción y poesía bajo la dirección de Evelyn Araluen y Jonathan Dunk, cuestionando los límites del discurso democrático actual frente al auge de nuevas formas de autoritarismo."
     }
   ],
   "recommendation": {
     "type": "Libro",
-    "title": "Issue 260",
-    "creator": "Overland Literary Journal",
-    "context": "Una inmersión fundamental en la poesía y el ensayo crítico australiano actual.",
-    "url": "https://overland.org.au/2026/12/when-a-place-is-no-longer-a-home-how-repeated-displacement-is-affecting-the-people-of-gaza/"
+    "title": "Son of Ember",
+    "creator": "Luke Bateman",
+    "context": "Una novela de fantasía debut que desató una intensa discusión sobre la mercantilización de la literatura en la era de los influencers.",
+    "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lukebateman.jpg/960px-Lukebateman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Luke Bateman, autor y exdeportista, cuya gira de su novela debut generó debate sobre los precios en el circuito literario.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Overland literary journal",
-      "url": "https://overland.org.au/2026/12/when-a-place-is-no-longer-a-home-how-repeated-displacement-is-affecting-the-people-of-gaza/",
+      "name": "Culture | The Guardian",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/14/the-10-best-australian-films-of-2026",
+      "paywalled": false
+    },
+    {
+      "name": "Rolling Stone Australia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMURaMUlXXzNneWhsMWpqcDFmZ0xyQk9jZU9NMGpueXZkUGJNaWR6Rnc0cTAzNUlKRTIxZHY3WGlBTGZTeHJpMlpzMWdrRXVQR215czdaOW9lWUJZdlZCQ3pia0NWemQ4V0NZSldvNFBvNW9OU3MzNVZ3TlFvanFSbUJna21jLTdtUlN4ejNDbzdQTEJoZzV2ODJ0SFZRYlp6YVczQXJUTXE3QQ?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Rolling Stone Australia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjI5MlItQmpuSFZtYUZsVTZReGZENHlkd05YSTZsOGctb2d5UnVVUXFUdjlLYXVaSGxuQ1VLWk9mM2NqcERHVmZrTmhmQlMtdG9TT0Vadk5pTWFvVUl0NV93WFdiTWJBdS1zQVJmZ0FuRURuc19DMW4wUGFhaFF4cTJPLURrcU4yX25OM3RDcnFKcmc3OVBnZVJQRVI?oc=5",
       "paywalled": false
     },
     {
       "name": "ScreenHub Australia",
-      "url": "https://www.screenhub.com.au/news/industry-news/skydance-signs-deal-to-make-australian-tv-series-while-network-10s-future-hangs-in-the-balance-2711515/",
+      "url": "https://www.screenhub.com.au/news/education-student-news/tafe-nsw-virtual-production-studio-opens-at-st-leonards-with-led-volume-2711972/",
       "paywalled": false
     },
     {
-      "name": "ScreenHub Australia",
-      "url": "https://www.screenhub.com.au/news/news/golden-globes-2027-nominations-the-full-list-plus-where-to-watch-in-australia-2711522/",
+      "name": "Culture | The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
       "paywalled": false
     }
   ]

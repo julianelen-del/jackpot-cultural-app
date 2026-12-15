@@ -3,69 +3,64 @@
   "country": "Irlanda",
   "continent": "Europa",
   "flag": "🇮🇪",
-  "updated_at": "2026-12-08T16:56:32.757Z",
-  "edition_week": "2026-W50",
-  "intro": "La escena musical dublinesa suma fechas clave en directo con The Scratch, mientras el audiovisual celebra el reconocimiento a Andrew Scott y la firma de Enda Walsh.",
+  "updated_at": "2026-12-15T07:03:16.106Z",
+  "edition_week": "2026-W51",
+  "intro": "El Abbey Theatre rinde homenaje a Stephen Rea por su 80.° aniversario, mientras Florence Road anuncia su show en Limerick y las residencias de artistas marcan el debate en Dublín.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Vicar_Street.JPG/1280px-Vicar_Street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El histórico escenario de Vicar Street en Dublín, cita de las actuaciones navideñas de The Scratch.",
-    "credit": "Foto: DubhEire · CC0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Abbey_Theatre_exterior.jpg/960px-Abbey_Theatre_exterior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El emblemático Abbey Theatre de Dublín, escenario histórico de la dramaturgia irlandesa.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La actividad en directo sacude la escena musical irlandesa en la recta final del año. La formación dublinesa The Scratch, reconocida por combinar el folclore tradicional con la contundencia del [heavy metal](https://es.wikipedia.org/wiki/Heavy_metal), ha anunciado una fecha destacada en [Vicar Street](https://es.wikipedia.org/wiki/Never_Ending_Tour_2000) el 29 de diciembre con The Wran como invitados. Al mismo tiempo, el legado de Shane MacGowan recobra vitalidad tras la edición del álbum tributo *20th Century Paddy: The Songs of Shane MacGowan*, en el que el músico estadounidense **Steve Earle** destaca la factura estrictamente literaria que define la obra del icónico líder de The Pogues.\n\nEn el plano audiovisual y escénico, las producciones con sello local reafirman su proyección internacional. El actor dublinés Andrew Scott ha sido nominado a los premios **Globos de Oro** por su protagónico en *Elsinore*, donde encarna los últimos meses del intérprete escocés Ian Charleson, mientras que el reconocido dramaturgo y guionista Enda Walsh celebra el triunfo de su trabajo en la gala del cine británico. En el ámbito editorial, las selecciones de lecturas de fin de año señalan el vigor de la ficción contemporánea de Louise Kennedy junto a las investigaciones culturales de **Manchán Magan**.",
+  "cultural_pulse": "La escena musical irlandesa vive un impulso de renovación territorial. La joven banda de Bray Florence Road ha anunciado una presentación estelar en el [King John's Castle](https://es.wikipedia.org/wiki/Castillo_del_Rey_Juan_%28Carlingford%29) de Limerick para julio de 2027, confirmando su proyección tras ser confirmados en festivales internacionales y como apertura de Foo Fighters en Croke Park. Al mismo tiempo, el ciclo itinerante Sessions From Oblivion de **RTÉ 2FM** expande sus grabaciones con público hacia el Empire Music Hall de Belfast, tras haber registrado emisiones desde Meath y Dublín. Programas de la radio pública destacan la búsqueda sonora de solistas emergentes como Kyla Belle. En las artes escénicas, el Abbey Theatre de Dublín ha presentado un retrato oficial del célebre actor [Stephen Rea](https://es.wikipedia.org/wiki/Stephen_Rea) para conmemorar su **80.° aniversario**, reconociendo una trayectoria fundamental en el teatro y el cine del país. En el plano de las políticas culturales urbanas, el **Dublin City Council** ha comenzado a debatir esquemas de residencias de vida y trabajo (\"live-work\") para contrarrestar la crisis habitacional que afecta a los creadores locales. Además, espacios comunitarios del centro dublinés como los encuentros alrededor de Thomas Street reflejados por el Dublin Inquirer demuestran cómo la literatura informal y el cruce social sostienen la vida cultural de la ciudad.",
   "topics": [
     {
       "category": "Música",
-      "title": "El metal folclórico de The Scratch y el homenaje a Shane MacGowan",
-      "summary": "La banda dublinesa The Scratch confirma su concierto en Vicar Street mientras Steve Earle analiza el calado poético de las letras de Shane MacGowan."
+      "title": "Florence Road y Sessions From Oblivion",
+      "summary": "La banda de Bray Florence Road fija show en el King John's Castle de Limerick, mientras el ciclo Sessions From Oblivion desembarca en el Empire Music Hall de Belfast."
     },
     {
-      "category": "Cine y Series",
-      "title": "Reconocimientos para Andrew Scott y Enda Walsh",
-      "summary": "La actuación de Andrew Scott en *Elsinore* aspira a los Globos de Oro y la escritura de Enda Walsh se consagra en los galardones del cine británico."
+      "category": "Teatro",
+      "title": "Homenaje a Stephen Rea en el Abbey Theatre",
+      "summary": "El teatro nacional de Dublín revela un retrato de [Stephen Rea](https://es.wikipedia.org/wiki/Stephen_Rea) en honor a sus 80 años de trayectoria sobre las tablas."
     },
     {
-      "category": "Libros",
-      "title": "Panorama editorial para el cierre de temporada",
-      "summary": "Las listas de lecturas destacan la ficción reciente de Louise Kennedy y las obras sobre territorio e identidad firmadas por Manchán Magan."
+      "category": "Debates artísticos",
+      "title": "Residencias para artistas en Dublín",
+      "summary": "El Dublin City Council proyecta esquemas de vivienda y trabajo para proteger a la comunidad artística frente a la crisis inmobiliaria."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "20th Century Paddy: The Songs of Shane MacGowan",
-    "creator": "Varios artistas",
-    "context": "Una revisión del cancionero de Shane MacGowan reivindicada por músicos como Steve Earle por su valor literario.",
-    "url": "https://www.hotpress.com/music/steve-earle-on-shane-macgowan-he-understood-that-what-he-was-doing-was-literature-23172438"
+    "type": "Artista",
+    "title": "Stephen Rea",
+    "creator": "Abbey Theatre",
+    "context": "Icono de las tablas y el cine irlandés, homenajeado en Dublín por sus ocho décadas de vida y trayectoria artística.",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGtoZUpyQWRqMTV5OWRHZFlPZ3ZvQVJLQ3hBY015djU0YWpnWXprM0VwcS1kQ3NlVzR0eGxYUVBSRlpwdFpBSnZmckZRRmlXeUd6YTBhRkZBMHg3M3gwdTV4NF9hLW9ncURzTWVSNkNKN0tJcjd4d0tyWERNT0Z3VjBOcDAwMkhLb0lGeGltNmVEdTUxNkdSVWhyRmVUZmdzWmhJSEhrb2JCTEcyaE9HVGt4RzhlQTFzbGl3NWk2QUYzUnpsZ2c?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/20180705-Rudolstadt-Festival-Steve_Earle-and-the-Dukes-4821_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Steve Earle, músico y seguidor de la obra lírica de Shane MacGowan.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Stephen_Rea_EIBF_2025_03.jpg/960px-Stephen_Rea_EIBF_2025_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El actor irlandés Stephen Rea, retratado en homenaje a su trayectoria teatral y cinematográfica.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Hotpress",
-      "url": "https://www.hotpress.com/music/the-scratch-announce-vicar-street-gig-23172390",
-      "paywalled": false
-    },
-    {
-      "name": "RTE.ie",
-      "url": "https://www.rte.ie/entertainment/2026/1208/1602092-andrew-scott-thrilled-by-golden-globe-nomination/",
-      "paywalled": false
-    },
-    {
-      "name": "RTE.ie",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1c3SndnNXotYks1cTdQWUlaZUNDejNzMHU3bDFuNUtldXlmdlQ1TGoyY2xfTDgyWDQtdGFsSjVocjhxRXBZY2wyQS1zdzZpMnYxYkRwTC1kUng4WjE3Tm5zWXhxZzlnSjJOU3lOS0tPczBkbHRZVFhnZ2tXOE9WYllQbHZ0Q0kwLUpBQjZSenNZYWUwc0s4RVZwZUg5Ukphd2s1cGcwRDRZYmJv?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Hotpress",
-      "url": "https://www.hotpress.com/music/steve-earle-on-shane-macgowan-he-understood-that-what-he-was-doing-was-literature-23172438",
-      "paywalled": false
-    },
-    {
       "name": "The Irish Times",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVFrWWt5Vkk0SlBkdWFLTFRoQ2U2N0NKRTJmTUtZSGt0UHhEWnlkTUs4dGo2R0V5UXNvcWZVWEZodlcxQ2NfN1Z6cXphUnM2OTloZzMxNmdqa3k5WDdjN29US2VsTjR0WmstalMxejgyejJmRF9hWmE1TDFOdXJqZk42anhHVUZLNVhxdnZMRlYzczYtZUVmMDY0eXlEN09BNEMwak04NGxQNUVxUG1FZEhKNk53dkpCYnRReGtlYWFzUWxiLVhKY2FqU2dYUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGtoZUpyQWRqMTV5OWRHZFlPZ3ZvQVJLQ3hBY015djU0YWpnWXprM0VwcS1kQ3NlVzR0eGxYUVBSRlpwdFpBSnZmckZRRmlXeUd6YTBhRkZBMHg3M3gwdTV4NF9hLW9ncURzTWVSNkNKN0tJcjd4d0tyWERNT0Z3VjBOcDAwMkhLb0lGeGltNmVEdTUxNkdSVWhyRmVUZmdzWmhJSEhrb2JCTEcyaE9HVGt4RzhlQTFzbGl3NWk2QUYzUnpsZ2c?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Hotpress",
+      "url": "https://www.hotpress.com/music/florence-road-announce-show-at-king-johns-castle-in-limerick-23173218",
+      "paywalled": false
+    },
+    {
+      "name": "Dublin Inquirer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSDJXb2JSM0VuTGVCUzVpNFlxaGR4WTBoSFhjNFZkWTdkb2JLRlpYOU9IRGVtcXRqdXRLNzNZdkZIcFYxb0JmS2NfdUdFYzhLakhWOVoyZXQ0YmdrZUo2M3RpaVpycjNWZ1p2bkxvVHdxeGc2SF9xUnlJb3lIdlBiYktZTnNYcTk4blMxRUNyUjdENHVlR0VvT29MVnN3WHlHdWc?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "RTÉ.ie",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSm9zVjZsdENDcnV3Y0RwZW9zbmNyV0FlcERPMVRjN29mVEhwakFXNXRuZGJUYTJmVHpiZXVHeVptS3NucnBDeS03YXNsSUZuOWhWTTgwZWpnWWw3d1AzWGFzd1JDSmVsRXZNdnVSNkFkUnZQcXprV3hFLUJuNUJ0VXZyR3VQZw?oc=5",
       "paywalled": false
     }
   ]
