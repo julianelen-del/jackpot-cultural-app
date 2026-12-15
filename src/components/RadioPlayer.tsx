@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
+  AppWindow,
   Disc3,
   ExternalLink,
   FastForward,
@@ -87,11 +88,31 @@ export function RadioPlayer() {
   } = useRadio();
 
   const slotRef = useRef<HTMLDivElement | null>(null);
+  const [isPopup, setIsPopup] = useState(false);
 
   useEffect(() => {
     registerVideoSlot(slotRef.current);
     return () => registerVideoSlot(null);
   }, [registerVideoSlot]);
+
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      setIsPopup(
+        window.location.search.includes("popup=1") || Boolean(window.opener)
+      );
+    }
+  }, []);
+
+  const handleOpenPopupWindow = () => {
+    if (isPlaying) {
+      togglePlay();
+    }
+    window.open(
+      "/radio?popup=1",
+      "jackpot_cultural_radio",
+      "popup=yes,width=520,height=800,menubar=no,toolbar=no,status=no"
+    );
+  };
 
   const musicOnlyBlocks = program.musicOnlyBlocks || [];
 
@@ -274,22 +295,36 @@ export function RadioPlayer() {
                   </button>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={toggleMute}
-                  aria-label={isMuted ? "Activar sonido" : "Silenciar"}
-                  title={isMuted ? "Activar sonido" : "Silenciar"}
-                  className="inline-flex cursor-pointer items-center gap-1.5 border border-ink/25 bg-paper px-3 py-2.5 text-[11px] font-medium tracking-[0.12em] text-ink-muted uppercase transition-colors hover:border-ink hover:text-ink"
-                >
-                  {isMuted ? (
-                    <VolumeX className="h-4 w-4" />
-                  ) : (
-                    <Volume2 className="h-4 w-4" />
+                <div className="flex items-center gap-2">
+                  {!isPopup && (
+                    <button
+                      type="button"
+                      onClick={handleOpenPopupWindow}
+                      title="Abrir en ventana aparte para que no se corte al cambiar de pestaña"
+                      className="hidden cursor-pointer items-center gap-1.5 border border-ink/25 bg-paper px-3 py-2.5 text-[11px] font-medium tracking-[0.12em] text-ink-muted uppercase transition-colors hover:border-ink hover:text-ink md:inline-flex"
+                    >
+                      <AppWindow className="h-4 w-4" />
+                      <span>Ventana aparte</span>
+                    </button>
                   )}
-                  <span className="hidden sm:inline">
-                    {isMuted ? "Silencio" : "Audio"}
-                  </span>
-                </button>
+
+                  <button
+                    type="button"
+                    onClick={toggleMute}
+                    aria-label={isMuted ? "Activar sonido" : "Silenciar"}
+                    title={isMuted ? "Activar sonido" : "Silenciar"}
+                    className="inline-flex cursor-pointer items-center gap-1.5 border border-ink/25 bg-paper px-3 py-2.5 text-[11px] font-medium tracking-[0.12em] text-ink-muted uppercase transition-colors hover:border-ink hover:text-ink"
+                  >
+                    {isMuted ? (
+                      <VolumeX className="h-4 w-4" />
+                    ) : (
+                      <Volume2 className="h-4 w-4" />
+                    )}
+                    <span className="hidden sm:inline">
+                      {isMuted ? "Silencio" : "Audio"}
+                    </span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>
