@@ -1,48 +1,13 @@
 {
-  "week": "2026-W50",
+  "week": "2026-W51",
   "published": {
-    "argentina": {
-      "publishedAt": "2026-12-08T23:51:41.852Z",
-      "facebookPostId": "1398558576677562_122117553441544924",
-      "instagramMediaId": "17913024036327401",
-      "instagramMode": "carousel",
-      "threadsPostId": "18089830337322605"
-    },
     "reino-unido": {
-      "publishedAt": "2026-12-09T12:12:13.178Z",
-      "facebookPostId": "1398558576677562_122117726889544924",
-      "instagramMediaId": "18160176412489984",
+      "publishedAt": "2026-12-15T10:27:18.013Z",
+      "facebookPostId": "1398558576677562_122119738881544924",
+      "instagramMediaId": "18125155631073227",
       "instagramMode": "carousel",
-      "threadsPostId": "18417855001093075"
-    },
-    "sudafrica": {
-      "publishedAt": "2026-12-10T03:51:01.258Z",
-      "facebookPostId": "1398558576677562_122117982003544924",
-      "instagramMediaId": "18125008112098002",
-      "instagramMode": "carousel",
-      "threadsPostId": "17903471310654812"
-    },
-    "australia": {
-      "publishedAt": "2026-12-11T06:18:31.792Z",
-      "facebookPostId": "1398558576677562_122118357705544924",
-      "instagramMediaId": "18105868037564092",
-      "instagramMode": "carousel",
-      "threadsPostId": "18004715574013182"
-    },
-    "brasil": {
-      "publishedAt": "2026-12-12T06:16:37.123Z",
-      "facebookPostId": "1398558576677562_122118685809544924",
-      "instagramMediaId": "18156210937543900",
-      "instagramMode": "carousel",
-      "threadsPostId": "17967381168247877"
-    },
-    "irlanda": {
-      "publishedAt": "2026-12-13T04:58:42.841Z",
-      "facebookPostId": "1398558576677562_122118960195544924",
-      "instagramMediaId": "18107983943564662",
-      "instagramMode": "carousel",
-      "threadsPostId": "18224197876354245"
+      "threadsPostId": "18131464837850351"
     }
   },
-  "countryPostsSinceRadio": 7
+  "countryPostsSinceRadio": 8
 }
