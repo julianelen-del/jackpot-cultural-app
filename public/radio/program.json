@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:48:47.575Z",
+  "generatedAt": "2026-12-16T04:50:54.717Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,228 @@
     }
   ],
   "blocks": [
+    {
+      "key": "estados-unidos",
+      "label": "Estados Unidos",
+      "flag": "🇺🇸",
+      "week": "2026-W51",
+      "isWorldRoundup": false,
+      "countries": [
+        "estados-unidos"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Library_of_Congress_Great_Hall_-_Jan_2006.jpg/1280px-Library_of_Congress_Great_Hall_-_Jan_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Edificio Thomas Jefferson de la Biblioteca del Congreso en Washington D. C.",
+      "episode": {
+        "id": "jackpot-2026-W51-estados-unidos",
+        "key": "estados-unidos",
+        "week": "2026-W51",
+        "title": "Jackpot Cultural · Estados Unidos (2026-W51)",
+        "subtitle": "Estados Unidos",
+        "description": "La literatura de Emma Cline, el debut del grupo Able Baker y la preservación de clásicos del cine en la Biblioteca del Congreso marcan el pulso cultural de la semana en Estados Unidos.",
+        "pubDate": "2026-12-16T04:50:00.931Z",
+        "fileName": "episodio-2026-W51-estados-unidos.mp3",
+        "cardFileName": "podcast-estados-unidos.jpg",
+        "bytes": 2981763,
+        "durationSec": 186.290227,
+        "countries": [
+          "estados-unidos"
+        ],
+        "headlines": [
+          "Música — Guitarras del Medio Oeste y listas de fin de año",
+          "Cine y Series — Conservación del patrimonio y sonido en pantalla",
+          "Libros — La memoria y el conflicto ético de la tecnología"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-estados-unidos",
+        "label": "Presentación · Música de Estados Unidos",
+        "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
+      },
+      "episodeTrack": {
+        "id": "rec-estados-unidos-2026-W51-0",
+        "videoId": "TP7FTdx-ywA",
+        "artist": "Able Baker",
+        "title": "Anita Baker - I Apologize (Official Music Video)",
+        "youtubeTitle": "Anita Baker - I Apologize (Official Music Video)",
+        "channelName": "Anita Baker",
+        "countrySlug": "estados-unidos",
+        "countryName": "Estados Unidos",
+        "countryFlag": "🇺🇸",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Able Baker"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-estados-unidos-2026-W49-2",
+          "videoId": "GANKx7XQWbg",
+          "artist": "Liz Harris",
+          "title": "The way her hair falls",
+          "youtubeTitle": "The way her hair falls",
+          "channelName": "Liz Harris - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Liz Harris"
+        },
+        {
+          "id": "cat-estados-unidos-0",
+          "videoId": "w6T_X7MXg40",
+          "artist": "Talking Heads",
+          "title": "Born Under Punches",
+          "youtubeTitle": "Born Under Punches (The Heat Goes On) (2005 Remaster)",
+          "channelName": "Talking Heads - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-1",
+          "videoId": "49FB9hhoO6c",
+          "artist": "Pixies",
+          "title": "Where Is My Mind?",
+          "youtubeTitle": "Where Is My Mind?",
+          "channelName": "Pixies - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-2",
+          "videoId": "RxgCGd_Meu8",
+          "artist": "Muddy Waters",
+          "title": "Mannish Boy",
+          "youtubeTitle": "Mannish Boy",
+          "channelName": "Muddy Waters - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-3",
+          "videoId": "Ixrje2rXLMA",
+          "artist": "Dolly Parton",
+          "title": "Jolene",
+          "youtubeTitle": "Dolly Parton - Jolene (Official Audio)",
+          "channelName": "DollyPartonVEVO",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-4",
+          "videoId": "RnatkV_92Bw",
+          "artist": "Big Thief",
+          "title": "Simulation Swarm",
+          "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
+          "channelName": "Big Thief",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-5",
+          "videoId": "LdyabrdFMC8",
+          "artist": "Kamasi Washington",
+          "title": "Street Fighter Mas",
+          "youtubeTitle": "Kamasi Washington - Street Fighter Mas",
+          "channelName": "Kamasi Washington",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-6",
+          "videoId": "XEV4x7xEprw",
+          "artist": "Kendrick Lamar",
+          "title": "N95",
+          "youtubeTitle": "Kendrick Lamar - N95 (Official Audio)",
+          "channelName": "Kendrick Lamar",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-7",
+          "videoId": "T26PZXbClHk",
+          "artist": "JPEGMAFIA",
+          "title": "1539 N. Calvert",
+          "youtubeTitle": "1539 N. Calvert",
+          "channelName": "JPEGMAFIA - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-8",
+          "videoId": "F1XiABcV9uc",
+          "artist": "Yves Tumor",
+          "title": "Gospel For A New Century",
+          "youtubeTitle": "Gospel For A New Century",
+          "channelName": "Yves Tumor - Topic",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-10",
+          "videoId": "E7-jiktiwPg",
+          "artist": "Japanese Breakfast",
+          "title": "Be Sweet",
+          "youtubeTitle": "Japanese Breakfast - Be Sweet",
+          "channelName": "David Dean Burkhart",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-11",
+          "videoId": "MYr5MypHAhQ",
+          "artist": "Oneohtrix Point Never",
+          "title": "Long Road Home",
+          "youtubeTitle": "Oneohtrix Point Never - Long Road Home (Official Audio)",
+          "channelName": "Oneohtrix Point Never",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "brasil",
       "label": "Brasil",
@@ -1704,228 +1926,6 @@
           "countrySlug": "reino-unido",
           "countryName": "Reino Unido",
           "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "estados-unidos",
-      "label": "Estados Unidos",
-      "flag": "🇺🇸",
-      "week": "2026-W50",
-      "isWorldRoundup": false,
-      "countries": [
-        "estados-unidos"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Library_of_Congress_Great_Hall_-_Jan_2006.jpg/1280px-Library_of_Congress_Great_Hall_-_Jan_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Edificio Thomas Jefferson de la Biblioteca del Congreso en Washington D. C.",
-      "episode": {
-        "id": "jackpot-2026-W50-estados-unidos",
-        "key": "estados-unidos",
-        "week": "2026-W50",
-        "title": "Jackpot Cultural · Estados Unidos (2026-W50)",
-        "subtitle": "Estados Unidos",
-        "description": "De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.",
-        "pubDate": "2026-12-10T01:03:12.664Z",
-        "fileName": "episodio-2026-W50-estados-unidos.mp3",
-        "cardFileName": "podcast-estados-unidos.jpg",
-        "bytes": 2843001,
-        "durationSec": 177.624263,
-        "countries": [
-          "estados-unidos"
-        ],
-        "headlines": [
-          "Música — Las sesiones directas de Makaya McCraven",
-          "Cine y Series — Damon Albarn compone para Luca Guadagnino",
-          "Debates artísticos — Tensión ética en Pioneer Works"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-estados-unidos",
-        "label": "Presentación · Música de Estados Unidos",
-        "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-estados-unidos-2026-W51-0",
-        "videoId": "TP7FTdx-ywA",
-        "artist": "Able Baker",
-        "title": "Anita Baker - I Apologize (Official Music Video)",
-        "youtubeTitle": "Anita Baker - I Apologize (Official Music Video)",
-        "channelName": "Anita Baker",
-        "countrySlug": "estados-unidos",
-        "countryName": "Estados Unidos",
-        "countryFlag": "🇺🇸",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W51 · En la edición: Able Baker"
-      },
-      "countryTracks": [
-        {
-          "id": "rec-estados-unidos-2026-W49-2",
-          "videoId": "GANKx7XQWbg",
-          "artist": "Liz Harris",
-          "title": "The way her hair falls",
-          "youtubeTitle": "The way her hair falls",
-          "channelName": "Liz Harris - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W49 · En la edición: Liz Harris"
-        },
-        {
-          "id": "cat-estados-unidos-0",
-          "videoId": "w6T_X7MXg40",
-          "artist": "Talking Heads",
-          "title": "Born Under Punches",
-          "youtubeTitle": "Born Under Punches (The Heat Goes On) (2005 Remaster)",
-          "channelName": "Talking Heads - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-1",
-          "videoId": "49FB9hhoO6c",
-          "artist": "Pixies",
-          "title": "Where Is My Mind?",
-          "youtubeTitle": "Where Is My Mind?",
-          "channelName": "Pixies - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-2",
-          "videoId": "RxgCGd_Meu8",
-          "artist": "Muddy Waters",
-          "title": "Mannish Boy",
-          "youtubeTitle": "Mannish Boy",
-          "channelName": "Muddy Waters - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-3",
-          "videoId": "Ixrje2rXLMA",
-          "artist": "Dolly Parton",
-          "title": "Jolene",
-          "youtubeTitle": "Dolly Parton - Jolene (Official Audio)",
-          "channelName": "DollyPartonVEVO",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-4",
-          "videoId": "RnatkV_92Bw",
-          "artist": "Big Thief",
-          "title": "Simulation Swarm",
-          "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
-          "channelName": "Big Thief",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-5",
-          "videoId": "LdyabrdFMC8",
-          "artist": "Kamasi Washington",
-          "title": "Street Fighter Mas",
-          "youtubeTitle": "Kamasi Washington - Street Fighter Mas",
-          "channelName": "Kamasi Washington",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-6",
-          "videoId": "XEV4x7xEprw",
-          "artist": "Kendrick Lamar",
-          "title": "N95",
-          "youtubeTitle": "Kendrick Lamar - N95 (Official Audio)",
-          "channelName": "Kendrick Lamar",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-7",
-          "videoId": "T26PZXbClHk",
-          "artist": "JPEGMAFIA",
-          "title": "1539 N. Calvert",
-          "youtubeTitle": "1539 N. Calvert",
-          "channelName": "JPEGMAFIA - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-8",
-          "videoId": "F1XiABcV9uc",
-          "artist": "Yves Tumor",
-          "title": "Gospel For A New Century",
-          "youtubeTitle": "Gospel For A New Century",
-          "channelName": "Yves Tumor - Topic",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-10",
-          "videoId": "E7-jiktiwPg",
-          "artist": "Japanese Breakfast",
-          "title": "Be Sweet",
-          "youtubeTitle": "Japanese Breakfast - Be Sweet",
-          "channelName": "David Dean Burkhart",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-estados-unidos-11",
-          "videoId": "MYr5MypHAhQ",
-          "artist": "Oneohtrix Point Never",
-          "title": "Long Road Home",
-          "youtubeTitle": "Oneohtrix Point Never - Long Road Home (Official Audio)",
-          "channelName": "Oneohtrix Point Never",
-          "countrySlug": "estados-unidos",
-          "countryName": "Estados Unidos",
-          "countryFlag": "🇺🇸",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -5391,6 +5391,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W51-estados-unidos",
+      "key": "estados-unidos",
+      "week": "2026-W51",
+      "title": "Jackpot Cultural · Estados Unidos (2026-W51)",
+      "subtitle": "Estados Unidos",
+      "description": "La literatura de Emma Cline, el debut del grupo Able Baker y la preservación de clásicos del cine en la Biblioteca del Congreso marcan el pulso cultural de la semana en Estados Unidos.",
+      "pubDate": "2026-12-16T04:50:00.931Z",
+      "fileName": "episodio-2026-W51-estados-unidos.mp3",
+      "cardFileName": "podcast-estados-unidos.jpg",
+      "bytes": 2981763,
+      "durationSec": 186.290227,
+      "countries": [
+        "estados-unidos"
+      ],
+      "headlines": [
+        "Música — Guitarras del Medio Oeste y listas de fin de año",
+        "Cine y Series — Conservación del patrimonio y sonido en pantalla",
+        "Libros — La memoria y el conflicto ético de la tecnología"
+      ]
+    },
+    {
       "id": "jackpot-2026-W51-brasil",
       "key": "brasil",
       "week": "2026-W51",
@@ -5665,26 +5686,6 @@
         "Música — RIP Magic en la portada de NME y Gary Numan rumbo a Blackpool",
         "Exhibiciones — Van Eyck al desnudo en la National Gallery y Peggy Guggenheim en la Royal Academy",
         "Cine — Cinco proyecciones para diseccionar The Journey, de Peter Watkins"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W48-alemania",
-      "key": "alemania",
-      "week": "2026-W48",
-      "title": "Jackpot Cultural · Alemania (2026-W48)",
-      "subtitle": "Alemania",
-      "description": "El legado del cineasta Herrmann Zschoche y las nuevas entregas sonoras de SQF2000 y Trettmann marcan la agenda cultural en Alemania.",
-      "pubDate": "2026-11-28T14:01:50.840Z",
-      "fileName": "episodio-2026-W48-alemania.mp3",
-      "cardFileName": "podcast-alemania.jpg",
-      "bytes": 2693790,
-      "durationSec": 168.294898,
-      "countries": [
-        "alemania"
-      ],
-      "headlines": [
-        "Música — Electrónica de club y lírica urbana",
-        "Cine y Series — Adiós a un maestro de la DEFA"
       ]
     }
   ],

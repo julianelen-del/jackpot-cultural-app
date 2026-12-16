@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Estados Unidos (2026-W51)</title>
+      <description>La literatura de Emma Cline, el debut del grupo Able Baker y la preservación de clásicos del cine en la Biblioteca del Congreso marcan el pulso cultural de la semana en Estados Unidos.</description>
+      <pubDate>Wed, 16 Dec 2026 04:50:00 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W51-estados-unidos</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W51-estados-unidos.mp3" length="2981763" type="audio/mpeg" />
+      <itunes:duration>03:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Brasil (2026-W51)</title>
       <description>El ensayo sobre Glauber Rocha en Revista Cult, el festival Rock Sertão en Sergipe y las nuevas librerías de São Paulo marcan la pauta cultural.</description>
       <pubDate>Tue, 15 Dec 2026 07:47:57 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W48-reino-unido</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-reino-unido.mp3" length="3698563" type="audio/mpeg" />
       <itunes:duration>03:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Alemania (2026-W48)</title>
-      <description>El legado del cineasta Herrmann Zschoche y las nuevas entregas sonoras de SQF2000 y Trettmann marcan la agenda cultural en Alemania.</description>
-      <pubDate>Sat, 28 Nov 2026 14:01:50 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W48-alemania</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-alemania.mp3" length="2693790" type="audio/mpeg" />
-      <itunes:duration>02:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

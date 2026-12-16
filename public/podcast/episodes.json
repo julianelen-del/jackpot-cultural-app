@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W51-estados-unidos",
+    "key": "estados-unidos",
+    "week": "2026-W51",
+    "title": "Jackpot Cultural · Estados Unidos (2026-W51)",
+    "subtitle": "Estados Unidos",
+    "description": "La literatura de Emma Cline, el debut del grupo Able Baker y la preservación de clásicos del cine en la Biblioteca del Congreso marcan el pulso cultural de la semana en Estados Unidos.",
+    "pubDate": "2026-12-16T04:50:00.931Z",
+    "fileName": "episodio-2026-W51-estados-unidos.mp3",
+    "cardFileName": "podcast-estados-unidos.jpg",
+    "bytes": 2981763,
+    "durationSec": 186.290227,
+    "countries": [
+      "estados-unidos"
+    ],
+    "headlines": [
+      "Música — Guitarras del Medio Oeste y listas de fin de año",
+      "Cine y Series — Conservación del patrimonio y sonido en pantalla",
+      "Libros — La memoria y el conflicto ético de la tecnología"
+    ]
+  },
+  {
     "id": "jackpot-2026-W51-brasil",
     "key": "brasil",
     "week": "2026-W51",
@@ -274,26 +295,6 @@
       "Música — RIP Magic en la portada de NME y Gary Numan rumbo a Blackpool",
       "Exhibiciones — Van Eyck al desnudo en la National Gallery y Peggy Guggenheim en la Royal Academy",
       "Cine — Cinco proyecciones para diseccionar The Journey, de Peter Watkins"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W48-alemania",
-    "key": "alemania",
-    "week": "2026-W48",
-    "title": "Jackpot Cultural · Alemania (2026-W48)",
-    "subtitle": "Alemania",
-    "description": "El legado del cineasta Herrmann Zschoche y las nuevas entregas sonoras de SQF2000 y Trettmann marcan la agenda cultural en Alemania.",
-    "pubDate": "2026-11-28T14:01:50.840Z",
-    "fileName": "episodio-2026-W48-alemania.mp3",
-    "cardFileName": "podcast-alemania.jpg",
-    "bytes": 2693790,
-    "durationSec": 168.294898,
-    "countries": [
-      "alemania"
-    ],
-    "headlines": [
-      "Música — Electrónica de club y lírica urbana",
-      "Cine y Series — Adiós a un maestro de la DEFA"
     ]
   }
 ]
