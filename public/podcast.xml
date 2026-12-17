@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Francia (2026-W51)</title>
+      <description>Del retorno radical del trío SHIBUUYA! a la voz de Virginie Despentes en defensa de la autoría humana, Francia cruza jazz alternativo, debates literarios y proyecciones de culto.</description>
+      <pubDate>Thu, 17 Dec 2026 16:41:43 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W51-francia</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W51-francia.mp3" length="2815416" type="audio/mpeg" />
+      <itunes:duration>02:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Estados Unidos (2026-W51)</title>
       <description>La literatura de Emma Cline, el debut del grupo Able Baker y la preservación de clásicos del cine en la Biblioteca del Congreso marcan el pulso cultural de la semana en Estados Unidos.</description>
       <pubDate>Wed, 16 Dec 2026 19:59:39 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W48-resto-del-mundo</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-resto-del-mundo.mp3" length="8167383" type="audio/mpeg" />
       <itunes:duration>08:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Reino Unido (2026-W48)</title>
-      <description>Londres mira los reversos de Van Eyck en la National Gallery y la galería rebelde de Peggy Guggenheim en la Royal Academy, mientras RIP Magic agita el dance-punk en NME.</description>
-      <pubDate>Sat, 28 Nov 2026 16:26:46 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W48-reino-unido</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W48-reino-unido.mp3" length="3698563" type="audio/mpeg" />
-      <itunes:duration>03:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
