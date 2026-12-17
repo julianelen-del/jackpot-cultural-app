@@ -21,7 +21,14 @@
       "instagramMediaId": "18132677206888050",
       "instagramMode": "carousel",
       "threadsPostId": "17983316946157851"
+    },
+    "australia": {
+      "publishedAt": "2026-12-17T18:09:36.972Z",
+      "facebookPostId": "1398558576677562_122120418153544924",
+      "instagramMediaId": "18397784263228468",
+      "instagramMode": "carousel",
+      "threadsPostId": "17912670114329567"
     }
   },
-  "countryPostsSinceRadio": 0
+  "countryPostsSinceRadio": 1
 }
