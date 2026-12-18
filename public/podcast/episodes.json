@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W51-reino-unido",
+    "key": "reino-unido",
+    "week": "2026-W51",
+    "title": "Jackpot Cultural · Reino Unido (2026-W51)",
+    "subtitle": "Reino Unido",
+    "description": "Nik Cohn reúne seis décadas de crónica musical en 'Corner Boy', Sir Ian McKellen reinventa 'Lear' en Londres y el pop británico explora giros experimentales en el cine.",
+    "pubDate": "2026-12-18T16:21:09.462Z",
+    "fileName": "episodio-2026-W51-reino-unido.mp3",
+    "cardFileName": "podcast-reino-unido.jpg",
+    "bytes": 2576343,
+    "durationSec": 160.958889,
+    "countries": [
+      "reino-unido"
+    ],
+    "headlines": [
+      "Libros y Crónica — Seis décadas de periodismo pop con Nik Cohn",
+      "Teatro y Escena — Ian McKellen reescribe la vejez en 'Lear'",
+      "Música y Bandas Sonoras — El pop británico explora la disonancia en el cine"
+    ]
+  },
+  {
     "id": "jackpot-2026-W51-francia",
     "key": "francia",
     "week": "2026-W51",
@@ -272,29 +293,6 @@
       "Música — Pairi Daeza y el catálogo de Moli Del Tro",
       "Cine — Day for Night rescata Hero en París",
       "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W48-resto-del-mundo",
-    "key": "resto-del-mundo",
-    "week": "2026-W48",
-    "title": "Jackpot Cultural · Resto del mundo (2026-W48)",
-    "subtitle": "Resto del mundo",
-    "description": "Lo más destacado de la semana en Suecia, Países Bajos, Portugal.",
-    "pubDate": "2026-11-29T14:06:17.655Z",
-    "fileName": "episodio-2026-W48-resto-del-mundo.mp3",
-    "cardFileName": "podcast-resto-del-mundo.jpg",
-    "bytes": 8167383,
-    "durationSec": 510.398753,
-    "countries": [
-      "suecia",
-      "paises-bajos",
-      "portugal"
-    ],
-    "headlines": [
-      "Suecia: Roxette en Pekín 1995: la crónica de Per Gessle",
-      "Países Bajos: El retorno de la mega-rave a Rotterdam y el sonido local en GTA VI",
-      "Portugal: Salas llenas entre Cartaxo, Olaias y memoria indie"
     ]
   }
 ]
