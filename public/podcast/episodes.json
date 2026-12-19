@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W51-alemania",
+    "key": "alemania",
+    "week": "2026-W51",
+    "title": "Jackpot Cultural · Alemania (2026-W51)",
+    "subtitle": "Alemania",
+    "description": "La televisión pública alemana alista la maratón de conciertos Pop Around the Clock y la emisora NDR abre el debate editorial sobre el valor de los libros en el podcast eat.READ.sleep.",
+    "pubDate": "2026-12-19T17:41:49.435Z",
+    "fileName": "episodio-2026-W51-alemania.mp3",
+    "cardFileName": "podcast-alemania.jpg",
+    "bytes": 3083327,
+    "durationSec": 192.649977,
+    "countries": [
+      "alemania"
+    ],
+    "headlines": [
+      "Música — Sonoridades cinemáticas e himnos de estadio",
+      "Cine y Series — Documentales de culto en la pantalla pública",
+      "Podcasts — El precio real de la página impresa"
+    ]
+  },
+  {
     "id": "jackpot-2026-W51-reino-unido",
     "key": "reino-unido",
     "week": "2026-W51",
@@ -272,27 +293,6 @@
       "Música — Cincuenta años de Oxygene y revisiones del rock alternativo",
       "Exhibiciones y Teatro — Esculturas rumbo al Turner y dramaturgia en Londres",
       "Libros — Balances editoriales de 2026 en no ficción y música"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W49-francia",
-    "key": "francia",
-    "week": "2026-W49",
-    "title": "Jackpot Cultural · Francia (2026-W49)",
-    "subtitle": "Francia",
-    "description": "El sello Moli Del Tro edita a Pairi Daeza, París rescata Hero y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.",
-    "pubDate": "2026-12-03T12:47:54.971Z",
-    "fileName": "episodio-2026-W49-francia.mp3",
-    "cardFileName": "podcast-francia.jpg",
-    "bytes": 2580523,
-    "durationSec": 161.215533,
-    "countries": [
-      "francia"
-    ],
-    "headlines": [
-      "Música — Pairi Daeza y el catálogo de Moli Del Tro",
-      "Cine — Day for Night rescata Hero en París",
-      "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
     ]
   }
 ]

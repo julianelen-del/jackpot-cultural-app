@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:22:06.269Z",
+  "generatedAt": "2026-12-19T17:42:45.440Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,270 @@
     }
   ],
   "blocks": [
+    {
+      "key": "alemania",
+      "label": "Alemania",
+      "flag": "🇩🇪",
+      "week": "2026-W51",
+      "isWorldRoundup": false,
+      "countries": [
+        "alemania"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Sede del canal público 3sat en Mainz, emisor de la tradicional maratón televisiva de fin de año en Alemania.",
+      "episode": {
+        "id": "jackpot-2026-W51-alemania",
+        "key": "alemania",
+        "week": "2026-W51",
+        "title": "Jackpot Cultural · Alemania (2026-W51)",
+        "subtitle": "Alemania",
+        "description": "La televisión pública alemana alista la maratón de conciertos Pop Around the Clock y la emisora NDR abre el debate editorial sobre el valor de los libros en el podcast eat.READ.sleep.",
+        "pubDate": "2026-12-19T17:41:49.435Z",
+        "fileName": "episodio-2026-W51-alemania.mp3",
+        "cardFileName": "podcast-alemania.jpg",
+        "bytes": 3083327,
+        "durationSec": 192.649977,
+        "countries": [
+          "alemania"
+        ],
+        "headlines": [
+          "Música — Sonoridades cinemáticas e himnos de estadio",
+          "Cine y Series — Documentales de culto en la pantalla pública",
+          "Podcasts — El precio real de la página impresa"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-alemania",
+        "label": "Presentación · Música de Alemania",
+        "audioUrl": "/audio/sep-musica-alemania.mp3"
+      },
+      "episodeTrack": {
+        "id": "rec-alemania-2026-W51-2",
+        "videoId": "-fWw7FE9tTo",
+        "artist": "Iggy Pop",
+        "title": "Iggy Pop - The Passenger (Official Video)",
+        "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
+        "channelName": "Iggy Pop Official",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Iggy Pop"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-alemania-2026-W51-3",
+          "videoId": "RcmzBB_K4bs",
+          "artist": "Oklou",
+          "title": "entertnmt - A COLORS ENCORE",
+          "youtubeTitle": "entertnmt - A COLORS ENCORE",
+          "channelName": "Oklou - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Oklou"
+        },
+        {
+          "id": "rec-alemania-2026-W50-0",
+          "videoId": "bjgXwIWM3vQ",
+          "artist": "Blumfeld Testament der Angst",
+          "title": "Testament der Angst",
+          "youtubeTitle": "Testament der Angst",
+          "channelName": "Blumfeld - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
+        },
+        {
+          "id": "ep-alemania-2026-W49-0",
+          "videoId": "mtb3NAlKwQk",
+          "artist": "REDDOFFICIALVEVO",
+          "title": "REDD. - sugar high (official video)",
+          "youtubeTitle": "REDD. - sugar high (official video)",
+          "channelName": "REDDOFFICIALVEVO",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W49 · Videoclip de \"sugar high\" de REDD., ideado junto a Cole Surrey, que abre con una muñeca Barbie para abordar la disforia de género."
+        },
+        {
+          "id": "cat-alemania-0",
+          "videoId": "qCFIRjycV5Q",
+          "artist": "Kraftwerk",
+          "title": "The Model",
+          "youtubeTitle": "Das Model",
+          "channelName": "Kraftwerk - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-1",
+          "videoId": "bVlvFP_6bI4",
+          "artist": "Can",
+          "title": "Vitamin C",
+          "youtubeTitle": "Vitamin C",
+          "channelName": "Can - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-2",
+          "videoId": "z_K_w1Yb5Yk",
+          "artist": "Hildegard Knef",
+          "title": "Für mich soll's rote Rosen regnen",
+          "youtubeTitle": "Hildegard Knef - Für mich, soll's rote Rosen regnen",
+          "channelName": "nikmar",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-3",
+          "videoId": "tx8nEd2OSsE",
+          "artist": "LaBrassBanda",
+          "title": "Autobahn",
+          "youtubeTitle": "Autobahn",
+          "channelName": "LaBrassBanda - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-4",
+          "videoId": "3NPxqXMZq7o",
+          "artist": "Moderat",
+          "title": "Bad Kingdom",
+          "youtubeTitle": "Moderat - Bad Kingdom",
+          "channelName": "Monkeytown Records",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-5",
+          "videoId": "dIwwjy4slI8",
+          "artist": "Nils Frahm",
+          "title": "Says",
+          "youtubeTitle": "Nils Frahm - Says (Official Music Video)",
+          "channelName": "Erased Tapes",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-6",
+          "videoId": "qvRmNBD0tEs",
+          "artist": "Isolation Berlin",
+          "title": "Alles grau",
+          "youtubeTitle": "Isolation Berlin - Alles Grau",
+          "channelName": "Isolation Berlin",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-7",
+          "videoId": "lvJAwGi0pI0",
+          "artist": "Von Wegen Lisbeth",
+          "title": "Wenn du tanzt",
+          "youtubeTitle": "Wenn du tanzt",
+          "channelName": "Von Wegen Lisbeth - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-8",
+          "videoId": "dyyORoZHc3w",
+          "artist": "Die Nerven",
+          "title": "Europa",
+          "youtubeTitle": "EUROPA",
+          "channelName": "Die Nerven - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-9",
+          "videoId": "heaBzFjcL3c",
+          "artist": "Edwin Rosen",
+          "title": "leichter//kälter",
+          "youtubeTitle": "leichter//kälter",
+          "channelName": "Edwin Rosen - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-10",
+          "videoId": "8dej21Z8bmU",
+          "artist": "OG Keemo",
+          "title": "Geist",
+          "youtubeTitle": "Geist",
+          "channelName": "OG Keemo - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-11",
+          "videoId": "9CqUw6WRXjk",
+          "artist": "Paula Hartmann",
+          "title": "Kugeln im Lauf",
+          "youtubeTitle": "Kugeln im Lauf",
+          "channelName": "Paula Hartmann - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "reino-unido",
       "label": "Reino Unido",
@@ -283,19 +547,18 @@
         "audioUrl": "/audio/sep-musica-francia.mp3"
       },
       "episodeTrack": {
-        "id": "ep-fallback-jackpot-2026-W51-francia",
-        "videoId": "ElGOGTZ6ax8",
-        "artist": "L'Impératrice",
-        "title": "Peur des filles",
-        "youtubeTitle": "Peur des filles",
-        "channelName": "L'Impératrice - Topic",
+        "id": "rec-francia-2026-W51-2",
+        "videoId": "SEMMHPJn8pI",
+        "artist": "Lucas Benedetti",
+        "title": "venti15",
+        "youtubeTitle": "venti15",
+        "channelName": "Luca Benedetti - Topic",
         "countrySlug": "francia",
         "countryName": "Francia",
         "countryFlag": "🇫🇷",
         "role": "episode",
-        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W51 · Selección de escena para Francia"
+        "episodeContext": "2026-W51 · En la edición: Lucas Benedetti"
       },
       "countryTracks": [
         {
@@ -407,6 +670,20 @@
           "countryName": "Francia",
           "countryFlag": "🇫🇷",
           "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-4",
+          "videoId": "ElGOGTZ6ax8",
+          "artist": "L'Impératrice",
+          "title": "Peur des filles",
+          "youtubeTitle": "Peur des filles",
+          "channelName": "L'Impératrice - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -1928,269 +2205,6 @@
           "countrySlug": "belgica",
           "countryName": "Bélgica",
           "countryFlag": "🇧🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "alemania",
-      "label": "Alemania",
-      "flag": "🇩🇪",
-      "week": "2026-W50",
-      "isWorldRoundup": false,
-      "countries": [
-        "alemania"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Sede del canal público 3sat en Mainz, emisor de la tradicional maratón televisiva de fin de año en Alemania.",
-      "episode": {
-        "id": "jackpot-2026-W50-alemania",
-        "key": "alemania",
-        "week": "2026-W50",
-        "title": "Jackpot Cultural · Alemania (2026-W50)",
-        "subtitle": "Alemania",
-        "description": "Die Heiterkeit anticipa su próximo álbum doble, Blumfeld revive en el debate crítico y Bjarne Mädel estrena la comedia Prange 2 en los cines alemanes.",
-        "pubDate": "2026-12-12T03:34:35.732Z",
-        "fileName": "episodio-2026-W50-alemania.mp3",
-        "cardFileName": "podcast-alemania.jpg",
-        "bytes": 2814162,
-        "durationSec": 175.828413,
-        "countries": [
-          "alemania"
-        ],
-        "headlines": [
-          "Música — El regreso sombrío de Die Heiterkeit",
-          "Cine y Series — Bjarne Mädel y la comedia seca de Prange 2"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-alemania",
-        "label": "Presentación · Música de Alemania",
-        "audioUrl": "/audio/sep-musica-alemania.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-alemania-2026-W51-2",
-        "videoId": "-fWw7FE9tTo",
-        "artist": "Iggy Pop",
-        "title": "Iggy Pop - The Passenger (Official Video)",
-        "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
-        "channelName": "Iggy Pop Official",
-        "countrySlug": "alemania",
-        "countryName": "Alemania",
-        "countryFlag": "🇩🇪",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W51 · En la edición: Iggy Pop"
-      },
-      "countryTracks": [
-        {
-          "id": "rec-alemania-2026-W51-3",
-          "videoId": "RcmzBB_K4bs",
-          "artist": "Oklou",
-          "title": "entertnmt - A COLORS ENCORE",
-          "youtubeTitle": "entertnmt - A COLORS ENCORE",
-          "channelName": "Oklou - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W51 · En la edición: Oklou"
-        },
-        {
-          "id": "rec-alemania-2026-W50-0",
-          "videoId": "bjgXwIWM3vQ",
-          "artist": "Blumfeld Testament der Angst",
-          "title": "Testament der Angst",
-          "youtubeTitle": "Testament der Angst",
-          "channelName": "Blumfeld - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
-        },
-        {
-          "id": "ep-alemania-2026-W49-0",
-          "videoId": "mtb3NAlKwQk",
-          "artist": "REDDOFFICIALVEVO",
-          "title": "REDD. - sugar high (official video)",
-          "youtubeTitle": "REDD. - sugar high (official video)",
-          "channelName": "REDDOFFICIALVEVO",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W49 · Videoclip de \"sugar high\" de REDD., ideado junto a Cole Surrey, que abre con una muñeca Barbie para abordar la disforia de género."
-        },
-        {
-          "id": "cat-alemania-0",
-          "videoId": "qCFIRjycV5Q",
-          "artist": "Kraftwerk",
-          "title": "The Model",
-          "youtubeTitle": "Das Model",
-          "channelName": "Kraftwerk - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-1",
-          "videoId": "bVlvFP_6bI4",
-          "artist": "Can",
-          "title": "Vitamin C",
-          "youtubeTitle": "Vitamin C",
-          "channelName": "Can - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-2",
-          "videoId": "z_K_w1Yb5Yk",
-          "artist": "Hildegard Knef",
-          "title": "Für mich soll's rote Rosen regnen",
-          "youtubeTitle": "Hildegard Knef - Für mich, soll's rote Rosen regnen",
-          "channelName": "nikmar",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-3",
-          "videoId": "tx8nEd2OSsE",
-          "artist": "LaBrassBanda",
-          "title": "Autobahn",
-          "youtubeTitle": "Autobahn",
-          "channelName": "LaBrassBanda - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-4",
-          "videoId": "3NPxqXMZq7o",
-          "artist": "Moderat",
-          "title": "Bad Kingdom",
-          "youtubeTitle": "Moderat - Bad Kingdom",
-          "channelName": "Monkeytown Records",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-5",
-          "videoId": "dIwwjy4slI8",
-          "artist": "Nils Frahm",
-          "title": "Says",
-          "youtubeTitle": "Nils Frahm - Says (Official Music Video)",
-          "channelName": "Erased Tapes",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-6",
-          "videoId": "qvRmNBD0tEs",
-          "artist": "Isolation Berlin",
-          "title": "Alles grau",
-          "youtubeTitle": "Isolation Berlin - Alles Grau",
-          "channelName": "Isolation Berlin",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-7",
-          "videoId": "lvJAwGi0pI0",
-          "artist": "Von Wegen Lisbeth",
-          "title": "Wenn du tanzt",
-          "youtubeTitle": "Wenn du tanzt",
-          "channelName": "Von Wegen Lisbeth - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-8",
-          "videoId": "dyyORoZHc3w",
-          "artist": "Die Nerven",
-          "title": "Europa",
-          "youtubeTitle": "EUROPA",
-          "channelName": "Die Nerven - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-9",
-          "videoId": "heaBzFjcL3c",
-          "artist": "Edwin Rosen",
-          "title": "leichter//kälter",
-          "youtubeTitle": "leichter//kälter",
-          "channelName": "Edwin Rosen - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-10",
-          "videoId": "8dej21Z8bmU",
-          "artist": "OG Keemo",
-          "title": "Geist",
-          "youtubeTitle": "Geist",
-          "channelName": "OG Keemo - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-11",
-          "videoId": "9CqUw6WRXjk",
-          "artist": "Paula Hartmann",
-          "title": "Kugeln im Lauf",
-          "youtubeTitle": "Kugeln im Lauf",
-          "channelName": "Paula Hartmann - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -5391,6 +5405,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W51-alemania",
+      "key": "alemania",
+      "week": "2026-W51",
+      "title": "Jackpot Cultural · Alemania (2026-W51)",
+      "subtitle": "Alemania",
+      "description": "La televisión pública alemana alista la maratón de conciertos Pop Around the Clock y la emisora NDR abre el debate editorial sobre el valor de los libros en el podcast eat.READ.sleep.",
+      "pubDate": "2026-12-19T17:41:49.435Z",
+      "fileName": "episodio-2026-W51-alemania.mp3",
+      "cardFileName": "podcast-alemania.jpg",
+      "bytes": 3083327,
+      "durationSec": 192.649977,
+      "countries": [
+        "alemania"
+      ],
+      "headlines": [
+        "Música — Sonoridades cinemáticas e himnos de estadio",
+        "Cine y Series — Documentales de culto en la pantalla pública",
+        "Podcasts — El precio real de la página impresa"
+      ]
+    },
+    {
       "id": "jackpot-2026-W51-reino-unido",
       "key": "reino-unido",
       "week": "2026-W51",
@@ -5663,27 +5698,6 @@
         "Música — Cincuenta años de Oxygene y revisiones del rock alternativo",
         "Exhibiciones y Teatro — Esculturas rumbo al Turner y dramaturgia en Londres",
         "Libros — Balances editoriales de 2026 en no ficción y música"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W49-francia",
-      "key": "francia",
-      "week": "2026-W49",
-      "title": "Jackpot Cultural · Francia (2026-W49)",
-      "subtitle": "Francia",
-      "description": "El sello Moli Del Tro edita a Pairi Daeza, París rescata Hero y a Christelle Lheureux, y la Ópera de París enfrenta críticas por Mozart.",
-      "pubDate": "2026-12-03T12:47:54.971Z",
-      "fileName": "episodio-2026-W49-francia.mp3",
-      "cardFileName": "podcast-francia.jpg",
-      "bytes": 2580523,
-      "durationSec": 161.215533,
-      "countries": [
-        "francia"
-      ],
-      "headlines": [
-        "Música — Pairi Daeza y el catálogo de Moli Del Tro",
-        "Cine — Day for Night rescata Hero en París",
-        "Debates artísticos — Polémica en la Ópera y debate en la Comédie-Française"
       ]
     }
   ],
@@ -10423,6 +10437,20 @@
     ],
     "espana": [],
     "francia": [
+      {
+        "id": "rec-francia-2026-W51-2",
+        "videoId": "SEMMHPJn8pI",
+        "artist": "Lucas Benedetti",
+        "title": "venti15",
+        "youtubeTitle": "venti15",
+        "channelName": "Luca Benedetti - Topic",
+        "countrySlug": "francia",
+        "countryName": "Francia",
+        "countryFlag": "🇫🇷",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W51 · En la edición: Lucas Benedetti"
+      },
       {
         "id": "rec-francia-2026-W50-0",
         "videoId": "GOkkOtnjM4U",
