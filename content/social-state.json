@@ -63,7 +63,14 @@
       "instagramMediaId": "17974572062966222",
       "instagramMode": "carousel",
       "threadsPostId": "18079577780480506"
+    },
+    "brasil": {
+      "publishedAt": "2026-12-19T17:24:54.699Z",
+      "facebookPostId": "1398558576677562_122120954949544924",
+      "instagramMediaId": "17973185204973675",
+      "instagramMode": "carousel",
+      "threadsPostId": "18121296833600964"
     }
   },
-  "countryPostsSinceRadio": 6
+  "countryPostsSinceRadio": 7
 }
