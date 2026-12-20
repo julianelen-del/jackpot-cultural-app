@@ -1,5 +1,28 @@
 [
   {
+    "id": "jackpot-2026-W51-resto-del-mundo",
+    "key": "resto-del-mundo",
+    "week": "2026-W51",
+    "title": "Jackpot Cultural · Resto del mundo (2026-W51)",
+    "subtitle": "Resto del mundo",
+    "description": "Lo más destacado de la semana en Portugal, Bélgica, Islandia.",
+    "pubDate": "2026-12-20T17:49:58.177Z",
+    "fileName": "episodio-2026-W51-resto-del-mundo.mp3",
+    "cardFileName": "podcast-resto-del-mundo.jpg",
+    "bytes": 6407775,
+    "durationSec": 400.41381,
+    "countries": [
+      "portugal",
+      "belgica",
+      "islandia"
+    ],
+    "headlines": [
+      "Portugal: El nuevo viaje sonoro de Salvador Sobral",
+      "Bélgica: Ruby Plume y el pulso del folk alternativo",
+      "Islandia: El nuevo álbum de JFDR y la memoria sonora de Reikiavik"
+    ]
+  },
+  {
     "id": "jackpot-2026-W51-alemania",
     "key": "alemania",
     "week": "2026-W51",
@@ -272,27 +295,6 @@
     "headlines": [
       "Música — REDD. mezcla punk y electro-pop en sugar high",
       "Cine — You Can See Everything sacude la cartelera alemana"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W49-reino-unido",
-    "key": "reino-unido",
-    "week": "2026-W49",
-    "title": "Jackpot Cultural · Reino Unido (2026-W49)",
-    "subtitle": "Reino Unido",
-    "description": "50.º aniversario del álbum Oxygene de Jean-Michel Jarre en la BBC, las esculturas de Marguerite Humeau en Middlesbrough y las retrospectivas musicales de The Quietus.",
-    "pubDate": "2026-12-04T19:19:07.635Z",
-    "fileName": "episodio-2026-W49-reino-unido.mp3",
-    "cardFileName": "podcast-reino-unido.jpg",
-    "bytes": 3102554,
-    "durationSec": 193.852993,
-    "countries": [
-      "reino-unido"
-    ],
-    "headlines": [
-      "Música — Cincuenta años de Oxygene y revisiones del rock alternativo",
-      "Exhibiciones y Teatro — Esculturas rumbo al Turner y dramaturgia en Londres",
-      "Libros — Balances editoriales de 2026 en no ficción y música"
     ]
   }
 ]

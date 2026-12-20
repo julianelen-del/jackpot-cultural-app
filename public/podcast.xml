@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Resto del mundo (2026-W51)</title>
+      <description>Lo más destacado de la semana en Portugal, Bélgica, Islandia.</description>
+      <pubDate>Sun, 20 Dec 2026 17:49:58 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W51-resto-del-mundo</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W51-resto-del-mundo.mp3" length="6407775" type="audio/mpeg" />
+      <itunes:duration>06:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Alemania (2026-W51)</title>
       <description>La televisión pública alemana alista la maratón de conciertos Pop Around the Clock y la emisora NDR abre el debate editorial sobre el valor de los libros en el podcast eat.READ.sleep.</description>
       <pubDate>Sat, 19 Dec 2026 17:41:49 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W49-alemania</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W49-alemania.mp3" length="2863063" type="audio/mpeg" />
       <itunes:duration>02:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Reino Unido (2026-W49)</title>
-      <description>50.º aniversario del álbum Oxygene de Jean-Michel Jarre en la BBC, las esculturas de Marguerite Humeau en Middlesbrough y las retrospectivas musicales de The Quietus.</description>
-      <pubDate>Fri, 04 Dec 2026 19:19:07 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W49-reino-unido</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W49-reino-unido.mp3" length="3102554" type="audio/mpeg" />
-      <itunes:duration>03:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
