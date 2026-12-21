@@ -1,104 +1,13 @@
 {
-  "week": "2026-W51",
+  "week": "2026-W52",
   "published": {
-    "reino-unido": {
-      "publishedAt": "2026-12-15T10:27:18.013Z",
-      "facebookPostId": "1398558576677562_122119738881544924",
-      "instagramMediaId": "18125155631073227",
-      "instagramMode": "carousel",
-      "threadsPostId": "18131464837850351"
-    },
     "japon": {
-      "publishedAt": "2026-12-16T06:13:22.694Z",
-      "facebookPostId": "1398558576677562_122119999893544924",
-      "instagramMediaId": "18105438530414798",
+      "publishedAt": "2026-12-21T21:23:28.430Z",
+      "facebookPostId": "1398558576677562_122121571449544924",
+      "instagramMediaId": "18136118284833458",
       "instagramMode": "carousel",
-      "threadsPostId": "17957500203300855"
-    },
-    "sudafrica": {
-      "publishedAt": "2026-12-16T21:28:30.761Z",
-      "facebookPostId": "1398558576677562_122120187921544924",
-      "instagramMediaId": "18132677206888050",
-      "instagramMode": "carousel",
-      "threadsPostId": "17983316946157851"
-    },
-    "australia": {
-      "publishedAt": "2026-12-17T18:09:36.972Z",
-      "facebookPostId": "1398558576677562_122120418153544924",
-      "instagramMediaId": "18397784263228468",
-      "instagramMode": "carousel",
-      "threadsPostId": "17912670114329567"
-    },
-    "argentina": {
-      "publishedAt": "2026-12-18T00:04:00.808Z",
-      "facebookPostId": "1398558576677562_122120478291544924",
-      "instagramMediaId": "18003081522021059",
-      "instagramMode": "carousel",
-      "threadsPostId": "17947901766392307"
-    },
-    "irlanda": {
-      "publishedAt": "2026-12-18T06:03:35.405Z",
-      "facebookPostId": "1398558576677562_122120550399544924",
-      "instagramMediaId": "17952882048357994",
-      "instagramMode": "carousel",
-      "threadsPostId": "17992784216878379"
-    },
-    "corea-del-sur": {
-      "publishedAt": "2026-12-18T17:57:09.393Z",
-      "facebookPostId": "1398558576677562_122120707479544924",
-      "instagramMediaId": "18116064728463032",
-      "instagramMode": "carousel",
-      "threadsPostId": "18121344299133339"
-    },
-    "nigeria": {
-      "publishedAt": "2026-12-19T00:00:24.876Z",
-      "facebookPostId": "1398558576677562_122120766117544924",
-      "instagramMediaId": "18124244330083510",
-      "instagramMode": "carousel",
-      "threadsPostId": "18654959986055128"
-    },
-    "nueva-zelanda": {
-      "publishedAt": "2026-12-19T05:51:02.663Z",
-      "facebookPostId": "1398558576677562_122120817549544924",
-      "instagramMediaId": "17974572062966222",
-      "instagramMode": "carousel",
-      "threadsPostId": "18079577780480506"
-    },
-    "brasil": {
-      "publishedAt": "2026-12-19T17:24:54.699Z",
-      "facebookPostId": "1398558576677562_122120954949544924",
-      "instagramMediaId": "17973185204973675",
-      "instagramMode": "carousel",
-      "threadsPostId": "18121296833600964"
-    },
-    "espana": {
-      "publishedAt": "2026-12-19T23:39:43.408Z",
-      "facebookPostId": "1398558576677562_122121014181544924",
-      "instagramMediaId": "18015603386989899",
-      "instagramMode": "carousel",
-      "threadsPostId": "18022702307953428"
-    },
-    "india": {
-      "publishedAt": "2026-12-20T05:48:38.210Z",
-      "facebookPostId": "1398558576677562_122121082137544924",
-      "instagramMediaId": "18126329959963980",
-      "instagramMode": "carousel",
-      "threadsPostId": "18139465064496572"
-    },
-    "mexico": {
-      "publishedAt": "2026-12-20T17:34:25.953Z",
-      "facebookPostId": "1398558576677562_122121241965544924",
-      "instagramMediaId": "17876267799648979",
-      "instagramMode": "carousel",
-      "threadsPostId": "18120114269605872"
-    },
-    "francia": {
-      "publishedAt": "2026-12-21T06:40:29.657Z",
-      "facebookPostId": "1398558576677562_122121383985544924",
-      "instagramMediaId": "18227257762339923",
-      "instagramMode": "carousel",
-      "threadsPostId": "18124180954958898"
+      "threadsPostId": "18133778944860456"
     }
   },
-  "countryPostsSinceRadio": 1
+  "countryPostsSinceRadio": 2
 }
