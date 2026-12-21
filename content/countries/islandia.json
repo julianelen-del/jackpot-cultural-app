@@ -3,53 +3,49 @@
   "country": "Islandia",
   "continent": "Europa",
   "flag": "🇮🇸",
-  "updated_at": "2026-12-15T07:17:07.424Z",
-  "edition_week": "2026-W51",
-  "intro": "La escena islandesa despide el año con el nuevo disco de JFDR, el incombustible imaginario de Grýla y el repaso a su tradición literaria.",
-  "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tj%C3%B6rnin%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Reikiavik bajo la luz invernal durante la temporada de festividades y publicaciones.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
-  },
-  "cultural_pulse": "El panorama cultural en Reikiavik transita entre la vitalidad discográfica y el fervor por las letras durante estas semanas de diciembre. La cantautora **[JFDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5)** ha anunciado los detalles de su nuevo álbum titulado *Lachrimae*, un trabajo muy esperado dentro de la escena independiente local que profundiza en texturas frágiles y arreglos de cuerdas característicos de su sensibilidad compositiva. Jimmy LaVelle ofreció nuevas luces sobre su trayectoria y su relación creativa con la isla, recordando su paso por el país junto a [Damon Albarn](https://es.wikipedia.org/wiki/Damon_Albarn) y explorando texturas que entroncan con su paso por proyectos como [The Album Leaf](https://es.wikipedia.org/wiki/In_a_Safe_Place_%28%C3%A1lbum%29).\n\nLa tradición del *Jólabókaflóð* (el tradicional flujo navideño de libros) vuelve a inundar los hogares islandeses, reafirmando el peso indiscutible de la lectura y la edición en la vida cotidiana del país. A esto se suma el protagonismo de figuras del folclore como **Stúfur**, el tercer **Yule Lad** analizado por el ilustrador **Brian Pilkington** en The Reykjavík Grapevine, recordando cómo el imaginario de los troles de las montañas sigue vivo en la cultura popular contemporánea frente a cualquier estandarización comercial.",
+  "updated_at": "2026-12-21T19:41:10.543Z",
+  "edition_week": "2026-W52",
+  "intro": "Entre la tradición centenaria de regalar volúmenes en Nochebuena y los debates sobre el folclore invernal, la agenda cultural islandesa se despliega con peso propio.",
+  "cultural_pulse": "La temporada navideña en Reikiavik reafirma el peso cultural del [Jólabókaflóð](https://es.wikipedia.org/wiki/J%C3%B3lab%C3%B3kafl%C3%B3%C3%B0), el arraigado ritual islandés que convierte a las librerías en epicentros sociales durante diciembre. La industria audiovisual local anticipa movimientos clave para el próximo año con la renovación directiva en el [Stockfish Festival](https://es.wikipedia.org/wiki/Variante_del_ajedrez), que busca tender puentes con creadores de **América Latina** en su programación de residencias.\n\nEn la escena de las artes visuales y la experimentación sonora, los creadores locales continúan explorando texturas telúricas, como ocurre en la investigación reciente sobre las propiedades acústicas del basalto islandés. Lejos de cualquier turismo estacional, la crítica destaca documentales de impronta íntima como **The Ground Beneath Our Feet** (), que cartografían la geografía emocional y la vulnerabilidad humana frente a un territorio insular en constante transformación.",
   "topics": [
     {
-      "category": "Música",
-      "title": "El nuevo álbum de JFDR y la memoria sonora de Reikiavik",
-      "summary": "La artista [JFDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5) prepara el lanzamiento de su nuevo álbum *Lachrimae*, consolidando su posición como una de las voces más singulares del indie contemporáneo de la isla."
+      "category": "Cine",
+      "title": "Nuevos horizontes industriales en Reikiavik",
+      "summary": "El Stockfish Festival reestructura su dirección con la incorporación de Tania Zarak Quintana para potenciar las residencias artísticas y establecer un diálogo directo con la producción cinematográfica de América Latina."
     },
     {
       "category": "Libros",
-      "title": "La vigencia del Jólabókaflóð y el folclore navideño",
-      "summary": "La llegada de los Yule Lads como **Stúfur** y la ininterrumpida tradición del flujo de libros de invierno reafirman la vitalidad de la literatura islandesa en esta época del año."
+      "title": "La vigencia indiscutible del folclore libresco",
+      "summary": "La costumbre del Jólabókaflóð moviliza a lectores de todo el país en torno a la edición independiente y las novedades narrativas que protagonizan cada Nochebuena."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Lachrimae",
-    "creator": "JFDR",
-    "context": "El nuevo trabajo de la artista islandesa que redefine la delicadeza del folk alternativo contemporáneo.",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5"
+    "type": "Película",
+    "title": "The Ground Beneath Our Feet",
+    "creator": "Dirección de cine documental islandés",
+    "context": "Un retrato documental de profunda sensibilidad que expone las tensiones íntimas del territorio islandés.",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakd3bWppTjBJOHFOb2Z5S0lOcmU2alJtU1o0Z2VnQnBSZVBUWWc4N0tnWTFmeFBIaDNBaE5EUkNaZHk3dmplZnR3aG1SSGNfQlQ3TVNIMkdYYklHdFZMSnhQR1lMUTdRV1huczBQQUxwNm9HQTdPV0N6WkVtaDNSQTJLOF9sYUlpUlFwNQ?oc=5"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Iceland_sat_cleaned.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Paisaje volcánico en Islandia, inspiración central para escultores sonoros y realizadores.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "The Reykjavík Grapevine",
-      "url": "https://grapevine.is/travel/2026/12/14/husafell-a-love-letter/",
+      "name": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVTJEa0Exb1VsbWx6czBzcE5vZ1NNbzI1bTlWTHpQRklkSENQYjk1dGtnYnJxWWxOTTRIaDE4ckhOUlhsRkN6LXdFSm9NdlU1cTVkb3B0T2NOd2xUejA1N2kyLXRuUWtHM01lN1hTbi1aSVBkdi00NTJ1STlkSlpPYWxqRk1VazR3QzlicEtnd1RBa2tkRjVweVVuVzA?oc=5",
       "paywalled": false
     },
     {
-      "name": "Seattle's Child",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenlFQnR3d0pKV3FOVlhKQ05NTjEtSDQ5Qk4ycUFOWWs5YzdfaXhtSVpjNU5nTlpTdGdxYW9FNlN0Qkc1TDdleDM4cmRCSXA3RFJDOTFtODZnZTc4WEhSMlU1UjFvRTFwSDFMeWpLM2hlZzQ5SjdvZGhqcmE1blg5eEgyMlE2SjlESEZxQXN1TQ?oc=5",
+      "name": "The Manual",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45SEtuTU5VRWw2bG5PVWFSUlRLVFgtMUNtZE5vTGYzZUR2bDdaWE04cFcwYjNiN05BWFZ5RC1NUU1mSFpIcGtyYlQ4dUppSXhFZ1NjWTRUUElCVUcxS0tyNnZ5LW1JQ01QbF9ob25fdFJVYkJI?oc=5",
       "paywalled": false
     },
     {
-      "name": "Clash Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0F1MEMzQXF2TThQTG1IdlNtVDFuaGl1TEFvbmRIXzd2MHFnZE5DeEZJTlJMMTRVN0dsN0dfRVk3NENObnJWaklIVUV3RV94cWFqeUdDcGFFRmlXQURWNWpJTkp3bzZXenJDYzVTSXdXbFZtY2RUWnhJVF9Ka0gtZkYwZmFINnF3eGc?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "The Reykjavík Grapevine",
-      "url": "https://grapevine.is/icelandic-culture/history-language/2026/12/14/stufur-the-third-yule-lad-arrives/",
+      "name": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakd3bWppTjBJOHFOb2Z5S0lOcmU2alJtU1o0Z2VnQnBSZVBUWWc4N0tnWTFmeFBIaDNBaE5EUkNaZHk3dmplZnR3aG1SSGNfQlQ3TVNIMkdYYklHdFZMSnhQR1lMUTdRV1huczBQQUxwNm9HQTdPV0N6WkVtaDNSQTJLOF9sYUlpUlFwNQ?oc=5",
       "paywalled": false
     }
   ]

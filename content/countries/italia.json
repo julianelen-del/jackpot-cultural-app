@@ -3,69 +3,54 @@
   "country": "Italia",
   "continent": "Europa",
   "flag": "🇮🇹",
-  "updated_at": "2026-12-15T07:12:06.127Z",
-  "edition_week": "2026-W51",
-  "intro": "El cierre de la feria Più libri più liberi en Roma, los preparativos de Sanremo 2027 y el rescate del Cinema America marcan la semana cultural en Italia.",
+  "updated_at": "2026-12-21T19:38:58.448Z",
+  "edition_week": "2026-W52",
+  "intro": "La agenda cultural italiana despide diciembre entre los dibujos de Amelia Rosselli y la memoria teatral del pesebre.",
   "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Indigenidad_histri%C3%B3nica_versus_indigenidad_sint%C3%B3nica_en_el_cine_latinoamericano._El_caso_de_Roma_%28M%C3%A9xico%2C_2018%29_del_director_Alfonso_Cuar%C3%B3n.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "caption": "La fachada histórica del Cinema America en el barrio de Trastevere en Roma.",
-    "credit": "Foto: M Fernando Gonzalez Rodriguez · CC BY-SA 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg/960px-9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de la poeta Amelia Rosselli, cuya faceta pictórica inédita se exhibe en Florencia.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La industria editorial independiente italiana concluye su cita anual tras la clausura de la **25.ª edición** de la feria [Più libri più liberi](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcW1UMFR3aUVYZ0hiU2xxQV9ZUkJLTWsxb3B0NkVndFoyYW9EMDVKUzNXWkJ4R3ZteWlkU2VMNTJsNHhUUDJHQmpXVlZMcjNHY1gtdUpRRHFDTWRjb0JRSjdDZ05HTkxSdWhva0ZhT3lLUDVTTmFaUTJxWFBWaWV0UWcwMHZ5bElzVHVfQXo2OEotLURnQ3VmTVVqZGhZZmVlMDZZWmZEUVBkQmVHSVV5ckgyOGFxaHozNXU2VVVTdkhsdVBoZXRlNlhST29ISFdDQjg4TkRad1BsbzNJTVhrT294M1Zrb1NhajJPLVNqUjJ4cjZTanNROTUwb2fSAYICQVVfeXFMTmtaOHNHVXpjMnladnhTcUh5R3dZMm5WZUVobnJ5M2Q2UmJtelowX1NBTWFLMTgxYkFSYlJSaVNwMVZ1bGlqbjRUQVVMUnI1YUpPLUl0Mk4xNTdhdXpGRXROcFlob0FsNm1ISUpzM044RU9Xc3g4c01rU0ZwT2xtc3VEclk3VkFfV2dKQTdpb21YS3dOMXpPejYtS0ZPUW85Z2t5bno1RnVPXzFqWEVtdFFBWEE5M0FUR2o0NHZfeXRaaTRGXzU5MmdiQ1llZzRIeUVIMnIxbDZOQTBySWQ3M1htYzdpekJOYlF1RERmQXdPempCbjRiZzdxbTNBZEZfWUd3?oc=5) en el centro de convenciones La Nuvola de Roma, donde cerca de quinientas editoriales analizaron el estado del libro. De forma simultánea, la revista cultural [Doppiozero](https://www.doppiozero.com/maria-zambrano-antigone-diotima) profundiza en el legado ético de la pensadora **María Zambrano** a partir de la reedición de *[Filosofia della donna. 1. Antigone e Diotima](https://www.mondadoristore.it/filosofia-della-donna-vol-1-antigone-e-diotima-libro-maria-zambrano/p/9788837241810)*, un ensayo clave donde la autora recurre a los mitos griegos para reflexionar sobre la memoria colectiva, el perdón y las pérdidas históricas no resueltas. El ámbito cinematográfico italiano vive momentos decisivos tras confirmarse el preacuerdo comercial para la venta del histórico **Cinema America** en el barrio de Trastevere, un espacio recuperado por activistas que simboliza las batallas urbanas por la exhibición cinematográfica en Roma. Esta novedad coincide con la reinauguración del **Nuovo Cinema Centrale** de Udine promovida por el centro [Visionario](https://news.google.com/rss/articles/CBMibkFVX3lxTE05cW9IVUx3Mmo3clg3YmpkQW9vUE96TXJfWmdfNW5tY0NwVEYxSE9pVFlVZGJBSHdQUk1vNjEwdnhyenpvQjBRTjFnYTRhcGJqME4tU3dtbW5ZWXI3TkZLeXZGc0RZdUZrNWE2Rzln?oc=5). En la escena musical masiva, la cadena pública [Rai 1](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFEwYkRMUHVUNUJaZjBfVWZEWG5SQU82eGxfSzEzeGxuNEVuVmY0MkxHLXAtOXp1em50WFlqY0IxNEM5RENPaFRBTTVnZkRFbFZSbUxYS0ZXWXdFLWdvdW9MbW5GbFFDOVJibmpleTVKbmJUdlF4NUt6VUpGNHVDZHZTSGJiZk5INW0xS3RIYXlPMXhCQTk2QS1ZRWtpZzNnSk52YUtzdFl4UQ?oc=5) presentó los 23 intérpretes confirmados por **Stefano De Martino** que competirán en la sección principal de Sanremo 2027.",
+  "cultural_pulse": "La temporada cultural italiana abre un puente entre la vanguardia poética y la reflexión histórica con la exposición dedicada a [Amelia Rosselli](https://es.wikipedia.org/wiki/Amelia_Rosselli) en Florencia, titulada Improvvisi. La muestra rescata treinta y siete obras pictóricas y dibujos de la autora de Variazioni belliche, revelando una faceta plástica poco transitada de quien se definía como «figlia della guerra». Esta aproximación visual dialoga con el análisis dramatúrgico e histórico que propone [Davide Carnevali](https://es.wikipedia.org/wiki/Davide_Carnevali) al examinar la evolución escénica del pesebre, trazando un recorrido que va desde las raíces devocionales hasta su teatralización moderna en los **Altares de Navidad**.\n\nEl debate intelectual contemporáneo examina los límites de la sociabilidad y el pensamiento político en publicaciones recientes. El ensayo de **Gustavo Gozzi** sobre el pensamiento occidental y la justicia examina las tensiones globales actuales, mientras que los circuitos artísticos redescubren la radicalidad teórica de **Fabio Mauri** y sus instalaciones sobre los mecanismos ideológicos del fascismo expuestas en L'Aquila. Ambos registros confirman una escena atenta tanto a la recuperación de archivos críticos fundamentales como al examen de las nuevas formas de precariedad en el lazo social contemporáneo.",
   "topics": [
     {
-      "category": "Música",
-      "title": "Anuncio de los 23 participantes de la categoría Big para Sanremo 2027",
-      "summary": "El presentador Stefano De Martino dio a conocer en [Rai 1](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFEwYkRMUHVUNUJaZjBfVWZEWG5SQU82eGxfSzEzeGxuNEVuVmY0MkxHLXAtOXp1em50WFlqY0IxNEM5RENPaFRBTTVnZkRFbFZSbUxYS0ZXWXdFLWdvdW9MbW5GbFFDOVJibmpleTVKbmJUdlF4NUt6VUpGNHVDZHZTSGJiZk5INW0xS3RIYXlPMXhCQTk2QS1ZRWtpZzNnSk52YUtzdFl4UQ?oc=5) la nómina completa de artistas seleccionados para competir en el histórico festival de la canción."
+      "category": "Exposiciones",
+      "title": "Amelia Rosselli: la faceta oculta de la gran poeta en Florencia",
+      "summary": "La muestra Improvvisi expone treinta y siete pinturas y dibujos de Amelia Rosselli, revelando las obsesiones visuales de una de las voces más singulares de la lírica italiana del siglo XX."
     },
     {
-      "category": "Libros",
-      "title": "Balance de la feria Più libri più liberi 2026 en Roma",
-      "summary": "El encuentro de la edición independiente reunió a 474 editoriales en La Nuvola, consolidando un volumen de visitantes registrado por RaiNews."
-    },
-    {
-      "category": "Cine y Series",
-      "title": "Novedades en las salas históricas de Roma y Udine",
-      "summary": "Mientras se acuerda el traspaso del [Cinema America](https://news.google.com/rss/articles/CBMickFVX3lxTE9XeUpNTk5GLVYtQUhkMnJ2dFlMeDVBMllkcWN3eGFYY2tzNE56RXpVY19RV1lUTktXYmRzeXBobVkyc0ZqVkg4NjhTZ3VJNnVmWEZUcVNBRXlhYUI1QzBfaWdyM2lBVjhXaEM5WTNtX19OQQ?oc=5) en Roma, el circuito Visionario reabre las puertas del Nuevo Cinema Centrale."
+      "category": "Teatro y Ensayos",
+      "title": "La genealogía escénica del pesebre y la teoría de Fabio Mauri",
+      "summary": "Un análisis firmado por Davide Carnevali repasa la historia teatral del pesebre, mientras los espacios expositivos italianos redescubren las intervenciones conceptuales de Fabio Mauri en torno a la ideología."
     }
   ],
   "recommendation": {
-    "type": "Libro",
-    "title": "Filosofia della donna. 1. Antigone e Diotima",
-    "creator": "María Zambrano",
-    "context": "Un ensayo esencial para revisar el pensamiento de la filósofa sobre la memoria, la tragedia y los mitos femeninos.",
-    "url": "https://www.mondadoristore.it/filosofia-della-donna-vol-1-antigone-e-diotima-libro-maria-zambrano/p/9788837241810"
+    "type": "Exposición",
+    "title": "Amelia Rosselli, Improvvisi",
+    "creator": "Patricia Peterle y Andrea Cortellessa",
+    "context": "Una inmersión imprescindible en el archivo pictórico inédito de una de las grandes poetas italianas del siglo XX.",
+    "url": "https://www.nazioneindiana.com/2026/12/21/amelia-rosselli-improvvisi-una-mostra/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Alberto_Sordi_-_scena_degli_spaghetti_-_Un_americano_a_Roma_%281954%29.jpg/960px-Alberto_Sordi_-_scena_degli_spaghetti_-_Un_americano_a_Roma_%281954%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El mítico Cinema America en Roma, objeto de debates sobre la preservación de salas históricas.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg/1280px-9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Fotografía de archivo que evoca el universo literario y visual de Amelia Rosselli.",
+    "credit": "Foto: Giovanni Dall'Orto · Attribution"
   },
   "sources": [
     {
-      "name": "RaiNews",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcW1UMFR3aUVYZ0hiU2xxQV9ZUkJLTWsxb3B0NkVndFoyYW9EMDVKUzNXWkJ4R3ZteWlkU2VMNTJsNHhUUDJHQmpXVlZMcjNHY1gtdUpRRHFDTWRjb0JRSjdDZ05HTkxSdWhva0ZhT3lLUDVTTmFaUTJxWFBWaWV0UWcwMHZ5bElzVHVfQXo2OEotLURnQ3VmTVVqZGhZZmVlMDZZWmZEUVBkQmVHSVV5ckgyOGFxaHozNXU2VVVTdkhsdVBoZXRlNlhST29ISFdDQjg4TkRad1BsbzNJTVhrT294M1Zrb1NhajJPLVNqUjJ4cjZTanNROTUwb2fSAYICQVVfeXFMTmtaOHNHVXpjMnladnhTcUh5R3dZMm5WZUVobnJ5M2Q2UmJtelowX1NBTWFLMTgxYkFSYlJSaVNwMVZ1bGlqbjRUQVVMUnI1YUpPLUl0Mk4xNTdhdXpGRXROcFlob0FsNm1ISUpzM044RU9Xc3g4c01rU0ZwT2xtc3VEclk3VkFfV2dKQTdpb21YS3dOMXpPejYtS0ZPUW85Z2t5bno1RnVPXzFqWEVtdFFBWEE5M0FUR2o0NHZfeXRaaTRGXzU5MmdiQ1llZzRIeUVIMnIxbDZOQTBySWQ3M1htYzdpekJOYlF1RERmQXdPempCbjRiZzdxbTNBZEZfWUd3?oc=5",
+      "name": "Nazione Indiana",
+      "url": "https://www.nazioneindiana.com/2026/12/21/amelia-rosselli-improvvisi-una-mostra/",
       "paywalled": false
     },
     {
-      "name": "Doppiozero",
-      "url": "https://www.doppiozero.com/maria-zambrano-antigone-diotima",
+      "name": "Articoli Doppiozero",
+      "url": "https://www.doppiozero.com/breve-storia-teatrale-del-presepe",
       "paywalled": false
     },
     {
-      "name": "OndaRock",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFEwYkRMUHVUNUJaZjBfVWZEWG5SQU82eGxfSzEzeGxuNEVuVmY0MkxHLXAtOXp1em50WFlqY0IxNEM5RENPaFRBTTVnZkRFbFZSbUxYS0ZXWXdFLWdvdW9MbW5GbFFDOVJibmpleTVKbmJUdlF4NUt6VUpGNHVDZHZTSGJiZk5INW0xS3RIYXlPMXhCQTk2QS1ZRWtpZzNnSk52YUtzdFl4UQ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Il Post",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XeUpNTk5GLVYtQUhkMnJ2dFlMeDVBMllkcWN3eGFYY2tzNE56RXpVY19RV1lUTktXYmRzeXBobVkyc0ZqVkg4NjhTZ3VJNnVmWEZUcVNBRXlhYUI1QzBfaWdyM2lBVjhXaEM5WTNtX19OQQ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Visionario",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05cW9IVUx3Mmo3clg3YmpkQW9vUE96TXJfWmdfNW5tY0NwVEYxSE9pVFlVZGJBSHdQUk1vNjEwdnhyenpvQjBRTjFnYTRhcGJqME4tU3dtbW5ZWXI3TkZLeXZGc0RZdUZrNWE2Rzln?oc=5",
+      "name": "Articoli Doppiozero",
+      "url": "https://www.doppiozero.com/fabio-mauri-gli-anni-dellaquila",
       "paywalled": false
     }
   ]

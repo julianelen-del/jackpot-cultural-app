@@ -3,69 +3,59 @@
   "country": "México",
   "continent": "América",
   "flag": "🇲🇽",
-  "updated_at": "2026-12-15T06:50:54.000Z",
-  "edition_week": "2026-W51",
-  "intro": "El Palacio de los Deportes despide la gira de Gorillaz, mientras La Otra Feria congrega a la edición independiente y la Cineteca proyecta a Jorge de Carvalho.",
+  "updated_at": "2026-12-21T19:16:25.974Z",
+  "edition_week": "2026-W52",
+  "intro": "División Minúscula celebra tres décadas de rock en el Palacio de los Deportes mientras la Ciudad de México despide al ensayista Hugo Hiriart.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vista_a%C3%A9rea_del_Palacio_de_los_Deportes_06.jpg/960px-Vista_a%C3%A9rea_del_Palacio_de_los_Deportes_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El Palacio de los Deportes en la Ciudad de México, escenario del cierre del tour latinoamericano de Gorillaz.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Palacio_de_los_Deportes.JPG/1280px-Palacio_de_los_Deportes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "El domo de cobre del Palacio de los Deportes, escenario de la celebración por los treinta años de División Minúscula.",
+    "credit": "Foto: CC BY-SA 3.0"
   },
-  "cultural_pulse": "El cierre del periplo latinoamericano de **The Mountain Tour** de [Gorillaz](https://es.wikipedia.org/wiki/Gorillaz) en el Palacio de los Deportes reafirmó la sintonía del proyecto de Damon Albarn con el público mexicano. En sintonía con las revisiones del año, la emisora universitaria Ibero 90.9 presentó su clásico **Abecedario 2026**, una radiografía de las composiciones que marcaron el pulso alternativo de los últimos meses.  En la colonia Doctores, el espacio Laguna albergó la cuarta edición de **La Otra Feria**, encuentro impulsado por fundadores de Gris Tormenta y Ediciones Antílope como Jacobo Zanella y la escritora [Jazmina Barrera](https://es.wikipedia.org/wiki/Jazmina_Barrera). La cita reunió a 118 editoriales independientes de México y América Latina tras el cierre de la FIL. La publicación satírica El Chamuco y los hijos del Averno celebró 19 años de resistencia gráfica en la Plaza de las Artes del [Cenart](https://es.wikipedia.org/wiki/Centro_Nacional_de_las_Artes_%28M%C3%A9xico%29)).  En el terreno audiovisual, la [Cineteca Nacional](https://es.wikipedia.org/wiki/Cineteca_Nacional) acoge la obra del documentalista portugués Jorge de Carvalho. A través de la retrospectiva **Seis películas de muerte y vida**, el recinto programa seis títulos esenciales centrados en la memoria y el paso del tiempo, ampliando la oferta de cine de autor en las salas capitalinas.",
+  "cultural_pulse": "El ecosistema cultural mexicano transita el cierre de año combinando la celebración de trayectorias monumentales con el pulso de sus carteleras independientes. Frente a catorce mil personas, **[División Minúscula](https://www.mehaceruido.com/2026/12/division-minuscula-palacio-de-los-deportes/)** conmemoró sus 30 años de carrera en el **Palacio de los Deportes** con un recorrido exhaustivo por su discografía esencial. La escena radiofónica y alternativa trazó sus balances anuales a través de ejercicios como el **Conteo Reactor** de la estación Reactor 105.7, que mapeó los nombres indispensables que circularon por los clubes y plataformas durante los últimos doce meses.\n\nEn el terreno de las artes visuales y el patrimonio, el **[Palacio de Minería](https://www.jornada.com.mx/2026/12/21/cultura/a05n1cul?partner=rss)** acoge una ambiciosa revisión dedicada a **Manuel Tolsá** que congrega más de cincuenta piezas entre pintura, escultura y dibujo. La muestra reexamina el legado neoclásico del autor de la célebre estatua ecuestre de Carlos IV, conectando su trazo arquitectónico con los vestigios urbanos que aún definen el centro histórico de la capital.",
   "topics": [
     {
-      "category": "Música",
-      "title": "Gorillaz y el balance del Abecedario 2026 en Ibero 90.9",
-      "summary": "El conjunto británico concluyó su gira en el Palacio de los Deportes mientras la frecuencia Ibero 90.9 presentó su recuento sonoro de fin de año."
+      "category": "Música y Rock",
+      "title": "División Minúscula festeja tres décadas de trayectoria",
+      "summary": "La emblemática banda originaria de Matamoros repasó su repertorio histórico ante una multitud enfervorizada en el Palacio de los Deportes, consolidando su vigencia dentro del circuito de guitarras en [México](https://es.wikipedia.org/wiki/M%C3%A9xico)."
     },
     {
-      "category": "Libros",
-      "title": "La Otra Feria reúne el impulso editorial independiente en la Doctores",
-      "summary": "Impulsada por Gris Tormenta y Ediciones Antílope en el recinto Laguna, la muestra concentró 118 sellos independientes tras el fin de la FIL."
-    },
-    {
-      "category": "Cine",
-      "title": "Retrospectiva de Jorge de Carvalho llega a la Cineteca Nacional",
-      "summary": "El recinto proyecta el ciclo Seis películas de muerte y vida con obras fundamentales del documental portugués dirigidas por Jorge de Carvalho."
+      "category": "Exhibiciones",
+      "title": "Tolsá y su tiempo en el Palacio de Minería",
+      "summary": "Una retrospectiva única reúne más de cincuenta obras entre pintura, dibujo y documentación histórica para examinar las múltiples facetas del arquitecto y escultor Manuel Tolsá."
     }
   ],
   "recommendation": {
     "type": "Exposición",
-    "title": "La Otra Feria 2026",
-    "creator": "Gris Tormenta y Ediciones Antílope",
-    "context": "Muestrario de 118 sellos independientes de México y América Latina reunidos en el espacio Laguna de la colonia Doctores.",
-    "url": "https://www.jornada.com.mx/2026/12/14/cultura/a05n1cul?partner=rss"
+    "title": "Tolsá y su tiempo",
+    "creator": "Manuel Tolsá",
+    "context": "Una revisión imprescindible en el Palacio de Minería sobre el legado arquitectónico y plástico del maestro neoclásico en el México virreinal.",
+    "url": "https://www.jornada.com.mx/2026/12/21/cultura/a05n1cul?partner=rss"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/960px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Instalaciones de la Cineteca Nacional en la Ciudad de México, sede de la retrospectiva de cine portugués.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Miner%C3%ADa_%28CDMX%29_160523.jpg/960px-Miner%C3%ADa_%28CDMX%29_160523.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Fachada principal del Palacio de Minería en la Ciudad de México, sede de la exposición monográfica dedicada a Manuel Tolsá.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "La Jornada: Cultura",
-      "url": "https://www.jornada.com.mx/2026/12/14/cultura/a05n1cul?partner=rss",
-      "paywalled": false
-    },
-    {
-      "name": "Gob MX",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTEZ6anZ1RzE3eFpCQ2ZsaFpCSjBlclBFQXZfQnhvaXZqalNBMzZtSnVkM2JITjFhX250SXJSa1B6Xy0xc1FPM1RyQ1dBbVd5WFJZMFNWYzd3NnNCTk51Q19BUXRMdnpJWkcxaC1qNEtkX2g5dnpSWFZZMDZRRVBmRVVwMHZNZ192VWVWZnF1UDJVNndsendONGtnOTZfSHhFZ1pOZUNKekt3SmhYa0E3S3VUMnU3a2ZfQjRBaG8wSG14LWE2QXBNLXdhZWZCMHpqUGRJN1RjbVhzLWVsXzVsVEM1bHRMNC1UcnVyR3VENFJIWFNZbmI0aW5oQmotODVPdGlFZQ?oc=5",
-      "paywalled": false
-    },
-    {
       "name": "Me hace ruido",
-      "url": "https://www.mehaceruido.com/2026/12/gorillaz-the-mountain-tour-palacio-de-los-deportes/",
+      "url": "https://www.mehaceruido.com/2026/12/division-minuscula-palacio-de-los-deportes/",
       "paywalled": false
     },
     {
-      "name": "Me hace ruido",
-      "url": "https://www.mehaceruido.com/2026/12/abecedario-2026-de-ibero-90-9/",
+      "name": "Letras Libres",
+      "url": "https://letraslibres.com/literatura/ubu-hugo-nuestro-patafisico/21/12/2026/",
       "paywalled": false
     },
     {
       "name": "La Jornada: Cultura",
-      "url": "https://www.jornada.com.mx/2026/12/14/cultura/a04n1cul?partner=rss",
+      "url": "https://www.jornada.com.mx/2026/12/21/cultura/a05n1cul?partner=rss",
+      "paywalled": false
+    },
+    {
+      "name": "Me hace ruido",
+      "url": "https://www.mehaceruido.com/2026/12/conteo-reactor-2026-las-105-7-canciones/",
       "paywalled": false
     }
   ]

@@ -3,64 +3,64 @@
   "country": "Irlanda",
   "continent": "Europa",
   "flag": "🇮🇪",
-  "updated_at": "2026-12-15T07:03:16.106Z",
-  "edition_week": "2026-W51",
-  "intro": "El Abbey Theatre rinde homenaje a Stephen Rea por su 80.° aniversario, mientras Florence Road anuncia su show en Limerick y las residencias de artistas marcan el debate en Dublín.",
+  "updated_at": "2026-12-21T19:36:29.736Z",
+  "edition_week": "2026-W52",
+  "intro": "El cine y la literatura irlandesa dominan los balances anuales mientras la comedia y la música en vivo calientan la agenda.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Abbey_Theatre_exterior.jpg/960px-Abbey_Theatre_exterior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El emblemático Abbey Theatre de Dublín, escenario histórico de la dramaturgia irlandesa.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/DublinTheCustomHouse-2014-10.jpg/960px-DublinTheCustomHouse-2014-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vista panorámica de Dublín junto al río Liffey, epicentro del pulso cultural irlandés.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La escena musical irlandesa vive un impulso de renovación territorial. La joven banda de Bray Florence Road ha anunciado una presentación estelar en el [King John's Castle](https://es.wikipedia.org/wiki/Castillo_del_Rey_Juan_%28Carlingford%29) de Limerick para julio de 2027, confirmando su proyección tras ser confirmados en festivales internacionales y como apertura de Foo Fighters en Croke Park. Al mismo tiempo, el ciclo itinerante Sessions From Oblivion de **RTÉ 2FM** expande sus grabaciones con público hacia el Empire Music Hall de Belfast, tras haber registrado emisiones desde Meath y Dublín. Programas de la radio pública destacan la búsqueda sonora de solistas emergentes como Kyla Belle. En las artes escénicas, el Abbey Theatre de Dublín ha presentado un retrato oficial del célebre actor [Stephen Rea](https://es.wikipedia.org/wiki/Stephen_Rea) para conmemorar su **80.° aniversario**, reconociendo una trayectoria fundamental en el teatro y el cine del país. En el plano de las políticas culturales urbanas, el **Dublin City Council** ha comenzado a debatir esquemas de residencias de vida y trabajo (\"live-work\") para contrarrestar la crisis habitacional que afecta a los creadores locales. Además, espacios comunitarios del centro dublinés como los encuentros alrededor de Thomas Street reflejados por el Dublin Inquirer demuestran cómo la literatura informal y el cruce social sostienen la vida cultural de la ciudad.",
+  "cultural_pulse": "El mapa cultural de Irlanda despide el año con fuertes reconocimientos y nuevas apuestas audiovisuales. [El Dublin Film](https://es.wikipedia.org/wiki/C%C3%ADrculo_de_Cr%C3%ADticos_de_Cine_de_Dubl%C3%ADn) Critics Circle consagró a *The Odyssey* como mejor película en una reñida competencia que también destacó a *You Can See Everything*, reafirmando el momento expansivo de la cinematografía nacional. A esto se suma el protagonismo de figuras como **Saoirse Ronan**, nuevamente nominada en los circuitos críticos internacionales, y la consolidación de nuevas ficciones en la pantalla chica con el estreno del piloto de **Reggie's Farm**, la comedia cocreada por **Pat Fitzpatrick** y filmada en East Cork que explora con acidez la caída social de su protagonista.\n\nEn los terrenos de la música y la edición, el libro Becoming U2 escrito por Brian O'Connell y publicado por Hot Press cosecha elogios unánimes por su enfoque original sobre la banda liderada por [Bono](https://en.wikipedia.org/wiki/Bono), mientras que The High Kings anunciaron su mayor gira irlandesa hasta la fecha. El debate artístico local mantiene su foco en las políticas urbanas y culturales, discutiendo el nuevo plan maestro para Fairview Park y su integración de espacios deportivos y naturales.",
   "topics": [
     {
+      "category": "Cine y Series",
+      "title": "El pulso de la pantalla",
+      "summary": "La comedia de situación Reggie's Farm debutó en RTÉ One bajo la dirección de Pat Fitzpatrick, retratando con ironía el desarraigo de un antiguo magnate inmobiliario en el contexto rural de East Cork."
+    },
+    {
       "category": "Música",
-      "title": "Florence Road y Sessions From Oblivion",
-      "summary": "La banda de Bray Florence Road fija show en el King John's Castle de Limerick, mientras el ciclo Sessions From Oblivion desembarca en el Empire Music Hall de Belfast."
-    },
-    {
-      "category": "Teatro",
-      "title": "Homenaje a Stephen Rea en el Abbey Theatre",
-      "summary": "El teatro nacional de Dublín revela un retrato de [Stephen Rea](https://es.wikipedia.org/wiki/Stephen_Rea) en honor a sus 80 años de trayectoria sobre las tablas."
-    },
-    {
-      "category": "Debates artísticos",
-      "title": "Residencias para artistas en Dublín",
-      "summary": "El Dublin City Council proyecta esquemas de vivienda y trabajo para proteger a la comunidad artística frente a la crisis inmobiliaria."
+      "title": "Giras y biografías ineludibles",
+      "summary": "El cuarteto de folk contemporáneo The High Kings confirmó su despliegue en escenarios de todo el país tras su reciente colaboración con Steve Perry, consolidando su arraigo en la escena local."
     }
   ],
   "recommendation": {
-    "type": "Artista",
-    "title": "Stephen Rea",
-    "creator": "Abbey Theatre",
-    "context": "Icono de las tablas y el cine irlandés, homenajeado en Dublín por sus ocho décadas de vida y trayectoria artística.",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGtoZUpyQWRqMTV5OWRHZFlPZ3ZvQVJLQ3hBY015djU0YWpnWXprM0VwcS1kQ3NlVzR0eGxYUVBSRlpwdFpBSnZmckZRRmlXeUd6YTBhRkZBMHg3M3gwdTV4NF9hLW9ncURzTWVSNkNKN0tJcjd4d0tyWERNT0Z3VjBOcDAwMkhLb0lGeGltNmVEdTUxNkdSVWhyRmVUZmdzWmhJSEhrb2JCTEcyaE9HVGt4RzhlQTFzbGl3NWk2QUYzUnpsZ2c?oc=5"
+    "type": "Álbum",
+    "title": "Becoming U2",
+    "creator": "Brian O'Connell",
+    "context": "Un riguroso recorrido biográfico editado por Hot Press que examina los cimientos creativos de U2 con una perspectiva inédita.",
+    "url": "https://www.hotpress.com/music/praise-keeps-pouring-in-for-becoming-u2-23173825"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Stephen_Rea_EIBF_2025_03.jpg/960px-Stephen_Rea_EIBF_2025_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El actor irlandés Stephen Rea, retratado en homenaje a su trayectoria teatral y cinematográfica.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Bono, líder y vocalista de U2, analizado en profundidad por la reciente biografía de Brian O'Connell.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "The Irish Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGtoZUpyQWRqMTV5OWRHZFlPZ3ZvQVJLQ3hBY015djU0YWpnWXprM0VwcS1kQ3NlVzR0eGxYUVBSRlpwdFpBSnZmckZRRmlXeUd6YTBhRkZBMHg3M3gwdTV4NF9hLW9ncURzTWVSNkNKN0tJcjd4d0tyWERNT0Z3VjBOcDAwMkhLb0lGeGltNmVEdTUxNkdSVWhyRmVUZmdzWmhJSEhrb2JCTEcyaE9HVGt4RzhlQTFzbGl3NWk2QUYzUnpsZ2c?oc=5",
+      "name": "Hot Press",
+      "url": "https://www.hotpress.com/music/praise-keeps-pouring-in-for-becoming-u2-23173825",
       "paywalled": false
     },
     {
-      "name": "Hotpress",
-      "url": "https://www.hotpress.com/music/florence-road-announce-show-at-king-johns-castle-in-limerick-23173218",
+      "name": "Entertainment Headlines",
+      "url": "https://www.rte.ie/entertainment/2026/1221/1603707-rtes-new-cork-based-comedy-reggies-farm-airs-tonight/",
+      "paywalled": false
+    },
+    {
+      "name": "The Irish Times Culture",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeS11UFk5a2lIX0ZqcEx2bWFYSlZucllQTUpPeVI3UWkwd1RQZVhsbjVMek8xOTNiakNQU1JmSm03UU52Zy1QbExwZHVOWTZmNTA1N2lqaFlyZEFzQ2JZWlRuZnhXNmY3ZEtaUzc5c3FDb1pwUXRaT01TLVZHOW0zT1l2WGF0TzFXVnZYSHJBbG1YLXNGaTZxTlpLVWhjX2ItZmRrTV9zSlBRVndNejR0X01MSlV1TmVGaE1zLWs0bjVLLTc1X3RMaGxRdGk0Vk9KRDhVcXFrdFUyTHJIQ3NsNVFVdFpBSXBGTGVWSHZWLXY?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Hot Press",
+      "url": "https://www.hotpress.com/music/the-high-kings-announce-biggest-irish-tour-yet-23173822",
       "paywalled": false
     },
     {
       "name": "Dublin Inquirer",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSDJXb2JSM0VuTGVCUzVpNFlxaGR4WTBoSFhjNFZkWTdkb2JLRlpYOU9IRGVtcXRqdXRLNzNZdkZIcFYxb0JmS2NfdUdFYzhLakhWOVoyZXQ0YmdrZUo2M3RpaVpycjNWZ1p2bkxvVHdxeGc2SF9xUnlJb3lIdlBiYktZTnNYcTk4blMxRUNyUjdENHVlR0VvT29MVnN3WHlHdWc?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "RTÉ.ie",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSm9zVjZsdENDcnV3Y0RwZW9zbmNyV0FlcERPMVRjN29mVEhwakFXNXRuZGJUYTJmVHpiZXVHeVptS3NucnBDeS03YXNsSUZuOWhWTTgwZWpnWWw3d1AzWGFzd1JDSmVsRXZNdnVSNkFkUnZQcXprV3hFLUJuNUJ0VXZyR3VQZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNVZEWWVRNGY5N1M2U2lxNnVTWnc0T2g5aGtVd0xjd3hUd1FRT09HRnpzeVFUVVAzZ1dTS3dBTFFuUHVyY1VHY3MxVzN5VnVGTFIwR0xjejRvWGVGeHl0VENzTTZ1NE1UZFJTcFlSLWF6VDFCQVhGZ3dJT1ZlcjlWSTh0V281SXUzc0E2MXNmOGxBbnU2WUdueDh2VkQ1blVwQVNNbzVYbE9WZDRLTTJNNWpSUzllVUcyUzVxOWhvR1pwWVZBZHFvR3NMYw?oc=5",
       "paywalled": false
     }
   ]

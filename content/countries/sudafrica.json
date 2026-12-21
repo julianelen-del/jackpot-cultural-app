@@ -3,44 +3,65 @@
   "country": "Sudáfrica",
   "continent": "África",
   "flag": "🇿🇦",
-  "updated_at": "2026-12-15T07:18:29.522Z",
-  "edition_week": "2026-W51",
-  "intro": "El Milk + Cookies Festival revela sus nuevas apuestas en Johannesburgo y Ciudad del Cabo, mientras Dodo Nyoka agita la escena sonora local.",
-  "cultural_pulse": "La temporada estival en Sudáfrica trae consigo un movimiento incesante en los escenarios y estudios del circuito independiente. [El Milk](https://es.wikipedia.org/wiki/Milk_%28pel%C3%ADcula%29) + [Cookies Festival](https://es.wikipedia.org/wiki/The_Cookie_Carnival) ha anunciado formalmente a los ganadores de su rigurosa búsqueda de talentos para la próxima edición, consagrando a **Teagan and Nalu** en **Ciudad del Cabo** y a Hanna junto a Sauwcy en Johannesburgo. Estos nombres se integrarán al cartel definitivo que sacudirá ambas metrópolis a finales de enero.\n\nLas coordenadas sonoras se expanden con la reciente publicación de nuevo material por parte de **Dodo Nyoka**, un lanzamiento reseñado por el Mail & Guardian que confirma la vitalidad creativa de la nueva guardia. Iniciativas como Kwangamt Radio continúan descentralizando la curaduría musical al apostar de lleno por las producciones electrónicas de origen local, alejándose de los circuitos convencionales y fortaleciendo el pulso de las comunidades urbanas.",
+  "updated_at": "2026-12-21T19:42:48.117Z",
+  "edition_week": "2026-W52",
+  "intro": "Sudáfrica despide el año con el luto por el kwaito y el despliegue de su circuito indie y cultural.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/GrootConstantiaHomestead.jpg/960px-GrootConstantiaHomestead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Calles del East City District en Ciudad del Cabo.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+  },
+  "cultural_pulse": "El pulso cultural de [Sudáfrica](https://es.wikipedia.org/wiki/Sud%C3%A1frica) se sacude esta semana con la dolorosa pérdida del músico Msawawa, figura clave del kwaito que falleció a los 37 años dejando una huella imborrable en la memoria sonora urbana del país. Su legado resuena con fuerza en un momento donde las nuevas expresiones locales buscan consolidar su propia voz frente a las dificultades de la industria.\n\nEl circuito de directo y festivales se reorganiza de cara al próximo calendario. [El Journey](https://es.wikipedia.org/wiki/Journey) to Jazz confirmó su quinta edición en la localidad de **Prince Albert**, reuniendo a una robusta selección de artistas sudafricanos para abril de 2027, mientras que el emblemático **Mother City Queer Project** anunció su transformación radical hacia el formato MCQP Renaissance, integrándose con el ciclo de activismo de **Ciudad del Cabo**.",
   "topics": [
     {
       "category": "Música",
-      "title": "Nuevas voces para el Milk + Cookies Festival 2027",
-      "summary": "El festival confirmó tras una exhaustiva convocatoria a Teagan, Nalu, Hanna y Sauwcy como los artistas emergentes que encabezarán los escenarios de Ciudad del Cabo y Johannesburgo."
+      "title": "El adiós a Msawawa y el pulso del kwaito",
+      "summary": "La escena musical llora la partida prematura de Msawawa, uno de los nombres fundamentales que definieron la era dorada del kwaito, recordado por su energía incombustible y su impacto en la cultura popular."
     },
     {
-      "category": "Cultura Urbana",
-      "title": "Expansión sonora en el circuito de Ciudad del Cabo",
-      "summary": "El lanzamiento de material reciente por parte de Dodo Nyoka convive con la llegada de experiencias estéticas globales a la península, redefiniendo el pulso cultural de la temporada."
+      "category": "Festivales",
+      "title": "Nuevas coordenadas para el jazz y la cultura queer",
+      "summary": "El festival Journey to Jazz oficializó su programación con referentes locales para su próxima entrega en el Karoo, al tiempo que el veterano MCQP se reinventa bajo el nombre de MCQP Renaissance en el East City District."
+    },
+    {
+      "category": "Cine",
+      "title": "Desafíos de la pantalla grande local",
+      "summary": "El análisis en torno a la salud de la industria cinematográfica nacional expone la necesidad urgente de conectar de forma más orgánica con las audiencias locales y descentralizar las salas de exhibición."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Nuevos sencillos y proyectos de Dodo Nyoka",
-    "creator": "Dodo Nyoka",
-    "context": "Una exploración sonora profunda que marca el pulso actual de la vanguardia musical sudafricana.",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaHVyMm12SjhwT05lOGZMUFVrdmtVOFRTcUNTNTJYTEc5elFWUWM4aXJCdlB2d0JOQkVkZ0JxV05DNzFYcmtCREVlQ0t1Sk85V2k0dVNrdE1JV2Q5NTh3TXd1eTBwUU1fdm4tMUFHZVh6V2pjbVlLV1dSenBNWXlVNENIakpNT3hEMXV1Snc3ZjFvT2FkYXNMRVRreFNwaDNUeWFDM0pkUHNhMmpvZDNMUi1SQXBmNEZvTEZKY1NaQnotckoxMHhCUjhNc240dUs1cjNKNUp4SmZqZkFvc2dsSkZ1NUMySTBaQkY1bTNYMVVqdHZ1UFZHTWJMRHVJSWNNak1lYlRLVDlkRmw5VGp3RUVGNkJZdzZWZlppQVlfcVlBNXBwcFE?oc=5"
+    "title": "Kwaito Classics",
+    "creator": "Msawawa",
+    "context": "Un recordatorio indispensable de la potencia rítmica y la urgencia juvenil que inmortalizó al artista.",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNTVQblVMel94ckVKWUt6MUpkMWpRQlFkNW5GN01xSy1YT1FXWjJSTl9ENWFJVkNpS1JLS3JHenVZdVZ0NFVBOUxVMkgyNGJhV0pFbjNLbVdlTWlVbmdGQ3drc19ualJHQjNKZURRUkpocFh4?oc=5"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Civic_Center%2C_Cape_Town.jpg/960px-Civic_Center%2C_Cape_Town.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Ciudad del Cabo, epicentro de las transformaciones culturales y los grandes encuentros artísticos del país.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/12/milk-cookies-festival-announces-2027-artist-search-winners/?utm_source=rss&utm_medium=rss&utm_campaign=milk-cookies-festival-announces-2027-artist-search-winners",
-      "paywalled": false
-    },
-    {
-      "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/12/kwantam-radiois-putting-local-music-in-the-drivers-seat/?utm_source=rss&utm_medium=rss&utm_campaign=kwantam-radiois-putting-local-music-in-the-drivers-seat",
+      "url": "https://texxandthecity.com/2026/12/mcqp-announces-renaissance-ushering-in-a-new-era-for-the-cape-town-institution/?utm_source=rss&utm_medium=rss&utm_campaign=mcqp-announces-renaissance-ushering-in-a-new-era-for-the-cape-town-institution",
       "paywalled": false
     },
     {
       "name": "Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaHVyMm12SjhwT05lOGZMUFVrdmtVOFRTcUNTNTJYTEc5elFWUWM4aXJCdlB2d0JOQkVkZ0JxV05DNzFYcmtCREVlQ0t1Sk85V2k0dVNrdE1JV2Q5NTh3TXd1eTBwUU1fdm4tMUFHZVh6V2pjbVlLV1dSenBNWXlVNENIakpNT3hEMXV1Snc3ZjFvT2FkYXNMRVRreFNwaDNUeWFDM0pkUHNhMmpvZDNMUi1SQXBmNEZvTEZKY1NaQnotckoxMHhCUjhNc240dUs1cjNKNUp4SmZqZkFvc2dsSkZ1NUMySTBaQkY1bTNYMVVqdHZ1UFZHTWJMRHVJSWNNak1lYlRLVDlkRmw5VGp3RUVGNkJZdzZWZlppQVlfcVlBNXBwcFE?oc=5",
-      "paywalled": true
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNTVQblVMel94ckVKWUt6MUpkMWpRQlFkNW5GN01xSy1YT1FXWjJSTl9ENWFJVkNpS1JLS3JHenVZdVZ0NFVBOUxVMkgyNGJhV0pFbjNLbVdlTWlVbmdGQ3drc19ualJHQjNKZURRUkpocFh4?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Mail & Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RsVnB1VWpyR3QxU1NLbVpjTmdEOFpoX0t4dWZxMTZpaUZSd1MwbnJoZUJaWkZlYjUyUzY2cDZfZlVMM0ZhcjlzejNSZW0teFdzajJSQkh2TFBUNzlGWGkzTFBycG1pb3ltalFzeUxJQlRqU2docVg2bWptM0tjMnRiblo3YnVj?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Texx and the City",
+      "url": "https://texxandthecity.com/2026/12/journey-to-jazz-announces-fifth-edition-with-major-south-african-line-up/?utm_source=rss&utm_medium=rss&utm_campaign=journey-to-jazz-announces-fifth-edition-with-major-south-african-line-up",
+      "paywalled": false
     }
   ]
 }

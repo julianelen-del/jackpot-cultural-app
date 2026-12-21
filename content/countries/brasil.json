@@ -3,64 +3,58 @@
   "country": "Brasil",
   "continent": "América",
   "flag": "🇧🇷",
-  "updated_at": "2026-12-15T06:50:00.947Z",
-  "edition_week": "2026-W51",
-  "intro": "El ensayo sobre Glauber Rocha en Revista Cult, el festival Rock Sertão en Sergipe y las nuevas librerías de São Paulo marcan la pauta cultural.",
+  "updated_at": "2026-12-21T19:14:19.684Z",
+  "edition_week": "2026-W52",
+  "intro": "El productor Lucas Nunes y el álbum Beijo de Bicho de Bruno Capinan marcan la agenda sonora de Brasil.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg/1280px-Metr%C3%B4_Rio_-_Esta%C3%A7%C3%A3o_Cinel%C3%A2ndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Vista de la histórica plaza de Cinelândia en Río de Janeiro, escenario de proyecciones al aire libre.",
-    "credit": "Foto: Halley Pacheco de Oliveira · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_view_of_the_Rio_de_Janeiro_coastline%2C_Brazil.jpg/960px-Aerial_view_of_the_Rio_de_Janeiro_coastline%2C_Brazil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vista panorámica de la ciudad de Río de Janeiro, epicentro de producciones musicales recientes.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La dimensión literaria de [Glauber Rocha](https://es.wikipedia.org/wiki/Glauber_Rocha) vuelve al centro del debate crítico a través de la Revista Cult, que analiza cómo la lectura y la producción escrita moldearon las posturas radicales del director de *Deus e o Diabo na Terra do Sol*. La proyección gratuita del filme *Gonzaguinha, Da Maior Liberdade* en la histórica plaza de Cinelândia reactiva la memoria del cine documental y musical en el espacio público carioca.\n\nEn el circuito del directo, la edición del festival **Rock Sertão** en Sergipe reúne a referentes indiscutibles como la banda de metal progresivo [Angra](https://es.wikipedia.org/wiki/Angra)) y el grupo de hardcore Dead Fish, reafirmando la fuerza de las giras independientes fuera de las grandes capitales. En la prensa especializada, la revista Scream & Yell revisita la discografía de la agrupación de *low rock* Morphine a propósito de su trabajo póstumo *The Night*.\n\nEl panorama del libro en São Paulo suma resistencia física con la apertura de nuevas tiendas independientes en el barrio de Butantã, entre sebos y locales especializados en obras gráficas detallados por la Folha de S.Paulo. Las obras ganadoras del **Prêmio Sesc de Literatura** celebran sus lanzamientos oficiales con presentaciones en Río de Janeiro.",
+  "cultural_pulse": "El panorama cultural brasileño de cierre de temporada transita entre la resistencia analógica en el estudio y los balances editoriales del año. En el terreno musical, el compositor baiano **Bruno Capinan** edita su séptimo álbum de estudio, titulado _Beijo de Bicho_. Grabado en **Río de Janeiro** bajo la producción de [Lucas Nunes](https://es.wikipedia.org/wiki/Lucas_Rangel_Nunes_Goncalves) y [Leo Marquez](https://es.wikipedia.org/wiki/Martha_M%C3%A1rquez_Alvarado), el material funciona como una respuesta directa y artesanal al avance de la inteligencia artificial, priorizando sintetizadores manipulados en tiempo real y percusiones orgánicas frente a la estandarización algorítmica.\n\nLa crítica literaria y los suplementos culturales como Quatro Cinco Um y la cobertura de la Folha de S.Paulo publican sus extensos balances anuales. Los debates se concentran en el impacto de las herramientas automatizadas sobre la **autoría literaria**, un dilema que ya generó polémicas internacionales con la exclusión de textos generados por código en sellos editoriales y que comienza a ser discutido en el mercado editorial brasileño junto con la revisión de los títulos más destacados de la temporada.",
   "topics": [
     {
       "category": "Música",
-      "title": "Heavy metal y hardcore en el interior de Sergipe",
-      "summary": "El festival Rock Sertão reúne en Nossa Senhora da Glória a grupos como [Angra](https://es.wikipedia.org/wiki/Angra)) y Dead Fish en una muestra de vitalidad federal."
+      "title": "La resistencia orgánica de Bruno Capinan",
+      "summary": "Radicado en Toronto pero de regreso temporal en Río de Janeiro, el músico Bruno Capinan profundiza en los conceptos de instinto vital y presencia humana en su nuevo disco _Beijo de Bicho_, editado en formato físico y digital."
     },
     {
-      "category": "Cine y Series",
-      "title": "Gonzaguinha y la memoria del cine al aire libre",
-      "summary": "El ciclo Cinema na Rua proyecta el largometraje documental Gonzaguinha, Da Maior Liberdade en pleno centro histórico de Río de Janeiro."
+      "category": "Cine",
+      "title": "Discusiones sobre blockbusters y franquicias",
+      "summary": "La recepción crítica de estrenos internacionales de gran calibre como _Vingadores: Doutor Destino_ abre espacio en los portales especializados para debatir el agotamiento narrativo y la urgencia de historias menos interconectadas en el cine."
     },
     {
-      "category": "Libros",
-      "title": "Nuevos refugios para el papel en São Paulo",
-      "summary": "La capital paulista suma librerías independientes y sebos en el barrio de Butantã dedicados a la novela gráfica y al catálogo de ocasión."
+      "category": "Literatura",
+      "title": "Balances de la crítica y retrospectivas anuales",
+      "summary": "Medios como Quatro Cinco Um cierran un ciclo de 112 ediciones publicadas y consolidan mesas redondas que evalúan el estado de la narrativa contemporánea en portugués y la salud del mercado de libros en Brasil."
     }
   ],
   "recommendation": {
-    "type": "Autor",
-    "title": "Glauber Rocha, escritor",
-    "creator": "Glauber Rocha",
-    "context": "Un ensayo crítico que examina el sustrato literario que moldeó la mirada estética y política del célebre cineasta bahiano.",
-    "url": "https://revistacult.uol.com.br/home/glauber-rocha-escritor/"
+    "type": "Álbum",
+    "title": "Beijo de Bicho",
+    "creator": "Bruno Capinan",
+    "context": "Un disco fundamental de la temporada que cruza la canción brasileña con instrumentación analógica y urgencia política.",
+    "url": "https://screamyell.com.br/site/2026/12/21/entrevista-bruno-capinan-fala-sobre-beijo-de-bicho-disco-surgido-da-necessidade-de-falar-de-ia-politica-e-presenca/"
   },
   "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Glauber_Rocha%2C_sem_data.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "El cineasta y ensayista bahiano Glauber Rocha, cuya faceta literaria vuelve a ser objeto de análisis crítico.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "video",
+    "url": "https://www.youtube-nocookie.com/embed/4seHdoVSqHA",
+    "caption": "Video oficial relacionado con la actualidad musical y las presentaciones en vivo en escenarios brasileños."
   },
   "sources": [
     {
-      "name": "Revista Cult",
-      "url": "https://revistacult.uol.com.br/home/glauber-rocha-escritor/",
-      "paywalled": false
-    },
-    {
-      "name": "Scream & Yell",
-      "url": "https://screamyell.com.br/site/2026/12/15/novo-album-do-morphine-e-um-ato-de-devocao-ressurreicao-e-redencao/",
+      "name": "SCREAM & YELL",
+      "url": "https://screamyell.com.br/site/2026/12/21/entrevista-bruno-capinan-fala-sobre-beijo-de-bicho-disco-surgido-da-necessidade-de-falar-de-ia-politica-e-presenca/",
       "paywalled": false
     },
     {
       "name": "Folha de S.Paulo",
-      "url": "https://guia.folha.uol.com.br/passeios/2026/12/sao-paulo-ganha-novas-livrarias-com-sebo-no-butanta-e-loja-dedicada-as-obras-graficas.shtml",
+      "url": "https://www1.folha.uol.com.br/colunas/joaopereiracoutinho/2026/12/a-questao-nao-e-se-a-ia-sabe-escrever-mas-o-que-sera-literatura-depois-da-ia.shtml",
       "paywalled": true
     },
     {
-      "name": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXRtWS16amVlcmwyYUlLUGkzTkRvUWZtMjM5MVh2QUp5SFhmNG02Ym9oeFZiOWkwRWZXb19UWTg1YzMzamt6QWhUZzNLY3NhTXcxc01LWmRPWUZ0TW9ibjM4d2xJVVU0eDlUYmZ6d1VSTDVDNTJHYVJfN0NuWTc5dFRiaWVYVHRKZVVFSE1HNFhCZ2lkQkhma2NfLWhqakhrVDNoOVJoczBkLTFEVEhrRmxHYlRpVEZySkFoYkxiZVRfNDlOZ1ZwRzFyVmtEd9IB3AFBVV95cUxNZzYtMmRhQkZ3TVdXbC0tdHR5ZkJqWGNjNk90bFdyeDQzRnpocjRjZVQxNXB2MGd2Wi1nUWNiS19jS1lfbXlJeXlmeC1xdHZ6WkNhOVUyX2UwUExxelJqM3BISjE4TXFMbGJMLUduWElMcGQwUW5HRXBYbDJhVTc5Mjl1NGp3cVF4dXdES1BYcDBFUFgwVkRUYTIzendQeHdoQ0NUeGxUSzBHWmNGWlBLa2hZcFVuUDZTY2tidkYtajFlUkNISVdLem5qY3FhcFpGWThnVFhUZEpBX3VE?oc=5",
+      "name": "Quatro Cinco Um",
+      "url": "https://quatrocincoum.com.br/noticias/451/retrospectiva-o-que-rolou-em-2026-na-quatro-cinco-um/",
       "paywalled": false
     }
   ]

@@ -3,63 +3,54 @@
   "country": "Argentina",
   "continent": "América",
   "flag": "🇦🇷",
-  "updated_at": "2026-12-15T06:48:36.351Z",
-  "edition_week": "2026-W51",
-  "intro": "La separación de los Redondos llevada al biodrama, la retrospectiva de Leandro Katz en el Bellas Artes y la revisión documental de la injerencia política en Sudamérica marcan la agenda.",
+  "updated_at": "2026-12-21T19:11:36.349Z",
+  "edition_week": "2026-W52",
+  "intro": "El cierre de año cultural en Argentina combina el pulso del rock en vivo, la trastienda de los festivales y el debate sobre pensamiento global.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Museo_Nacional_de_Bellas_Artes_%2812407%29.jpg/1280px-Museo_Nacional_de_Bellas_Artes_%2812407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Fachada del Museo Nacional de Bellas Artes en Buenos Aires, sede de la retrospectiva dedicada a Leandro Katz.",
-    "credit": "Foto: Beatrice Murch · CC BY-SA 2.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Palermo_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Calle porteña durante las semanas de cierre de temporada cultural en Buenos Aires.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El suplemento NO rescata las grabaciones de la última entrevista colectiva concedida por [Patricio Rey y sus Redonditos de Ricota](https://es.wikipedia.org/wiki/Patricio_Rey_y_sus_Redonditos_de_Ricota) en 2001 a los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti para dar vida al biodrama ricotero “Una noche de cristal”. La propuesta escénica revive el diálogo inédito con el Indio Solari, Skay Beilinson y la Negra Poly previo al quiebre del grupo. El medio especializado Indie Hoy publicó su selección de los mejores álbumes de 2026, consolidando un mapeo de la producción independiente local.\n\nEn el ámbito de las artes visuales, el [Museo Nacional de Bellas Artes](https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_%28Argentina%29)) presenta la retrospectiva **La noche y las palabras**, un recorrido por más de seis décadas de trayectoria del artista argentino Leandro Katz. Con curaduría de Mariana Marchesi y Francisco Lemus, la exposición reúne sus tempranas intervenciones en las revistas literarias porteñas de los años 60, su vínculo con la escena *beat* neoyorquina y sus posteriores investigaciones antropológicas sobre la construcción del lenguaje y el paisaje en Mesoamérica.\n\nEn materia de crítica cinematográfica, la Revista Otra Parte aborda el documental **Caballo Salvaje Nueve**, enfocado en la injerencia de los servicios de inteligencia estadounidenses en Santiago de Chile durante 1973. La obra examina la perspectiva de los propios operadores sobre el terreno, cuestionando las narrativas occidentales sobre el intervencionismo político en América Latina a través de registros de época y análisis documental.",
+  "cultural_pulse": "El circuito de conciertos en vivo despide diciembre con una agenda intensa que cruza la historia del punk y el rock pesado nacional. Bandas como 2 Minutos y A.N.I.M.A.L protagonizan las fechas clave en locales y centros culturales del conurbano y la capital, mientras festivales emblemáticos como el **Rock** en **Baradero** y la [Fiesta Nacional](https://es.wikipedia.org/wiki/D%C3%ADa_nacional) del Chivo ultiman sus grillas para el verano siguiente, consolidando espacios de convocatoria masiva para el género.\n\nEl debate intelectual y editorial mantiene su vigor con encuentros como el organizado en el Malba sobre el pensamiento latinoamericano, donde pensadores como [Renato Ortiz](https://es.wikipedia.org/wiki/Julio_Renato) analizaron las tensiones entre globalización y fronteras locales, en sintonía con un mercado de libros que se prepara para sus publicaciones más esperadas del próximo período literario.",
   "topics": [
     {
-      "category": "Música",
-      "title": "El adiós de Patricio Rey como obra de teatro documental",
-      "summary": "Martín Correa, Humphrey Inzillo y Pablo Marchetti estrenan el biodrama “Una noche de cristal”, elaborado a partir de las grabaciones reales de la entrevista colectiva realizada en 2001 a Indio Solari, Skay Beilinson y la Negra Poly."
+      "category": "Música y Rock",
+      "title": "El rock pesado y el punk despiden el año",
+      "summary": "Las presentaciones en vivo de A.N.I.M.A.L en Groove y 2 Minutos en Flores marcan el pulso de la agenda rockera en el cierre de diciembre."
     },
     {
-      "category": "Exposiciones",
-      "title": "Seis décadas de arte conceptual y lenguaje en el MNBA",
-      "summary": "El [Museo Nacional de Bellas Artes](https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_%28Argentina%29)) presenta *La noche y las palabras*, la retrospectiva de Leandro Katz curada por Mariana Marchesi y Francisco Lemus que vincula la escena beat con Mesoamérica."
-    },
-    {
-      "category": "Cine",
-      "title": "Intervencionismo y memoria en Santiago de Chile",
-      "summary": "La revista Otra Parte analiza el documental *Caballo Salvaje Nueve*, una indagación sobre las operaciones de la CIA en 1973 contada desde la perspectiva de sus propios agentes."
+      "category": "Cultura y Pensamiento",
+      "title": "Debates sobre globalización y fronteras",
+      "summary": "El Malba albergó encuentros dedicados al pensamiento latinoamericano y a cómo las dinámicas globales redefinen las desigualdades locales."
     }
   ],
   "recommendation": {
-    "type": "Exposición",
-    "title": "La noche y las palabras",
-    "creator": "Leandro Katz",
-    "context": "Una retrospectiva fundamental en el Bellas Artes que recorre más de sesenta años de investigación entre poesía beat, fotografía y etnografía.",
-    "url": "https://www.clarin.com/revista-n/visionario-pliegues-tiempo-retrospectiva-leandro-katz-mnba_0_mTK7XrszSL.html"
+    "type": "Álbum",
+    "title": "A.N.I.M.A.L en vivo",
+    "creator": "A.N.I.M.A.L",
+    "context": "Una oportunidad para repasar la vigencia del metal pesado sudamericano en los escenarios porteños.",
+    "url": "https://www.pagina12.com.ar/2026/12/21/animal-en-groove-la-piba-berreta-en-galpon-b-2-minutos-en-flores-y-todos-los-shows-navidenos/"
   },
   "closing_media": {
-    "type": "video",
-    "url": "https://www.youtube-nocookie.com/embed/zsbdEFivPgo",
-    "caption": "Tráiler de Caballo Salvaje Nueve, documental analizado en Revista Otra Parte sobre la intervención de la CIA en Chile."
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Riff_banda_1980s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "A.N.I.M.A.L en directo durante sus presentaciones en la escena rockera argentina.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
   },
   "sources": [
     {
       "name": "No | Página|12",
-      "url": "https://www.pagina12.com.ar/2026/12/14/una-noche-de-cristal-el-adios-de-los-redondos-en-modo-biodrama/",
+      "url": "https://www.pagina12.com.ar/2026/12/21/animal-en-groove-la-piba-berreta-en-galpon-b-2-minutos-en-flores-y-todos-los-shows-navidenos/",
       "paywalled": false
     },
     {
-      "name": "Revista Ñ - Clarín",
-      "url": "https://www.clarin.com/revista-n/visionario-pliegues-tiempo-retrospectiva-leandro-katz-mnba_0_mTK7XrszSL.html",
+      "name": "Clarin.com - Home - Revista Ñ",
+      "url": "https://www.clarin.com/revista-n/renato-ortiz-globalizacion-borro-fronteras-creo-nuevas-desigualdades_0_AKw3jAwmV6.html",
       "paywalled": true
     },
     {
-      "name": "Revista Otra Parte",
-      "url": "https://www.revistaotraparte.com/cine-y-tv/caballo-salvaje-nueve/?utm_source=rss&utm_medium=rss&utm_campaign=caballo-salvaje-nueve",
-      "paywalled": false
-    },
-    {
-      "name": "Indie Hoy",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IMmVsbVJnTGY4eTFZNmRGOW1aa01KUFFwcnhnM2xmSDRMSTFabDNOSmZPc2pOTmkyc3FGa0RfM1dsZHFSMzBiZVZ4RXpGTDc5VkV2QWZuZUY4enlyc1hVa1dJNmNaOW9TRXfSAXJBVV95cUxQSE5iTnRIdEJvQVNQVUtRZTBoRlNMdFhyVFhUR29hVWRQSnh1ME56eWkzZThuakxUUm4yQmVSSDY1MGdhTHJldExrS1pYUGtwS1pFNi1qcGxRUGk2Qkt0N1BEODhnWHhkT2Zib3F2Wl82MWc?oc=5",
+      "name": "TN",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcnplQWc0aFhhcXZpbTNYcloyZkpheWdLNlBock5CNzJxNy05Z1I2YTNQYVVabE8yWTk3VDN6TVd0Y3ZFNXprLTl6NWlGazFfTXVfMlpoakNfOFdmcEdBc0hHNWxRc3lRY2FDa2lMb2U1R0tpYzRWVWVNWXh4TXNZMVB3cGJyNTlFTFlLdG1ZSjJ1T1diVnllNTJsUVFVUjBFZzNBaHgyY1l0ZzkteVJvVjRKcFRpTUVUS1RzVmtfQ1JwQzZ0dGFsbHI5T2NBT296OHIxLdIB6AFBVV95cUxPZG8tVTBJeUdSdVdtUEM5WXdpcDlVVjBubWVYWDhBUEFhZW5rTjFiRUdWcUEyVjEzWk9uV1NiS1dGd0cwc01ud3JqNkhDRzNZMWdPOTdJSTlvcFI1Ym1zYzdMRG5veWl2bUJZQ2J0YWlUZGI1dGxXc192RGhHYk0wQU8yaXVwQngzQ3J5alloSmNoRkNYWTVjY3RlVzA3am82bUdTZ1N1eUVtaXB6XzFoTW5kSkJRSVZoc0RrY0hXaGFEaXE4NXRBRlN5UDE0SEJSNjA4WnZhWUdRWnc5bUlKaW1MX3BCdDNl?oc=5",
       "paywalled": false
     }
   ]

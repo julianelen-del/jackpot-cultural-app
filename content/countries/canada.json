@@ -3,69 +3,43 @@
   "country": "Canadá",
   "continent": "América",
   "flag": "🇨🇦",
-  "updated_at": "2026-12-15T06:53:37.588Z",
-  "edition_week": "2026-W51",
-  "intro": "De la victoria de You Can See Everything ante la crítica de Toronto al fenómeno de Angine de Poitrine y la exposición Postures en el Musée des beaux-arts du Canada.",
-  "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Parliament-Ottawa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Edificio del Musée des beaux-arts du Canada en Ottawa, sede de la muestra sobre fotografía de estudio Postures.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
-  },
-  "cultural_pulse": "La [Toronto Film Critics Association](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSE1hRl90MzlIRXdJekFwUGtLR1ZaR0o4T21uR2Y4ZjNCWV83ZXFKVVpmYkhXa2RReWxucHVKeHdkMndCMmRTVjN4dUcxNVZDZXVVQTlxblRQTmtYNDczQ2F3VUFfTmR4NmFsZXJBTlhUMFVHVEFWWDlTa2t5SXhYbFhWSHBRSGtTUGR3WFQtRGk0djBfOEZJcXlLM05oX2s?oc=5) consagró al largometraje *You Can See Everything* como la mejor película de 2026, marcando el pulso de la crítica cinematográfica canadiense en este cierre de año. El anuncio coincide con la confirmación de que [Netflix](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUpINjBPYm9IYURuU0hxMnlWYzY5ZVJYTUtNTVkxVVFJb1ZPYlFQdTB4UFl4eE5YTnRyRWx0WWNXOEVfaE42UDRSQnhKQllrNzVaWjV2Y0lUaXhrSXZoTlQzRVBEdzZoNnVIRDJEXy1MT3Y3cTZBN3d6LXM5NHFQSWM3UG5sTnVQbmZWZEoxRDVBZDNFTk9GZDR1VQ?oc=5) dio luz verde a su **primera serie de ficción rodada en francés en Quebec**, un paso histórico para los realizadores y dramaturgos de la provincia. Además, las salas de la cadena [Cineplex](https://exclaim.ca/music/article/cameron-winter-at-carnegie-hall-is-coming-to-cineplex) proyectarán el filme de concierto de [Paul Thomas Anderson](https://es.wikipedia.org/wiki/Paul_Thomas_Anderson) registrado durante el recital de Cameron Winter en el Carnegie Hall.  En la escena musical, la formación **[Angine de Poitrine](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFhRUU1MVy1HM0lleVYtVTJPY2JYckczSVhVOEVuMmtrTGZ1a0RNNUFpa2VpSWZ5YldjUzl4TUp2YUZVUXN0MXpIc3lDMVdkNlVyal9SZWVnNnA3UEFRM3FLY0xTY0dCQkVIZUIxUDNTcE1KZ2prdWU0emhoZVFqRUd5MkJKZGI5Znc?oc=5)** se consolida como uno de los sucesos más singulares del rock alternativo en 2026 gracias a una propuesta incisiva que desmarcó su sonido del resto del circuito. A su vez, la guitarrista [Gwenifer Raymond](https://exclaim.ca/music/article/gwenifer-raymond-maps-out-north-american-tour) anunció fechas en locales independientes de Toronto, Ottawa y Winnipeg para 2027. La curiosidad melómana de la semana la protagonizó la mítica disquería Rotate This en Ossington, al registrar la visita fortuita de un mapache entre sus bateas de vinilos.  Las artes visuales suman una parada fundamental en Ottawa: el Musée des beaux-arts du Canada presenta la exhibición **Postures**, una investigación sobre el estudio fotográfico como espacio de escenificación social. La muestra analiza cómo los retratos posados del siglo XX transformaron la intimidad del taller en una plataforma de representación cultural e identitaria.",
+  "updated_at": "2026-12-21T19:25:16.569Z",
+  "edition_week": "2026-W52",
+  "intro": "Canadá despliega su mapa cultural con la prolija cantera audiovisual de Columbia Británica y los ganadores del CBC Music Class Challenge.",
+  "cultural_pulse": "La vitalidad creativa en [Columbia Británica](https://es.wikipedia.org/wiki/Columbia_Brit%C3%A1nica) encuentra un motor fundamental en sus universidades y programas de formación profesional. Los recientes informes de la UBC News confirman cómo las nuevas generaciones de egresados alimentan de manera directa la exigente industria del cine y la televisión en la provincia, sosteniendo producciones complejas sin depender de fórmulas corporativas estandarizadas. Este tejido creativo dialoga con el reconocimiento de figuras clave en el debate público y mediático, como el nombramiento de [Mark Carney](https://es.wikipedia.org/wiki/Mark_Carney) por parte de **La Presse** canadiense, situando las tensiones políticas y económicas en el centro de la conversación cultural.\n\nEl pulso musical del país se mide en las aulas y los escenarios locales. El certamen CBC Music **Class Challenge** dio a conocer a sus ganadores en su edición de otoño, evidenciando que la educación artística mantiene un arraigo profundo y genuino en escuelas de distintas provincias. Lejos de las grandes maquinarias de marketing, estas iniciativas escolares demuestran cómo la interpretación y el relevo generacional en la música siguen vigentes en el circuito canadiense más auténtico.",
   "topics": [
     {
-      "category": "Cine y Series",
-      "title": "You Can See Everything lidera la crítica y Quebec estrena producción en plataformas",
-      "summary": "La [Toronto Film Critics Association](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSE1hRl90MzlIRXdJekFwUGtLR1ZaR0o4T21uR2Y4ZjNCWV83ZXFKVVpmYkhXa2RReWxucHVKeHdkMndCMmRTVjN4dUcxNVZDZXVVQTlxblRQTmtYNDczQ2F3VUFfTmR4NmFsZXJBTlhUMFVHVEFWWDlTa2t5SXhYbFhWSHBRSGtTUGR3WFQtRGk0djBfOEZJcXlLM05oX2s?oc=5) distinguió a *You Can See Everything* como mejor película del año, mientras Quebec alista su primera ficción original en francés para streaming."
+      "category": "Cine y series",
+      "title": "El talento de Columbia Británica en la pantalla",
+      "summary": "Los informes de la UBC News detallan cómo los graduados universitarios lideran técnicamente los rodajes de cine y televisión en la región."
     },
     {
       "category": "Música",
-      "title": "Angine de Poitrine sacude el rock canadiense y Rotate This suma anécdotas de culto",
-      "summary": "El proyecto [Angine de Poitrine](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFhRUU1MVy1HM0lleVYtVTJPY2JYckczSVhVOEVuMmtrTGZ1a0RNNUFpa2VpSWZ5YldjUzl4TUp2YUZVUXN0MXpIc3lDMVdkNlVyal9SZWVnNnA3UEFRM3FLY0xTY0dCQkVIZUIxUDNTcE1KZ2prdWU0emhoZVFqRUd5MkJKZGI5Znc?oc=5) se afianza en el panorama alternativo de 2026 mientras la disquería Rotate This de Toronto celebra la vitalidad de la cultura del vinilo."
-    },
-    {
-      "category": "Exhibiciones",
-      "title": "Postures indaga en el retrato y el espacio social en el Musée des beaux-arts",
-      "summary": "La muestra en el [Musée des beaux-arts du Canada](https://www.ledevoir.com/culture/arts-visuels/1032287/postures-studio-photo-comme-theatre-social) revisa el estudio fotográfico como escenario de construcción identitaria a lo largo del siglo XX."
+      "title": "Nuevas voces en el CBC Music Class Challenge",
+      "summary": "El certamen federal CBC Music Class Challenge consagró a los mejores ensambles escolares de la temporada en todo el país."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "You Can See Everything",
-    "creator": "Toronto Film Critics Association",
-    "context": "Reconocida como la mejor película de 2026 por la Asociación de Críticos de Cine de Toronto por su lucidez formal.",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSE1hRl90MzlIRXdJekFwUGtLR1ZaR0o4T21uR2Y4ZjNCWV83ZXFKVVpmYkhXa2RReWxucHVKeHdkMndCMmRTVjN4dUcxNVZDZXVVQTlxblRQTmtYNDczQ2F3VUFfTmR4NmFsZXJBTlhUMFVHVEFWWDlTa2t5SXhYbFhWSHBRSGtTUGR3WFQtRGk0djBfOEZJcXlLM05oX2s?oc=5"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ottawa_-_ON_-_National_Gallery_of_Canada.jpg/960px-Ottawa_-_ON_-_National_Gallery_of_Canada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Musée des beaux-arts du Canada en Ottawa, donde se exhibe la muestra Postures.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Álbum",
+    "title": "Season of Surrender",
+    "creator": "August Burns Red",
+    "context": "El grupo anuncia escala en siete ciudades canadienses dentro de su gira norteamericana.",
+    "url": "https://www.ledevoir.com/culture/medias/1034111/mark-carney-personnalite-mediatique-2026-selon-presse-canadienne"
   },
   "sources": [
     {
-      "name": "The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSE1hRl90MzlIRXdJekFwUGtLR1ZaR0o4T21uR2Y4ZjNCWV83ZXFKVVpmYkhXa2RReWxucHVKeHdkMndCMmRTVjN4dUcxNVZDZXVVQTlxblRQTmtYNDczQ2F3VUFfTmR4NmFsZXJBTlhUMFVHVEFWWDlTa2t5SXhYbFhWSHBRSGtTUGR3WFQtRGk0djBfOEZJcXlLM05oX2s?oc=5",
+      "name": "Le Devoir",
+      "url": "https://www.ledevoir.com/culture/medias/1034111/mark-carney-personnalite-mediatique-2026-selon-presse-canadienne",
+      "paywalled": false
+    },
+    {
+      "name": "UBC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHlRUEM1UGxMOFI2ekwxdXpQTll6X3ZXUWNOYjRlY0MwZmJ6bkxNRlZWb1lNWGhXcWpvUzExQ0NWemtpZXVJMV9vbnlma0l5RHZaSlBucmpSdEt6cFFMYUR1d2Q0OVJ0cWNEVW1aLTN6c0hYdENVRWJnWEt6Znd4SnprTW1BVUlzTDY0M3pNT1lCWkFKbHpPak9aaUhWTndCRUE?oc=5",
       "paywalled": false
     },
     {
       "name": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFhRUU1MVy1HM0lleVYtVTJPY2JYckczSVhVOEVuMmtrTGZ1a0RNNUFpa2VpSWZ5YldjUzl4TUp2YUZVUXN0MXpIc3lDMVdkNlVyal9SZWVnNnA3UEFRM3FLY0xTY0dCQkVIZUIxUDNTcE1KZ2prdWU0emhoZVFqRUd5MkJKZGI5Znc?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Le Devoir Culture",
-      "url": "https://www.ledevoir.com/culture/arts-visuels/1032287/postures-studio-photo-comme-theatre-social",
-      "paywalled": false
-    },
-    {
-      "name": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUpINjBPYm9IYURuU0hxMnlWYzY5ZVJYTUtNTVkxVVFJb1ZPYlFQdTB4UFl4eE5YTnRyRWx0WWNXOEVfaE42UDRSQnhKQllrNzVaWjV2Y0lUaXhrSXZoTlQzRVBEdzZoNnVIRDJEXy1MT3Y3cTZBN3d6LXM5NHFQSWM3UG5sTnVQbmZWZEoxRDVBZDNFTk9GZDR1VQ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Exclaim!",
-      "url": "https://exclaim.ca/music/article/cameron-winter-at-carnegie-hall-is-coming-to-cineplex",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1JaelRTVjJqamI2am11bW1wb1dIUlp2VVJxTHVjb3FPdEd0dVVjM255dmY4SkZBb3JDVjNQVDlyOU05YlU2WENVLXY2TnBvanVOZ25VREJhMDZHTE9OUnl3dUN0dVctRmxxRDZDNUFjX212Smd3U1NMTnZTSlBHQWxDSnV3RmdZUW93VHBWeDdnOVVZcE5NOTNqMnFTU3hreFZITy1nQXppeDg?oc=5",
       "paywalled": false
     }
   ]

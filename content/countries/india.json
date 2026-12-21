@@ -3,54 +3,59 @@
   "country": "India",
   "continent": "Asia",
   "flag": "🇮🇳",
-  "updated_at": "2026-12-15T07:18:12.496Z",
-  "edition_week": "2026-W51",
-  "intro": "El debate cinematográfico y la memoria sonora marcan el pulso cultural de la India, entre la mirada crítica de Aparna Sen y el legado eterno de Ilaiyaraaja.",
+  "updated_at": "2026-12-21T19:42:35.210Z",
+  "edition_week": "2026-W52",
+  "intro": "Entre la música de cámara del Chennai Music Season y el pulso cinematográfico de Paraak, la agenda cultural india debate su herencia.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Street_scene%2C_Kalighat%2C_Kolkata_02.jpg/1280px-Street_scene%2C_Kalighat%2C_Kolkata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Calles de Calcuta, epicentro de la agitada agenda cultural y los festivales de cine en la India.",
-    "credit": "Foto: Bernard Gagnon · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MMS17-11-Concert-Bharat_Sundar-L_Ramakrishnan-Sri_Parthasarathy_Swami_Sabha.jpg/1280px-MMS17-11-Concert-Bharat_Sundar-L_Ramakrishnan-Sri_Parthasarathy_Swami_Sabha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Intérpretes en el Chennai Music Season, epicentro anual de la música carnática.",
+    "credit": "Foto: VasuVR · CC BY 4.0"
   },
-  "cultural_pulse": "El pulso cinematográfico de la India profundiza este mes en las tensiones creativas y el rigor autoral frente a las demandas del público masivo. En una reciente entrevista con Scroll.in, la directora [Aparna Sen](https://es.wikipedia.org/wiki/Aparna_Sen) cuestionó con firmeza el miedo contemporáneo a incomodar a la audiencia, una deriva que empobrece el lenguaje visual en el circuito independiente y comercial. El **Kolkata International Film Festival** convoca a cinéfilos y realizadores alrededor de retrospectivas monumentales que cruzan el cine iraní de **Abbas Kiarostami** con los clásicos indiscutidos de **Satyajit Ray**.\n\nEn el plano musical, la acústica interior y las texturas del sur del país vuelven al centro de la escucha analítica gracias a un exhaustivo análisis sobre la obra del compositor [Ilaiyaraaja](https://es.wikipedia.org/wiki/Ilaiyaraaja), publicada por Scroll.in. Su manera de orquestar la brisa y los silencios en los paisajes sonoros de la cultura tamil demuestra que la música de archivo y las bandas sonoras clásicas conservan una vigencia inalterable frente a las fórmulas algorítmicas que dominan la industria actual.",
+  "cultural_pulse": "El debate sobre la preservación y el traslado geográfico de la tradición inunda la temporada musical. Mientras los **Lalgudi G**.J.R. Krishnan defienden el rigor clásico de su bani violinístico con el respaldo rítmico de **Tiruchi Sankaran**, la [diáspora carnática](https://es.wikipedia.org/wiki/Desi) cuestiona el valor del tradicional peregrinaje a Chennai frente al auge de festivales en el extranjero. Esta tensión generacional altera el ritual anual y desplaza el foco hacia la ejecución foránea.\n\nEl sector audiovisual amplía sus fronteras geográficas con fichajes estelares y adaptaciones literarias muy comentadas. El actor **Randeep Hooda** cruza hacia el sur para debutar en la industria kannada con el filme *Paraak*, compartiendo pantalla con Sriimurali. La llegada de producciones como la serie *Unaccustomed Earth* expone las dificultades estéticas para trasladar la prosa sutil de [Jhumpa Lahiri](https://es.wikipedia.org/wiki/Jhumpa_Lahiri) a la pantalla sin perder el espesor narrativo.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "Aparna Sen y la exigencia del espectador",
-      "summary": "La directora de cine cuestiona la autocensura en la industria actual y aboga por un riesgo narrativo genuino que no subestime la inteligencia del público."
+      "category": "Cine y Series",
+      "title": "El salto al sur y los dilemas literarios",
+      "summary": "El desembarco de Randeep Hooda en la industria cinematográfica de Kannada con la película *Paraak* convive con la fría recepción crítica de la adaptación televisiva de *Unaccustomed Earth*, basada en los relatos de Jhumpa Lahiri y protagonizada por Freida Pinto."
     },
     {
       "category": "Música",
-      "title": "Las acústicas de Ilaiyaraaja",
-      "summary": "Un recorrido por el universo sonoro del legendario compositor tamil y su capacidad para capturar la atmósfera íntima de la vida cotidiana en el sur de la India."
+      "title": "Herencia clásica y debate diaspórico",
+      "summary": "El Chennai Music Season enfrenta una transformación profunda impulsada por las nuevas generaciones en el exterior, mientras el rigor instrumental mantiene su vigencia a través de recitales de violín tradicionales."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "Kolkata International Film Festival",
-    "creator": "Satyajit Ray",
-    "context": "Un encuentro indispensable para redescubrir las obras maestras que fundaron la modernidad cinematográfica en Asia.",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVdCcXlEZm1PeU5GX21EdzFHcGhzcUtCZ2tWeHVHMDNfTVAtVElZcHlHbVl0eVU4dTFpNlRqbWhCLVZLZUU2cUVBeGdiV05GVmlrbFQ0QlcwajlJNm5ScVFJaks5bXh2anJ6dFppX2VTVDBpcFdQWlJvNXJONGN5cm8xREZEdm1qNnpGYVl6dUowa2Vqa1lqYTFyNmg4MDZNT1U5OC1xdGZGMV9WWFVCLWZqdmptWjBxblgyNUxDYjR6dnlpR2tNOGYxTUdudVVCbk1vMDNFVG1vTGUxTDRCUUYxVHhFOUhvWHNpcmtITTFXVGw0aWJiUVhya9IBggJBVV95cUxNNzlBbU1SSm9iVTl0eTZGWXdMQXhRZmI4VXhEMWFKUEpjUktOME9zWGFxalRjYmFVbjZDSXU4SnBXYXhpT3FFVUpFaGdJSXl4a1RXVlRTOVZTOVZNMThGYWJKeEg5bEpyZmV4Mm1RWVBTVkZ5eGRBRTdBbG1PeDVSMHI3V0RNQnNzcFBONEJGVEFEWS02eWJtQ0tfYlRyem9qNkhpSVNFMGJpSl9QMUVSWEI3V2c5azRtTmdpSUdGaXQzdHZmeDdrVlZubXM2a09EUW9xNlN3NjFoVl96NDZIb0tYQWJ2NGlEVTZ4WEJTcno2ZlhaUnJNQjB3UzByQkpISlE?oc=5"
+    "type": "Álbum",
+    "title": "The Lalgudi Siblings Violin Concert",
+    "creator": "Lalgudi G.J.R. Krishnan y Vijayalakshmi",
+    "context": "Una clase magistral de violín carnático que honra la tradición compositiva de su estirpe.",
+    "url": "https://www.thehindu.com/entertainment/music/the-lalgudi-siblings-violin-concert-celebrated-a-treasured-musical-inheritance/article71834272.ece"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Satyajit_Ray_in_New_York.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Retrato de Satyajit Ray, referente fundamental del cine de la India homenajeado en los festivales de la temporada.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Carnatic_violinist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El violinista Lalgudi G.J.R. Krishnan durante un concierto de música carnática.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Scroll.in",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXBNWXFnTTFSZ28wYk5wZTRBTl95MHV5RHIwZC1waE1ETXR2MU9DMUJkS19kNXhyWkhhcXk2RVBQc3I3YWRSQjVTaFpqM1Rsdmoyek9sdlNVUXBRa2JIdjNFcWUzRmFhdGRwaUxMM19ZRHljM0MzV2steVlNX0hkVzZFS1VSS0p2YjV5WWEzeEo1OFYyMFE3UXhCLWtvMzZJc1Y0R0h0eno?oc=5",
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/entertainment/movies/unaccustomed-earth-series-review-freida-pinto-siddharth-jhumpa-lahiri-netflix-adaptation/article71840993.ece",
+      "paywalled": false
+    },
+    {
+      "name": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWJVR1pudW1ZQkhuR3RZZEJ5b2dKaGpyT0NCdGU3ZWNGX1VUT0RYTDVRUlpBSDN5MUtrdFY2UGk4Y3JiNkNSZTlzbFFHYUlfTTk1dnpEWkRTRm00XzhNam1UdFBmZHU1S0Q4VkxNeXpSVGJZWEJjYXNnZTlYeHltb3JZWndVb0Z6eWlXei01X3VLblNyRktra1MyU205bVJM?oc=5",
       "paywalled": false
     },
     {
       "name": "The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVdCcXlEZm1PeU5GX21EdzFHcGhzcUtCZ2tWeHVHMDNfTVAtVElZcHlHbVl0eVU4dTFpNlRqbWhCLVZLZUU2cUVBeGdiV05GVmlrbFQ0QlcwajlJNm5ScVFJaks5bXh2anJ6dFppX2VTVDBpcFdQWlJvNXJONGN5cm8xREZEdm1qNnpGYVl6dUowa2Vqa1lqYTFyNmg4MDZNT1U5OC1xdGZGMV9WWFVCLWZqdmptWjBxblgyNUxDYjR6dnlpR2tNOGYxTUdudVVCbk1vMDNFVG1vTGUxTDRCUUYxVHhFOUhvWHNpcmtITTFXVGw0aWJiUVhya9IBggJBVV95cUxNNzlBbU1SSm9iVTl0eTZGWXdMQXhRZmI4VXhEMWFKUEpjUktOME9zWGFxalRjYmFVbjZDSXU4SnBXYXhpT3FFVUpFaGdJSXl4a1RXVlRTOVZTOVZNMThGYWJKeEg5bEpyZmV4Mm1RWVBTVkZ5eGRBRTdBbG1PeDVSMHI3V0RNQnNzcFBONEJGVEFEWS02eWJtQ0tfYlRyem9qNkhpSVNFMGJpSl9QMUVSWEI3V2c5azRtTmdpSUdGaXQzdHZmeDdrVlZubXM2a09EUW9xNlN3NjFoVl96NDZIb0tYQWJ2NGlEVTZ4WEJTcno2ZlhaUnJNQjB3UzByQkpISlE?oc=5",
+      "url": "https://www.thehindu.com/entertainment/music/the-lalgudi-siblings-violin-concert-celebrated-a-treasured-musical-inheritance/article71834272.ece",
       "paywalled": false
     },
     {
-      "name": "Scroll.in",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSG5kb2NMckdyWEMtUzVvWGpEZjhOSDdmSzhRbkg2cUU4bHpGLWV2cUp2VEp4dWMzVWhLbHRvTlYxNVRYTGZrY25ySnpCaG8ycjZtcHBIc296TjZaMzFYYlA5eGJKU2RJeWN5NjdmR21jbm5yNzZFdUZ0RndoVmw0TDlJdUdGUUg4TXdra1Z3aVFmX2FIRXNVcTZLTFFzNVhm0gGmAUFVX3lxTE1TVW5xMkc1S2JfNDlvcFdLZ19uTlJsa2ZlTkRDRmJRQ1h3NVRHZzZVcEpBeFVmanBBTTU0MF9wRkxxcm4xcVlIbFpnN3V0enkzSkw0a3Eydmw0c2dYa3JtNmxtUTFzcFZrOWNsbnNtVm14UkNJbXRFVngwemZOOHc3Vlh3OWZKY3R4bDhfN3hzd1psN2EwcTRIakg4UjlBVE1ZQS1QSWc?oc=5",
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/entertainment/music/carnatic-music-us-diaspora-chennai-december-season/article71830992.ece",
       "paywalled": false
     }
   ]

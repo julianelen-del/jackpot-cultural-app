@@ -3,59 +3,68 @@
   "country": "Nigeria",
   "continent": "África",
   "flag": "🇳🇬",
-  "updated_at": "2026-12-15T07:18:50.584Z",
-  "edition_week": "2026-W51",
-  "intro": "El cine nigeriano marca un nuevo hito de taquilla con 'The Four', mientras la escena musical celebra éxitos en las listas de streaming.",
+  "updated_at": "2026-12-21T19:43:20.754Z",
+  "edition_week": "2026-W52",
+  "intro": "Lagos celebra una temporada vibrante con los 15 años de Davido sobre los escenarios y la consagración internacional de Clarissa.",
   "cover_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2009_National_Arts_Theatre_Lagos_Nigeria_6350723082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "caption": "El Teatro Nacional en Lagos, epicentro histórico de las artes escénicas en Nigeria.",
+    "caption": "El Teatro Nacional en Lagos, epicentro histórico de la cultura y las artes escénicas en Nigeria.",
     "credit": "Foto: crashdburnd · CC BY-SA 2.0"
   },
-  "cultural_pulse": "La cartelera cinematográfica de Lagos registra cifras históricas este diciembre gracias al estreno de [The Four](https://es.wikipedia.org/wiki/The_Four), la nueva producción dirigida por **Funke Akindele** que superó las expectativas del público con un récord de recaudación en su primer fin de semana en salas comerciales. El fenómeno consolida el peso industrial del sector audiovisual local, en un momento donde las alianzas estratégicas internacionales buscan potenciar los canales de distribución entre [Nollywood](https://es.wikipedia.org/wiki/Nollywood) y los estudios globales.\n\nEl pulso sonoro mantiene su expansión internacional mientras las figuras locales dominan las listas de reproducción digital. El sencillo *Me Gan Gan* de **EF Moon** escaló hasta la primera posición en las preferencias de los oyentes en **Apple Music** tras su paso triunfal por Spotify, evidenciando la vitalidad de las propuestas independientes que emergen desde los estudios de grabación en el país.",
+  "cultural_pulse": "El pulso cultural de **Nigeria** despide el año con hitos en la música urbana y el cine de autor. Davido celebró sus quince años de trayectoria con una masiva presentación en **Lagos**, consolidando el dominio global del afrobeats en paralelo con los análisis sobre la exportación del catálogo digital nigeriano. La industria cinematográfica local acapara atención internacional tras el éxito del largometraje _Clarissa_ dirigido por los hermanos Esiri, el cual posiciona firmemente a Nollywood en las discusiones de la temporada de premios y abre nuevos puentes de exhibición en el circuito estadounidense.\n\nEn el plano literario y editorial, el ecosistema de creadores mantiene una intensa actividad con la divulgación de listas referenciales como los 100 libros africanos notables del año compilados por [Brittle Paper](https://es.wikipedia.org/wiki/Ani_Kayode_Somtochukwu), abarcando desde ficciones urbanas hasta crónicas contemporáneas. A esto se suma la iniciativa de [Cassava Republic](https://es.wikipedia.org/wiki/Bibi_Bakare-Yusuf) para articular una red federal de reseñadores, booktubers y divulgadores digitales, reforzando la circulación crítica de las letras locales frente al crecimiento de nuevas voces narrativas.",
   "topics": [
     {
       "category": "Cine",
-      "title": "Récords en la cartelera",
-      "summary": "El estreno de *The Four* en los cines nigerianos reconfigura las marcas históricas de taquilla durante el fin de semana de apertura, impulsado por el respaldo masivo de los espectadores a las producciones de Funke Akindele."
+      "title": "La consolidación internacional de Nollywood",
+      "summary": "El largometraje Clarissa de los hermanos Esiri ingresa en la preselección de los premios Oscar, marcando un nuevo estándar para la producción cinematográfica nigeriana en el exterior."
     },
     {
       "category": "Música",
-      "title": "Liderazgo en las listas",
-      "summary": "El tema *Me Gan Gan* del artista EF Moon alcanza la cima de los rankings digitales en plataformas de streaming, reflejando el dinamismo de la escena musical contemporánea fuera de los circuitos tradicionales."
+      "title": "Celebraciones y economía del Afrobeats",
+      "summary": "El artista Davido conmemoró sus quince años de carrera con un concierto histórico en Lagos, en una temporada donde el mercado digital y las exportaciones sonales continúan expandiendo fronteras."
     },
     {
       "category": "Literatura",
-      "title": "Nuevas voces narrativas",
-      "summary": "La editorial Noisy Streetss prepara el lanzamiento del cuarto volumen de la antología *Love in Detty December* en el Didi Museum de Lagos, reuniendo recientes trabajos de ficción breve."
+      "title": "Nuevas redes de lectura digital",
+      "summary": "La editorial Cassava Republic convoca a creadores de contenido y reseñadores literarios para consolidar una comunidad activa en torno a la narrativa contemporánea del país."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Me Gan Gan",
-    "creator": "EF Moon",
-    "context": "Un sencillo reciente que conquistó los principales servicios de streaming en Nigeria.",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdIOW02TnhZTUZ1cjRzMFlROC1oR2oxdzNwdlJKVVZUQl93bWRJTXJvUHc4amtjUmNWVlN0THhqc0hhMGhVWTliaUJsclBUbmZnMGt0ZERScUduS3NoaFJpVFIxN2J6US1mRmFLTE8tOUxuYkdKT1hLa2Q4WXlHUjc2anBkZHJ3Vmo5aXJIa1NiRVZwNkljQmxFaUc0dWtsaFVRLUVaN2JFMWFZMTBaLWxR?oc=5"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Funke_Akindele.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Funke Akindele encabeza los registros de taquilla en el cine nigeriano con su reciente estreno.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "type": "Película",
+    "title": "Clarissa",
+    "creator": "Los hermanos Esiri",
+    "context": "Una obra clave que reconfigura las coordenadas narrativas y estéticas del cine nigeriano contemporáneo.",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMkN4eUdVcEFOWUZuOElUWFZtRDBLUWJNcXRGZ095NUZ4Z0U0d2RUTzFZd04tUkdwdEk4VUJMR1VwU1NfZldOZVdKOUlPMHhMWDdrS2tHZzRTc2MwdHN4cUNXT0RnMFJLOUpERFZlaWpvY2I2TE5rNDJnV1dVUGc?oc=5"
   },
   "sources": [
     {
-      "name": "Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSnFBRUFZWVhRaE1vdHNsdGh2T01GeTB4NHFqUmgyLUFqR1F2Q05BZ2hmOEtKVjY0bFBaZG5ENnVISUtEZDJZWUZiczBUcjJjVFFGeVV6bDk0ZVlWTHVNd3ItVXk2S2ZkSXRRa2pMRE1qR2N2NUJUQ3dfZWtMTmFPbzZEV05YcjVsQWloc0ZweVNrMWV6UmpCaHFIb2FCMzlDcXhHdW9nZ2lLdjh6YnZ6RDMxYzh4S0dpdFVHeVduVDBfVV96VEtldHRTdTFETWM?oc=5",
+      "name": "Brittle Paper",
+      "url": "https://brittlepaper.com/2026/12/brittle-paper-announces-the-100-notable-african-books-of-2026/",
       "paywalled": false
     },
     {
-      "name": "Brand Communicator",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdIOW02TnhZTUZ1cjRzMFlROC1oR2oxdzNwdlJKVVZUQl93bWRJTXJvUHc4amtjUmNWVlN0THhqc0hhMGhVWTliaUJsclBUbmZnMGt0ZERScUduS3NoaFJpVFIxN2J6US1mRmFLTE8tOUxuYkdKT1hLa2Q4WXlHUjc2anBkZHJ3Vmo5aXJIa1NiRVZwNkljQmxFaUc0dWtsaFVRLUVaN2JFMWFZMTBaLWxR?oc=5",
+      "name": "The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14M2hTUDZadFdoM2NiM3N1UUs3cHRfZkhuek9ERkVvcFNYanhGcjl3Y2tVWWNzU0haWktQUzJqdzBMSnMybFU1TU5pdHFQNDhXTW5BYTJtWUZkRk5veTlxSGhBRWJFVmVHMXRqN042ZjNJOEdoOUE?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMkN4eUdVcEFOWUZuOElUWFZtRDBLUWJNcXRGZ095NUZ4Z0U0d2RUTzFZd04tUkdwdEk4VUJMR1VwU1NfZldOZVdKOUlPMHhMWDdrS2tHZzRTc2MwdHN4cUNXT0RnMFJLOUpERFZlaWpvY2I2TE5rNDJnV1dVUGc?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzNwaVVickd2Y3dLQUo2LWVmRGhidXhIbU9CU09WRnExYUs3WFFucUszR1N0TDFIMWw1RlNBeXdGMHdGd1d5NlpCLUMtSi1aNnVJMDI4NWlMb0VYeFh2djBJdURwaEg4SU5MLUVpdWtDc1V6d3EwYklpYkVLMlg5MTFXVnY5akhqVEtLOEJ0bmpsVEJhTGpKNmdjYnM4Y0R0?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "TVC News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rcVRYWkJZS1NqZ21rcldmQkZ0LTA2TTZScU9vdUJmMjFqX0REamFxeU10aG1aN1NyMmhNcmllR1hrQjk0U0dQOHRHcEh6MWU3RGhiRzROZW5uU0lOOG43cTJ1WGVoN09XQXQ2ekVwZ3VXdWFJQlYzRFVtbGNHZw?oc=5",
       "paywalled": false
     },
     {
       "name": "Brittle Paper",
-      "url": "https://brittlepaper.com/2026/12/noisy-streetss-publishing-to-launch-fourth-love-in-detty-december-anthology-december-20-2026/",
+      "url": "https://brittlepaper.com/2026/12/nigerian-publisher-cassava-republic-invites-book-bloggers-bookstagrammers-booktubers-and-reviewers-to-join-its-blogger-community/",
       "paywalled": false
     }
   ]

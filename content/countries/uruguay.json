@@ -3,55 +3,55 @@
   "country": "Uruguay",
   "continent": "América",
   "flag": "🇺🇾",
-  "updated_at": "2026-12-15T07:01:46.674Z",
-  "edition_week": "2026-W51",
-  "intro": "El cese de emisiones de Radio Cultura y la grilla artística del Festival Montevideo de los Derechos marcan la agenda cultural uruguaya.",
+  "updated_at": "2026-12-21T19:32:10.543Z",
+  "edition_week": "2026-W52",
+  "intro": "El suplemento cultural de la diaria repasa el impacto televisivo tras la muerte de Lee Majors y analiza la puesta de Un festival de muertos en la escena montevideana.",
   "cover_image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Teatro_Sol%C3%ADs_01.jpg/960px-Teatro_Sol%C3%ADs_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Fachada del Teatro Solís de Montevideo, emblema de las artes escénicas y la vida cultural uruguaya.",
+    "caption": "Fachada del Teatro Solís de Montevideo, sede central de las artes escénicas en Uruguay.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El cese definitivo de las emisiones en frecuencia modulada de Radio Cultura, motivado por la **caducidad de su transmisor**, sacude el mapa de la radiodifusión pública en [Montevideo](https://es.wikipedia.org/wiki/Montevideo). Durante décadas, esta frecuencia ha operado como un bastión indispensable para el periodismo de análisis, las lecturas de ficción y la difusión del rock y la canción de autor de [Uruguay](https://es.wikipedia.org/wiki/Uruguay). La interrupción de su señal en el dial FM reabre un debate urgente sobre el estado de la **infraestructura de medios estatales** y la pérdida de espacios históricos para la divulgación artística.\n\nLa agenda de música en vivo en la capital suma el despliegue del Festival Montevideo de los Derechos, una jornada masiva que combina una **grilla artística heterogénea** con actividades públicas de acceso libre. La propuesta reúne a solistas y grupos locales en escenarios al aire libre junto a organizaciones de la sociedad civil, reafirmando la función social de los festivales comunitarios como trincheras de **expresión ciudadana y cultural** en el entramado urbano montevideano.",
+  "cultural_pulse": "La muerte del actor estadounidense [Lee Majors](https://es.wikipedia.org/wiki/Lee_Majors), recordado por encarnar a Steve Austin en *El Hombre Nuclear*, disparó una revisión del impacto de la cultura pop televisiva en las páginas de la diaria. Su figura en cámara lenta no solo definió una época de la televisión en Uruguay durante los años setenta y ochenta, sino que formó parte del imaginario colectivo de varias generaciones. El análisis repasa cómo las producciones de ciencia ficción y acción de aquella era moldearon el **consumo audiovisual rioplatense** previo a la masificación del cable y el *streaming*.\n\nEn el terreno de las artes escénicas locales, la cobertura sobre la pieza *Un festival de muertos* realizada por la diaria indaga en la intersección entre el ritual popular y la **dramaturgia contemporánea**. Presentada en salas montevideanas como el emblemático [Teatro Solís](https://es.wikipedia.org/wiki/Teatro_Sol%C3%ADs), la propuesta escénica articula música en vivo, corporalidad y narrativa sobre la memoria para reflexionar sobre el duelo colectivo. La puesta revalora las tradiciones festivas de la región y demuestra el vigor de la **escena teatral uruguaya** a la hora de transformar el luto en una celebración estética e incisiva.",
   "topics": [
     {
-      "category": "Debates artísticos",
-      "title": "El apagón en el dial de Radio Cultura",
-      "summary": "La caducidad del transmisor en FM de Radio Cultura suspende un espacio histórico de periodismo y difusión artística en Montevideo."
+      "category": "Cine y TV",
+      "title": "El legado del Hombre Nuclear en la memoria colectiva",
+      "summary": "A propósito del fallecimiento de Lee Majors, un repaso por el impacto de 'El Hombre Nuclear' y las series de acción de los años setenta en la televisión uruguaya."
     },
     {
-      "category": "Festivales",
-      "title": "Música y ciudadanía en el Festival Montevideo de los Derechos",
-      "summary": "El Festival Montevideo de los Derechos reúne grillas musicales e intervenciones comunitarias con acceso libre en la capital uruguaya."
+      "category": "Teatro",
+      "title": "Ritual y memoria en Un festival de muertos",
+      "summary": "La puesta en escena de *Un festival de muertos* aborda el duelo y la tradición festiva a través de una propuesta performática en la cartelera de Montevideo."
     }
   ],
   "recommendation": {
-    "type": "Movimiento",
-    "title": "Festival Montevideo de los Derechos",
-    "creator": "Intendencia de Montevideo y colectivos culturales",
-    "context": "Una plataforma pública de música y encuentros comunitarios con entrada libre para debatir derechos desde la cultura.",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcmdxdGVGbWQtTDJaSUdxbXpsUW1BNlR1X1BYMzUzbnFhclg1Yy1sbUJZWW9zTXRlTVh5NlJmV2lsZlFJRU1pQTNLUmIzcHFVWmVwSXhwME1GWUZxZklDTThuYzdHanFyM3BGMGp2eGhLbGRmS3d2MnlWZVYtc3czMzN4MFBTbGZwMWtadVNwRUtRb0pWdnd0ZVp1eVdUSUdGM3JIVTNsY2o4S1ZvMHZNdG9XMFhBMWZKbzFwbVM3MzFITEcyY2Q4ajE3RHdCTHhDc2puSVdiLVZMVGd5dDJsclJvVDdmeE5G0gH4AUFVX3lxTE5JUjZKdVIyX1AtZW04a1NudldoXzNvLUNJY0t2cGR6Yk9qb0UzZGZyQzExMGhBSVFhaGdMZHlfNkpIV1Z3QzRlTzVVUUpBTm9yUDhVOEtrOC1pd0Z0NGpmRnpTMEhsLXNEcG0wUTMxcWlXOFNxS3p6N1NqUkl0OUZ0TTJFUEV6elhHdC1DOHRtcGxIaFRpYmZremdqV0hwV09TUC1wWnpzakpvaHBSM1M3UVlhd1N6YV91ampFWjRmTjJtN1ljODlRLXhhZU40MEV0NWFQTWtGZFpDTThvOU5WdVNDT1VCbElaWlE0YUhhaUN6bTZCbEkw?oc=5"
+    "type": "Obra teatral",
+    "title": "Un festival de muertos",
+    "creator": "Elenco y dirección uruguaya",
+    "context": "Una indagación escénica que fusiona ritual, música y memoria en las salas de Montevideo.",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yMlhtUkJkN2JmVENQU0UxWXBpYUpqUFNMRlJYWmQ2ZWRYWHFRY3o5RXJkWEhhZmVmMElOaGNoSEdJV1N5VlNoemtxS0V1WVFJQk5yVTVSVVhYSzZlMEljWnZ0R2dtQzF6YjRKTk13cTdtQWFkWjdiNUdn0gGKAUFVX3lxTE5Jb1paVFduNmRXWTlqTWM4cUdManVDcWhvOXltM1ZZWE1JS2pRX2JFTmg3dGpHT1J3b3U3cWFmZnhZR21Od2Fpd05nelVaNmJPaUV0QWdmM1R1TGg3S05FLW95N2dnVEdkS21EXzVvQktfRjB5YTNaMGV4X3dzN3hpdTVUQ1hZOHpDUQ?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Teatro_Sol%C3%ADs_01.jpg/960px-Teatro_Sol%C3%ADs_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Vista exterior del Teatro Solís, uno de los principales escenarios escénicos de Montevideo.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lee_Majors_1973.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El actor Lee Majors, icónico protagonista de la serie El Hombre Nuclear analizada en la diaria.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "la diaria",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTFUeEJxcGxsNWdlRV9QQm5fZW0tYUE5djhvMkRacVUteEoyclVmUTdvVWdUV1FIUVFSbjItSnR5R182VnhYeXhzeG1LOV85WlplMldsMDhQOUU3TDFIaGxjLUJpV25IakxxVXZWbFIxenE1TUplUjRUSzN0VXJQX1VBaTJwd3hMVmRmeDRXTzhFMVJUemU4U1ZYRFNGNThoLUJKU3dIdThGbW51NGJCWdIBwAFBVV95cUxNR1lULUlNbXFBa3NMR0VfbTIyTWFEb1F4b0w2WndROXN4dWoyMS1wbHh2YmZvMkdpbGRaOG9qaUdqNkpnUVc4M2RjOHV1SzVvRHJ3N1FBZFRmZ21zaUk4Z1ZvOXdhOG9qckd1b3FBRXMtX2MwQW82alZTb2JVYjRYQ0M5RVF5YmtLeDh5cFNlWWR3YWN6ZTd6ajVVdUNNRHJfLUJlOXBHYnB5MkpHSHVsQmVqUVVNSnRwWVZPNEdUUkI?oc=5",
-      "paywalled": true
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVgtRDE0ODZCWThycHZTZXp6VmQxRUJMdEpHVFd0a3p0T19kMXBNLVhyNU4wWHEwWjM1d09VaDd0OXE5N0RYakIwdGgzWmxTSWpwOTJnRjBVZ3FkcUF2UzZZWGUzZ0l3Zk82SjEzaDRGd0I3RWltMXFTUUpiaVUzX1NRNWl0M1FPeHBEUnI3WEx1amdHWG5vVVFrWDFvWDc1a3h6NC1NaWFrOVNTeHNsUkp1b1lPYmZmVmRXZldjVUFiNFRTTV90VVVCX0Jsdw?oc=5",
+      "paywalled": false
     },
     {
       "name": "la diaria",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcmdxdGVGbWQtTDJaSUdxbXpsUW1BNlR1X1BYMzUzbnFhclg1Yy1sbUJZWW9zTXRlTVh5NlJmV2lsZlFJRU1pQTNLUmIzcHFVWmVwSXhwME1GWUZxZklDTThuYzdHanFyM3BGMGp2eGhLbGRmS3d2MnlWZVYtc3czMzN4MFBTbGZwMWtadVNwRUtRb0pWdnd0ZVp1eVdUSUdGM3JIVTNsY2o4S1ZvMHZNdG9XMFhBMWZKbzFwbVM3MzFITEcyY2Q4ajE3RHdCTHhDc2puSVdiLVZMVGd5dDJsclJvVDdmeE5G0gH4AUFVX3lxTE5JUjZKdVIyX1AtZW04a1NudldoXzNvLUNJY0t2cGR6Yk9qb0UzZGZyQzExMGhBSVFhaGdMZHlfNkpIV1Z3QzRlTzVVUUpBTm9yUDhVOEtrOC1pd0Z0NGpmRnpTMEhsLXNEcG0wUTMxcWlXOFNxS3p6N1NqUkl0OUZ0TTJFUEV6elhHdC1DOHRtcGxIaFRpYmZremdqV0hwV09TUC1wWnpzakpvaHBSM1M3UVlhd1N6YV91ampFWjRmTjJtN1ljODlRLXhhZU40MEV0NWFQTWtGZFpDTThvOU5WdVNDT1VCbElaWlE0YUhhaUN6bTZCbEkw?oc=5",
-      "paywalled": true
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yMlhtUkJkN2JmVENQU0UxWXBpYUpqUFNMRlJYWmQ2ZWRYWHFRY3o5RXJkWEhhZmVmMElOaGNoSEdJV1N5VlNoemtxS0V1WVFJQk5yVTVSVVhYSzZlMEljWnZ0R2dtQzF6YjRKTk13cTdtQWFkWjdiNUdn0gGKAUFVX3lxTE5Jb1paVFduNmRXWTlqTWM4cUdManVDcWhvOXltM1ZZWE1JS2pRX2JFTmg3dGpHT1J3b3U3cWFmZnhZR21Od2Fpd05nelVaNmJPaUV0QWdmM1R1TGg3S05FLW95N2dnVEdkS21EXzVvQktfRjB5YTNaMGV4X3dzN3hpdTVUQ1hZOHpDUQ?oc=5",
+      "paywalled": false
     },
     {
-      "name": "Semanario Brecha",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZSE1UTnp1S01fY3E4ZTRFLVd0M21pVnNsYVJ6VDJqTjNueUxvSDFPRklCLUFESkVNZ2tlQnBjN1IycGFsbERzU0RZWklDR3BYSjdUM1FJQnZCNDQ?oc=5",
-      "paywalled": true
+      "name": "\"(site:brecha.com.uy OR site:ladiaria.com.uy OR site:piiila.com) (cultura OR musica OR r",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTFUeEJxcGxsNWdlRV9QQm5fZW0tYUE5djhvMkRacVUteEoyclVmUTdvVWdUV1FIUVFSbjItSnR5R182VnhYeXhzeG1LOV85WlplMldsMDhQOUU3TDFIaGxjLUJpV25IakxxVXZWbFIxenE1TUplUjRUSzN0VXJQX1VBaTJwd3hMVmRmeDRXTzhFMVJUemU4U1ZYRFNGNThoLUJKU3dIdThGbW51NGJCWdIBwAFBVV95cUxNR1lULUlNbXFBa3NMR0VfbTIyTWFEb1F4b0w2WndROXN4dWoyMS1wbHh2YmZvMkdpbGRaOG9qaUdqNkpnUVc4M2RjOHV1SzVvRHJ3N1FBZFRmZ21zaUk4Z1ZvOXdhOG9qckd1b3FBRXMtX2MwQW82alZTb2JVYjRYQ0M5RVF5YmtLeDh5cFNlWWR3YWN6ZTd6ajVVdUNNRHJfLUJlOXBHYnB5MkpHSHVsQmVqUVVNSnRwWVZPNEdUUkI?oc=5",
+      "paywalled": false
     }
   ]
 }

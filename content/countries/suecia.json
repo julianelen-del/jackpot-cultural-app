@@ -3,70 +3,60 @@
   "country": "Suecia",
   "continent": "Europa",
   "flag": "🇸🇪",
-  "updated_at": "2026-12-15T07:13:58.931Z",
-  "edition_week": "2026-W51",
-  "intro": "Henrik Norlén asumirá la conducción de los premios Guldbagge, mientras Marie-Louise Ekman adapta su clásico filme Stilleben al teatro y Way Out West añade nombres a su cartel.",
+  "updated_at": "2026-12-21T19:39:33.053Z",
+  "edition_week": "2026-W52",
+  "intro": "El debate sobre el estatus profesional de los periodistas en el Parlamento sueco y los balances anuales de ficción televisiva dominan la agenda en Estocolmo.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Royal_Dramatic_Theatre_in_Stockholm.jpg/960px-The_Royal_Dramatic_Theatre_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El Real Teatro Dramático de Estocolmo, institución insigne de las artes escénicas de Suecia.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Waterfront_2009a.jpg/960px-Waterfront_2009a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Paisaje urbano de Estocolmo durante la temporada invernal de 2026.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La cinematografía y las artes escénicas suecas perfilan su cierre de temporada con movimientos significativos. El actor [Henrik Norlén](https://www.svt.se/kultur/henrik-norlen-leder-guldbaggegalan) fue designado para conducir la gala de los **Premios Guldbagge**, el máximo reconocimiento cinematográfico del país. El Festival de Cine de Gotemburgo refuerza la producción audiovisual a través de la competencia [Startsladden](https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaEVCRXhaeHRuUnJFZUlETGlIb0JTZ0xEQy1NNHI4bmVod0tfYlAtdU9VQW53QlF6d1ZjRWlmTVk2SC1fTmZXejFMMC1MOXVVekMxd1V4UlQzMExjaWRNbjliNWsxUWFfeFlpbktKWU0?oc=5), que reunirá a ocho cortometrajes disputándose un fondo de 600.000 coronas suecas gracias al impulso de la entidad **Film i Väst**. En la escena teatral, la polifacética creadora **Marie-Louise Ekman** ha trasladado su largometraje de 1985 *Stilleben* a las tablas teatrales, en una producción aplaudida por la crítica y coprotagonizada por [Lena Endre](http://api.sr.se/api/radio/radio.aspx?type=db&id=10377329&codingformat=.m4a&metafile=m3u).\n\nEn la escena musical, el festival **Way Out West** expande su programación para la próxima temporada en Gotemburgo con la incorporación de nueve nuevos nombres a su cartel, según reporta la publicación especializadada [GAFFA Sweden](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUJqWmpWdlhGaVlhSmswQTVZUjk0Qm9WR25VcEplWjdUb0dtQkR1M3daalBtbktCcE5nZ0xwcmxMRldhdFJEblUxZ2hrcUo4SzBWREJKeng4bTV2UXVGcHZObTIxOE1sa2V0OVl6RmRUY0p6QmpoOGdHQ3NacllscWJB?oc=5). En la sintonía radial, la cadena pública Sveriges Radio P1 inaugura sus tradicionales sesiones invernales de *Vinterpratare*, abriendo micrófonos con la popular chef y divulgadora [Tina Nordström](https://www.svt.se/kultur/har-ar-arets-vinterpratare-i-p1-z9ka7o). En el plano de los debates culturales, la ensayista **Ulrika Knutson** reinterpreta la fascinación del dramaturgo August Strindberg por la música dramática en el marco del programa especial de la ciudad de Öregrund.",
+  "cultural_pulse": "La discusión cultural en Suecia gira esta semana en torno a la propuesta legislativa presentada por las diputadas [Jennie Bergius Eriksson](https://en.wikipedia.org/wiki/Jennie_Bergius_Eriksson) y sus colegas en el Riksdag para otorgar una protección legal estricta al título profesional de [periodista](https://es.wikipedia.org/wiki/Periodista). Esta iniciativa busca dotar al gremio de nuevas garantías frente al intrusismo y la precarización informativa en los medios escandinavos.\n\nLa crítica especializada ha publicado sus balances anuales sobre la ficción televisiva. Medios como **Dagens Nyheter y Svenska Dagbladet** han seleccionado las mejores producciones de la temporada, destacando ficciones locales como las analizadas en los listados de MovieZine y las valoraciones de la crítica en **Svenska Dagbladet**, que contrastan con los formatos más convencionales de las grandes plataformas de streaming en Europa.",
   "topics": [
     {
-      "category": "Cine y Teatro",
-      "title": "Henrik Norlén a los Guldbagge y el estreno teatral de Stilleben",
-      "summary": "El actor Henrik Norlén liderará la ceremonia del cine sueco, al tiempo que la competencia de cortos [Startsladden](https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaEVCRXhaeHRuUnJFZUlETGlIb0JTZ0xEQy1NNHI4bmVod0tfYlAtdU9VQW53QlF6d1ZjRWlmTVk2SC1fTmZXejFMMC1MOXVVekMxd1V4UlQzMExjaWRNbjliNWsxUWFfeFlpbktKWU0?oc=5) amplía sus premios y Lena Endre brilla en la adaptación de Marie-Louise Ekman."
+      "category": "Cine y series",
+      "title": "Las mejores series suecas del año según la crítica",
+      "summary": "Diversos medios especializados y paneles de expertos han publicado sus listados con las producciones más destacadas de la temporada. MovieZine y Svenska Dagbladet coinciden en señalar la madurez de los guiones y la apuesta por narrativas complejas en la televisión nórdica."
     },
     {
       "category": "Música",
-      "title": "El festival Way Out West suma artistas y arranca Vinterpratare",
-      "summary": "La gran cita de Gotemburgo anuncia nueve nombres en [GAFFA Sweden](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUJqWmpWdlhGaVlhSmswQTVZUjk0Qm9WR25VcEplWjdUb0dtQkR1M3daalBtbktCcE5nZ0xwcmxMRldhdFJEblUxZ2hrcUo4SzBWREJKeng4bTV2UXVGcHZObTIxOE1sa2V0OVl6RmRUY0p6QmpoOGdHQ3NacllscWJB?oc=5), mientras Sveriges Radio P1 estrena sus monólogos estivales e invernales de cultura y gastronomía."
-    },
-    {
-      "category": "Libros y Debates",
-      "title": "Ulrika Knutson analiza la faceta musical de August Strindberg",
-      "summary": "La ensayista [Ulrika Knutson](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkkzajRlcmlqY3VnRFhFbWFYZ3gwYndrVG1LSUJHRHQwQjNSNUdHZlFVV041UFFDWjd4U0xkbHAta1ZxV19fSko1OTBaUnkxeWk0UWFvTThUTlA1X3Z6ajh4R3FMdmRZRzhod2hNa19RX0xyNjRqNHpjMF9XVHFyTWZsREpkZW1nY3hqeV9hci1BTXRNNFVIUGVEVkVLT184MEtqU21FU0ZOZ2tidzdNcHMzYlNMbVU?oc=5) examina el impacto de las partituras en la dramaturgia de Strindberg en coincidencia con los balances literarios del año en la prensa sueca."
+      "title": "Nuevos horizontes para el proyecto Musethica",
+      "summary": "El circuito de música clásica en Suecia impulsa iniciativas de acercamiento comunitario como el proyecto Musethica, que promueve conciertos en espacios sociales y educativos con intérpretes de primer nivel fuera de los auditorios tradicionales."
     }
   ],
   "recommendation": {
-    "type": "Obra teatral",
-    "title": "Stilleben",
-    "creator": "Marie-Louise Ekman",
-    "context": "La traslación a los escenarios del filme de 1985, dirigida por Ekman y protagonizada por Lena Endre.",
-    "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10377329&codingformat=.m4a&metafile=m3u"
+    "type": "Película",
+    "title": "Mecenaten",
+    "creator": "Kulturredaktionen SVT",
+    "context": "Una de las producciones más elogiadas por la crítica cultural sueca durante este periodo.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45YTdubWV6RTItUExGbnVVTW54a2hVMFVEZjY0Ml9aZTR1czhVaTdsSlV4T21sdTI5VlM0YjMxU3Mzc1NRZHptcEdtZVU2QUhBVHVwVXZNc1oyMWFLbnVjSThNTk41aW5vTGZRbGZ3d05DaUZyU1pUOQ?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marie-Louise_Ekman_03.jpg/960px-Marie-Louise_Ekman_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La cineasta y artista visual Marie-Louise Ekman, de actualidad por la adaptación teatral de su película Stilleben.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Stockholms_stadshus_February_2026_02.jpg/960px-Stockholms_stadshus_February_2026_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Estudio de grabación y espacios culturales en Estocolmo.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "SVT Nyheter Kultur",
-      "url": "https://www.svt.se/kultur/henrik-norlen-leder-guldbaggegalan",
+      "name": "SVT Nyheter",
+      "url": "https://www.svt.se/kultur/m-motion-yrkestiteln-journalist-bor-lagskyddas",
       "paywalled": false
     },
     {
-      "name": "Göteborg Film Festival",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaEVCRXhaeHRuUnJFZUlETGlIb0JTZ0xEQy1NNHI4bmVod0tfYlAtdU9VQW53QlF6d1ZjRWlmTVk2SC1fTmZXejFMMC1MOXVVekMxd1V4UlQzMExjaWRNbjliNWsxUWFfeFlpbktKWU0?oc=5",
+      "name": "Svenska Dagbladet",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tNDVaUk5tUlRnMnVOM1UwWF9mUTJnNlQ3Z1hXcThWLTlKZGR0RkdVTzl0TU9TQjJsZ2JpUE5XR0hMejNfQWxkelh4WDE3dTBZVFlGNkN6dXZRWU9jZWtEQ1FFeTc5b3pkTzBQblM3ZEI3TmFMemJ0aW1POUFOT0k?oc=5",
+      "paywalled": true
+    },
+    {
+      "name": "MovieZine",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFU09QZHgyblplV0pnRlZfN1hYR1dHelZ4MjBUYzIwUkFWWVU5Nng1cU93NVBXSXFnb1owdE9ONHpVT2NrQndjVUZwSnpsb3p0eWUwRVZWS3R6aU1teGJYRzRtaEh0aDRpY2c?oc=5",
       "paywalled": false
     },
     {
-      "name": "GAFFA Sweden",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUJqWmpWdlhGaVlhSmswQTVZUjk0Qm9WR25VcEplWjdUb0dtQkR1M3daalBtbktCcE5nZ0xwcmxMRldhdFJEblUxZ2hrcUo4SzBWREJKeng4bTV2UXVGcHZObTIxOE1sa2V0OVl6RmRUY0p6QmpoOGdHQ3NacllscWJB?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Sveriges Radio Kulturnytt",
-      "url": "http://api.sr.se/api/radio/radio.aspx?type=db&id=10377329&codingformat=.m4a&metafile=m3u",
-      "paywalled": false
-    },
-    {
-      "name": "Östhammars kommun",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkkzajRlcmlqY3VnRFhFbWFYZ3gwYndrVG1LSUJHRHQwQjNSNUdHZlFVV041UFFDWjd4U0xkbHAta1ZxV19fSko1OTBaUnkxeWk0UWFvTThUTlA1X3Z6ajh4R3FMdmRZRzhod2hNa19RX0xyNjRqNHpjMF9XVHFyTWZsREpkZW1nY3hqeV9hci1BTXRNNFVIUGVEVkVLT184MEtqU21FU0ZOZ2tidzdNcHMzYlNMbVU?oc=5",
-      "paywalled": false
+      "name": "Dagens Nyheter",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHBXM2pOLXRzbmdWTjY2SjU4cjdaQWZrZ2FMNmlzRFlKS3ZaS01mUmtkM2l4bGFmY1YwRFVfNDZKTFpvdmNkQllaejFCQlBfaTJicy1BbXRfYjUxRWVOQ05aQzdEN2JGUUdlekUyQ1hYeUFYbTBtYTFJY2M3NUVyRkhERFlaejVqVXc?oc=5",
+      "paywalled": true
     }
   ]
 }

@@ -3,59 +3,74 @@
   "country": "Bélgica",
   "continent": "Europa",
   "flag": "🇧🇪",
-  "updated_at": "2026-12-15T07:16:19.217Z",
-  "edition_week": "2026-W51",
-  "intro": "Bélgica se sacude el invierno cultural con el pulso teatral de Rébecca Chaillon, la vanguardia literaria contra la inteligencia artificial y el esperado Brussels Jazz Festival.",
+  "updated_at": "2026-12-21T19:40:34.944Z",
+  "edition_week": "2026-W52",
+  "intro": "El patrimonio de la historieta y el pulso musical belga marcan la agenda de una semana atravesada por la memoria artística y los balances de temporada.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Maison_de_la_Radio_Brussels.jpg/1280px-Maison_de_la_Radio_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El emblemático edificio Flagey en Bruselas, epicentro del próximo Brussels Jazz Festival.",
-    "credit": "Foto: Oxyman · CC BY 2.5"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Brussel_-_Zandstraat_20_-_Belgisch_Stripcentrum_in_het_voormalig_Waucquez-warenhuis_%281903_door_Victor_Horta%29_20230826.jpg/960px-Brussel_-_Zandstraat_20_-_Belgisch_Stripcentrum_in_het_voormalig_Waucquez-warenhuis_%281903_door_Victor_Horta%29_20230826.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Mural de historieta belga en el corazón de Bruselas.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La escena belga atraviesa una semana de intensos debates políticos y estéticos con el foco puesto en las tablas y en el papel. En el [Théâtre National](https://es.wikipedia.org/wiki/Th%C3%A9%C3%A2tre-Lyrique), la creadora **Rébecca Chaillon** moviliza al público con **Rébecca Chaillon**, una propuesta escénica que confronta sin rodeos las reacciones hostiles y la censura velada sobre la identidad en el territorio europeo. El ecosistema editorial alza la voz de manera rotunda: cerca de 170 escritores se han sumado al manifiesto impulsado por 7sur7.be para frenar la proliferación de textos automatizados por inteligencia artificial, defendiendo la autoría humana frente al vaciamiento técnico.\n\nEn el terreno musical, la atención se concentra en los reconocimientos y las citas de directo inminentes. La artista **Ruby Plume** consolida su universo de folk alternativo con su flamante sencillo Biggest Deal, publicado por Dansende Beren, explorando texturas de introspección acústica. La agenda de directos en Gante se enciende con la presentación de [Sons Of The Culture Clash](https://es.wikipedia.org/wiki/Dictionary_of_American_Biography) en el Muziekcentrum Goedleven, un cruce de corrientes sonoras liderado por Rudeboy que dinamita los clichés de género en la recta final de diciembre.",
+  "cultural_pulse": "La escena musical y editorial de [Bélgica](https://es.wikipedia.org/wiki/B%C3%A9lgica) despide el año con profundas miradas hacia su legado creativo y nuevas apuestas sonoras. En el terreno de la historieta, el medio local lamenta la pérdida de [François Walthéry](https://es.wikipedia.org/wiki/Fran%C3%A7ois_Walth%C3%A9ry), creador de la entrañable azafata *Natacha* y pilar fundamental de la escuela francobelga junto a figuras históricas como **Claire Bretécher**, recordada por romper los moldes tradicionales del cómic con una mirada satírica y punzante sobre la sociedad.\n\nLos circuitos independientes continúan agitando la cartelera con lanzamientos como los nuevos sencillos de **Gallows** y el single de **RANT.**, quienes reafirman la robusta salud de las formaciones de rock guitarrero en territorio belga. Los balances de fin de año de medios como Focus Vif y Luminous Dash posicionan los mejores álbumes y EP de la temporada, consolidando un mapa donde conviven la experimentación electrónica, el post-punk y las texturas más crudas del underground europeo.",
   "topics": [
     {
       "category": "Música",
-      "title": "Ruby Plume y el pulso del folk alternativo",
-      "summary": "La compositora reafirma su propuesta intimista con la publicación del sencillo Biggest Deal, explorando paisajes sonoros de carácter reflexivo."
+      "title": "Giras y lanzamientos en la escena independiente",
+      "summary": "La banda **Gallows** agita el cierre de año con la publicación de sus nuevos sencillos 'CHAOS' y 'ROT', mientras que agrupaciones locales como **RANT.** con 'Red Pill' reafirman la vitalidad del circuito rockero belga frente a los balances anuales de la crítica especializada."
     },
     {
-      "category": "Teatro",
-      "title": "Rébecca Chaillon en el Théâtre National",
-      "summary": "La dramaturga desafía las tensiones contemporáneas sobre la presencia en escena y la hostilidad institucional en Théâtre National."
+      "category": "Cine y Festivales",
+      "title": "Cine germanófono y artes escénicas para jóvenes",
+      "summary": "El centro cultural Bozar acoge el festival Cineastik dedicado al cine en alemán, en paralelo con muestras teatrales juveniles como el festival Noël au Théâtre, que pone el foco en las inquietudes de los adolescentes mediante montajes como *Grand Dire*."
+    },
+    {
+      "category": "Literatura",
+      "title": "Narrativa contemporánea y novela gráfica",
+      "summary": "Las selecciones de fin de año de la crítica literaria en Focus Vif destacan los diez mejores romans de la temporada, mientras que el sector del noveno arte rinde tributo a la memoria de **François Walthéry** y su incalculable influencia en la historieta francobelga."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Biggest Deal",
-    "creator": "Ruby Plume",
-    "context": "Un ejercicio de folk alternativo firmado en Bélgica que invita a la pausa y a la conexión emocional profunda.",
-    "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-ruby-plume-biggest-deal/"
+    "title": "The Unexpected",
+    "creator": "Der Klinke",
+    "context": "Una obra clave de la electrónica oscura belga que celebra su décimo aniversario con vigencia intacta.",
+    "url": "https://luminousdash.be/nieuws/der-klinke-viert-tien-jaar-the-unexpected/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Ancien_Institut_national_de_Radiodiffusion_-_vue_d%27ensemble.JPG/960px-Ancien_Institut_national_de_Radiodiffusion_-_vue_d%27ensemble.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato arquitectónico del centro cultural Flagey en Bruselas, sede del Brussels Jazz Festival.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fran%C3%A7ois_Walth%C3%A9ry.jpg/960px-Fran%C3%A7ois_Walth%C3%A9ry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "François Walthéry, prolífico historietista belga y creador del icónico personaje Natacha.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Focus Vif",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZmJJVEYyeTNxWXdYam1UVWpnR1FBby1XUUtEYkJWNUpubWtXa1JWOHhLRVNjenVodFUtNzJVaExubmpDWWMwbHNsejZURDZxWXRDemZRQlVlcGZ6eWtOV0tPZ09NTll2eW52bjBMaFkyNG5aWVpYMUdvYmhzRnNoa0NnVkVHWkpkZFF4ZDh0QWJ5SFhDUzgzdmdRMlBVeWVOcFJkdDBvdGFYa0JRSFBKaGJWVFk3ajZYbThfbWJyMmdRY0I4bGZKdEE3T3Z6aUJtVEQtUF9VSjFYVEZ3SVJOVVZSQncteUZwRXZHWk1fNURaX2lwNmRyd1F6RQ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "7sur7.be",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHRPVnRJZFRoS2x2dXVDUlR2elJ4Vjg0WG8zWUlSalZYcEpQalNfNDljY28yR2JacGZuZ2hhOTFVX0FjV0dyM3c1MWpjM2ZnLXYyS2Zqa1dndzZVUkkwYzQtelpiSVBHZG10a1ItLUk4MnhRNXdrU3l1NGQ3dGd3ck02b1k5VGdHWTVfdG4xOTFfcXVhRmR0SmFfZldTakxncEtVZw?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "BruxellesToday",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXdEejNJNGduVFdsQ3NhcHMzdjN1SFU4WHhIaGhNeUNkZi0xN2tQaTFIdEIxaWduX1dpZ1FwZ1pQbnF2TEhSWXJBckZSU2lsS0NUS0pyX0RBaTJYNEd6clMyTmRIYjZlZklmdDE0RXVPajNoYzJPYS1qLUlOdFU4VXNJN19zZUVSWkQzWmNXUU8?oc=5",
-      "paywalled": false
-    },
-    {
       "name": "Dansende Beren",
-      "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-ruby-plume-biggest-deal/",
+      "url": "https://www.dansendeberen.be/2026/12/21/nieuwe-singles-gallows-chaos-rot/",
+      "paywalled": false
+    },
+    {
+      "name": "Luminous Dash BE",
+      "url": "https://luminousdash.be/nieuws/der-klinke-viert-tien-jaar-the-unexpected/",
+      "paywalled": false
+    },
+    {
+      "name": "Focus Vif",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5md3ZManp6eHd4a1VqTEp3Q09xMWxCS1hVVXF4QjhVUkZXLUFXbUUzVFFXZzB1QmtJekFJMnBZWEZiNFJnb2hlYnhBbkJCRDFNbFotbWktWW9PVDZ5LXFJRll6UW5XYUw2NFZEUWJDZjk4eTBLU3c?oc=5",
+      "paywalled": true
+    },
+    {
+      "name": "Bozar",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1Q4OEs1cFNoNS01RWwwOFBEREoxQkVFV180TGdkb3JCSnBlN1JsZXNzQnRIcW1vVkI5c09LUlc2WHczbXE3b0tUSXZpbjR5aV9zeXh1RngzU29XejZ2YWY4QjBDRUh4bzJFNjBBOUFWUEU4bm1pYjh5ZjBpY0ZFaWtn?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "DHnet",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdThMS0lLcWdwajhlU20zNEZRVFpab1dVRU5Cd3BISXB0T3oyQ3pvTG9NYTdtMy1xMGlWOGZxYVpNWW1mcURfYnBqaGVpNy1QYWVKNW9TelJ4SlZWbkRPeHJLNXNxU05HLXhnSVF5eV95T3QxY2ExQjJQeGpnTlBybVdkUXNLSk5mUGJEY3YxVHJ1SXhZczRIZEVlNkZfN2FlRi1Id3RKV0ZYTDJJWDBhUU5OczdxY2hCZGxwX3pDaF90SFFySXpha2gxbVp1NFd5M3dkeXpsMzhrVU4wdEc1QkdIdVZZMGplYU5zTzQwUFZMY0QxbFdRWEY4MjZpX2ZDbWRoMDRsdw?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "RTBF",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVJZZHZFaXFFMkdqTzlCN29nbmF3ZDl6S2pDRFJFMzdubm11VEJqN0pxOHB1MTBxRWVUeGczU3NORzAyT3VrTHBQU1Qwa0IybUtiemEwTU94T2hPOW92VjhSOVdGR0lKR3p5Q3BEZXQ4WFJWSk9KOHp0RHIxS0JvOW85S2NCNGdKcGhldUs0ZmxhOFdIUzJTOUVWWjlPY0xURV9WbDc3b0kwWlVWMUw2Qkt1Q3JiUzRxMzkteG5R?oc=5",
       "paywalled": false
     }
   ]

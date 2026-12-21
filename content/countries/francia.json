@@ -3,69 +3,59 @@
   "country": "Francia",
   "continent": "Europa",
   "flag": "🇫🇷",
-  "updated_at": "2026-12-15T07:07:52.320Z",
-  "edition_week": "2026-W51",
-  "intro": "Del retorno radical del trío SHIBUUYA! a la voz de Virginie Despentes en defensa de la autoría humana, Francia cruza jazz alternativo, debates literarios y proyecciones de culto.",
+  "updated_at": "2026-12-21T19:37:54.719Z",
+  "edition_week": "2026-W52",
+  "intro": "El cine coral de Christophe Honoré y las discusiones sobre la crítica cultural en Francia marcan una semana intensa.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Les_3_Luxembourg.JPG/1280px-Les_3_Luxembourg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Fachada del cine Les 3 Luxembourg en París, sede habitual de debates y proyecciones de cine-club.",
-    "credit": "Foto: LPLT · CC BY-SA 3.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Paris_Hilton_at_WWD_Style_Awards_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Una perspectiva de la actividad cultural parisina y sus debates actuales.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El trío francés SHIBUUYA!, integrado por Japhet Boristhène y Lucas Benedetti, acaba de publicar su segundo trabajo discográfico, en el que abandonan los acabados pulidos para adentrarse en un sonido pirata y radical. La propuesta entrelaza **jazz, broken beat y hip-hop** con influencias niponas y una crudeza directa, redefiniendo la evolución del proyecto sin someterse a los cánones comerciales del mercado disquero actual.\n\nEn el ámbito editorial y social, autores como [Virginie Despentes](https://es.wikipedia.org/wiki/Virginie_Despentes) han alzado la voz a través de una declaración pública en Libération sosteniendo que los contenidos generados por inteligencia artificial no constituyen literatura verdadera. El debate coincide con la atención crítica hacia la novela *Chacun*, la más reciente obra del premio Goncourt [Jean-Paul Dubois](https://es.wikipedia.org/wiki/Jean-Paul_Dubois), centrada en la búsqueda que emprende un cardiólogo tras la extraña desaparición de su esposa.\n\nEl panorama cinematográfico recupera la exhibición de culto en pantalla grande gracias al cine-club de la revista Critikat, que organizó una proyección especial en la sala Les 3 Luxembourg del Barrio Latino de París. La cita incluyó un debate analítico sobre la obra de David Fincher, mientras **Le Masque et la Plume** examina estrenos franceses recientes como la comedia *Un poco antes de medianoche* y el drama social *Un bon petit soldat*.",
+  "cultural_pulse": "El debate cultural francés se dinamiza esta semana con la irrupción en la cartelera de Mariage au goût d'orange, la nueva propuesta coral de [Christophe Honoré](https://es.wikipedia.org/wiki/Christophe_Honor%C3%A9), quien indaga en los vínculos familiares y las heridas de infancia a través de siete hermanos atravesados por la música de Claude François. Lejos de las fórmulas complacientes, la película genera densas discusiones en programas emblemáticos como **Le Masque** et la **Plume de France Inter**, donde críticos de la talla de Jean-Marc **Lalanne e Ilinca Negulesco** confrontan posturas sobre esta mirada íntima a la memoria familiar.\n\nEl ecosistema musical de la electrónica independiente francesa encuentra un nuevo hito en la trayectoria de [Chloé](https://es.wikipedia.org/wiki/Chlo%C3%A9), quien consolida su sello Lumière Noire y expande un sonido que cruza la penumbra y la pista de baile. El sector editorial debate con fuerza tras revelarse los balances de ventas literarias del año, donde figuras como Jean-Luc Mélenchon se posicionan inesperadamente en los primeros puestos frente a las novedades de temporada reseñadas en Les Inrockuptibles, tensionando el cruce entre la política, la narrativa de no ficción y el consumo masivo en librerías.",
   "topics": [
     {
-      "category": "Música",
-      "title": "El viraje libre de SHIBUUYA!",
-      "summary": "Japhet Boristhène y Lucas Benedetti entregan en SHIBUUYA! un álbum impregnado de jazz, hip-hop y ritmos broken beat con espíritu pirata."
-    },
-    {
-      "category": "Libros y Debates",
-      "title": "Manifiesto por la firma humana",
-      "summary": "Autores como [Virginie Despentes](https://es.wikipedia.org/wiki/Virginie_Despentes) rechazan que los textos generados por IA sean considerados libros, mientras Jean-Paul Dubois presenta su novela *Chacun*."
-    },
-    {
       "category": "Cine",
-      "title": "Cine-club en el Barrio Latino",
-      "summary": "La revista Critikat promueve revisiones en sala desde el cine Les 3 Luxembourg junto con el análisis de estrenos franceses como *Un bon petit soldat*."
+      "title": "La mirada íntima de Christophe Honoré",
+      "summary": "En Mariage au goût d'orange, el director explora los recuerdos familiares y las fracturas de siete hermanos con un tono agudo que ya genera intensos debates entre la crítica especializada."
+    },
+    {
+      "category": "Música",
+      "title": "La persistencia electrónica de Chloé",
+      "summary": "La artista francesa afianza su sello Lumière Noire, reafirmando una carrera dedicada a explorar los cruces entre la música de club y las atmósferas de banda sonora."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Segundo álbum",
-    "creator": "SHIBUUYA!",
-    "context": "Un disco radical de jazz y hip-hop pirateado que rompe con la pulcritud de la producción comercial.",
-    "url": "https://gonzai.com/entre-lamericain-kiefer-et-raphael-glucksmann-il-y-a-le-trio-shibuuya/"
+    "type": "Película",
+    "title": "Mariage au goût d'orange",
+    "creator": "Christophe Honoré",
+    "context": "Un fresco familiar coral y melancólico que indaga en las raíces de la memoria y la infancia.",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/mariage-au-gout-d-orange-de-christophe-honore-7314407"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Virginie_Despentes_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "La escritora Virginie Despentes, firmante del manifiesto en prensa contra la generación de libros por inteligencia artificial.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Christophe_Honor%C3%A9.jpg/960px-Christophe_Honor%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Christophe Honoré, director y dramaturgo francés cuyas obras exploran la intimidad familiar.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Gonzaï",
-      "url": "https://gonzai.com/entre-lamericain-kiefer-et-raphael-glucksmann-il-y-a-le-trio-shibuuya/",
-      "paywalled": false
-    },
-    {
-      "name": "Critikat",
-      "url": "https://www.critikat.com/autres-pages/cine-club-autres-pages/cine-club-critikat-millenium-les-hommes-qui-naimaient-pas-les-femmes/",
+      "url": "https://gonzai.com/chloe-entre-ombre-et-lumiere-noire/",
       "paywalled": false
     },
     {
       "name": "Le masque et la plume",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-13-decembre-2026-9451836",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-20-decembre-2026-3563783",
       "paywalled": false
     },
     {
-      "name": "Libération",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSC02R1ZLZEl1YWpwTnFIcHJNS18xM3lLa1liVmliQmhjSENNSDV3djliX3JXUjF4SWpVLWVlUFF2eUFpR28yQjhZX3ctZWN1WkRKSWJqVnozOHFZeUM1X3hBWGVjQ2J4X1dsZzkyOHpxU2JKdDJhQUpVNlFYajUyak9YSmZGb0t4emU3WVdIVkpoREJTWW9jME12aHJudHBZdk1xYUVxQ0tHTFcwVnRTQzdRQ2RORzlkeEl6VEQ3OE1RSUNJUXJWMm5pbGp3X1BCSzBuN29FMVNKTU1KbHNwaDZONGhMSnhPVG5hQmZSd2wxZnNXQ2FYNm9Xc3YzNmVNRndjNkdxWUU3YTZObmtCTUNPcHBqOHVXdExYSGcwdDUydWlFejA3Nw?oc=5",
+      "name": "Les Inrockuptibles",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWZfZHhkcTV5VmFHNDFic19hbTQzYm9ZR0xhSzkxZklMZkx1YkxLMmRvMTRkMnNzbl8wbXpPMDhDUmZhQUpHT1lXa1pjOGpWRnVjMmQxVGlITzZIcmowMjczRnlSdzFVQ2M3aVZCV0prZFlPSWFjaUlibURBdkRVSml1Wjc2TVBmb1drdGV4OEc0VW9RZFk4U24wc3dqdTA?oc=5",
       "paywalled": true
     },
     {
-      "name": "Les 3 Luxembourg (Critikat)",
-      "url": "https://www.lestroisluxembourg.com/evenements/89071-millenium/",
+      "name": "Le masque et la plume",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/mariage-au-gout-d-orange-de-christophe-honore-7314407",
       "paywalled": false
     }
   ]

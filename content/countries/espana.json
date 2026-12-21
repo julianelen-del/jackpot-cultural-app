@@ -3,58 +3,54 @@
   "country": "España",
   "continent": "Europa",
   "flag": "🇪🇸",
-  "updated_at": "2026-12-15T07:06:04.132Z",
-  "edition_week": "2026-W51",
-  "intro": "Los cortos inéditos de Manolo Millares llegan al Reina Sofía mientras No Quiero presenta 'Tóxico' en Bilborock y Camila Fabbri destaca en literatura.",
-  "cultural_pulse": "El sexteto bilbaíno [No Quiero](https://es.wikipedia.org/wiki/S%C3%AD%2C_quiero...) vuelve al escenario de Bilborock en Bilbao para presentar *Tóxico*, tema insignia de su segundo trabajo discográfico tras su rodaje estival en festivales de la península. En el terreno de los ensayos sobre cultura musical, el escritor Pablo García Díaz analiza en el libro **Música de carne. Pop, seducción y sacrificio** MondoSonoro la relación entre el cuerpo, el deseo y la devoción en la canción pop actual. El circuito de salas recibe una novedad patrimonial con la reapertura del histórico Cine Víctor en Santa Cruz de Tenerife, adaptado como recinto para conciertos y actuaciones en vivo. En las artes visuales y la cinematografía de archivo, el Museo Reina Sofía expone por primera vez los cortometrajes inéditos y restaurados del creador canario **Manolo Millares**. La muestra saca a la luz piezas audiovisuales grabadas entre el impacto del franquismo, la rápida invasión turística en la costa y resonancias estéticas tomadas del cine de [Michelangelo Antonioni](https://es.wikipedia.org/wiki/Michelangelo_Antonioni), complementando la ferocidad táctil de sus célebres homúnculos de arpillera. En la narrativa contemporánea, la autora **Camila Fabbri** destaca en las páginas de Babelia con *El año de la serpiente*, novela que convierte el terror doméstico en un enigma sobre los vínculos familiares.",
+  "updated_at": "2026-12-21T19:37:02.044Z",
+  "edition_week": "2026-W52",
+  "intro": "El pop urbano de MVRK y Quevedo y el homenaje al grupo de Baeza marcan el pulso musical de la semana en España.",
+  "cultural_pulse": "La lista de singles en España arranca con un doblete absoluto de [MVRK](https://es.wikipedia.org/wiki/Mvrk) y [Quevedo](https://es.wikipedia.org/wiki/Francisco_de_Quevedo), quienes se adueñan de las dos primeras posiciones gracias a su colaboración en *Otro Hotel* y el corte *Yes*, confirmando el músculo creativo que se gesta desde los barrios periféricos hasta el centro de la escena urbana actual. En el apartado discográfico de larga duración, De las canciones infinitas se alza directamente con el número uno de Promusicae en un tributo coral que celebra la trayectoria de **Supersubmarina**, un gesto de afecto y memoria colectiva que sacude con fuerza a los seguidores del rock alternativo en el país.\n\nEn los escenarios de música en vivo, la programación de festivales y giras suma nombres de peso internacional y apuestas de la escena independiente. Las confirmaciones para el próximo Primavera Sound sitúan a **Twisted Teens** con paradas confirmadas en Barcelona, Donostia y Madrid durante el mes de junio, mientras que formaciones como **Declive** amplían su itinerario en salas de Valencia, Alicante, Almería y Barcelona para defender en directo el cancionero de *El final de Occidente*.",
   "topics": [
     {
-      "category": "Música y Rock",
-      "title": "No Quiero presenta 'Tóxico' en Bilbao",
-      "summary": "El sexteto bilbaíno No Quiero regresa al escenario de Bilborock para interpretar los temas de su segundo álbum de estudio tras su gira estival."
+      "category": "Música",
+      "title": "El dominio urbano y el tributo guitarrero",
+      "summary": "El cruce entre las ráfagas electrónicas de MVRK y la pegada comercial de Quevedo lidera los singles, mientras el disco homenaje a Supersubmarina reconquista la cima de ventas."
     },
     {
-      "category": "Exhibiciones y Cine",
-      "title": "El cine desconocido de Manolo Millares",
-      "summary": "El Museo Reina Sofía exhibe cortos inéditos del artista canario Manolo Millares, grabados bajo el prisma de la Guerra Civil y la llegada del turismo masivo."
-    },
-    {
-      "category": "Libros",
-      "title": "El terror doméstico de Camila Fabbri",
-      "summary": "La escritora Camila Fabbri indaga en las verdades familiares y el enigma de la memoria personal en su nueva novela 'El año de la serpiente'."
+      "category": "Cine",
+      "title": "Goya y la carrera por los galardones",
+      "summary": "La Academia de cine calienta motores con el anuncio oficial de las nominaciones a los 41 Premios Goya, congregando a lo más destacado de la cinematografía española reciente."
     }
   ],
   "recommendation": {
-    "type": "Exposición",
-    "title": "Cine inédito de Manolo Millares",
-    "creator": "Manolo Millares",
-    "context": "Una revisión indispensable del trabajo audiovisual del artista canario, atravesado por la huella de la Guerra Civil.",
-    "url": "https://www.eldiario.es/cultura/cine/guerra-civil-invasion-turista-ecos-antonioni-peliculas-ineditas-manolo-millares-ven-luz_1_13734961.html"
+    "type": "Álbum",
+    "title": "De las canciones infinitas",
+    "creator": "Varios artistas",
+    "context": "Un disco homenaje imprescindible que reivindica el legado melódico de Supersubmarina desde la emoción.",
+    "url": "https://jenesaispop.com/2026/12/21/535674/supersubmarina-disco-lista-espana/"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Quevedo2023hh.jpg/960px-Quevedo2023hh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de Quevedo, uno de los nombres clave de la semana en las listas de sencillos en España.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
+      "name": "jenesaispop.com",
+      "url": "https://jenesaispop.com/2026/12/21/535680/mvrk-quevedo-singles-espana/",
+      "paywalled": false
+    },
+    {
+      "name": "jenesaispop.com",
+      "url": "https://jenesaispop.com/2026/12/21/535674/supersubmarina-disco-lista-espana/",
+      "paywalled": false
+    },
+    {
+      "name": "Academia de cine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnZsdFF5QWw1S1kxQnZSRGVPcmJ3QTNBMnVxcGlGckdrSDVpNWIxNTFQVjhZWC16cWc3NlROSU03cWktcHRZTFhXRmVIdVcyakdnbHR6RWJBLXJ1b3FfTUtPUk1aSFdla3I0RWJsZExvWE83TFVweXpVbEVDd0sxeVZOQVpGSk1jNk4zblB0VQ?oc=5",
+      "paywalled": false
+    },
+    {
       "name": "MondoSonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/no-quiero-bilborock-toxico/",
-      "paywalled": false
-    },
-    {
-      "name": "Babelia en EL PAÍS",
-      "url": "https://elpais.com/babelia/2026-12-15/el-ano-de-la-serpiente-de-camila-fabbri-las-verdades-que-nos-hacen-enigma.html",
-      "paywalled": false
-    },
-    {
-      "name": "elDiario.es - Cultura",
-      "url": "https://www.eldiario.es/cultura/cine/guerra-civil-invasion-turista-ecos-antonioni-peliculas-ineditas-manolo-millares-ven-luz_1_13734961.html",
-      "paywalled": false
-    },
-    {
-      "name": "Diario de Avisos",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONV8zOHRFREYwUHV4aEhYVVVnTHNDejNNMExMWFFtVEtSTGhFeGstR29HTmdzM01HSjlPdGp2WTBqWmE2MU1EdlR1R0tvdW9Yb1RuampmeTNKQlFOUUxuOXUxMUwzUk1WSzRIYjVkN2ZQOWNhZlZlejlGa2NvdVNVUV9lSVRiUdIBiwFBVV95cUxPRllNdGxaM1hVTThGNmNzaXZWR1hhV1hlbEkzMVhJMVlNWnAtSVdMMjMzMjFfVElBQy1kV0t5SDV2Qm9uRGF5VXRfR2paM3IyN2VublZjeGQzbWxzemVSaS1hUXJrWUMtWm94ZVpvYU9WVkRmQWtDdVNCWUprN2w4ZmxnS2NUMHdGQURJ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "MondoSonoro (Libros)",
-      "url": "https://www.mondosonoro.com/criticas/libros-novedades/musica-de-carne-pop-seduccion-y-sacrificio/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/twisted-teens/",
       "paywalled": false
     }
   ]

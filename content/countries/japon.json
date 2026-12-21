@@ -3,53 +3,69 @@
   "country": "Japón",
   "continent": "Asia",
   "flag": "🇯🇵",
-  "updated_at": "2026-12-15T07:17:23.551Z",
-  "edition_week": "2026-W51",
-  "intro": "Tokio se sacude con el décimo aniversario de su gran convención friki y el auge del manga de Eiichiro Oda.",
+  "updated_at": "2026-12-21T19:41:31.078Z",
+  "edition_week": "2026-W52",
+  "intro": "El pop y las viñetas marcan la agenda cultural japonesa con hitos en Grammys, récords de taquilla y nuevas obras.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tokyo_Skyline20210123.jpg/960px-Tokyo_Skyline20210123.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Vista panorámica de Tokio, escenario central de los debates culturales y artísticos de la semana.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rainbow_Bridge_%28Tokyo%29_at_night_8.jpg/960px-Rainbow_Bridge_%28Tokyo%29_at_night_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vista nocturna de Tokio, epicentro de la producción cultural contemporánea en Japón.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La semana cultural japonesa arranca con el impacto de hitos editoriales y audiovisuales de alto vuelo. One Piece vuelve a acaparar todas las miradas tras dominar las listas de ventas globales y locales con la llegada de su volumen 116, reafirmando la vigencia absoluta del trazo y la narrativa de [Eiichiro Oda](https://es.wikipedia.org/wiki/Eiichir%C5%8D_Oda) en la industria del cómic contemporáneo. Las salas de cine celebran el éxito de taquilla de **Rascal Does Not Dream** of a **Dear Friend**, el filme de animación que marca el pico más alto de recaudación para toda la franquicia, demostrando que el público responde con fervor a las adaptaciones de historias intimistas.\n\nEn el terreno de la ficción televisiva y el documental, la agenda también se mueve con pulso firme. El director [Shinichiro Ueda](https://es.wikipedia.org/wiki/Kamera_o_Tomeru_na!) regresa con el estreno en formato vertical de *Earthlings in Love*, un experimento narrativo fragmentado en treinta episodios breves que redefine la manera de consumir microdramas en pantallas portátiles con una energía desbordante. El documental *Revolving Lanterns* de **Itaru Matsui** ofrece una mirada rigurosa y melancólica sobre la despoblación de una aldea rural en Fukushima, alejándose de cualquier artificio comercial para registrar un territorio que se desvanece lentamente ante los ojos del espectador.",
+  "cultural_pulse": "La escena musical japonesa celebra un hecho histórico con la nominación a los [Grammy](https://es.wikipedia.org/wiki/Premios_Grammy) de LiSA, la artista que ha puesto voz a los principales himnos del anime durante los últimos quince años. Su salto a los escenarios internacionales confirma la madurez global del sector, un fenómeno que también se refleja en la literatura gráfica con el dominio constante de [Eiichiro Oda](https://es.wikipedia.org/wiki/Eiichir%C5%8D_Oda) y su obra magna en las listas de ventas.\n\nEn las salas de cine, la fiebre por las adaptaciones animadas sigue rompiendo marcas de recaudación con producciones como **Chiikawa The Movie**, que lidera la taquilla nacional antes de su desembarco internacional en Norteamérica. A esto se suma el pulso de la cartelera con el buen rendimiento de títulos recientes y el anuncio oficial de la llegada de **One Piece Film God** Valley para el próximo verano, consolidando una estrategia de estrenos masivos que trasciende las fronteras del archipiélago.",
   "topics": [
     {
-      "category": "Cine y Series",
-      "title": "El formato vertical y la memoria rural",
-      "summary": "Shinichiro Ueda estrena Earthlings in Love, una ficción concebida originalmente para dispositivos móviles, mientras que el realizador Itaru Matsui retrata el declive de un pueblo en Fukushima a través del documental Revolving Lanterns."
+      "category": "Cine",
+      "title": "Éxitos de taquilla y expansión internacional",
+      "summary": "La cartelera japonesa mantiene su dinamismo con el debut en el segundo puesto de The Apothecary Diaries: The Late Lady's Treasure y la confirmación del estreno internacional de Chiikawa The Movie, la película más taquillera del año."
     },
     {
-      "category": "Manga y Cómic",
-      "title": "El dominio absoluto de Eiichiro Oda",
-      "summary": "El volumen 116 de One Piece lidera con fuerza los listados de Billboard Japan y consolida su presencia internacional en los registros editoriales de ventas mensuales de la temporada."
+      "category": "Música",
+      "title": "Consolidación global del anison",
+      "summary": "La cantante LiSA alcanza una histórica nominación a los premios Grammy tras quince años interpretando las canciones principales de las series de animación más populares del medio."
+    },
+    {
+      "category": "Literatura",
+      "title": "Vigencia del manga y nuevas firmas",
+      "summary": "El volumen 116 de ONE PIECE se mantiene firmemente en la cima de los listados literarios de Japón, mientras que el autor Ryōichi Ikegami prepara el lanzamiento de su nuevo manga autobiográfico titulado Ryo!"
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "Rascal Does Not Dream of a Dear Friend",
-    "creator": "CloverWorks",
-    "context": "La película de animación conquista la cartelera japonesa y rompe récords históricos para la taquilla de la querida franquicia.",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5"
+    "type": "Álbum",
+    "title": "How LiSA became the voice of anime music — and a Grammy nominee",
+    "creator": "LiSA",
+    "context": "Un recorrido por la trayectoria de la artista que llevó la música de anime hasta la gran escena de los premios Grammy.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/FIBD2023RyoichiIkegami_01.jpg/960px-FIBD2023RyoichiIkegami_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de Ryōichi Ikegami, autor de manga reconocido por su trabajo en obras clave de la historieta japonesa.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdV83NUlZVVotdDEwdThhOEFuRUl6MDZ2Z0NyUGFabkpBZGF0YmNoR1hBUzdiVnN2cVAzSEhjam5VV0dydkk1NXdXYXdrZ1o0Snl4cVBkSXl3UElqYl9LNkJxOWtzZkk?oc=5",
+      "name": "Culture - The Japan Times",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/",
+      "paywalled": false
+    },
+    {
+      "name": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
+      "paywalled": false
+    },
+    {
+      "name": "Cartoon Brew",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFN2azhmSmxhWEk2T2pUUjhyd3EzZXBvcTJDSlFYU1FOcTBBa211Nk9TUllSWWxteTlYUVhuWU9Oa2daSE1XZFFHTkk1Z19CMEZmT0hWMTBZbUFsR0NuaGdSNnh1NmdKcFhjUDBhYm1jZXlDcWRrVjl2UWNvSENkLTEwVWY4NjA3ODBETXVEalVJcUpOQWVUTQ?oc=5",
       "paywalled": false
     },
     {
       "name": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDJJQ0JzRkNXZndJd3l2eU5fVFFFZmlNaDVfa19RcXNTTHVhaVl0MDU4UXdpR3o5bnU4VFVlU3RRNGg5SkJLUFd2QTA5RUVYVDNMNjhXbmw4VllNcDhXMHVhQ25zYlhkVndERXBRVmZoNnlHZDVQTTIxSUJ0M1RpZmYwWnk0X3d5Vk9leVd2Qmx4YzgtQUpXcVc4YVV1ZWVRTWY1dXJ1Qmk0cEVUeUVrYndyTHI?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Culture - The Japan Times",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/15/film/earthlings-in-love/",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHlUdjI5WjZST28zZTJaa1pVeUE2Z0pZLTZ6RnJnZHRYUTVnbGFVaVNRYUJfczVleGlQZVdHSG1obzJCZE9yZm9uVU04RkpUajI4djdTY2QyX0prYlAxZndYX2FFdVdoczduekdmNzZvbEh3dXh5WE5RTjlWMXZ1ZnNDdExsUDJGa214T3pLOTZjSll2V2c4cjh0UDBmRU9CdjZ1eDBfNWd2YjZpcmZV?oc=5",
       "paywalled": false
     },
     {
       "name": "Crunchyroll",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZU8xZmhuOGFreFJScVJJbzlmQnlOTkFOOGFaeWROalltVlIxWXVFak1McXZfZnpEeWVqUzdnTWQ1QjducWkyLUxGX0FMdTRNbzR5clJGcDdrUDlhb19NSVdya1Jma29aTktIamFONnNLcWNjek5oN0RBb0ZxWmI3WEVZNE5rU1hTd3lMdVFranFyM3hCdmg3eU4zSUkzM1N5R2JldmFNM0ZVbWMzeXVzM0NXZHFDd25QNjNsLVJhSDRzS3lHaC1ZTmFtNG96cE44NkFV?oc=5",
       "paywalled": false
     }
   ]

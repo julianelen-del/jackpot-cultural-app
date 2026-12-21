@@ -3,59 +3,64 @@
   "country": "Corea del Sur",
   "continent": "Asia",
   "flag": "🇰🇷",
-  "updated_at": "2026-12-15T07:17:54.036Z",
-  "edition_week": "2026-W51",
-  "intro": "El pop coreano y el cine independiente sacuden la agenda con el nuevo álbum de IU, el regreso de NewJeans y la histórica muestra del MMCA en París.",
-  "cultural_pulse": "La escena cultural de Seúl combina hitos discográficos y revisiones históricas de alto voltaje. En el terreno musical, **IU** prepara su sexto álbum de estudio para el próximo mes, mientras que el éxito colosal de NewJeans se consolida con las mil millones de reproducciones en Spotify de su icónico sencillo *Ditto*, marcando el pulso de la sensibilidad pop contemporánea coreana.\n\nPor otra parte, el [Museo Nacional](https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_%28Mexico%29) de [Arte Moderno](https://es.wikipedia.org/wiki/Arte_moderno) y Contemporáneo inauguró una ambiciosa exposición que documenta el éxodo de los pioneros artistas surcoreanos que viajaron a París tras el armisticio de la **Guerra de Corea** en los años cincuenta. Esta revisión histórica dialoga con la vitalidad actual del circuito alternativo local, donde los recientes EPs de indie coreano y la liberación de 85 películas independientes en plataformas públicas reafirman la autonomía creativa frente a los gigantes del entretenimiento comercial.",
+  "updated_at": "2026-12-21T19:41:56.376Z",
+  "edition_week": "2026-W52",
+  "intro": "El rock alternativo y las muestras de arte contemporáneo marcan la agenda surcoreana en medio de tensiones globales y estrenos cinematográficos.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Seoul_Arts_Center_04.JPG/1280px-Seoul_Arts_Center_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "El Seoul Arts Center, uno de los epicentros de la actividad artística y musical en la capital surcoreana.",
+    "credit": "Foto: User:Piotrus · CC BY-SA 3.0"
+  },
+  "cultural_pulse": "La escena musical de **Corea del Sur** experimenta una transformación profunda mientras los sellos apuestan firmemente por las bandas de rock en vivo frente a la saturación del pop industrial. Medios como [The Korea Herald](https://es.wikipedia.org/wiki/The_Korea_Herald) detallan cómo agencias como [Hybe Japan](https://es.wikipedia.org/wiki/Hybe_Corporation) e inversores locales impulsan circuitos alternativos de guitarras, buscando descentralizar un mercado demasiado dependiente de los grandes estudios de baile. Los debates sobre las restricciones en locales nocturnos y la prohibición histórica del baile en espacios pequeños generan fricciones legales y protestas comunitarias entre músicos y colectivos autogestionados que exigen mayor libertad expresiva en las calles de Seúl.\n\nEn el plano de las artes visuales y la memoria, el MMCA (Museo **Nacional de Arte Moderno y Contemporáneo**) incorporó a sus colecciones una reconstrucción a gran escala del departamento neoyorquino del artista conceptual **Do Ho Suh**, una obra inmersiva que explora la noción de desplazamiento y arquitectura portátil. Esta exhibición dialoga con las tensiones identitarias que atraviesan creadores locales en el exterior, reflejadas también en las recientes declaraciones del pianista clásico Cho Seong-jin sobre los controles discriminatorios sufridos en aeropuertos europeos por su origen asiático.",
   "topics": [
     {
-      "category": "Música",
-      "title": "Nuevos lanzamientos y el fenómeno global del K-pop",
-      "summary": "La cantante y actriz IU anuncia su esperado sexto álbum de estudio, mientras el sencillo *Ditto* de NewJeans cruza la barrera histórica de los mil millones de reproducciones en la plataforma digital."
+      "category": "Cine",
+      "title": "Terror y taquilla internacional",
+      "summary": "El director Abner Pastoll finalizó el rodaje del primer largometraje de terror psicológico hablado íntegramente en coreano, protagonizado por Lee Sang-Yeob y Leo (integrante del grupo VIXX). Mientras tanto, en la cartelera comercial de Seúl, el tanque de superhéroes *Avengers: Doomsday* acapara más del 75 por ciento de la cuota de pantallas antes de la llegada de la superproducción *Dune: Part Three*."
     },
     {
-      "category": "Cine",
-      "title": "Rescate del cine independiente y taquilla",
-      "summary": "La iniciativa de Indieground pone a disposición del público ochenta y cinco películas independientes surcoreanas en streaming gratuito, descentralizando el consumo audiovisual más allá del dominio de los grandes estudios."
+      "category": "Música",
+      "title": "Nuevas alianzas discográficas",
+      "summary": "Universal Music Korea anunció una alianza estratégica con Jellyfish Entertainment (sello que representa a grupos como VIXX y Evnne) para la gestación y debut global de un nuevo grupo de K-pop programado para 2027, en un movimiento que busca renovar las fórmulas artísticas del género."
     }
   ],
   "recommendation": {
     "type": "Exposición",
-    "title": "Korean Artists in Post-war Paris",
-    "creator": "Museo Nacional de Arte Moderno y Contemporáneo (MMCA)",
-    "context": "Una muestra fundamental que revela el impacto de la vanguardia parisina en la plástica surcoreana de los años cincuenta.",
-    "url": "https://en.yna.co.kr/view/AEN20261215001651315"
+    "title": "Do Ho Suh en el MMCA",
+    "creator": "Do Ho Suh",
+    "context": "Una inmersión arquitectónica en la memoria y el desarraigo a través de instalaciones textiles de escala real.",
+    "url": "https://en.yna.co.kr/view/AEN20261221002000315"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Retrato de la artista y cantante IU, quien prepara el lanzamiento de su sexto álbum de estudio.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Do_Ho_Suh_and_Eitaro_Ogawa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El artista visual Do Ho Suh, célebre por sus instalaciones escultóricas sobre el espacio y la identidad.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Yonhap News Agency",
-      "url": "https://en.yna.co.kr/view/AEN20261215001651315",
+      "name": "The Korea Herald Culture",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WdFBwRE93cXVnT1BSc0ZMMVgyNkxKbUFZUEF0UC1tSWlOT0dtTzFab1JkREMtY1NCN3Jnay1QdEgyRkczOEdlOEJuUXphakJ2Zll0bTE4cw?oc=5",
       "paywalled": false
     },
     {
-      "name": "hellokpop",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUxfaEtFR09LUy1oUE9ia0RwTGt4REpxZi11RXV5MlZMbG9wWEpNUEU0UkVYNkVwaFpqcjhTU1M5b2RuWmJUM3dkVmxMSTlNNWZuajdBZVU4V2gyZnlnUTVCQWNUdEhobkltb2Jkem9fVnV0dlBXZUM0djZ2ZmhUZFNjWVNnU1dRTzJ6S2FLd2xIeWFTYmJUbW9BU2tGbXNpbEs4dWdjQUJqU051NkE?oc=5",
+      "name": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1pET1BXMmZmaXZQU2VJZmdDeFJmbzBZOVg4ZzYzU0pyeW9qcU50bGgybVpNMzlrUUpyazdEUDFVODAxMWplVURtZmxTZk4zcEFpR3VXU0JrRWZYeFBucWR6aXV1dENFSzFpTmpiLWlQM1l6S1M2S21mbmU3eUdfcE5xOE0xcTlJOW90RFlhX0hTWXlfOFNNOGRQb1QzRnBvNnhlb2Fvb2MycTVmTFdjanJybDd6WTY4RFE?oc=5",
       "paywalled": false
     },
     {
-      "name": "Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZnNGMEgyTjN5T3NYNkV6d0xzVV9NMlBCek5QSV9JTmJOajM2RC03UjRUdGp5eDN4b1dEQmwwdFlkX1hHaWotNmNVOENsbUREVTFLeW01X1J0ZGVhV29peTkzUFEyLVNwbklkdUtoUXl1OHBtakIyemVrcXp1Qlg1YlVfWHV1dTIwXy03ejloODVtZmlOa3ZETGdGeXJqdTA4NlZORGx4UVJIaDRiRFRxZEhGV0dKLVU?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Yonhap News Agency",
-      "url": "https://en.yna.co.kr/view/AEN20261215006100315",
+      "name": "Bloody Disgusting",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVEQ4czM3Q3RIV2VoSmR6MGdwVmVQUWN2Rm1DclpZaEFjVVRWd3otVXptUnJVSXZwaFN3dFJPYXdmZGVxaDE2RkI1bHNLU3Ixd0dzVGZxUXNpdVJLcHpOdkx5THZZaHd2dHdLYmNxX25ha1FOOHVaWDF2SjU3aEJzYlB6NjJoRnljMVdDTkZqNjduc3NQdUNUcjVremlHZmc1UzRhUk1vT2Z4a1lhT1RyOENJb2xtV05GU1B0dS1JYWNTcjc4dXlyY1JBcGpCNXhVNHc?oc=5",
       "paywalled": false
     },
     {
       "name": "Yonhap News Agency",
-      "url": "https://en.yna.co.kr/view/AEN20261215005800315",
+      "url": "https://en.yna.co.kr/view/AEN20261221002000315",
+      "paywalled": false
+    },
+    {
+      "name": "The Korea Times Arts",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSmxEWVJ6WWcyaWhHUzFVcnhOOTM3bldRbGRmZjlDaHJwSEg5dHZSV20xQmNCREhQS2tfcXNaSWJOSjE5LVBRaVBvRHZFNGwtZFFNUFNHbG5OTDVvTl9rZ0hBMW9BTHFRUzQ2bjBVWnF3QXNYbklMZXVlZW5haFRtQ1c3V1BvX05lbXE4dWlmRTZEY0Y0SWZhUjVMUHBoWWUwbERMWnFvTzI1ODI4MXFycTBKT0t3M0RNZlpqU0sycmJ5ZUtLZjdkbUJGQURtbFZrWkpNS0NubFbSAd4BQVVfeXFMTVpMVEpsZkM4MjZfWDhaVDJOYmVGXzlreHZxVjRVT0RicHlmQzN2VzkwWW91Zjg0NWF6a2MtbkpnU0J2NHR6SmZ3a21WY1FGZm9ub2d3VVNpcFkyeEVCR0RiXzQxWVN4TE8tSktGMkcyUm1GTlljUFloT1RiWk1VUkVSYk00SnFoay1NeHpLQ2NTV29WVmZQRVc3MHBNS2dJTS1BT3ZNWGpuMTFkbFlac000ZzhkZ0hhOVA3TVlsYkxPR1JWWi10LXJKQ0lHMC1kZDQ1NlRfTll2d1NoUUJB?oc=5",
       "paywalled": false
     }
   ]

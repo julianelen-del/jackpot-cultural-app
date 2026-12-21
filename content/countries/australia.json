@@ -3,64 +3,54 @@
   "country": "Australia",
   "continent": "Oceanía",
   "flag": "🇦🇺",
-  "updated_at": "2026-12-15T07:19:18.598Z",
-  "edition_week": "2026-W51",
-  "intro": "El debate por los precios en la literatura y el balance del cine australiano marcan la agenda cultural de la semana.",
+  "updated_at": "2026-12-21T19:43:37.881Z",
+  "edition_week": "2026-W52",
+  "intro": "El cine y los libros australianos dominan el balance anual, mientras [Sam Raimi](https://es.wikipedia.org/wiki/Sam_Raimi) desembarca en [Perth](https://es.wikipedia.org/wiki/Perth).",
   "cover_image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La Ópera de Sídney frente a la bahía, símbolo cultural de Australia.",
+    "caption": "Vista panorámica de la Ópera de Sídney y el puerto, epicentro de la actividad cultural australiana.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El debate cultural australiano de la semana gira en torno a la accesibilidad económica y los excesos de la industria del entretenimiento. El exjugador de rugby reconvertido en estrella de TikTok [Luke Bateman](https://es.wikipedia.org/wiki/The_Wizard_%28pel%C3%ADcula%29) debió posponer la gira de presentación de su novela de fantasía debut tras recibir duras críticas por fijar entradas a precios inalcanzables, incluido un paquete de encuentro con lectores por 250 dólares, lo que encendió una fuerte discusión sobre el beneficio de las plataformas digitales frente al acceso democrático a los libros. Las listas anuales de críticos y las programaciones de festivales como el **Meredith Music Festival** consolidan un mapa donde los creadores independientes locales buscan equilibrar la exposición masiva con la integridad artística.\n\nLa discusión regulatoria sobre las plataformas digitales avanza con medidas concretas tras la decisión de **Nueva Zelanda** de seguir los pasos de [Australia](https://es.wikipedia.org/wiki/Australia) al prohibir oficialmente la música generada íntegramente por inteligencia artificial en sus listas de éxitos, resguardando el trabajo humano en la composición. A su vez, los espacios de formación pública en cine como el estudio de producción virtual inaugurado en **St Leonards** con pantallas LED de nueve metros impulsan la experimentación visual de las nuevas camadas de realizadores locales fuera de las fórmulas comerciales tradicionales.",
+  "cultural_pulse": "El mapa cultural de [Australia](https://es.wikipedia.org/wiki/Australia) cierra el año con coordenadas contundentes entre las pantallas y las páginas. Perth **Film Studios** aseguró el rodaje de la producción más ambiciosa en la historia de [Australia Occidental](https://es.wikipedia.org/wiki/Australia_Occidental), un proyecto que estará encabezado por el histórico director estadounidense **Sam Raimi**. La noticia consolida a los estudios regionales como un polo de atracción internacional para grandes rodajes.\n\nEl **panorama literario** local brilla con los balances anuales de críticos y académicos, destacando los 25 mejores libros australianos del año publicados por The Guardian y el rigor ensayístico de revistas independientes como Overland. Lejos de la neutralidad institucional, las letras australianas debaten la urgencia de mantener las obligaciones de los tratados territoriales frente a intentos legislativos de retroceso.",
   "topics": [
     {
-      "category": "Cine y Series",
-      "title": "Las diez mejores películas australianas de 2026",
-      "summary": "El crítico Luke Buckmaster seleccionó los diez largometrajes imprescindibles estrenados comercialmente o en streaming en el país durante el año, destacando un inusual predominio de comedias con enfoques oscuros y formales muy alejados del molde industrial."
+      "category": "Cine",
+      "title": "El rodaje histórico de Sam Raimi en Perth",
+      "summary": "La industria cinematográfica de [Australia Occidental](https://es.wikipedia.org/wiki/Australia_Occidental) concretó su mayor producción histórica en los estudios de Perth, con la dirección de Sam Raimi, marcando un hito para la infraestructura técnica del país."
     },
     {
-      "category": "Libros y Ensayo",
-      "title": "Nuevas perspectivas críticas en Overland",
-      "summary": "La entrega número 261 de la revista Overland reúne ensayos políticos, ficción y poesía bajo la dirección de Evelyn Araluen y Jonathan Dunk, cuestionando los límites del discurso democrático actual frente al auge de nuevas formas de autoritarismo."
+      "category": "Literatura",
+      "title": "Los balances de la crítica literaria australiana",
+      "summary": "Los críticos de The Guardian y las publicaciones de Overland desmenuzan las ficciones y ensayos esenciales del año, poniendo el foco en la memoria histórica y la disputa política contemporánea."
     }
   ],
   "recommendation": {
     "type": "Libro",
-    "title": "Son of Ember",
-    "creator": "Luke Bateman",
-    "context": "Una novela de fantasía debut que desató una intensa discusión sobre la mercantilización de la literatura en la era de los influencers.",
-    "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash"
+    "title": "The 25 best Australian books of 2026",
+    "creator": "The Guardian Australia Culture",
+    "context": "Un recorrido indispensable por la narrativa y el ensayo australiano más lúcido del año.",
+    "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/19/the-25-best-australian-books-of-2026"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lukebateman.jpg/960px-Lukebateman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Luke Bateman, autor y exdeportista, cuya gira de su novela debut generó debate sobre los precios en el circuito literario.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sam_Raimi_Photo_Op_GalaxyCon_Raleigh_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Retrato de Sam Raimi, director de la producción histórica rodada en los estudios de Perth.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Culture | The Guardian",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/14/the-10-best-australian-films-of-2026",
+      "name": "Overland literary journal",
+      "url": "https://overland.org.au/2026/12/some-other-things-to-know-about-gadi-eisenkot-and-the-new-government-of-israel/",
       "paywalled": false
     },
     {
-      "name": "Rolling Stone Australia",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMURaMUlXXzNneWhsMWpqcDFmZ0xyQk9jZU9NMGpueXZkUGJNaWR6Rnc0cTAzNUlKRTIxZHY3WGlBTGZTeHJpMlpzMWdrRXVQR215czdaOW9lWUJZdlZCQ3pia0NWemQ4V0NZSldvNFBvNW9OU3MzNVZ3TlFvanFSbUJna21jLTdtUlN4ejNDbzdQTEJoZzV2ODJ0SFZRYlp6YVczQXJUTXE3QQ?oc=5",
+      "name": "The Guardian Australia Culture",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/19/the-25-best-australian-books-of-2026",
       "paywalled": false
     },
     {
-      "name": "Rolling Stone Australia",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjI5MlItQmpuSFZtYUZsVTZReGZENHlkd05YSTZsOGctb2d5UnVVUXFUdjlLYXVaSGxuQ1VLWk9mM2NqcERHVmZrTmhmQlMtdG9TT0Vadk5pTWFvVUl0NV93WFdiTWJBdS1zQVJmZ0FuRURuc19DMW4wUGFhaFF4cTJPLURrcU4yX25OM3RDcnFKcmc3OVBnZVJQRVI?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "ScreenHub Australia",
-      "url": "https://www.screenhub.com.au/news/education-student-news/tafe-nsw-virtual-production-studio-opens-at-st-leonards-with-led-volume-2711972/",
-      "paywalled": false
-    },
-    {
-      "name": "Culture | The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+      "name": "The West Australian",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVkI5cVRpaFJrQUYwN3hpOVh2NFFRS1RjRm5LTnVKRUVfUWJnSktiQk1WcmFYaGxCUVNCQnQ0MXNrNWdLcVJwanVtTHdaaWJYZ3Jac2k2N05rM2RFY0NiNktvZzg1S0VYZ1dwWWZGX2NCWU8tRXBGNlNlSk5EVjRmNkJrRGFQWEViY3hHVVU0bEVpWC1GYVBRQldQOXFHaXFTLUFzZFBXUEJXYzVadkJKT0w0M1dJc3BWN0FWbUVJZ3U4U3FFODZXMzdGQ0FhOTlBcEM2cUd2eU9BUVV3Z2x1VTlsY3pHQ3k2MG1xbUJyQ21UY03SAfgBQVVfeXFMTlNONk1LSTA2Q3VGbGNhNHJsSzlTTEs0eGZhNkhvOG1ZdTY2eGJJVUItNjlaQ0RFc3dLSU1ITGJWV1dJbnJwSTdQMEV6WXpvMTdHOVlhMXVoMTFZWXBHQ2lMbXdiUHhpQzJHd3lWbEU5bTh6aVJDcDVGRk40eVlGbmhoMHNpbEctbURCdENKZmtxQTFRRTdoMmZ0OV9FZzh4SEFULWNRblhEdzRqclM3ejFYZFlkWGZhZ2I3SlVzVTFYV1ZSbmdjSFdaNDBIX2FTTlg1LW9Mc3hpclYtc0N5VTVqa09mN3h2SXdLcVNFd2Q1OEo2bHlxZ00?oc=5",
       "paywalled": false
     }
   ]

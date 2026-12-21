@@ -3,59 +3,54 @@
   "country": "Portugal",
   "continent": "Europa",
   "flag": "🇵🇹",
-  "updated_at": "2026-12-15T07:15:49.995Z",
-  "edition_week": "2026-W51",
-  "intro": "El Festival da Canção desvela su selección para 2027 mientras los escenarios independientes celebran el pulso del rock luso.",
-  "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Lisboa_-_Panorama_-_06_-_Vista_desde_el_Jard%C3%ADn_de_San_Pedro_de_Alc%C3%A1ntara_%28cropped%29_Coliseu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "El emblemático Coliseu dos Recreios en Lisboa, epicentro de la música y la cultura en Portugal.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
-  },
-  "cultural_pulse": "La temporada cultural lusa arranca con la mirada puesta en las 690 candidaturas recibidas por la RTP para el **[Festival da Canção](https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29IMzF2UUR5dHBMWWhSSzZHRlJ0VGVHd29iREVHYmNvN25OWm9hY1JueUZ1TUZBbXlqWWcxX0k3cXgyY29EdVZNak9XZEE0QVZ2MkhnSEJzRVpMOEdZeGdVWUE5Sm1aNk9ZN21MUEozRTNOVEZ2WFBWbWkzb25HNTQxLTg5RWsxR2JuRXZpVlBvSUJocGxCMF9TaDJRbjJVR3VXN0VEMTlSbU42?oc=5)** de 2027, cuya lista de 16 concursantes ya genera debate sobre el futuro eurovisivo del país. En el circuito independiente, el regreso de [Os Pontos Negros](https://es.wikipedia.org/wiki/Ponto) a la Casa Capitão demostró la vigencia de sus canciones generacionales, compartiendo espacio con la vitalidad underground que los **Belinda Rose** y Pangeia desplegaron en el ciclo Glória ao **Rock Fora** d’Horas en la región de Ribatejo.\n\nEl panorama cinematográfico se dinamiza con la iniciativa de **Castello Lopes** de asegurar la continuidad de las salas de proyección en el Alma Shopping de Coimbra, garantizando el acceso a producciones de autor y éxitos recientes. Esta apuesta por la exhibición pública converge con los nuevos fondos y medidas anunciadas para el sector audiovisual en el VI Fórum Cultura, consolidando un circuito alternativo frente a las grandes pantallas comerciales.",
+  "updated_at": "2026-12-21T19:40:11.675Z",
+  "edition_week": "2026-W52",
+  "intro": "El rock experimental de MAQUINA. y las guitarras de Gwenifer Raymond marcan el pulso de la semana en Portugal.",
+  "cultural_pulse": "La escena musical portuguesa despide el año con lanzamientos de peso que escapan de las fórmulas comerciales. El trío [MAQUINA.](https://es.wikipedia.org/wiki/Lenguaje_de_m%C3%A1quina) edita **Body Transmission**, un ejercicio de electrónica acelerada y percusión implacable que confirma el excelente estado de salud del underground instrumental. La programación de salas independientes sigue ofreciendo cruces internacionales memorables, como el paso de la guitarrista **Gwenifer Raymond** por la **Galeria Zé** dos Bois, donde su maestría instrumental deslumbró sin necesidad de recurrir a la voz.\n\nEn el terreno editorial y literario, las publicaciones enfocadas en la memoria sonora recuperan protagonismo. La emblemática revista BLITZ articula su propuesta navideña alrededor de un exhaustivo recorrido por el auge del [rock portugués](https://es.wikipedia.org/wiki/Rock_in_Rio), conectando las herencias de los años ochenta con los nuevos nombres de la escena contemporánea. Este balance histórico dialoga con iniciativas institucionales recientes, como la anunciada red de exhibición cinematográfica universitaria impulsada por el gobierno para llevar películas a distritos sin salas comerciales regulares.",
   "topics": [
     {
       "category": "Música",
-      "title": "El nuevo viaje sonoro de Salvador Sobral",
-      "summary": "El músico editó Flor do Recomeço, un álbum que profundiza con delicadeza en sus lazos con la música brasileña mediante arreglos acústicos y líricos de gran sensibilidad."
+      "title": "Guitarras y electrónica de vanguardia",
+      "summary": "El álbum Body Transmission de MAQUINA. consolida el sonido industrial y bailable del trío, mientras que el proyecto discográfico de Orca con Apneia examina las tensiones de la vida adulta con texturas densas."
     },
     {
-      "category": "Cine",
-      "title": "Cine clásico y contemporáneo en el Campo Alegre",
-      "summary": "Medeia Filmes impulsa la cartelera del Teatro Campo Alegre con un ciclo que recupera tanto piezas de culto imprescindibles como los estrenos más celebrados del circuito independiente."
+      "category": "Cine y Festivales",
+      "title": "DesCENTRALIZACIÓN de la pantalla grande",
+      "summary": "Nuevas medidas ministeriales coordinadas con instituciones de enseñanza superior buscan reactivar la exhibición de cine en zonas del interior de Portugal que carecen de infraestructura de salas comerciales."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Flor do Recomeço",
-    "creator": "Salvador Sobral",
-    "context": "Un disco luminoso y frágil que cruza la tradición lusa con la canción brasileña de autor.",
-    "url": "https://altamont.pt/salvador-sobral-flor-do-recomeco/"
+    "title": "Body Transmission",
+    "creator": "MAQUINA.",
+    "context": "Una descarga de intensidad rítmica ineludible dentro de la electrónica instrumental contemporánea en Portugal.",
+    "url": "https://altamont.pt/maquina-body-transmission/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Salvador_Sobral_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Salvador Sobral en directo, artífice del celebrado álbum Flor do Recomeço.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/960px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de MAQUINA., referente actual del rock industrial y experimental en Portugal.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Altamont",
-      "url": "https://altamont.pt/os-pontos-negros-casa-capitao-os-pontos-negros-e-a-arte-de-continuar-a-ser-magnifico/",
+      "url": "https://altamont.pt/gwenifer-raymond-galeria-ze-dos-bois-todos-gostam-de-gwenifer-raymond/",
       "paywalled": false
     },
     {
-      "name": "RTP",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29IMzF2UUR5dHBMWWhSSzZHRlJ0VGVHd29iREVHYmNvN25OWm9hY1JueUZ1TUZBbXlqWWcxX0k3cXgyY29EdVZNak9XZEE0QVZ2MkhnSEJzRVpMOEdZeGdVWUE5Sm1aNk9ZN21MUEozRTNOVEZ2WFBWbWkzb25HNTQxLTg5RWsxR2JuRXZpVlBvSUJocGxCMF9TaDJRbjJVR3VXN0VEMTlSbU42?oc=5",
+      "name": "Expresso",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm1lZzBiX3hqbHVOdnpRSFZabFhLSXJrYTZiVmU0Q1RRRlp2bVNDcHA1a2RLZGJFMHNHNlFLSDVSNzg4aU14dUNfV2lHRFRMbXhPTnM2VWt4a0REWmtZZUxfYUpJSGRXOEctWGhVWVY3WlN3a29zM19tX2ZvRHh0cUNGNXpPUHVrckc2WGdzXzh0UjQ5T0pvX3lrcUZQWGVNWHdMZWJHdkNQNnB0dWhUNlN0UGV3TVNncDRLdDBSbHQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "Ágora Cultura e Desporto",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVdJWDdkZjV1b00xdnI1YzZXZkFrSHh0VzNqYk9nM3daaF9MZmRPVzEyOGdQX3E0Z0VXUFc1eDFxQWtrZFZVRWFtMGphMHNsMG5kVnNFcHp0ZVFTcGRaNVZRYTd3VUVYdlJXbm1xdzVCQWVDVXptSmlxcHRGRXAwQXczLU1hZ25iRXNGUm5MOFB6ekNPS0JFNWZJQ1RVS1lDS2hwdWx2SjlvSGhsOEN0TG1KYm40ODJj?oc=5",
+      "name": "Público",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeDhaNlRfZzZpc3ZjMWZzQ2VUcEQxU1A2cEFjRHBpVUxxTzk2RU00TFB0Q3dLZDJzU3UyVmhGSFBybTY0YVJRRG9wanFKU1hPajRuZmJ0MnRqNmN0bGV5NnlDWHBEYmdZejRuMEhIMEZXWG4yZHFFb3RndTJITkdtSnNlanFpZlhmcG44WnprSkJYdF9LZ2lMODZraUpEYWhfRXVYeEFZNkE0V1FDTWtxTll5UGVWV29Tenphd0ExSUo4X2RVQTlMT0NuU1JqZw?oc=5",
       "paywalled": false
     },
     {
       "name": "Altamont",
-      "url": "https://altamont.pt/salvador-sobral-flor-do-recomeco/",
+      "url": "https://altamont.pt/maquina-body-transmission/",
       "paywalled": false
     }
   ]
