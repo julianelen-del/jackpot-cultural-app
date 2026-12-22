@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W52-brasil",
+    "key": "brasil",
+    "week": "2026-W52",
+    "title": "Jackpot Cultural · Brasil (2026-W52)",
+    "subtitle": "Brasil",
+    "description": "El productor Lucas Nunes y el álbum Beijo de Bicho de Bruno Capinan marcan la agenda sonora de Brasil.",
+    "pubDate": "2026-12-22T17:38:05.386Z",
+    "fileName": "episodio-2026-W52-brasil.mp3",
+    "cardFileName": "podcast-brasil.jpg",
+    "bytes": 2477705,
+    "durationSec": 154.787846,
+    "countries": [
+      "brasil"
+    ],
+    "headlines": [
+      "Música — La resistencia orgánica de Bruno Capinan",
+      "Cine — Discusiones sobre blockbusters y franquicias",
+      "Literatura — Balances de la crítica y retrospectivas anuales"
+    ]
+  },
+  {
     "id": "jackpot-2026-W52-argentina",
     "key": "argentina",
     "week": "2026-W52",
@@ -272,29 +293,6 @@
       "Música — Cincuenta años de pulso instrumental",
       "Cine — Series y tensiones en el streaming",
       "Libros — Contra la literatura blanda"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W49-resto-del-mundo",
-    "key": "resto-del-mundo",
-    "week": "2026-W49",
-    "title": "Jackpot Cultural · Resto del mundo (2026-W49)",
-    "subtitle": "Resto del mundo",
-    "description": "Lo más destacado de la semana en Nigeria, Australia, Nueva Zelanda.",
-    "pubDate": "2026-12-06T21:15:39.763Z",
-    "fileName": "episodio-2026-W49-resto-del-mundo.mp3",
-    "cardFileName": "podcast-resto-del-mundo.jpg",
-    "bytes": 7109528,
-    "durationSec": 444.279569,
-    "countries": [
-      "nigeria",
-      "australia",
-      "nueva-zelanda"
-    ],
-    "headlines": [
-      "Nigeria: Rema, Asake y la estética del arte de tapa",
-      "Australia: La infraestructura del directo y los recintos masivos",
-      "Nueva Zelanda: Tributos al jazz y grandes directos"
     ]
   }
 ]
