@@ -35,7 +35,14 @@
       "instagramMediaId": "18033397169867030",
       "instagramMode": "carousel",
       "threadsPostId": "18346389976273664"
+    },
+    "nigeria": {
+      "publishedAt": "2026-12-23T19:24:54.290Z",
+      "facebookPostId": "1398558576677562_122122091727544924",
+      "instagramMediaId": "18135885745871403",
+      "instagramMode": "carousel",
+      "threadsPostId": "18119191868156642"
     }
   },
-  "countryPostsSinceRadio": 6
+  "countryPostsSinceRadio": 7
 }
