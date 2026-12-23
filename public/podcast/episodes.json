@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W52-estados-unidos",
+    "key": "estados-unidos",
+    "week": "2026-W52",
+    "title": "Jackpot Cultural · Estados Unidos (2026-W52)",
+    "subtitle": "Estados Unidos",
+    "description": "El escritor James Hannaham gana el Premio John Dos Passos y Yo La Tengo anuncia su nueva gira por Norteamérica para 2027.",
+    "pubDate": "2026-12-23T17:27:00.515Z",
+    "fileName": "episodio-2026-W52-estados-unidos.mp3",
+    "cardFileName": "podcast-estados-unidos.jpg",
+    "bytes": 2759827,
+    "durationSec": 172.432517,
+    "countries": [
+      "estados-unidos"
+    ],
+    "headlines": [
+      "Música — Giras y regresos en el circuito independiente",
+      "Literatura — El galardón John Dos Passos para James Hannaham",
+      "Cine y Teatro — Del escenario de Broadway a la pantalla grande"
+    ]
+  },
+  {
     "id": "jackpot-2026-W52-brasil",
     "key": "brasil",
     "week": "2026-W52",
@@ -272,27 +293,6 @@
       "Música — Las sesiones directas de Makaya McCraven",
       "Cine y Series — Damon Albarn compone para Luca Guadagnino",
       "Debates artísticos — Tensión ética en Pioneer Works"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W49-argentina",
-    "key": "argentina",
-    "week": "2026-W49",
-    "title": "Jackpot Cultural · Argentina (2026-W49)",
-    "subtitle": "Argentina",
-    "description": "El Primavera Sound despliega su artillería en el Club Ciudad mientras el medio siglo de música de Alejandro Terán cobra nueva vida.",
-    "pubDate": "2026-12-07T23:57:16.706Z",
-    "fileName": "episodio-2026-W49-argentina.mp3",
-    "cardFileName": "podcast-argentina.jpg",
-    "bytes": 2730152,
-    "durationSec": 170.574558,
-    "countries": [
-      "argentina"
-    ],
-    "headlines": [
-      "Música — Cincuenta años de pulso instrumental",
-      "Cine — Series y tensiones en el streaming",
-      "Libros — Contra la literatura blanda"
     ]
   }
 ]
