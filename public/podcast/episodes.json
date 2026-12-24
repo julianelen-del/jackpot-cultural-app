@@ -1,5 +1,25 @@
 [
   {
+    "id": "jackpot-2026-W52-francia",
+    "key": "francia",
+    "week": "2026-W52",
+    "title": "Jackpot Cultural · Francia (2026-W52)",
+    "subtitle": "Francia",
+    "description": "El cine coral de Christophe Honoré y las discusiones sobre la crítica cultural en Francia marcan una semana intensa.",
+    "pubDate": "2026-12-24T17:21:26.051Z",
+    "fileName": "episodio-2026-W52-francia.mp3",
+    "cardFileName": "podcast-francia.jpg",
+    "bytes": 2483138,
+    "durationSec": 155.138005,
+    "countries": [
+      "francia"
+    ],
+    "headlines": [
+      "Cine — La mirada íntima de Christophe Honoré",
+      "Música — La persistencia electrónica de Chloé"
+    ]
+  },
+  {
     "id": "jackpot-2026-W52-estados-unidos",
     "key": "estados-unidos",
     "week": "2026-W52",
@@ -272,27 +292,6 @@
       "Música y Festivales — Despedida definitiva del TRNSMT Festival en Glasgow",
       "Exhibiciones — Talleres de artistas en Leighton House con Alma-Tadema, Cézanne y Matisse",
       "Teatro y Series — Victoria Wood en musical, The Jungle Book y Michael Sheen como Enrique VIII"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W50-estados-unidos",
-    "key": "estados-unidos",
-    "week": "2026-W50",
-    "title": "Jackpot Cultural · Estados Unidos (2026-W50)",
-    "subtitle": "Estados Unidos",
-    "description": "De la improvisación en vivo del baterista Makaya McCraven al escándalo ético en el centro cultural Pioneer Works de Brooklyn, Estados Unidos revisa sus fronteras artísticas.",
-    "pubDate": "2026-12-10T01:03:12.664Z",
-    "fileName": "episodio-2026-W50-estados-unidos.mp3",
-    "cardFileName": "podcast-estados-unidos.jpg",
-    "bytes": 2843001,
-    "durationSec": 177.624263,
-    "countries": [
-      "estados-unidos"
-    ],
-    "headlines": [
-      "Música — Las sesiones directas de Makaya McCraven",
-      "Cine y Series — Damon Albarn compone para Luca Guadagnino",
-      "Debates artísticos — Tensión ética en Pioneer Works"
     ]
   }
 ]
