@@ -56,7 +56,14 @@
       "instagramMediaId": "17984109413924909",
       "instagramMode": "carousel",
       "threadsPostId": "18483061162136538"
+    },
+    "india": {
+      "publishedAt": "2026-12-25T00:58:50.419Z",
+      "facebookPostId": "1398558576677562_122122411683544924",
+      "instagramMediaId": "18098917835185606",
+      "instagramMode": "carousel",
+      "threadsPostId": "17965955586257352"
     }
   },
-  "countryPostsSinceRadio": 9
+  "countryPostsSinceRadio": 10
 }
