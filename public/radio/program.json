@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:22:28.253Z",
+  "generatedAt": "2026-12-25T17:26:01.341Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,242 @@
     }
   ],
   "blocks": [
+    {
+      "key": "reino-unido",
+      "label": "Reino Unido",
+      "flag": "🇬🇧",
+      "week": "2026-W52",
+      "isWorldRoundup": false,
+      "countries": [
+        "reino-unido"
+      ],
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/BFI_Southbank.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "Sede del BFI en Londres, institución dedicada a la preservación del archivo audiovisual del Reino Unido.",
+      "episode": {
+        "id": "jackpot-2026-W52-reino-unido",
+        "key": "reino-unido",
+        "week": "2026-W52",
+        "title": "Jackpot Cultural · Reino Unido (2026-W52)",
+        "subtitle": "Reino Unido",
+        "description": "El archivo del BFI recupera el patrimonio televisivo británico mientras la escena musical celebra el legado de George Michael y explora la vanguardia sonora de Qasu.",
+        "pubDate": "2026-12-25T17:20:23.543Z",
+        "fileName": "episodio-2026-W52-reino-unido.mp3",
+        "cardFileName": "podcast-reino-unido.jpg",
+        "bytes": 3214149,
+        "durationSec": 200.809819,
+        "countries": [
+          "reino-unido"
+        ],
+        "headlines": [
+          "Música — El legado de Wham! y la vanguardia de Qasu",
+          "Cine y Televisión — Restauración del archivo TV-am y el regreso de Rhys Ifans",
+          "Libros — Catherine Bruton aspira al Children's Booker Prize"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-reino-unido",
+        "label": "Presentación · Música de Reino Unido",
+        "audioUrl": "/audio/sep-musica-reino-unido.mp3"
+      },
+      "episodeTrack": {
+        "id": "rec-reino-unido-2026-W52-2",
+        "videoId": "GJvGf_ifiKw",
+        "artist": "Wham",
+        "title": "Last Christmas",
+        "youtubeTitle": "Last Christmas",
+        "channelName": "Wham! - Topic",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W52 · En la edición: Wham"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-reino-unido-2026-W51-0",
+          "videoId": "WyWoX61_pB4",
+          "artist": "Mother Mary",
+          "title": "Mary Goes to Jesus",
+          "youtubeTitle": "Mary Goes to Jesus",
+          "channelName": "Ron Allen  - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Mother Mary"
+        },
+        {
+          "id": "cat-reino-unido-0",
+          "videoId": "Kx3EqNYQklg",
+          "artist": "Joy Division",
+          "title": "Transmission",
+          "youtubeTitle": "Transmission (2010 Remaster)",
+          "channelName": "Joy Division - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-1",
+          "videoId": "HZFdP5cEz74",
+          "artist": "The Smiths",
+          "title": "There Is a Light That Never Goes Out",
+          "youtubeTitle": "There Is a Light That Never Goes Out (Take 1)",
+          "channelName": "The Smiths - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-2",
+          "videoId": "dtVkYMFueWs",
+          "artist": "Fairport Convention",
+          "title": "Matty Groves",
+          "youtubeTitle": "Matty Groves",
+          "channelName": "Fairport Convention - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-3",
+          "videoId": "JbTjd1DeRR0",
+          "artist": "Shirley Collins",
+          "title": "Sweet England",
+          "youtubeTitle": "Sweet England",
+          "channelName": "Shirley Collins - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-4",
+          "videoId": "hxfGQ2AJHGk",
+          "artist": "Little Simz",
+          "title": "Introvert",
+          "youtubeTitle": "Little Simz - Introvert (Official Video)",
+          "channelName": "Little Simz",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-5",
+          "videoId": "Jqy6WPSfZSA",
+          "artist": "Black Country, New Road",
+          "title": "Chaos Space Marine",
+          "youtubeTitle": "Black Country, New Road - 'Chaos Space Marine' (Official Audio)",
+          "channelName": "Black Country, New Road",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-6",
+          "videoId": "wgNJYKa_dpQ",
+          "artist": "Squid",
+          "title": "Narrator",
+          "youtubeTitle": "Squid - Narrator | Glastonbury 2022",
+          "channelName": "BBC Music",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-7",
+          "videoId": "6PuqlOTyJt0",
+          "artist": "Dry Cleaning",
+          "title": "Scratchcard Lanyard",
+          "youtubeTitle": "Dry Cleaning - Scratchcard Lanyard (Official Video)",
+          "channelName": "Dry Cleaning",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-8",
+          "videoId": "ioGlU73zXMk",
+          "artist": "Overmono",
+          "title": "Good Lies",
+          "youtubeTitle": "Good Lies",
+          "channelName": "Overmono - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-9",
+          "videoId": "XZCdl6ax1Aw",
+          "artist": "Ezra Collective",
+          "title": "Victory Dance",
+          "youtubeTitle": "Victory Dance",
+          "channelName": "Ezra Collective - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-10",
+          "videoId": "3tIUdiDrxU4",
+          "artist": "Yard Act",
+          "title": "The Overload",
+          "youtubeTitle": "The Overload",
+          "channelName": "Yard Act - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-reino-unido-11",
+          "videoId": "a-P2CrYrjXU",
+          "artist": "Sampha",
+          "title": "Spirit 2.0",
+          "youtubeTitle": "Sampha - Spirit 2.0 (Lyrics) - Full Audio, 4k Video",
+          "channelName": "Helfmadian",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "francia",
       "label": "Francia",
@@ -87,34 +323,6 @@
           "role": "modern",
           "embedV3Verified": true,
           "episodeContext": "2026-W51 · En la edición: Lucas Benedetti"
-        },
-        {
-          "id": "rec-francia-2026-W50-0",
-          "videoId": "GOkkOtnjM4U",
-          "artist": "Romance Promis ce soir",
-          "title": "Encore un soir (Radio Edit)",
-          "youtubeTitle": "Encore un soir (Radio Edit)",
-          "channelName": "Céline Dion - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Romance Promis ce soir"
-        },
-        {
-          "id": "rec-francia-2026-W50-1",
-          "videoId": "cQnbV8BhHig",
-          "artist": "Romance",
-          "title": "Romance in France",
-          "youtubeTitle": "Romance in France",
-          "channelName": "Stardiva - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Romance"
         },
         {
           "id": "rec-francia-2026-W50-2",
@@ -1982,228 +2190,6 @@
           "countrySlug": "alemania",
           "countryName": "Alemania",
           "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "reino-unido",
-      "label": "Reino Unido",
-      "flag": "🇬🇧",
-      "week": "2026-W51",
-      "isWorldRoundup": false,
-      "countries": [
-        "reino-unido"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Royal_Festival_Hall_%281951%29%2C_London_-_geograph.org.uk_-_1752283.jpg/1280px-Royal_Festival_Hall_%281951%29%2C_London_-_geograph.org.uk_-_1752283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Royal Festival Hall de Londres, centro neurálgico de la programación musical y escénica británica.",
-      "episode": {
-        "id": "jackpot-2026-W51-reino-unido",
-        "key": "reino-unido",
-        "week": "2026-W51",
-        "title": "Jackpot Cultural · Reino Unido (2026-W51)",
-        "subtitle": "Reino Unido",
-        "description": "Nik Cohn reúne seis décadas de crónica musical en 'Corner Boy', Sir Ian McKellen reinventa 'Lear' en Londres y el pop británico explora giros experimentales en el cine.",
-        "pubDate": "2026-12-18T16:21:09.462Z",
-        "fileName": "episodio-2026-W51-reino-unido.mp3",
-        "cardFileName": "podcast-reino-unido.jpg",
-        "bytes": 2576343,
-        "durationSec": 160.958889,
-        "countries": [
-          "reino-unido"
-        ],
-        "headlines": [
-          "Libros y Crónica — Seis décadas de periodismo pop con Nik Cohn",
-          "Teatro y Escena — Ian McKellen reescribe la vejez en 'Lear'",
-          "Música y Bandas Sonoras — El pop británico explora la disonancia en el cine"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-reino-unido",
-        "label": "Presentación · Música de Reino Unido",
-        "audioUrl": "/audio/sep-musica-reino-unido.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-reino-unido-2026-W51-0",
-        "videoId": "WyWoX61_pB4",
-        "artist": "Mother Mary",
-        "title": "Mary Goes to Jesus",
-        "youtubeTitle": "Mary Goes to Jesus",
-        "channelName": "Ron Allen  - Topic",
-        "countrySlug": "reino-unido",
-        "countryName": "Reino Unido",
-        "countryFlag": "🇬🇧",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W51 · En la edición: Mother Mary"
-      },
-      "countryTracks": [
-        {
-          "id": "cat-reino-unido-0",
-          "videoId": "Kx3EqNYQklg",
-          "artist": "Joy Division",
-          "title": "Transmission",
-          "youtubeTitle": "Transmission (2010 Remaster)",
-          "channelName": "Joy Division - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-1",
-          "videoId": "HZFdP5cEz74",
-          "artist": "The Smiths",
-          "title": "There Is a Light That Never Goes Out",
-          "youtubeTitle": "There Is a Light That Never Goes Out (Take 1)",
-          "channelName": "The Smiths - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-2",
-          "videoId": "dtVkYMFueWs",
-          "artist": "Fairport Convention",
-          "title": "Matty Groves",
-          "youtubeTitle": "Matty Groves",
-          "channelName": "Fairport Convention - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-3",
-          "videoId": "JbTjd1DeRR0",
-          "artist": "Shirley Collins",
-          "title": "Sweet England",
-          "youtubeTitle": "Sweet England",
-          "channelName": "Shirley Collins - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-4",
-          "videoId": "hxfGQ2AJHGk",
-          "artist": "Little Simz",
-          "title": "Introvert",
-          "youtubeTitle": "Little Simz - Introvert (Official Video)",
-          "channelName": "Little Simz",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-5",
-          "videoId": "Jqy6WPSfZSA",
-          "artist": "Black Country, New Road",
-          "title": "Chaos Space Marine",
-          "youtubeTitle": "Black Country, New Road - 'Chaos Space Marine' (Official Audio)",
-          "channelName": "Black Country, New Road",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-6",
-          "videoId": "wgNJYKa_dpQ",
-          "artist": "Squid",
-          "title": "Narrator",
-          "youtubeTitle": "Squid - Narrator | Glastonbury 2022",
-          "channelName": "BBC Music",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-7",
-          "videoId": "6PuqlOTyJt0",
-          "artist": "Dry Cleaning",
-          "title": "Scratchcard Lanyard",
-          "youtubeTitle": "Dry Cleaning - Scratchcard Lanyard (Official Video)",
-          "channelName": "Dry Cleaning",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-8",
-          "videoId": "ioGlU73zXMk",
-          "artist": "Overmono",
-          "title": "Good Lies",
-          "youtubeTitle": "Good Lies",
-          "channelName": "Overmono - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-9",
-          "videoId": "XZCdl6ax1Aw",
-          "artist": "Ezra Collective",
-          "title": "Victory Dance",
-          "youtubeTitle": "Victory Dance",
-          "channelName": "Ezra Collective - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-10",
-          "videoId": "3tIUdiDrxU4",
-          "artist": "Yard Act",
-          "title": "The Overload",
-          "youtubeTitle": "The Overload",
-          "channelName": "Yard Act - Topic",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-11",
-          "videoId": "a-P2CrYrjXU",
-          "artist": "Sampha",
-          "title": "Spirit 2.0",
-          "youtubeTitle": "Sampha - Spirit 2.0 (Lyrics) - Full Audio, 4k Video",
-          "channelName": "Helfmadian",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -5404,6 +5390,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W52-reino-unido",
+      "key": "reino-unido",
+      "week": "2026-W52",
+      "title": "Jackpot Cultural · Reino Unido (2026-W52)",
+      "subtitle": "Reino Unido",
+      "description": "El archivo del BFI recupera el patrimonio televisivo británico mientras la escena musical celebra el legado de George Michael y explora la vanguardia sonora de Qasu.",
+      "pubDate": "2026-12-25T17:20:23.543Z",
+      "fileName": "episodio-2026-W52-reino-unido.mp3",
+      "cardFileName": "podcast-reino-unido.jpg",
+      "bytes": 3214149,
+      "durationSec": 200.809819,
+      "countries": [
+        "reino-unido"
+      ],
+      "headlines": [
+        "Música — El legado de Wham! y la vanguardia de Qasu",
+        "Cine y Televisión — Restauración del archivo TV-am y el regreso de Rhys Ifans",
+        "Libros — Catherine Bruton aspira al Children's Booker Prize"
+      ]
+    },
+    {
       "id": "jackpot-2026-W52-francia",
       "key": "francia",
       "week": "2026-W52",
@@ -5675,27 +5682,6 @@
       "headlines": [
         "Música — El regreso sombrío de Die Heiterkeit",
         "Cine y Series — Bjarne Mädel y la comedia seca de Prange 2"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W50-reino-unido",
-      "key": "reino-unido",
-      "week": "2026-W50",
-      "title": "Jackpot Cultural · Reino Unido (2026-W50)",
-      "subtitle": "Reino Unido",
-      "description": "El adiós definitivo del festival TRNSMT en Glasgow, la muestra Magic and Mess en Londres y el musical Fourteen Again marcan la semana cultural británica.",
-      "pubDate": "2026-12-11T03:37:46.664Z",
-      "fileName": "episodio-2026-W50-reino-unido.mp3",
-      "cardFileName": "podcast-reino-unido.jpg",
-      "bytes": 3502958,
-      "durationSec": 218.867098,
-      "countries": [
-        "reino-unido"
-      ],
-      "headlines": [
-        "Música y Festivales — Despedida definitiva del TRNSMT Festival en Glasgow",
-        "Exhibiciones — Talleres de artistas en Leighton House con Alma-Tadema, Cézanne y Matisse",
-        "Teatro y Series — Victoria Wood en musical, The Jungle Book y Michael Sheen como Enrique VIII"
       ]
     }
   ],
@@ -10417,6 +10403,20 @@
     "uruguay": [],
     "reino-unido": [
       {
+        "id": "rec-reino-unido-2026-W52-2",
+        "videoId": "GJvGf_ifiKw",
+        "artist": "Wham",
+        "title": "Last Christmas",
+        "youtubeTitle": "Last Christmas",
+        "channelName": "Wham! - Topic",
+        "countrySlug": "reino-unido",
+        "countryName": "Reino Unido",
+        "countryFlag": "🇬🇧",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W52 · En la edición: Wham"
+      },
+      {
         "id": "rec-reino-unido-2026-W51-0",
         "videoId": "WyWoX61_pB4",
         "artist": "Mother Mary",
@@ -10490,34 +10490,6 @@
         "role": "modern",
         "embedV3Verified": true,
         "episodeContext": "2026-W51 · En la edición: Lucas Benedetti"
-      },
-      {
-        "id": "rec-francia-2026-W50-0",
-        "videoId": "GOkkOtnjM4U",
-        "artist": "Romance Promis ce soir",
-        "title": "Encore un soir (Radio Edit)",
-        "youtubeTitle": "Encore un soir (Radio Edit)",
-        "channelName": "Céline Dion - Topic",
-        "countrySlug": "francia",
-        "countryName": "Francia",
-        "countryFlag": "🇫🇷",
-        "role": "modern",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Romance Promis ce soir"
-      },
-      {
-        "id": "rec-francia-2026-W50-1",
-        "videoId": "cQnbV8BhHig",
-        "artist": "Romance",
-        "title": "Romance in France",
-        "youtubeTitle": "Romance in France",
-        "channelName": "Stardiva - Topic",
-        "countrySlug": "francia",
-        "countryName": "Francia",
-        "countryFlag": "🇫🇷",
-        "role": "modern",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W50 · En la edición: Romance"
       },
       {
         "id": "rec-francia-2026-W50-2",
