@@ -70,7 +70,14 @@
       "instagramMediaId": "18429615247156011",
       "instagramMode": "carousel",
       "threadsPostId": "17987312546914065"
+    },
+    "mexico": {
+      "publishedAt": "2026-12-26T00:46:07.718Z",
+      "facebookPostId": "1398558576677562_122122663479544924",
+      "instagramMediaId": "18139263265670538",
+      "instagramMode": "carousel",
+      "threadsPostId": "17877995736641820"
     }
   },
-  "countryPostsSinceRadio": 1
+  "countryPostsSinceRadio": 2
 }
