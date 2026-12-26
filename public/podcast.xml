@@ -16,6 +16,15 @@
     <itunes:category text="Arts" />
     <itunes:image href="https://jackpot-cultural-app.vercel.app/podcast-cover.png" />
     <item>
+      <title>Jackpot Cultural · Alemania (2026-W52)</title>
+      <description>El director Dani Levy presenta su nuevo filme Kochschule Schwarz mientras la escena musical alemana debate sobre memorias y remixes urgentes.</description>
+      <pubDate>Sat, 26 Dec 2026 18:09:35 GMT</pubDate>
+      <guid isPermaLink="false">jackpot-2026-W52-alemania</guid>
+      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W52-alemania.mp3" length="2571745" type="audio/mpeg" />
+      <itunes:duration>02:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jackpot Cultural · Reino Unido (2026-W52)</title>
       <description>El archivo del BFI recupera el patrimonio televisivo británico mientras la escena musical celebra el legado de George Michael y explora la vanguardia sonora de Qasu.</description>
       <pubDate>Fri, 25 Dec 2026 17:20:23 GMT</pubDate>
@@ -130,15 +139,6 @@
       <guid isPermaLink="false">jackpot-2026-W50-resto-del-mundo</guid>
       <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W50-resto-del-mundo.mp3" length="6905564" type="audio/mpeg" />
       <itunes:duration>07:12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jackpot Cultural · Alemania (2026-W50)</title>
-      <description>Die Heiterkeit anticipa su próximo álbum doble, Blumfeld revive en el debate crítico y Bjarne Mädel estrena la comedia Prange 2 en los cines alemanes.</description>
-      <pubDate>Sat, 12 Dec 2026 03:34:35 GMT</pubDate>
-      <guid isPermaLink="false">jackpot-2026-W50-alemania</guid>
-      <enclosure url="https://jackpot-cultural-app.vercel.app/podcast/episodio-2026-W50-alemania.mp3" length="2814162" type="audio/mpeg" />
-      <itunes:duration>02:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

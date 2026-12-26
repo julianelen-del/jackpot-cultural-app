@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:26:01.341Z",
+  "generatedAt": "2026-12-26T18:10:30.665Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,297 @@
     }
   ],
   "blocks": [
+    {
+      "key": "alemania",
+      "label": "Alemania",
+      "flag": "🇩🇪",
+      "week": "2026-W52",
+      "isWorldRoundup": false,
+      "countries": [
+        "alemania"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "La Puerta de Brandeburgo en Berlín, epicentro del pulso cultural alemán.",
+      "episode": {
+        "id": "jackpot-2026-W52-alemania",
+        "key": "alemania",
+        "week": "2026-W52",
+        "title": "Jackpot Cultural · Alemania (2026-W52)",
+        "subtitle": "Alemania",
+        "description": "El director Dani Levy presenta su nuevo filme Kochschule Schwarz mientras la escena musical alemana debate sobre memorias y remixes urgentes.",
+        "pubDate": "2026-12-26T18:09:35.350Z",
+        "fileName": "episodio-2026-W52-alemania.mp3",
+        "cardFileName": "podcast-alemania.jpg",
+        "bytes": 2571745,
+        "durationSec": 160.674399,
+        "countries": [
+          "alemania"
+        ],
+        "headlines": [
+          "Cine — La cocina como territorio de tensiones",
+          "Música — Crónicas urbanas y memoria colectiva"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-alemania",
+        "label": "Presentación · Música de Alemania",
+        "audioUrl": "/audio/sep-musica-alemania.mp3"
+      },
+      "episodeTrack": {
+        "id": "ep-alemania-2026-W52-0",
+        "videoId": "SuhtLmBMMJA",
+        "artist": "Apsilon",
+        "title": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
+        "youtubeTitle": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
+        "channelName": "Apsilon",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W52 · Videoclip oficial de Apsilon para su tema Sommermärchen, una de las piezas clave del rap político alemán actual."
+      },
+      "countryTracks": [
+        {
+          "id": "rec-alemania-2026-W52-0",
+          "videoId": "aOKLXhVYuzs",
+          "artist": "verifiziert",
+          "title": "ich hab genauso angst wie du",
+          "youtubeTitle": "ich hab genauso angst wie du",
+          "channelName": "verifiziert - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · En la edición: verifiziert"
+        },
+        {
+          "id": "rec-alemania-2026-W52-2",
+          "videoId": "Q19M6zB9QuU",
+          "artist": "Apsilon",
+          "title": "Kopf im Nacken",
+          "youtubeTitle": "Kopf im Nacken",
+          "channelName": "Apsilon - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · En la edición: Apsilon"
+        },
+        {
+          "id": "rec-alemania-2026-W51-2",
+          "videoId": "-fWw7FE9tTo",
+          "artist": "Iggy Pop",
+          "title": "Iggy Pop - The Passenger (Official Video)",
+          "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
+          "channelName": "Iggy Pop Official",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Iggy Pop"
+        },
+        {
+          "id": "rec-alemania-2026-W51-3",
+          "videoId": "RcmzBB_K4bs",
+          "artist": "Oklou",
+          "title": "entertnmt - A COLORS ENCORE",
+          "youtubeTitle": "entertnmt - A COLORS ENCORE",
+          "channelName": "Oklou - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Oklou"
+        },
+        {
+          "id": "rec-alemania-2026-W50-0",
+          "videoId": "bjgXwIWM3vQ",
+          "artist": "Blumfeld Testament der Angst",
+          "title": "Testament der Angst",
+          "youtubeTitle": "Testament der Angst",
+          "channelName": "Blumfeld - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
+        },
+        {
+          "id": "cat-alemania-0",
+          "videoId": "qCFIRjycV5Q",
+          "artist": "Kraftwerk",
+          "title": "The Model",
+          "youtubeTitle": "Das Model",
+          "channelName": "Kraftwerk - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-1",
+          "videoId": "bVlvFP_6bI4",
+          "artist": "Can",
+          "title": "Vitamin C",
+          "youtubeTitle": "Vitamin C",
+          "channelName": "Can - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-2",
+          "videoId": "z_K_w1Yb5Yk",
+          "artist": "Hildegard Knef",
+          "title": "Für mich soll's rote Rosen regnen",
+          "youtubeTitle": "Hildegard Knef - Für mich, soll's rote Rosen regnen",
+          "channelName": "nikmar",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-3",
+          "videoId": "tx8nEd2OSsE",
+          "artist": "LaBrassBanda",
+          "title": "Autobahn",
+          "youtubeTitle": "Autobahn",
+          "channelName": "LaBrassBanda - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-4",
+          "videoId": "3NPxqXMZq7o",
+          "artist": "Moderat",
+          "title": "Bad Kingdom",
+          "youtubeTitle": "Moderat - Bad Kingdom",
+          "channelName": "Monkeytown Records",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-5",
+          "videoId": "dIwwjy4slI8",
+          "artist": "Nils Frahm",
+          "title": "Says",
+          "youtubeTitle": "Nils Frahm - Says (Official Music Video)",
+          "channelName": "Erased Tapes",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-6",
+          "videoId": "qvRmNBD0tEs",
+          "artist": "Isolation Berlin",
+          "title": "Alles grau",
+          "youtubeTitle": "Isolation Berlin - Alles Grau",
+          "channelName": "Isolation Berlin",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-7",
+          "videoId": "lvJAwGi0pI0",
+          "artist": "Von Wegen Lisbeth",
+          "title": "Wenn du tanzt",
+          "youtubeTitle": "Wenn du tanzt",
+          "channelName": "Von Wegen Lisbeth - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-8",
+          "videoId": "dyyORoZHc3w",
+          "artist": "Die Nerven",
+          "title": "Europa",
+          "youtubeTitle": "EUROPA",
+          "channelName": "Die Nerven - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-9",
+          "videoId": "heaBzFjcL3c",
+          "artist": "Edwin Rosen",
+          "title": "leichter//kälter",
+          "youtubeTitle": "leichter//kälter",
+          "channelName": "Edwin Rosen - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-10",
+          "videoId": "8dej21Z8bmU",
+          "artist": "OG Keemo",
+          "title": "Geist",
+          "youtubeTitle": "Geist",
+          "channelName": "OG Keemo - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-alemania-11",
+          "videoId": "9CqUw6WRXjk",
+          "artist": "Paula Hartmann",
+          "title": "Kugeln im Lauf",
+          "youtubeTitle": "Kugeln im Lauf",
+          "channelName": "Paula Hartmann - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "reino-unido",
       "label": "Reino Unido",
@@ -1926,270 +2217,6 @@
           "countrySlug": "islandia",
           "countryName": "Islandia",
           "countryFlag": "🇮🇸",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
-    },
-    {
-      "key": "alemania",
-      "label": "Alemania",
-      "flag": "🇩🇪",
-      "week": "2026-W51",
-      "isWorldRoundup": false,
-      "countries": [
-        "alemania"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Sede del canal público 3sat en Mainz, emisor de la tradicional maratón televisiva de fin de año en Alemania.",
-      "episode": {
-        "id": "jackpot-2026-W51-alemania",
-        "key": "alemania",
-        "week": "2026-W51",
-        "title": "Jackpot Cultural · Alemania (2026-W51)",
-        "subtitle": "Alemania",
-        "description": "La televisión pública alemana alista la maratón de conciertos Pop Around the Clock y la emisora NDR abre el debate editorial sobre el valor de los libros en el podcast eat.READ.sleep.",
-        "pubDate": "2026-12-19T17:41:49.435Z",
-        "fileName": "episodio-2026-W51-alemania.mp3",
-        "cardFileName": "podcast-alemania.jpg",
-        "bytes": 3083327,
-        "durationSec": 192.649977,
-        "countries": [
-          "alemania"
-        ],
-        "headlines": [
-          "Música — Sonoridades cinemáticas e himnos de estadio",
-          "Cine y Series — Documentales de culto en la pantalla pública",
-          "Podcasts — El precio real de la página impresa"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-alemania",
-        "label": "Presentación · Música de Alemania",
-        "audioUrl": "/audio/sep-musica-alemania.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-alemania-2026-W51-2",
-        "videoId": "-fWw7FE9tTo",
-        "artist": "Iggy Pop",
-        "title": "Iggy Pop - The Passenger (Official Video)",
-        "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
-        "channelName": "Iggy Pop Official",
-        "countrySlug": "alemania",
-        "countryName": "Alemania",
-        "countryFlag": "🇩🇪",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W51 · En la edición: Iggy Pop"
-      },
-      "countryTracks": [
-        {
-          "id": "rec-alemania-2026-W51-3",
-          "videoId": "RcmzBB_K4bs",
-          "artist": "Oklou",
-          "title": "entertnmt - A COLORS ENCORE",
-          "youtubeTitle": "entertnmt - A COLORS ENCORE",
-          "channelName": "Oklou - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W51 · En la edición: Oklou"
-        },
-        {
-          "id": "rec-alemania-2026-W50-0",
-          "videoId": "bjgXwIWM3vQ",
-          "artist": "Blumfeld Testament der Angst",
-          "title": "Testament der Angst",
-          "youtubeTitle": "Testament der Angst",
-          "channelName": "Blumfeld - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
-        },
-        {
-          "id": "ep-alemania-2026-W49-0",
-          "videoId": "mtb3NAlKwQk",
-          "artist": "REDDOFFICIALVEVO",
-          "title": "REDD. - sugar high (official video)",
-          "youtubeTitle": "REDD. - sugar high (official video)",
-          "channelName": "REDDOFFICIALVEVO",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W49 · Videoclip de \"sugar high\" de REDD., ideado junto a Cole Surrey, que abre con una muñeca Barbie para abordar la disforia de género."
-        },
-        {
-          "id": "cat-alemania-0",
-          "videoId": "qCFIRjycV5Q",
-          "artist": "Kraftwerk",
-          "title": "The Model",
-          "youtubeTitle": "Das Model",
-          "channelName": "Kraftwerk - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-1",
-          "videoId": "bVlvFP_6bI4",
-          "artist": "Can",
-          "title": "Vitamin C",
-          "youtubeTitle": "Vitamin C",
-          "channelName": "Can - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-2",
-          "videoId": "z_K_w1Yb5Yk",
-          "artist": "Hildegard Knef",
-          "title": "Für mich soll's rote Rosen regnen",
-          "youtubeTitle": "Hildegard Knef - Für mich, soll's rote Rosen regnen",
-          "channelName": "nikmar",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-3",
-          "videoId": "tx8nEd2OSsE",
-          "artist": "LaBrassBanda",
-          "title": "Autobahn",
-          "youtubeTitle": "Autobahn",
-          "channelName": "LaBrassBanda - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-4",
-          "videoId": "3NPxqXMZq7o",
-          "artist": "Moderat",
-          "title": "Bad Kingdom",
-          "youtubeTitle": "Moderat - Bad Kingdom",
-          "channelName": "Monkeytown Records",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-5",
-          "videoId": "dIwwjy4slI8",
-          "artist": "Nils Frahm",
-          "title": "Says",
-          "youtubeTitle": "Nils Frahm - Says (Official Music Video)",
-          "channelName": "Erased Tapes",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-6",
-          "videoId": "qvRmNBD0tEs",
-          "artist": "Isolation Berlin",
-          "title": "Alles grau",
-          "youtubeTitle": "Isolation Berlin - Alles Grau",
-          "channelName": "Isolation Berlin",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-7",
-          "videoId": "lvJAwGi0pI0",
-          "artist": "Von Wegen Lisbeth",
-          "title": "Wenn du tanzt",
-          "youtubeTitle": "Wenn du tanzt",
-          "channelName": "Von Wegen Lisbeth - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-8",
-          "videoId": "dyyORoZHc3w",
-          "artist": "Die Nerven",
-          "title": "Europa",
-          "youtubeTitle": "EUROPA",
-          "channelName": "Die Nerven - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-9",
-          "videoId": "heaBzFjcL3c",
-          "artist": "Edwin Rosen",
-          "title": "leichter//kälter",
-          "youtubeTitle": "leichter//kälter",
-          "channelName": "Edwin Rosen - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-10",
-          "videoId": "8dej21Z8bmU",
-          "artist": "OG Keemo",
-          "title": "Geist",
-          "youtubeTitle": "Geist",
-          "channelName": "OG Keemo - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-alemania-11",
-          "videoId": "9CqUw6WRXjk",
-          "artist": "Paula Hartmann",
-          "title": "Kugeln im Lauf",
-          "youtubeTitle": "Kugeln im Lauf",
-          "channelName": "Paula Hartmann - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
           "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
@@ -5390,6 +5417,26 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W52-alemania",
+      "key": "alemania",
+      "week": "2026-W52",
+      "title": "Jackpot Cultural · Alemania (2026-W52)",
+      "subtitle": "Alemania",
+      "description": "El director Dani Levy presenta su nuevo filme Kochschule Schwarz mientras la escena musical alemana debate sobre memorias y remixes urgentes.",
+      "pubDate": "2026-12-26T18:09:35.350Z",
+      "fileName": "episodio-2026-W52-alemania.mp3",
+      "cardFileName": "podcast-alemania.jpg",
+      "bytes": 2571745,
+      "durationSec": 160.674399,
+      "countries": [
+        "alemania"
+      ],
+      "headlines": [
+        "Cine — La cocina como territorio de tensiones",
+        "Música — Crónicas urbanas y memoria colectiva"
+      ]
+    },
+    {
       "id": "jackpot-2026-W52-reino-unido",
       "key": "reino-unido",
       "week": "2026-W52",
@@ -5662,26 +5709,6 @@
         "Irlanda: El metal folclórico de The Scratch y el homenaje a Shane MacGowan",
         "España: El pop lo-fi de PRENDA",
         "Bélgica: El Dour Festival destapa sus primeros nombres para 2027"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W50-alemania",
-      "key": "alemania",
-      "week": "2026-W50",
-      "title": "Jackpot Cultural · Alemania (2026-W50)",
-      "subtitle": "Alemania",
-      "description": "Die Heiterkeit anticipa su próximo álbum doble, Blumfeld revive en el debate crítico y Bjarne Mädel estrena la comedia Prange 2 en los cines alemanes.",
-      "pubDate": "2026-12-12T03:34:35.732Z",
-      "fileName": "episodio-2026-W50-alemania.mp3",
-      "cardFileName": "podcast-alemania.jpg",
-      "bytes": 2814162,
-      "durationSec": 175.828413,
-      "countries": [
-        "alemania"
-      ],
-      "headlines": [
-        "Música — El regreso sombrío de Die Heiterkeit",
-        "Cine y Series — Bjarne Mädel y la comedia seca de Prange 2"
       ]
     }
   ],
@@ -10521,6 +10548,48 @@
       }
     ],
     "alemania": [
+      {
+        "id": "ep-alemania-2026-W52-0",
+        "videoId": "SuhtLmBMMJA",
+        "artist": "Apsilon",
+        "title": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
+        "youtubeTitle": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
+        "channelName": "Apsilon",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W52 · Videoclip oficial de Apsilon para su tema Sommermärchen, una de las piezas clave del rap político alemán actual."
+      },
+      {
+        "id": "rec-alemania-2026-W52-0",
+        "videoId": "aOKLXhVYuzs",
+        "artist": "verifiziert",
+        "title": "ich hab genauso angst wie du",
+        "youtubeTitle": "ich hab genauso angst wie du",
+        "channelName": "verifiziert - Topic",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W52 · En la edición: verifiziert"
+      },
+      {
+        "id": "rec-alemania-2026-W52-2",
+        "videoId": "Q19M6zB9QuU",
+        "artist": "Apsilon",
+        "title": "Kopf im Nacken",
+        "youtubeTitle": "Kopf im Nacken",
+        "channelName": "Apsilon - Topic",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W52 · En la edición: Apsilon"
+      },
       {
         "id": "rec-alemania-2026-W51-2",
         "videoId": "-fWw7FE9tTo",
