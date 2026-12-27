@@ -1,5 +1,28 @@
 [
   {
+    "id": "jackpot-2026-W52-resto-del-mundo",
+    "key": "resto-del-mundo",
+    "week": "2026-W52",
+    "title": "Jackpot Cultural · Resto del mundo (2026-W52)",
+    "subtitle": "Resto del mundo",
+    "description": "Lo más destacado de la semana en Canadá, Chile, Colombia.",
+    "pubDate": "2026-12-27T18:34:01.026Z",
+    "fileName": "episodio-2026-W52-resto-del-mundo.mp3",
+    "cardFileName": "podcast-resto-del-mundo.jpg",
+    "bytes": 6474230,
+    "durationSec": 404.561837,
+    "countries": [
+      "canada",
+      "chile",
+      "colombia"
+    ],
+    "headlines": [
+      "Canadá: El talento de Columbia Británica en la pantalla",
+      "Chile: AQROSS aterriza con fuerza en el Caupolicán",
+      "Colombia: Afrofuturismo y resistencia sonora en el Pacífico"
+    ]
+  },
+  {
     "id": "jackpot-2026-W52-alemania",
     "key": "alemania",
     "week": "2026-W52",
@@ -269,29 +292,6 @@
       "Música y Rock — Despedida a Vitico y doble fecha de Dillom en La Paternal",
       "Cine y Series — Nicolás Francella en Netflix y nueva mirada sobre los Andes",
       "Debates artísticos — Tomás Abraham a los 80 años y los libros elegidos del año"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W50-resto-del-mundo",
-    "key": "resto-del-mundo",
-    "week": "2026-W50",
-    "title": "Jackpot Cultural · Resto del mundo (2026-W50)",
-    "subtitle": "Resto del mundo",
-    "description": "Lo más destacado de la semana en Irlanda, España, Bélgica.",
-    "pubDate": "2026-12-13T05:18:56.082Z",
-    "fileName": "episodio-2026-W50-resto-del-mundo.mp3",
-    "cardFileName": "podcast-resto-del-mundo.jpg",
-    "bytes": 6905564,
-    "durationSec": 431.537324,
-    "countries": [
-      "irlanda",
-      "espana",
-      "belgica"
-    ],
-    "headlines": [
-      "Irlanda: El metal folclórico de The Scratch y el homenaje a Shane MacGowan",
-      "España: El pop lo-fi de PRENDA",
-      "Bélgica: El Dour Festival destapa sus primeros nombres para 2027"
     ]
   }
 ]
