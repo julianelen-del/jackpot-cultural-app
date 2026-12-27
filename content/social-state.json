@@ -91,7 +91,14 @@
       "instagramMediaId": "18140958523660686",
       "instagramMode": "carousel",
       "threadsPostId": "17987700378132283"
+    },
+    "francia": {
+      "publishedAt": "2026-12-27T00:15:29.193Z",
+      "facebookPostId": "1398558576677562_122122914819544924",
+      "instagramMediaId": "18295413379290202",
+      "instagramMode": "carousel",
+      "threadsPostId": "17961550806321270"
     }
   },
-  "countryPostsSinceRadio": 4
+  "countryPostsSinceRadio": 5
 }
