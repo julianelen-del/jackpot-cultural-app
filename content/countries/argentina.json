@@ -3,54 +3,53 @@
   "country": "Argentina",
   "continent": "América",
   "flag": "🇦🇷",
-  "updated_at": "2026-12-21T19:11:36.349Z",
-  "edition_week": "2026-W52",
-  "intro": "El cierre de año cultural en Argentina combina el pulso del rock en vivo, la trastienda de los festivales y el debate sobre pensamiento global.",
+  "updated_at": "2026-12-28T20:08:29.275Z",
+  "edition_week": "2026-W53",
+  "intro": "El balance cultural argentino de la temporada revela nuevos cruces entre narrativa, crítica audiovisual y el pulso editorial.",
   "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Palermo_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Calle porteña durante las semanas de cierre de temporada cultural en Buenos Aires.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Biblioteca_Nacional_%22Mariano_Moreno%22.jpg/1280px-Biblioteca_Nacional_%22Mariano_Moreno%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Fachada brutalista de la Biblioteca Nacional en Buenos Aires, epicentro de debates literarios e históricos.",
+    "credit": "Foto: Gaboto2018 · CC BY-SA 4.0"
   },
-  "cultural_pulse": "El circuito de conciertos en vivo despide diciembre con una agenda intensa que cruza la historia del punk y el rock pesado nacional. Bandas como 2 Minutos y A.N.I.M.A.L protagonizan las fechas clave en locales y centros culturales del conurbano y la capital, mientras festivales emblemáticos como el **Rock** en **Baradero** y la [Fiesta Nacional](https://es.wikipedia.org/wiki/D%C3%ADa_nacional) del Chivo ultiman sus grillas para el verano siguiente, consolidando espacios de convocatoria masiva para el género.\n\nEl debate intelectual y editorial mantiene su vigor con encuentros como el organizado en el Malba sobre el pensamiento latinoamericano, donde pensadores como [Renato Ortiz](https://es.wikipedia.org/wiki/Julio_Renato) analizaron las tensiones entre globalización y fronteras locales, en sintonía con un mercado de libros que se prepara para sus publicaciones más esperadas del próximo período literario.",
+  "cultural_pulse": "El panorama cultural de la temporada deja en evidencia cómo la ficción y la no ficción dialogan con las urgencias del presente. En el terreno literario, el autor [Miguel Vitagliano](https://es.wikipedia.org/wiki/Miguel_Vitagliano) despliega en su novela *El juego de la fuga* una arquitectura narrativa que cruza la capital argentina con el sur de Italia y el archipiélago **Juan Fernández**, poniendo en escena la soledad contemporánea y los vínculos mediados por pantallas y realidades paralelas. La producción ensayística y los balances editoriales publicados por elDiarioAR.com reafirman la vitalidad de una escena local que insiste en interrogar la memoria y los pliegues de la identidad sin concesiones formales ni bajadas de línea simplistas.\n\nEl sector audiovisual transita un período de repliegue en las salas comerciales que contrasta con la persistencia de muestras independientes y ciclos al aire libre. Mientras los análisis sobre el [cine argentino](https://es.wikipedia.org/wiki/Cine_de_Argentina) debaten las dificultades de convocatoria y la concentración geográfica de los consumos culturales según el código postal, diversos festivales y talleres universitarios sostienen el valor de la producción autonómica. La selección de cortometrajes del **Taller de Cine de la Universidad Nacional** del Litoral en certámenes internacionales demuestra que la mirada de los nuevos realizadores mantiene una agudeza intacta frente a las restricciones económicas y estructurales.",
   "topics": [
     {
-      "category": "Música y Rock",
-      "title": "El rock pesado y el punk despiden el año",
-      "summary": "Las presentaciones en vivo de A.N.I.M.A.L en Groove y 2 Minutos en Flores marcan el pulso de la agenda rockera en el cierre de diciembre."
+      "category": "Libros",
+      "title": "Ficciones de la deriva y cartografías íntimas",
+      "summary": "La novela de **Miguel Vitagliano** articulada en tres escenarios geográficos distantes indaga en la imposibilidad de la comunicación y en la exposición pública a través de dispositivos tecnológicos."
     },
     {
-      "category": "Cultura y Pensamiento",
-      "title": "Debates sobre globalización y fronteras",
-      "summary": "El Malba albergó encuentros dedicados al pensamiento latinoamericano y a cómo las dinámicas globales redefinen las desigualdades locales."
+      "category": "Cine y Series",
+      "title": "Cuestionamientos a la taquilla y persistencia federal",
+      "summary": "El debate sobre el alcance del **cine local** durante el último período pone el foco en la necesidad de descentralizar la infraestructura cultural más allá de los circuitos tradicionales del área metropolitana."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "A.N.I.M.A.L en vivo",
-    "creator": "A.N.I.M.A.L",
-    "context": "Una oportunidad para repasar la vigencia del metal pesado sudamericano en los escenarios porteños.",
-    "url": "https://www.pagina12.com.ar/2026/12/21/animal-en-groove-la-piba-berreta-en-galpon-b-2-minutos-en-flores-y-todos-los-shows-navidenos/"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Riff_banda_1980s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "A.N.I.M.A.L en directo durante sus presentaciones en la escena rockera argentina.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
+    "type": "Libro",
+    "title": "El juego de la fuga",
+    "creator": "Miguel Vitagliano",
+    "context": "Una exploración aguda sobre los lazos familiares, el voyeurismo contemporáneo y el aislamiento en clave narrativa.",
+    "url": "https://www.clarin.com/revista-n/ficcion-verdad-historia-miguel-vitagliano_0_rdbTqfKmwg.html"
   },
   "sources": [
     {
-      "name": "No | Página|12",
-      "url": "https://www.pagina12.com.ar/2026/12/21/animal-en-groove-la-piba-berreta-en-galpon-b-2-minutos-en-flores-y-todos-los-shows-navidenos/",
+      "name": "Clarin.com - Revista Ñ",
+      "url": "https://www.clarin.com/revista-n/ficcion-verdad-historia-miguel-vitagliano_0_rdbTqfKmwg.html",
       "paywalled": false
     },
     {
-      "name": "Clarin.com - Home - Revista Ñ",
-      "url": "https://www.clarin.com/revista-n/renato-ortiz-globalizacion-borro-fronteras-creo-nuevas-desigualdades_0_AKw3jAwmV6.html",
+      "name": "Universidad Nacional del Litoral",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbE81LWw0cUxWWkxIWWRQdlJqS2pWbEYzanBwQ0ZNbjM4VFBPaFNKZkNJNWdhZ1ZjWWdEWjVNaTZoSEVlNWRQM3NZWWkycFhTRWN6M01wMm1Ta2ZpaU5kdnNpYzRYTThUbExNNklCTDRRWWxXZEt1R2w3VVdhQnNWUW9XaTFoU3hCZVk2OFFwM2pleURBOU5oaWV4X21GNzQzWEdTR1ln?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUFWTkFGRUZRV0tMZjdNZjJWbnZSM25MNzYwMTczX0ZYYTd6ZTF4cnNJZUMxc3R3MDltS21EanRSUU5NYTZQeVBzS2Y1cDZwclZpTFMtajBwSmc3Vjg3Wlh1TjU5NF9yNnJTNW9ablRUYlo1V0dpSFlYX3FEZWgxTktBNzFHbnlsdkhvcGpSLVpqQ3dHamtXT3ZEWkE4SERkYmpkd05rRzFFenhYc1pmcnlSWVlld0hXLWYtdXhZcw?oc=5",
       "paywalled": true
     },
     {
-      "name": "TN",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcnplQWc0aFhhcXZpbTNYcloyZkpheWdLNlBock5CNzJxNy05Z1I2YTNQYVVabE8yWTk3VDN6TVd0Y3ZFNXprLTl6NWlGazFfTXVfMlpoakNfOFdmcEdBc0hHNWxRc3lRY2FDa2lMb2U1R0tpYzRWVWVNWXh4TXNZMVB3cGJyNTlFTFlLdG1ZSjJ1T1diVnllNTJsUVFVUjBFZzNBaHgyY1l0ZzkteVJvVjRKcFRpTUVUS1RzVmtfQ1JwQzZ0dGFsbHI5T2NBT296OHIxLdIB6AFBVV95cUxPZG8tVTBJeUdSdVdtUEM5WXdpcDlVVjBubWVYWDhBUEFhZW5rTjFiRUdWcUEyVjEzWk9uV1NiS1dGd0cwc01ud3JqNkhDRzNZMWdPOTdJSTlvcFI1Ym1zYzdMRG5veWl2bUJZQ2J0YWlUZGI1dGxXc192RGhHYk0wQU8yaXVwQngzQ3J5alloSmNoRkNYWTVjY3RlVzA3am82bUdTZ1N1eUVtaXB6XzFoTW5kSkJRSVZoc0RrY0hXaGFEaXE4NXRBRlN5UDE0SEJSNjA4WnZhWUdRWnc5bUlKaW1MX3BCdDNl?oc=5",
+      "name": "elDiarioAR.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVFDNWRNY3V4ZVlXSElJQlgxTWxVeGlrb2hfc0pHUHN2RE1wVEZTRFRkSjlPZ0RvUzFUamZSamhlOEZCeVZkMjh4ajhTS2tic2xpbkZBdFZra2ZlZXJoTnRzZEFpT0p2OVpPUGpSVzRORTN4QnZTQURQdWVmdDFsaWlzbERNTXJHQ3B6eFY1S2I4RjlKUloxWGY5bW1UNUNMc2c0UlRmTjFQMkEtVTlDYnp5RXTSAboBQVVfeXFMTWdadVVrR21EMzI0S3lGMXFBRktBZkVaellETmFiWTNFOXZWaGlkTUJLZ044cHREYS1SWDhCT01MXzdfbnlsZk9kLVRIWC14cXJ3V280OHVySGpEOHhHRE5mU2t5RjNKY3YyVVZ2UFlrRkp6V21pbFBDcmM4WWtpNEhUemRJdnM2d2NTNGRjYW1WeXIyb0dOWmFpNWM5Zm5heG1mNlNxVF9QN1pFTHBzUDc1MkdXTXRBamFn?oc=5",
       "paywalled": false
     }
   ]

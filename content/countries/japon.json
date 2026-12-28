@@ -3,70 +3,65 @@
   "country": "Japón",
   "continent": "Asia",
   "flag": "🇯🇵",
-  "updated_at": "2026-12-21T19:41:31.078Z",
-  "edition_week": "2026-W52",
-  "intro": "El pop y las viñetas marcan la agenda cultural japonesa con hitos en Grammys, récords de taquilla y nuevas obras.",
+  "updated_at": "2026-12-28T20:47:58.458Z",
+  "edition_week": "2026-W53",
+  "intro": "Asian Kung-Fu Generation firma la música para la serie 'Konoyo wa Tatakau Kachi ga Aru', mientras el arte nipón evalúa el legado de Yayoi Kusama.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rainbow_Bridge_%28Tokyo%29_at_night_8.jpg/960px-Rainbow_Bridge_%28Tokyo%29_at_night_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Vista nocturna de Tokio, epicentro de la producción cultural contemporánea en Japón.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "caption": "Escultura de lunares de la artista Yayoi Kusama exhibida en Tokio.",
+    "credit": "Foto: Helsinki Art Museum, The Broad · CC BY-SA 4.0"
   },
-  "cultural_pulse": "La escena musical japonesa celebra un hecho histórico con la nominación a los [Grammy](https://es.wikipedia.org/wiki/Premios_Grammy) de LiSA, la artista que ha puesto voz a los principales himnos del anime durante los últimos quince años. Su salto a los escenarios internacionales confirma la madurez global del sector, un fenómeno que también se refleja en la literatura gráfica con el dominio constante de [Eiichiro Oda](https://es.wikipedia.org/wiki/Eiichir%C5%8D_Oda) y su obra magna en las listas de ventas.\n\nEn las salas de cine, la fiebre por las adaptaciones animadas sigue rompiendo marcas de recaudación con producciones como **Chiikawa The Movie**, que lidera la taquilla nacional antes de su desembarco internacional en Norteamérica. A esto se suma el pulso de la cartelera con el buen rendimiento de títulos recientes y el anuncio oficial de la llegada de **One Piece Film God** Valley para el próximo verano, consolidando una estrategia de estrenos masivos que trasciende las fronteras del archipiélago.",
+  "cultural_pulse": "El panorama televisivo y musical japonés despide un hito histórico tras la salida de **Tamori**, emblemático presentador que deja el icónico programa [Music Station](https://news.google.com/rss/articles/CBMiWkFVX3lxTE04cW5PY3VaUUQwVEtqX1B3MFRTTEpyNFpvcVgtV00xM2RyYmsydm1RT2FVaFh2ZWc3TGFLOGhjbEdKQ29peHVDMFd3Z1QzUHRHTHpwSmxUM0JJQQ?oc=5) después de 40 años consecutivos al aire en la televisión nipona. En la escena del rock alternativo, la influyente agrupación [Asian Kung-Fu Generation](https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211) marca la pauta sonora de la temporada con el sencillo *Watashi o Mamoranaide / Don't Fix Me*, composición principal elegida para la adaptación televisiva en acción real de *Konoyo wa Tatakau Kachi ga Aru*, el aplaudido manga firmado por **Hatsumi Kodama** que debutará en la cadena [Fuji TV](https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211).\n\nEn las producciones de ficción para televisión, la cadena Kansai TV capta la atención crítica con *Extraordinary Attorney Minami* (ID 20), remake en clave local del drama coreano que replantea con rigor los tropos de representación de la discapacidad. Los debates sobre el arte contemporáneo japonés analizan la enorme sombra proyectada por la figura monumental de **[Yayoi Kusama](https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/)** en las galerías de Tokio, situando la mirada en la trayectoria de artistas como **[Mariko Mori](https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/)** para liderar los nuevos discursos estéticos del país.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "Éxitos de taquilla y expansión internacional",
-      "summary": "La cartelera japonesa mantiene su dinamismo con el debut en el segundo puesto de The Apothecary Diaries: The Late Lady's Treasure y la confirmación del estreno internacional de Chiikawa The Movie, la película más taquillera del año."
-    },
-    {
       "category": "Música",
-      "title": "Consolidación global del anison",
-      "summary": "La cantante LiSA alcanza una histórica nominación a los premios Grammy tras quince años interpretando las canciones principales de las series de animación más populares del medio."
+      "title": "Asian Kung-Fu Generation lidera la banda sonora de 'Konoyo wa Tatakau Kachi ga Aru'",
+      "summary": "La banda de rock alternativo [Asian Kung-Fu Generation](https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211) estrena el sencillo *Watashi o Mamoranaide / Don't Fix Me*, tema oficial para la serie de acción real basada en el manga de Hatsumi Kodama."
     },
     {
-      "category": "Literatura",
-      "title": "Vigencia del manga y nuevas firmas",
-      "summary": "El volumen 116 de ONE PIECE se mantiene firmemente en la cima de los listados literarios de Japón, mientras que el autor Ryōichi Ikegami prepara el lanzamiento de su nuevo manga autobiográfico titulado Ryo!"
+      "category": "Cine y Series",
+      "title": "Kansai TV estrena la adaptación de 'Extraordinary Attorney Minami'",
+      "summary": "La cadena Kansai TV presenta *Extraordinary Attorney Minami* (ID 20), una reinterpretación en formato japonés del aclamado drama coreano que esquiva los estereotipos habituales del género."
+    },
+    {
+      "category": "Exhibiciones",
+      "title": "El horizonte del arte contemporáneo tras Yayoi Kusama",
+      "summary": "La crítica de arte revisa el impacto de **[Yayoi Kusama](https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/)** y la proyección de figuras como **[Mariko Mori](https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/)** en las galerías y centros expositivos de Tokio."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "How LiSA became the voice of anime music — and a Grammy nominee",
-    "creator": "LiSA",
-    "context": "Un recorrido por la trayectoria de la artista que llevó la música de anime hasta la gran escena de los premios Grammy.",
-    "url": "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/"
+    "type": "Artista",
+    "title": "Yayoi Kusama",
+    "creator": "Yayoi Kusama",
+    "context": "Figura indiscutible del arte contemporáneo japonés cuyo legado y proyecciones siguen marcando la pauta de las galerías tokiotas.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/FIBD2023RyoichiIkegami_01.jpg/960px-FIBD2023RyoichiIkegami_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de Ryōichi Ikegami, autor de manga reconocido por su trabajo en obras clave de la historieta japonesa.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Asian_Kung_Fu_Generation_-_Anime_Friends_2017_2.jpg/960px-Asian_Kung_Fu_Generation_-_Anime_Friends_2017_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "La banda de rock alternativo Asian Kung-Fu Generation, autora del tema principal para la adaptación del manga de Hatsumi Kodama.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Culture - The Japan Times",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/",
-      "paywalled": false
-    },
-    {
       "name": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
       "paywalled": false
     },
     {
-      "name": "Cartoon Brew",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFN2azhmSmxhWEk2T2pUUjhyd3EzZXBvcTJDSlFYU1FOcTBBa211Nk9TUllSWWxteTlYUVhuWU9Oa2daSE1XZFFHTkk1Z19CMEZmT0hWMTBZbUFsR0NuaGdSNnh1NmdKcFhjUDBhYm1jZXlDcWRrVjl2UWNvSENkLTEwVWY4NjA3ODBETXVEalVJcUpOQWVUTQ?oc=5",
+      "name": "Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04cW5PY3VaUUQwVEtqX1B3MFRTTEpyNFpvcVgtV00xM2RyYmsydm1RT2FVaFh2ZWc3TGFLOGhjbEdKQ29peHVDMFd3Z1QzUHRHTHpwSmxUM0JJQQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHlUdjI5WjZST28zZTJaa1pVeUE2Z0pZLTZ6RnJnZHRYUTVnbGFVaVNRYUJfczVleGlQZVdHSG1obzJCZE9yZm9uVU04RkpUajI4djdTY2QyX0prYlAxZndYX2FFdVdoczduekdmNzZvbEh3dXh5WE5RTjlWMXZ1ZnNDdExsUDJGa214T3pLOTZjSll2V2c4cjh0UDBmRU9CdjZ1eDBfNWd2YjZpcmZV?oc=5",
-      "paywalled": false
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/28/tv-streaming/extraordinary-attorney-minami/",
+      "paywalled": true
     },
     {
-      "name": "Crunchyroll",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZU8xZmhuOGFreFJScVJJbzlmQnlOTkFOOGFaeWROalltVlIxWXVFak1McXZfZnpEeWVqUzdnTWQ1QjducWkyLUxGX0FMdTRNbzR5clJGcDdrUDlhb19NSVdya1Jma29aTktIamFONnNLcWNjek5oN0RBb0ZxWmI3WEVZNE5rU1hTd3lMdVFranFyM3hCdmg3eU4zSUkzM1N5R2JldmFNM0ZVbWMzeXVzM0NXZHFDd25QNjNsLVJhSDRzS3lHaC1ZTmFtNG96cE44NkFV?oc=5",
-      "paywalled": false
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/",
+      "paywalled": true
     }
   ]
 }

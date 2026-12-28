@@ -3,74 +3,69 @@
   "country": "Bélgica",
   "continent": "Europa",
   "flag": "🇧🇪",
-  "updated_at": "2026-12-21T19:40:34.944Z",
-  "edition_week": "2026-W52",
-  "intro": "El patrimonio de la historieta y el pulso musical belga marcan la agenda de una semana atravesada por la memoria artística y los balances de temporada.",
+  "updated_at": "2026-12-28T20:39:38.266Z",
+  "edition_week": "2026-W53",
+  "intro": "El anuncio del séptimo álbum de Flip Kowlier y el balance en historieta de Focus Vif marcan el cierre del año cultural belga.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Brussel_-_Zandstraat_20_-_Belgisch_Stripcentrum_in_het_voormalig_Waucquez-warenhuis_%281903_door_Victor_Horta%29_20230826.jpg/960px-Brussel_-_Zandstraat_20_-_Belgisch_Stripcentrum_in_het_voormalig_Waucquez-warenhuis_%281903_door_Victor_Horta%29_20230826.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Mural de historieta belga en el corazón de Bruselas.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Grand_Place_Bruselas_2.jpg/960px-Grand_Place_Bruselas_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Fachada del emblemático Cinéma Palace en el centro de Bruselas.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La escena musical y editorial de [Bélgica](https://es.wikipedia.org/wiki/B%C3%A9lgica) despide el año con profundas miradas hacia su legado creativo y nuevas apuestas sonoras. En el terreno de la historieta, el medio local lamenta la pérdida de [François Walthéry](https://es.wikipedia.org/wiki/Fran%C3%A7ois_Walth%C3%A9ry), creador de la entrañable azafata *Natacha* y pilar fundamental de la escuela francobelga junto a figuras históricas como **Claire Bretécher**, recordada por romper los moldes tradicionales del cómic con una mirada satírica y punzante sobre la sociedad.\n\nLos circuitos independientes continúan agitando la cartelera con lanzamientos como los nuevos sencillos de **Gallows** y el single de **RANT.**, quienes reafirman la robusta salud de las formaciones de rock guitarrero en territorio belga. Los balances de fin de año de medios como Focus Vif y Luminous Dash posicionan los mejores álbumes y EP de la temporada, consolidando un mapa donde conviven la experimentación electrónica, el post-punk y las texturas más crudas del underground europeo.",
+  "cultural_pulse": "La escena sonora belga despide la temporada entre anuncios de peso y descubrimientos en el circuito independiente. El cantautor **[Flip Kowlier](https://luminousdash.be/nieuws/flip-kowlier-kondigt-zijn-zevende-plaat-aan/)** ha confirmado el lanzamiento de su séptimo disco de estudio, consolidando su estatus de referencia en la música en dialecto flamenco occidental. La publicación [Dansende Beren](https://www.dansendeberen.be/2026/12/28/de-101-beste-singles-van-2026/) y el portal Luminous Dash han recopilado los sencillos clave de 2026, destacando lanzamientos recientes como \"Outpost\" del proyecto indie **ZULE** y la pista \"Samenvaart\" del músico **[Jürgen Bessendorffer](https://luminousdash.be/singles/jurgen-bessendorffer-samenvaart/)**, mientras la crítica reflexiona sobre la mediación algorítmica en el descubrimiento musical.\n\nEn la historieta y el debate literario, el suplemento **[Focus Vif](https://news.google.com/rss/articles/CBMia0FVX3lxTE5QU21MWnpUOW9EZ00yd0FCcjVuelhnOGtScFlKNFZzUmczQXJqLUQ3RURRSjlZTVcxZkp0NnMtZnB5WG4wejZDX1BVVDdBbmxhdUl4TVJ5amY3SkthQU45aFM5VF96T2FHZ01J?oc=5)** presentó su selección de las diez mejores novelas gráficas del año, subrayando el vigor del mercado de la **bande dessinée** en Bélgica. A su vez, la revista Moustique interroga la cultura del rendimiento lector y la costumbre de exhibir la cantidad de libros leídos. En el plano cinematográfico de Bruselas, el emblemático **[Cinéma Palace](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNWNSNHctS3E5aEtjcmk5SkszVktoME5WQkRCSXBZU24zUXh4ekZVNko0RDJPSklxTkVhek5zRFJRT2IwQTNiMkYzQUNIcUFJVTBDWkNhUzZJRnhCX3dxSUNITDVVNHFnOUlpN2hMWF9ITFBtQmk2bmhNT1JiOW1VNF9jQUkwdWJoQVdNZ2pYY2lETm1ENU5zVWE2eHFLdC1CallndzM4Mm40U05RaWwyd2xWUnNuTGtmYkRnUjdOcWxfem5m?oc=5)** acaparó la atención tras sufrir una evacuación preventiva por detección de gas, en una semana donde el crítico **Hugues Dayez** entregó en RTBF su top 10 del cine de 2026.",
   "topics": [
     {
       "category": "Música",
-      "title": "Giras y lanzamientos en la escena independiente",
-      "summary": "La banda **Gallows** agita el cierre de año con la publicación de sus nuevos sencillos 'CHAOS' y 'ROT', mientras que agrupaciones locales como **RANT.** con 'Red Pill' reafirman la vitalidad del circuito rockero belga frente a los balances anuales de la crítica especializada."
+      "title": "Séptimo trabajo de Flip Kowlier y radar de singles",
+      "summary": "El cantautor [Flip Kowlier](https://luminousdash.be/nieuws/flip-kowlier-kondigt-zijn-zevende-plaat-aan/) anuncia su nuevo álbum, al tiempo que ZULE y Jürgen Bessendorffer destacan entre las novedades de la escena independiente."
     },
     {
-      "category": "Cine y Festivales",
-      "title": "Cine germanófono y artes escénicas para jóvenes",
-      "summary": "El centro cultural Bozar acoge el festival Cineastik dedicado al cine en alemán, en paralelo con muestras teatrales juveniles como el festival Noël au Théâtre, que pone el foco en las inquietudes de los adolescentes mediante montajes como *Grand Dire*."
+      "category": "Cómics y humor gráfico",
+      "title": "La selección del año en historieta francófona",
+      "summary": "El suplemento [Focus Vif](https://news.google.com/rss/articles/CBMia0FVX3lxTE5QU21MWnpUOW9EZ00yd0FCcjVuelhnOGtScFlKNFZzUmczQXJqLUQ3RURRSjlZTVcxZkp0NnMtZnB5WG4wejZDX1BVVDdBbmxhdUl4TVJ5amY3SkthQU45aFM5VF96T2FHZ01J?oc=5) desvela su listado con las diez mejores obras de bande dessinée publicadas a lo largo de 2026."
     },
     {
-      "category": "Literatura",
-      "title": "Narrativa contemporánea y novela gráfica",
-      "summary": "Las selecciones de fin de año de la crítica literaria en Focus Vif destacan los diez mejores romans de la temporada, mientras que el sector del noveno arte rinde tributo a la memoria de **François Walthéry** y su incalculable influencia en la historieta francobelga."
+      "category": "Cine y series",
+      "title": "El balance de Hugues Dayez y novedades en Bruselas",
+      "summary": "El crítico [Hugues Dayez](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR01MTEo4bG5sZl9talE0bC1ZNnh5bHFvUTFsTXEtUk05VF9OTVA3Nmt3U0xBYWZrUU5zQ2cwbS1lRDVFeGhsa2FzRXB2VFdZVGVIOHRNTTM1d3Y3ZmtuWmJuOGF6dnZEeWVtSVVvMmR1TlVFUVJReHY4OVMxSEFjZGpHVTl5Y0pjcjUxZjBZZ0l5VlFuQmpnQ082TUg?oc=5) repasa los filmes fundamentales del año en RTBF, mientras el Cinéma Palace capitalino reanuda su actividad tras un incidente."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "The Unexpected",
-    "creator": "Der Klinke",
-    "context": "Una obra clave de la electrónica oscura belga que celebra su décimo aniversario con vigencia intacta.",
-    "url": "https://luminousdash.be/nieuws/der-klinke-viert-tien-jaar-the-unexpected/"
+    "title": "Séptimo álbum de estudio",
+    "creator": "Flip Kowlier",
+    "context": "El referente de la canción en Flandes Occidental anuncia su regreso discográfico para marcar la agenda sonora belga.",
+    "url": "https://luminousdash.be/nieuws/flip-kowlier-kondigt-zijn-zevende-plaat-aan/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fran%C3%A7ois_Walth%C3%A9ry.jpg/960px-Fran%C3%A7ois_Walth%C3%A9ry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "François Walthéry, prolífico historietista belga y creador del icónico personaje Natacha.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Flip_Kowlier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El músico y compositor belga Flip Kowlier, figura clave de la escena musical en Flandes.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Dansende Beren",
-      "url": "https://www.dansendeberen.be/2026/12/21/nieuwe-singles-gallows-chaos-rot/",
-      "paywalled": false
-    },
-    {
       "name": "Luminous Dash BE",
-      "url": "https://luminousdash.be/nieuws/der-klinke-viert-tien-jaar-the-unexpected/",
+      "url": "https://luminousdash.be/nieuws/flip-kowlier-kondigt-zijn-zevende-plaat-aan/",
       "paywalled": false
     },
     {
       "name": "Focus Vif",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5md3ZManp6eHd4a1VqTEp3Q09xMWxCS1hVVXF4QjhVUkZXLUFXbUUzVFFXZzB1QmtJekFJMnBZWEZiNFJnb2hlYnhBbkJCRDFNbFotbWktWW9PVDZ5LXFJRll6UW5XYUw2NFZEUWJDZjk4eTBLU3c?oc=5",
-      "paywalled": true
-    },
-    {
-      "name": "Bozar",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1Q4OEs1cFNoNS01RWwwOFBEREoxQkVFV180TGdkb3JCSnBlN1JsZXNzQnRIcW1vVkI5c09LUlc2WHczbXE3b0tUSXZpbjR5aV9zeXh1RngzU29XejZ2YWY4QjBDRUh4bzJFNjBBOUFWUEU4bm1pYjh5ZjBpY0ZFaWtn?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "DHnet",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdThMS0lLcWdwajhlU20zNEZRVFpab1dVRU5Cd3BISXB0T3oyQ3pvTG9NYTdtMy1xMGlWOGZxYVpNWW1mcURfYnBqaGVpNy1QYWVKNW9TelJ4SlZWbkRPeHJLNXNxU05HLXhnSVF5eV95T3QxY2ExQjJQeGpnTlBybVdkUXNLSk5mUGJEY3YxVHJ1SXhZczRIZEVlNkZfN2FlRi1Id3RKV0ZYTDJJWDBhUU5OczdxY2hCZGxwX3pDaF90SFFySXpha2gxbVp1NFd5M3dkeXpsMzhrVU4wdEc1QkdIdVZZMGplYU5zTzQwUFZMY0QxbFdRWEY4MjZpX2ZDbWRoMDRsdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QU21MWnpUOW9EZ00yd0FCcjVuelhnOGtScFlKNFZzUmczQXJqLUQ3RURRSjlZTVcxZkp0NnMtZnB5WG4wejZDX1BVVDdBbmxhdUl4TVJ5amY3SkthQU45aFM5VF96T2FHZ01J?oc=5",
       "paywalled": false
     },
     {
       "name": "RTBF",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVJZZHZFaXFFMkdqTzlCN29nbmF3ZDl6S2pDRFJFMzdubm11VEJqN0pxOHB1MTBxRWVUeGczU3NORzAyT3VrTHBQU1Qwa0IybUtiemEwTU94T2hPOW92VjhSOVdGR0lKR3p5Q3BEZXQ4WFJWSk9KOHp0RHIxS0JvOW85S2NCNGdKcGhldUs0ZmxhOFdIUzJTOUVWWjlPY0xURV9WbDc3b0kwWlVWMUw2Qkt1Q3JiUzRxMzkteG5R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR01MTEo4bG5sZl9talE0bC1ZNnh5bHFvUTFsTXEtUk05VF9OTVA3Nmt3U0xBYWZrUU5zQ2cwbS1lRDVFeGhsa2FzRXB2VFdZVGVIOHRNTTM1d3Y3ZmtuWmJuOGF6dnZEeWVtSVVvMmR1TlVFUVJReHY4OVMxSEFjZGpHVTl5Y0pjcjUxZjBZZ0l5VlFuQmpnQ082TUg?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Le Soir",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNWNSNHctS3E5aEtjcmk5SkszVktoME5WQkRCSXBZU24zUXh4ekZVNko0RDJPSklxTkVhek5zRFJRT2IwQTNiMkYzQUNIcUFJVTBDWkNhUzZJRnhCX3dxSUNITDVVNHFnOUlpN2hMWF9ITFBtQmk2bmhNT1JiOW1VNF9jQUkwdWJoQVdNZ2pYY2lETm1ENU5zVWE2eHFLdC1CallndzM4Mm40U05RaWwyd2xWUnNuTGtmYkRnUjdOcWxfem5m?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Dansende Beren",
+      "url": "https://www.dansendeberen.be/2026/12/28/de-101-beste-singles-van-2026/",
       "paywalled": false
     }
   ]

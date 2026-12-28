@@ -3,49 +3,69 @@
   "country": "Islandia",
   "continent": "Europa",
   "flag": "🇮🇸",
-  "updated_at": "2026-12-21T19:41:10.543Z",
-  "edition_week": "2026-W52",
-  "intro": "Entre la tradición centenaria de regalar volúmenes en Nochebuena y los debates sobre el folclore invernal, la agenda cultural islandesa se despliega con peso propio.",
-  "cultural_pulse": "La temporada navideña en Reikiavik reafirma el peso cultural del [Jólabókaflóð](https://es.wikipedia.org/wiki/J%C3%B3lab%C3%B3kafl%C3%B3%C3%B0), el arraigado ritual islandés que convierte a las librerías en epicentros sociales durante diciembre. La industria audiovisual local anticipa movimientos clave para el próximo año con la renovación directiva en el [Stockfish Festival](https://es.wikipedia.org/wiki/Variante_del_ajedrez), que busca tender puentes con creadores de **América Latina** en su programación de residencias.\n\nEn la escena de las artes visuales y la experimentación sonora, los creadores locales continúan explorando texturas telúricas, como ocurre en la investigación reciente sobre las propiedades acústicas del basalto islandés. Lejos de cualquier turismo estacional, la crítica destaca documentales de impronta íntima como **The Ground Beneath Our Feet** (), que cartografían la geografía emocional y la vulnerabilidad humana frente a un territorio insular en constante transformación.",
+  "updated_at": "2026-12-28T20:42:51.399Z",
+  "edition_week": "2026-W53",
+  "intro": "Los Premios Kraumur revelan a las promesas de la música islandesa mientras el debate público sobre las subvenciones a medios reactiva la discusión cultural en Reikiavik.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Reykjavik-42-vom_Hallgrimskirchturm-Harpa-2018-gje.jpg/1280px-Reykjavik-42-vom_Hallgrimskirchturm-Harpa-2018-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "El auditorio y centro cultural Harpa, sede principal de eventos musicales en la capital islandesa.",
+    "credit": "Foto: Gerd Eichmann · CC BY-SA 4.0"
+  },
+  "cultural_pulse": "La escena musical islandesa concluye el año celebrando la innovación emergente tras el anuncio de los seis ganadores de los **Premios Kraumur**. Estos galardones anuales, concedidos por el **Kraumur Music Fund**, continúan sirviendo como un termómetro vital para descubrir [nuevas voces del indie islandés](https://es.wikipedia.org/wiki/Coney_Island_%28canci%C3%B3n_de_Taylor_Swift%29) que desafían los formatos tradicionales del pop nórdico. Al mismo tiempo, la organización del festival Iceland Airwaves reveló una nueva tanda de artistas confirmados para su edición de 2026, consolidando a la capital como un epicentro de vanguardia.\n\nLa política cultural del país atraviesa un momento de discusión abierta tras la intervención del Ministerio de Cultura. Ante las críticas del sector independiente, la institución defendió la asignación de fondos públicos a medios de comunicación de mayor escala, abriendo un debate sobre la [sostenibilidad del periodismo cultural](https://es.wikipedia.org/wiki/Premios_Internacionales_de_Periodismo_Rey_de_Espa%C3%B1a) frente a publicaciones independientes como The Reykjavík Grapevine. La discusión coincide con las festividades locales y el seguimiento del folclore tradicional alrededor de los trece Yule Lads.\n\nPor fuera del circuito institucional, destaca el experimento sonoro del creador Haukur Sigurðsson, quien convirtió el trazado gráfico de una carrera de esquí en una partitura ejecutable. Su proyecto **Musical Skiers explora la notación experimental**, transformando datos topográficos del paisaje helado en una pieza conceptual interactiva que refleja el espíritu rupturista del arte islandés reciente.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "Nuevos horizontes industriales en Reikiavik",
-      "summary": "El Stockfish Festival reestructura su dirección con la incorporación de Tania Zarak Quintana para potenciar las residencias artísticas y establecer un diálogo directo con la producción cinematográfica de América Latina."
+      "category": "Música",
+      "title": "La nueva cantera musical galardonada en Reikiavik",
+      "summary": "El jurado de los Premios Kraumur distinguió los seis trabajos más audaces de la música emergente islandesa, en paralelo a las novedades del festival Iceland Airwaves."
     },
     {
-      "category": "Libros",
-      "title": "La vigencia indiscutible del folclore libresco",
-      "summary": "La costumbre del Jólabókaflóð moviliza a lectores de todo el país en torno a la edición independiente y las novedades narrativas que protagonizan cada Nochebuena."
+      "category": "Debates artísticos",
+      "title": "Polémica por los fondos estatales para la prensa cultural",
+      "summary": "El Ministerio de Cultura defendió el reparto de ayudas a medios de comunicación en Iceland Review, desatando discusiones sobre la cobertura independiente."
+    },
+    {
+      "category": "Exhibiciones",
+      "title": "Traducir la nieve en notación musical",
+      "summary": "El artista Haukur Sigurðsson presentó una obra conceptual que transforma los patrones de una carrera de esquí islandesa en partituras sonoras."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "The Ground Beneath Our Feet",
-    "creator": "Dirección de cine documental islandés",
-    "context": "Un retrato documental de profunda sensibilidad que expone las tensiones íntimas del territorio islandés.",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakd3bWppTjBJOHFOb2Z5S0lOcmU2alJtU1o0Z2VnQnBSZVBUWWc4N0tnWTFmeFBIaDNBaE5EUkNaZHk3dmplZnR3aG1SSGNfQlQ3TVNIMkdYYklHdFZMSnhQR1lMUTdRV1huczBQQUxwNm9HQTdPV0N6WkVtaDNSQTJLOF9sYUlpUlFwNQ?oc=5"
+    "type": "Álbum",
+    "title": "Premios Kraumur 2026",
+    "creator": "Varios Artistas / Kraumur Music Fund",
+    "context": "Una muestra indispensable de las seis producciones discográficas que redefinieron el sonido emergente de Islandia este año.",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORjE4Z2FNX2pHQ19rOVMyb2hUTDJ6T1p4UlFGNWw3X2FDUUt4aTdKenJVR09GOEpFNDB2aktUOVROeGczZThwZ1pRaG9xWXU2WEtlTzMzX1RFdDhCTmIzclBsTHlHS3Nzc0pnMl82TnNULWduLWNsSk9yMDhXLU8yUDZZMUJJSk1fNEYyLU9oUnZ1NUVOTHc?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Iceland_sat_cleaned.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Paisaje volcánico en Islandia, inspiración central para escultores sonoros y realizadores.",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Harpa_Concert_Hall%2C_Reykjavik.jpg/960px-Harpa_Concert_Hall%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Instalaciones del centro Harpa en Reikiavik, referencia de la actividad artística nórdica.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVTJEa0Exb1VsbWx6czBzcE5vZ1NNbzI1bTlWTHpQRklkSENQYjk1dGtnYnJxWWxOTTRIaDE4ckhOUlhsRkN6LXdFSm9NdlU1cTVkb3B0T2NOd2xUejA1N2kyLXRuUWtHM01lN1hTbi1aSVBkdi00NTJ1STlkSlpPYWxqRk1VazR3QzlicEtnd1RBa2tkRjVweVVuVzA?oc=5",
+      "name": "Clash Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORjE4Z2FNX2pHQ19rOVMyb2hUTDJ6T1p4UlFGNWw3X2FDUUt4aTdKenJVR09GOEpFNDB2aktUOVROeGczZThwZ1pRaG9xWXU2WEtlTzMzX1RFdDhCTmIzclBsTHlHS3Nzc0pnMl82TnNULWduLWNsSk9yMDhXLU8yUDZZMUJJSk1fNEYyLU9oUnZ1NUVOTHc?oc=5",
       "paywalled": false
     },
     {
-      "name": "The Manual",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45SEtuTU5VRWw2bG5PVWFSUlRLVFgtMUNtZE5vTGYzZUR2bDdaWE04cFcwYjNiN05BWFZ5RC1NUU1mSFpIcGtyYlQ4dUppSXhFZ1NjWTRUUElCVUcxS0tyNnZ5LW1JQ01QbF9ob25fdFJVYkJI?oc=5",
+      "name": "Northern Transmissions",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFFjZF9vRFFlUFZpS0VIYmFfMUxIUGNpWmlQOXhOaHRkRFNhRGRaX09Pb1JzUTBJOHlyNHFLd1VYeDY2a190aWVIUU5zVVBFaW9zMWRpcTNoMVR3TEN2aXBTTGFPanVpTEtTRm4zejA2RjVRM1YtUkpUckxPOEhGcjdIM0MwQUFjSGJZX3FJbEk?oc=5",
       "paywalled": false
     },
     {
-      "name": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakd3bWppTjBJOHFOb2Z5S0lOcmU2alJtU1o0Z2VnQnBSZVBUWWc4N0tnWTFmeFBIaDNBaE5EUkNaZHk3dmplZnR3aG1SSGNfQlQ3TVNIMkdYYklHdFZMSnhQR1lMUTdRV1huczBQQUxwNm9HQTdPV0N6WkVtaDNSQTJLOF9sYUlpUlFwNQ?oc=5",
+      "name": "Iceland Review",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVXgzUzl6UGZMVEFuSlBkOEwyWDFZUHVQVlBJcjBJaFd6OGpJaE95Vlc2b3dsdGE0b3BoUnNUeXRpcVZ3b2ZDRWt3Y3lkdEJ3V1JCRXRKOXA5dllyTnpfTW9ockpVMXI3SEdCM0lwVEFoRzZ6cFlkUUFDOF9jQnJWQk4yTnhVa3I3eXNWMUxjY204dG9MMUd0RzEtRVk4dUltRkg4YmtoVHE?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "The Reykjavík Grapevine",
+      "url": "https://grapevine.is/society/2026/12/25/merry-christmas-from-the-grapevine-video/",
+      "paywalled": false
+    },
+    {
+      "name": "Substack",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kMmtBQ2s4UWxBOFlsaS1PU214N1haUEtlVnpQbFlOVnUzQ1FmaEFXcUlBbTZuUGNkT3BFUWM4V0drbm5yUXYzcEg4MTgybzF4cmF1WlV1NFdRd2lDeVlnYg?oc=5",
       "paywalled": false
     }
   ]

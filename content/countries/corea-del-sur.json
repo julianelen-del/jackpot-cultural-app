@@ -3,64 +3,69 @@
   "country": "Corea del Sur",
   "continent": "Asia",
   "flag": "🇰🇷",
-  "updated_at": "2026-12-21T19:41:56.376Z",
-  "edition_week": "2026-W52",
-  "intro": "El rock alternativo y las muestras de arte contemporáneo marcan la agenda surcoreana en medio de tensiones globales y estrenos cinematográficos.",
+  "updated_at": "2026-12-28T20:50:25.083Z",
+  "edition_week": "2026-W53",
+  "intro": "El debate legal sobre regalías para canciones compuestas con IA, la reinterpretación del indie de Hyukoh y el salto autoral de Bae Suzy marcan el cierre del año en Corea del Sur.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Seoul_Arts_Center_04.JPG/1280px-Seoul_Arts_Center_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El Seoul Arts Center, uno de los epicentros de la actividad artística y musical en la capital surcoreana.",
-    "credit": "Foto: User:Piotrus · CC BY-SA 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nightview_of_the_Gwanghwamun_Square_2024.jpg/960px-Nightview_of_the_Gwanghwamun_Square_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Plaza Gwanghwamun en Seúl, escenario central de conciertos de fin de año y debates culturales.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La escena musical de **Corea del Sur** experimenta una transformación profunda mientras los sellos apuestan firmemente por las bandas de rock en vivo frente a la saturación del pop industrial. Medios como [The Korea Herald](https://es.wikipedia.org/wiki/The_Korea_Herald) detallan cómo agencias como [Hybe Japan](https://es.wikipedia.org/wiki/Hybe_Corporation) e inversores locales impulsan circuitos alternativos de guitarras, buscando descentralizar un mercado demasiado dependiente de los grandes estudios de baile. Los debates sobre las restricciones en locales nocturnos y la prohibición histórica del baile en espacios pequeños generan fricciones legales y protestas comunitarias entre músicos y colectivos autogestionados que exigen mayor libertad expresiva en las calles de Seúl.\n\nEn el plano de las artes visuales y la memoria, el MMCA (Museo **Nacional de Arte Moderno y Contemporáneo**) incorporó a sus colecciones una reconstrucción a gran escala del departamento neoyorquino del artista conceptual **Do Ho Suh**, una obra inmersiva que explora la noción de desplazamiento y arquitectura portátil. Esta exhibición dialoga con las tensiones identitarias que atraviesan creadores locales en el exterior, reflejadas también en las recientes declaraciones del pianista clásico Cho Seong-jin sobre los controles discriminatorios sufridos en aeropuertos europeos por su origen asiático.",
+  "cultural_pulse": "La industria musical surcoreana enfrenta un cambio regulatorio crucial: las composiciones asistidas por inteligencia artificial ahora pueden cobrar [regalías exclusivamente por sus partes humanas](https://es.wikipedia.org/wiki/Ley_org%C3%A1nica), una medida detallada por **The Korea Times** que intenta ordenar el vacío legal en los estudios de grabación. A esta disrupción tecnológica, el circuito independiente revive el repertorio guitarrero con revisiones críticas de obras emblemáticas como el sencillo \"LOVE YA!\" del cuarteto indie Hyukoh, consolidado como un himno romántico generacional que resiste la estandarización del K-pop convencional.\n\nEn las pantallas, **Bae Suzy** redefine su trayectoria artística al asumir la concepción creativa integral de su nuevo largometraje romántico, mientras Seolhyun experimenta un inesperado resurgimiento en los ránkings gracias a la banda sonora de la serie *Tantara* en Netflix. Al mismo tiempo, el sector literario manifiesta su alarma ante la adquisición opaca de catálogos impresos por empresas tecnológicas para entrenar modelos de lenguaje, una [crisis de derechos editoriales](https://es.wikipedia.org/wiki/Crisis_en_Venezuela) documentada por **The Korea Herald** que moviliza a autores y sellos independientes en Seúl.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "Terror y taquilla internacional",
-      "summary": "El director Abner Pastoll finalizó el rodaje del primer largometraje de terror psicológico hablado íntegramente en coreano, protagonizado por Lee Sang-Yeob y Leo (integrante del grupo VIXX). Mientras tanto, en la cartelera comercial de Seúl, el tanque de superhéroes *Avengers: Doomsday* acapara más del 75 por ciento de la cuota de pantallas antes de la llegada de la superproducción *Dune: Part Three*."
+      "category": "Música",
+      "title": "Regalías para la música con IA y la vigencia de Hyukoh",
+      "summary": "El nuevo marco regulatorio en Corea del Sur estipula que las pistas generadas con asistencia artificial solo tributarán por aportes humanos (The Korea Times), mientras el indie revisita el impacto lírico de Hyukoh."
     },
     {
-      "category": "Música",
-      "title": "Nuevas alianzas discográficas",
-      "summary": "Universal Music Korea anunció una alianza estratégica con Jellyfish Entertainment (sello que representa a grupos como VIXX y Evnne) para la gestación y debut global de un nuevo grupo de K-pop programado para 2027, en un movimiento que busca renovar las fórmulas artísticas del género."
+      "category": "Cine y Series",
+      "title": "Bae Suzy asume el control creativo en el cine romántico",
+      "summary": "La actriz Bae Suzy da el salto creativo detrás de cámara en una nueva película romántica, mientras la ficción *Tantara* en Netflix revitaliza la presencia musical de Seolhyun."
+    },
+    {
+      "category": "Libros",
+      "title": "Editoriales de Seúl en alerta por compras de fondos para IA",
+      "summary": "Sellos y autores surcoreanos denuncian adquisiciones masivas de obras literarias destinadas al entrenamiento de modelos algorítmicos sin salvaguardas claras ([The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZHF5d0JZRFJTNnc4cnhSUElIdkozY0ZPVTR1dDRmVVRNcmZfRnA2WWt3Nkp4R1NYQ1FNVXVodGFYaEtXY2dUUERla3E2ZURZR3pXUkE1MA?oc=5))."
     }
   ],
   "recommendation": {
-    "type": "Exposición",
-    "title": "Do Ho Suh en el MMCA",
-    "creator": "Do Ho Suh",
-    "context": "Una inmersión arquitectónica en la memoria y el desarraigo a través de instalaciones textiles de escala real.",
-    "url": "https://en.yna.co.kr/view/AEN20261221002000315"
+    "type": "Álbum",
+    "title": "24: How to find true love and happiness",
+    "creator": "Hyukoh",
+    "context": "El cuarteto liderado por Oh Hyuk sintetiza indie rock melancólico y calidez melódica en el álbum que alberga la canónica LOVE YA!.",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3lkWHNwLTd4cEhOQXNzUE5faGttSXBsd2cwOUItWFVWVW42X3pMbG1JaXQxcHdMYTBiVGxkeE5RTlZyYWxKbzZhQXRMeDhsYzJQTnlRbmctNWV6ZHRZcUxOcXFSR0sta3dwb2RsSVM0RHZkMjNLSV94VFAzaXg0VUR1d0tNX2c4NktqbXoxT0F4Mnd6Q1JsNG5yUzM?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Do_Ho_Suh_and_Eitaro_Ogawa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "El artista visual Do Ho Suh, célebre por sus instalaciones escultóricas sobre el espacio y la identidad.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%E5%8F%B0%E7%94%B7%E7%9C%9F%E7%9A%84%E6%98%AF%E7%A9%BF%E6%90%AD%E5%9C%B0%E7%8D%84%E5%97%8E%EF%BC%9F%E5%BE%9E%E9%9F%93%E5%9C%8B%E6%A8%82%E5%9C%98HYUKOH%E3%80%81%E6%8A%AB%E9%A0%AD%E5%9B%9BThe_Beatles...%E5%AD%B8%E7%BF%92%E5%B0%87.jpg/960px-%E5%8F%B0%E7%94%B7%E7%9C%9F%E7%9A%84%E6%98%AF%E7%A9%BF%E6%90%AD%E5%9C%B0%E7%8D%84%E5%97%8E%EF%BC%9F%E5%BE%9E%E9%9F%93%E5%9C%8B%E6%A8%82%E5%9C%98HYUKOH%E3%80%81%E6%8A%AB%E9%A0%AD%E5%9B%9BThe_Beatles...%E5%AD%B8%E7%BF%92%E5%B0%87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El cuarteto surcoreano Hyukoh, referente indispensable de la escena alternativa de Seúl.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "The Korea Herald Culture",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WdFBwRE93cXVnT1BSc0ZMMVgyNkxKbUFZUEF0UC1tSWlOT0dtTzFab1JkREMtY1NCN3Jnay1QdEgyRkczOEdlOEJuUXphakJ2Zll0bTE4cw?oc=5",
+      "name": "The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQU9pY3V1NHZPRk1hb2RaanpIdGRxbUNOX2F1c0RXcVd3c1YyRk84RTJjbkE3UnNQZnJ4WVozckZsU2hpTVhKRGM5RUhtSVVDOVdtTUlLTkF4bGYyQTBKWmpGZnNsTUhMeTBIUjRJZDBwNklxN21HTDdKVE8tOHhRLXZEZTFKaE1uaFE1c1JPNS1QWGVYbzRHZUo2c3Rzdk0yTXQ5Rk5DaE5HakxyT0kxbjZ3QTE4UnhueThBZWJvVU4tMlZtT0VR0gHMAUFVX3lxTE5wN2VZS01GSm16ZTN2WlpLaGc5VW1td0UzRUJwdFBEQlpnT3liUUlzNk9ERUxocG5rQ25FU1djRk52V29kNGJJU0pfVlhIMktvX2RKa0dCMENyOGxsOXZGZGNRWmtjaHBHT25VQUZLeHJhOU92b28zUTBtLXRPUHM0UXBUcHBPMmxaVWpGdHc5akVBM3QtcW4zMkx1cEIxZGVXX0kzVDROUUFQWDBCS0lpN3M5VWVKWHRKWG00ZFhWUGtPeGhDRzhCTGZBUg?oc=5",
       "paywalled": false
     },
     {
-      "name": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1pET1BXMmZmaXZQU2VJZmdDeFJmbzBZOVg4ZzYzU0pyeW9qcU50bGgybVpNMzlrUUpyazdEUDFVODAxMWplVURtZmxTZk4zcEFpR3VXU0JrRWZYeFBucWR6aXV1dENFSzFpTmpiLWlQM1l6S1M2S21mbmU3eUdfcE5xOE0xcTlJOW90RFlhX0hTWXlfOFNNOGRQb1QzRnBvNnhlb2Fvb2MycTVmTFdjanJybDd6WTY4RFE?oc=5",
+      "name": "RouteNote",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3lkWHNwLTd4cEhOQXNzUE5faGttSXBsd2cwOUItWFVWVW42X3pMbG1JaXQxcHdMYTBiVGxkeE5RTlZyYWxKbzZhQXRMeDhsYzJQTnlRbmctNWV6ZHRZcUxOcXFSR0sta3dwb2RsSVM0RHZkMjNLSV94VFAzaXg0VUR1d0tNX2c4NktqbXoxT0F4Mnd6Q1JsNG5yUzM?oc=5",
       "paywalled": false
     },
     {
-      "name": "Bloody Disgusting",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVEQ4czM3Q3RIV2VoSmR6MGdwVmVQUWN2Rm1DclpZaEFjVVRWd3otVXptUnJVSXZwaFN3dFJPYXdmZGVxaDE2RkI1bHNLU3Ixd0dzVGZxUXNpdVJLcHpOdkx5THZZaHd2dHdLYmNxX25ha1FOOHVaWDF2SjU3aEJzYlB6NjJoRnljMVdDTkZqNjduc3NQdUNUcjVremlHZmc1UzRhUk1vT2Z4a1lhT1RyOENJb2xtV05GU1B0dS1JYWNTcjc4dXlyY1JBcGpCNXhVNHc?oc=5",
+      "name": "The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVVqZUI2OUdheFpRVG9Fc1ZNdUxrbHUxTnVpd2llN0pxWjlSNXcxMGpOVmkyUll4dlY0UjVIQzhpX1NsY29DRHNtempfaHJnYkNQTWlWSG9lbF9RUzc1N1hmSXRsdGV4aDEwNlVnYjc1ZXlXZDA1WnhEZXloalFIX1dJLXBybWxDejBXNldEbnNxSWM5Ukp4R3VvSEZGdzhFVHFrMjFtczRUeWp1dmJiclo1eDNXbmlpdzFsU29VS1JaQdIBxwFBVV95cUxOX2Z2Yy1LRF9Pb05CSTFXRjFQam1zOENmdlFtbGQwc0laS3Ztb24zbHpHZkVIZTAtR2dXTnJEQldDRGhreHZaWDRQV1NPNWJsS2dkUXdxa2FQQ3NBTW5DV2VlNEdRa3NsUUdVb2FYVUFpUVJ4V2dfOWJUNmhtSjhoZ3pSYzA4cEtmLW9pQUFuMmllVjRUSEpheFo0NXh2aEVRRVh6VTRMNXBsYXRpNUF1Q1VZT3ZFSFplNjcyV19Ddko0bkwySDRB?oc=5",
       "paywalled": false
     },
     {
-      "name": "Yonhap News Agency",
-      "url": "https://en.yna.co.kr/view/AEN20261221002000315",
+      "name": "The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZHF5d0JZRFJTNnc4cnhSUElIdkozY0ZPVTR1dDRmVVRNcmZfRnA2WWt3Nkp4R1NYQ1FNVXVodGFYaEtXY2dUUERla3E2ZURZR3pXUkE1MA?oc=5",
       "paywalled": false
     },
     {
-      "name": "The Korea Times Arts",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSmxEWVJ6WWcyaWhHUzFVcnhOOTM3bldRbGRmZjlDaHJwSEg5dHZSV20xQmNCREhQS2tfcXNaSWJOSjE5LVBRaVBvRHZFNGwtZFFNUFNHbG5OTDVvTl9rZ0hBMW9BTHFRUzQ2bjBVWnF3QXNYbklMZXVlZW5haFRtQ1c3V1BvX05lbXE4dWlmRTZEY0Y0SWZhUjVMUHBoWWUwbERMWnFvTzI1ODI4MXFycTBKT0t3M0RNZlpqU0sycmJ5ZUtLZjdkbUJGQURtbFZrWkpNS0NubFbSAd4BQVVfeXFMTVpMVEpsZkM4MjZfWDhaVDJOYmVGXzlreHZxVjRVT0RicHlmQzN2VzkwWW91Zjg0NWF6a2MtbkpnU0J2NHR6SmZ3a21WY1FGZm9ub2d3VVNpcFkyeEVCR0RiXzQxWVN4TE8tSktGMkcyUm1GTlljUFloT1RiWk1VUkVSYk00SnFoay1NeHpLQ2NTV29WVmZQRVc3MHBNS2dJTS1BT3ZNWGpuMTFkbFlac000ZzhkZ0hhOVA3TVlsYkxPR1JWWi10LXJKQ0lHMC1kZDQ1NlRfTll2d1NoUUJB?oc=5",
+      "name": "The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mS2g2LV9pRTJJYmZkdWNDa2RXdnBKN05GNG9ramZYeTViYkFSU3hUZ1NyN3pTSmNmSUdZZFUxMXRBMXZuN0xDbUUyV0VxNVhOV040ZHR3WQ?oc=5",
       "paywalled": false
     }
   ]

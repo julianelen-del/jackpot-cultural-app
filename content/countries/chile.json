@@ -3,59 +3,69 @@
   "country": "Chile",
   "continent": "América",
   "flag": "🇨🇱",
-  "updated_at": "2026-12-21T19:26:49.669Z",
-  "edition_week": "2026-W52",
-  "intro": "El rock bailable, los debuts multitudinarios en el Teatro Caupolicán y la poesía independiente sacuden la agenda cultural chilena.",
-  "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Teatro_Caupolic%C3%A1n.jpg/1280px-Teatro_Caupolic%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "El Teatro Caupolicán, epicentro de hitos musicales recientes en Santiago de Chile.",
-    "credit": "Foto: Carlos yo · CC BY-SA 4.0"
-  },
-  "cultural_pulse": "La escena musical chilena transita semanas de contrastes y consolidaciones en su circuito en vivo y fonográfico. La boy-band [AQROSS](https://es.wikipedia.org/wiki/AQROSS) marcó un punto de inflexión con su primera presentación en solitario en el emblemático [Teatro Caupolicán](https://es.wikipedia.org/wiki/Teatro_Caupolic%C3%A1n), un show de proporciones escénicas cuidadas bajo el concepto aeroportuario de su reciente álbum *SCL*. El circuito independiente se prepara para el retorno de citas clave como el festival MFEST 2027 en **Matucana 100**, donde una decena de exponentes chilenos, argentinos y mexicanos cruzarán estéticas entre el rock de guitarras y la electrónica de club.\n\nEn el terreno editorial y de la no ficción, las derivas del género negro y los crímenes seriales continúan encontrando lectores atentos a través de las investigaciones del periodista y escritor **Álvaro Matus**, cuyas publicaciones indagan en las zonas más oscuras del archivo criminal. Las propuestas de formato corto y urgente siguen agitando el underground nacional, tal como ocurre con el sencillo *150 (CLP)* de **Manul**, un ejercicio de punk doméstico que traduce la asfixia económica cotidiana en viñetas directas de guitarra y bajo sin filtros.",
+  "updated_at": "2026-12-28T20:16:46.155Z",
+  "edition_week": "2026-W53",
+  "intro": "31 Minutos llena por primera vez un estadio en Santiago mientras el Festival de Cine UC cumple 50 años y EOLO Producciones celebra su pulso magallánico.",
+  "cultural_pulse": "El domingo 20 de diciembre, 31 Minutos marcó un hito al realizar su primer concierto en un estadio chileno ante el público del [Claro Arena](https://es.wikipedia.org/wiki/Claro_Arena). En el extremo sur, el sello independiente EOLO Producciones cerró 2026 celebrando 25 años desde su fundación en 2001 por el dúo electrónico [Lluvia Ácida](https://es.wikipedia.org/wiki/Lluvia_%C3%A1cida), consolidando un catálogo de electrónica y experimentación desde Magallanes. Esa escena regional también se hizo notar con el rock aysenino de Finoli en Rockódromo 2026, mientras Santiago ya proyecta el verano con Los Tetas, Gepe, Rolando Fino y Pablo Chill-E en Expoweed 2027 en el Parque O’Higgins, además de la anunciada gira de Nick Oliveri junto a LUJURIA para marzo de 2027.\n\nEn el terreno audiovisual y visual, el Festival de Cine UC conmemoró su 50.º aniversario con estrenos y homenajes dedicados a los cineastas **Patricio Guzmán** y **Sebastián Lelio**. La agenda cinematográfica fuera de la capital continuará en Chillán, donde Ñuble Cine definió las 24 películas que competirán en enero en su edición 2027. En Valparaíso, el artista Andrés Becker exhibe su obra en el Museo Marítimo Nacional, reforzando la programación de artes visuales en puerto.\n\nEl debate literario también tuvo tribuna en la Universidad de Chile, donde el escritor **Ramón Díaz Eterovic** señaló que numerosos autores nacionales con obra sólida permanecen invisibles dentro del panorama literario del país. En las artes escénicas regionales, Rancagua anunció la 31.ª edición del **Festival de Teatro al Aire Libre**, sumando funciones abiertas a la temporada estival de la zona central.",
   "topics": [
     {
       "category": "Música",
-      "title": "AQROSS aterriza con fuerza en el Caupolicán",
-      "summary": "La agrupación consolidó su nueva etapa tras el cambio de nombre y la edición del álbum SCL, interpretando cortes directos como Kliché y TURBULENCIA ante su fanaticada."
+      "title": "Del Claro Arena a la electrónica magallánica de EOLO",
+      "summary": "31 Minutos concretó su primer concierto en un estadio chileno en el Claro Arena, mientras el sello de Magallanes EOLO Producciones, fundado en 2001 por Lluvia Ácida, cerró su año 25 de discos experimentales y el rock de Finoli llegó desde Aysén a Rockódromo 2026."
     },
     {
-      "category": "Festivales",
-      "title": "Matucana 100 acoge la duodécima edición de MFEST",
-      "summary": "Diez artistas de la escena independiente de Chile, Argentina y México se darán cita el próximo 16 de enero en un evento que apuesta por dos escenarios y la persistencia autogestionada."
+      "category": "Cine",
+      "title": "Medio siglo del Festival de Cine UC y ruta a Ñuble Cine",
+      "summary": "El Festival de Cine UC celebró 50 años de historia con estrenos y tributos a las trayectorias de Patricio Guzmán y Sebastián Lelio. Para enero, Chillán prepara Ñuble Cine 2027 con una competencia oficial integrada por 24 películas seleccionadas."
+    },
+    {
+      "category": "Debates artísticos",
+      "title": "Ramón Díaz Eterovic y la invisibilidad en la narrativa chilena",
+      "summary": "En entrevista con la Universidad de Chile, el novelista Ramón Díaz Eterovic cuestionó la escasa visibilidad que enfrentan numerosos escritores chilenos con obra vigente fuera de los circuitos más difundidos."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "SCL",
-    "creator": "AQROSS",
-    "context": "El disco que redefine la propuesta escénica y sonora de la boy-band chilena con una impronta pop de alto estándar.",
-    "url": "https://expectador.cl/2026/12/19/aqross-en-teatro-caupolican-el-verdadero-comienzo/?utm_source=rss&utm_medium=rss&utm_campaign=aqross-en-teatro-caupolican-el-verdadero-comienzo"
+    "type": "Artista",
+    "title": "Lluvia Ácida",
+    "creator": "Dúo electrónico magallánico",
+    "context": "Tras 25 años al frente de EOLO Producciones, el dúo sostiene una escena electrónica y experimental activa desde Magallanes.",
+    "url": "https://www.potq.net/noticias/sello-magallanico-eolo-producciones-cierra-un-fructifero-ano-2026/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Centro_Cultural_Matucana_100.jpg/960px-Centro_Cultural_Matucana_100.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Matucana 100, centro cultural de Santiago que alberga los festivales independientes más activos de la temporada.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Patricio_Guzman_cortado.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El documentalista chileno Patricio Guzmán fue homenajeado en el 50.º aniversario del Festival de Cine UC.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Expectador",
-      "url": "https://expectador.cl/2026/12/19/aqross-en-teatro-caupolican-el-verdadero-comienzo/?utm_source=rss&utm_medium=rss&utm_campaign=aqross-en-teatro-caupolican-el-verdadero-comienzo",
-      "paywalled": false
-    },
-    {
-      "name": "La Tercera",
-      "url": "https://www.latercera.com/culto/noticia/mfest-2027-diez-artistas-se-reunen-en-matucana-100-para-celebrar-la-musica-independiente/",
-      "paywalled": false
-    },
-    {
-      "name": "Doble espacio revista",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Tb1ZPa1ZDRy1jeWRjWHVlLXBCZ00xTmJLUDVFYkdzaTdick52X3ZBNmNvYTFzV250TjlQRjdXU2tIYldUSjVpWTBjb1I0X2t5TVFXUl9rcC1Zamg3X1dvaUdNUzh1bTV5OTAtLWJXOUJtbHVzR3ZtbkZR?oc=5",
+      "url": "https://expectador.cl/2026/12/22/31-minutos-en-claro-arena-la-felicidad-de-generaciones-de-chilenos/?utm_source=rss&utm_medium=rss&utm_campaign=31-minutos-en-claro-arena-la-felicidad-de-generaciones-de-chilenos",
       "paywalled": false
     },
     {
       "name": "POTQ Magazine",
-      "url": "https://www.potq.net/noticias/manul-cuenta-las-monedas-al-ritmo-del-punk-en-150-clp/",
+      "url": "https://www.potq.net/noticias/sello-magallanico-eolo-producciones-cierra-un-fructifero-ano-2026/",
+      "paywalled": false
+    },
+    {
+      "name": "Culturizarte",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM1R1LU95TXB0N3dseGtSRGIzb2k3YWJKUGcxaGVMNEszSUkyZTJLV3l6cl93Vi1YWXp2Sk5UWWJ0NWdPRXJlNGJWdWlncy0zWG1fcmJZVlpWS0lBZmhacE9qcmpOdzRRTmgycU1pcmJSZ21jT01yc2x4NUJ4bVNJSk5GMFJValY0YVVQTjhheHdvNkgyRkFUWDlHMFljRlZFaEpCNUNNM0JIQzZYcFN3ODY3ZkJVR2ZPQXlkbnFiQ1h3TVRoMmFVZTdHcDNFQlYwMFpYSTMyMzNjUVE2?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "TVN",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblo0d25fdl9EWUlJOVVEU1RFbFJ1RWZJa04xRy1INTdwTDluZ3RxSVBLMmFibTBrLVVGSjFkLXJsd2ZCSXJ0Q1JsbGEtdG5aTi1jNVNEWFByX2lWaG1XNjJ4V3d1VGM4akp5YVhhcExFVWFzS040UEFhRDJpSHpGQVFZb2FjWjh6QTFYN3g3Z1lCSlRRcVRaenM4d3R5VTVIdXhUcWJn0gGrAUFVX3lxTE5iMHFTVmMyWDc5QTlHNGVWckRHWjBYejZtdXJrdXR1VkZTdFdtQmhfZUJ4R054c3NkZ1RpaWZvMlg0NGNKcmViMU5KMzViNzlkaWU5SlZGdTJHdGhmQl83WWJEMkJ6aWpkNFUxaHlRV3FaUkFTczR4d1dtT3RYTlRDMXRXdlRjWWpVM1FmamVUMFBmNTkzSFpYZ19jcnZ5NzdEcS1xTmtYcUJrUQ?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Universidad de Chile",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZjA3V2lWUUFQYXl6LWRLYmtET2F6WUlJblpzaUpRQ1gwZDBjN1lpaHR5N3RZS3pRSVRtUHUzai02bjU1NXBhUW5oTG5tM2lQN2VRczItLTZFLW41UTBKSXpJUWJDeFQ3WHNMM05JdVVyaHN2cDRaMjNxSVYtSmpyWDN5RnJneHFmYnRhdFgtS2xsckdpcmNwaWRtd1hvNF9VeG5POVc5UzJsOERUWUQ0LVNjT0JudG95YUdqZTdiRFhQbURPcHBFZ3MwM04?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "El Mostrador",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSGdoaVhVczhYYVhiamkwQ0I0TmgxMGR2WXQ0ZEhuVm5XWlQzOXMyMkl5VHNqVk0zVkNmVGtJbGdKYl81QVV3LUdOWTdaT2JoVG1YamN5c21JV0FJWWhUYUVpLWVoOC1fMXozRlhGVDAyaWM2WFlvYTNGWWJnSW1DUy01VTFjcVV4cWxLUVptVzhaVXhFUTJLblJ4RXdrMmRaR29qYkNxT2M0N2hfblJORmMzZnpMdmNfd1FBdC1yZw?oc=5",
       "paywalled": false
     }
   ]

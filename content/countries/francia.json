@@ -3,38 +3,43 @@
   "country": "Francia",
   "continent": "Europa",
   "flag": "🇫🇷",
-  "updated_at": "2026-12-21T19:37:54.719Z",
-  "edition_week": "2026-W52",
-  "intro": "El cine coral de Christophe Honoré y las discusiones sobre la crítica cultural en Francia marcan una semana intensa.",
+  "updated_at": "2026-12-28T20:29:45.827Z",
+  "edition_week": "2026-W53",
+  "intro": "El nuevo cine de Alain Guiraudie suma a François Civil mientras los festivales y críticos afinan sus balances anuales.",
   "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Paris_Hilton_at_WWD_Style_Awards_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "Una perspectiva de la actividad cultural parisina y sus debates actuales.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg/1280px-Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Panorámica de París, epicentro de los debates culturales y cinematográficos franceses.",
+    "credit": "Foto: Benh LIEU SONG · CC BY-SA 3.0"
   },
-  "cultural_pulse": "El debate cultural francés se dinamiza esta semana con la irrupción en la cartelera de Mariage au goût d'orange, la nueva propuesta coral de [Christophe Honoré](https://es.wikipedia.org/wiki/Christophe_Honor%C3%A9), quien indaga en los vínculos familiares y las heridas de infancia a través de siete hermanos atravesados por la música de Claude François. Lejos de las fórmulas complacientes, la película genera densas discusiones en programas emblemáticos como **Le Masque** et la **Plume de France Inter**, donde críticos de la talla de Jean-Marc **Lalanne e Ilinca Negulesco** confrontan posturas sobre esta mirada íntima a la memoria familiar.\n\nEl ecosistema musical de la electrónica independiente francesa encuentra un nuevo hito en la trayectoria de [Chloé](https://es.wikipedia.org/wiki/Chlo%C3%A9), quien consolida su sello Lumière Noire y expande un sonido que cruza la penumbra y la pista de baile. El sector editorial debate con fuerza tras revelarse los balances de ventas literarias del año, donde figuras como Jean-Luc Mélenchon se posicionan inesperadamente en los primeros puestos frente a las novedades de temporada reseñadas en Les Inrockuptibles, tensionando el cruce entre la política, la narrativa de no ficción y el consumo masivo en librerías.",
+  "cultural_pulse": "El panorama cinematográfico francés atraviesa una intensa reconfiguración tras el anuncio del nuevo proyecto de [Alain Guiraudie](https://es.wikipedia.org/wiki/Alain_Guiraudie), quien contará con la participación protagónica de [François Civil](https://es.wikipedia.org/wiki/Fran%C3%A7ois_Civil). Esta colaboración promete mantener la tensión genérica y el pulso autoral que caracteriza al director, consolidando una de las alianzas más estimulantes del cine de autor contemporáneo en el territorio.\n\nLas publicaciones especializadas y los espacios radiofónicos como **Le Masque et la Plume** han volcado su atención analítica sobre las ficciones televisivas recientes. Las valoraciones sobre la sexta temporada de **Only Murders in the Building** y el recorrido de producciones como *Alice* confirman el vigor de la crítica cultural en la programación de France Inter, diseccionando tanto el formato seriado como las adaptaciones literarias que dominan la conversación actual.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "La mirada íntima de Christophe Honoré",
-      "summary": "En Mariage au goût d'orange, el director explora los recuerdos familiares y las fracturas de siete hermanos con un tono agudo que ya genera intensos debates entre la crítica especializada."
+      "category": "Cine y Series",
+      "title": "Nuevos repartos y balances críticos en la pantalla",
+      "summary": "El realizador Alain Guiraudie ficha a **François Civil** para su próximo largometraje, mientras los críticos de **Le Masque et la Plume** debaten los aciertos y tropiezos de la ficción internacional en el streaming."
     },
     {
-      "category": "Música",
-      "title": "La persistencia electrónica de Chloé",
-      "summary": "La artista francesa afianza su sello Lumière Noire, reafirmando una carrera dedicada a explorar los cruces entre la música de club y las atmósferas de banda sonora."
+      "category": "Música y Rock",
+      "title": "Exploraciones electrónicas y memorias sonoras",
+      "summary": "La trayectoria de la productora **Chloé** entre la música de baile y su sello Lumière Noire dialoga con la revisión histórica de los pioneros de la música concreta en la radio pública."
+    },
+    {
+      "category": "Cómics",
+      "title": "La vigencia gráfica de Philippe Druillet",
+      "summary": "El historietista y artista visual **Philippe Druillet** recibe un amplio homenaje expositivo en el Fonds Bilal que celebra su universo estético y sus influyentes creaciones de ciencia ficción."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "Mariage au goût d'orange",
-    "creator": "Christophe Honoré",
-    "context": "Un fresco familiar coral y melancólico que indaga en las raíces de la memoria y la infancia.",
-    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/mariage-au-gout-d-orange-de-christophe-honore-7314407"
+    "type": "Álbum",
+    "title": "Chloé, entre ombre et lumière noire",
+    "creator": "Chloé",
+    "context": "Un recorrido profundo por la trayectoria de una figura clave de la electrónica francesa.",
+    "url": "https://gonzai.com/chloe-entre-ombre-et-lumiere-noire/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Christophe_Honor%C3%A9.jpg/960px-Christophe_Honor%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Christophe Honoré, director y dramaturgo francés cuyas obras exploran la intimidad familiar.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/COUCOUCHLOEPRESSIMAGE.jpg/960px-COUCOUCHLOEPRESSIMAGE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Retrato de la productora y DJ francesa Chloé, referente de la electrónica independiente.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
@@ -44,18 +49,13 @@
       "paywalled": false
     },
     {
-      "name": "Le masque et la plume",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-20-decembre-2026-3563783",
+      "name": "Le Masque et la Plume",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-27-decembre-2026-8830909",
       "paywalled": false
     },
     {
       "name": "Les Inrockuptibles",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWZfZHhkcTV5VmFHNDFic19hbTQzYm9ZR0xhSzkxZklMZkx1YkxLMmRvMTRkMnNzbl8wbXpPMDhDUmZhQUpHT1lXa1pjOGpWRnVjMmQxVGlITzZIcmowMjczRnlSdzFVQ2M3aVZCV0prZFlPSWFjaUlibURBdkRVSml1Wjc2TVBmb1drdGV4OEc0VW9RZFk4U24wc3dqdTA?oc=5",
-      "paywalled": true
-    },
-    {
-      "name": "Le masque et la plume",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/mariage-au-gout-d-orange-de-christophe-honore-7314407",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnNMa2otcUlvUmd5aXZmVl9QX29DM1dPcERabW1DSi1EVEcwcURfNmU0YlM2RDJabHZONXo4U1BMM0hCOVlMZElSWE84UzVYVHJaVldESXN4UjA1MTAyaFlqX05takZTV3VRNWFBNFdjb3NfVF80eVZuX0xMOFBkSDZhY0phR2dMVFZra1RYdTQ5NDRzS2o3MHpmODVaZ1I3clBaY3UyMWpYTUhjUGdsR1o4c3QwcGlsS2cyUFhFYw?oc=5",
       "paywalled": false
     }
   ]

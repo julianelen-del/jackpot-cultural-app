@@ -3,54 +3,58 @@
   "country": "España",
   "continent": "Europa",
   "flag": "🇪🇸",
-  "updated_at": "2026-12-21T19:37:02.044Z",
-  "edition_week": "2026-W52",
-  "intro": "El pop urbano de MVRK y Quevedo y el homenaje al grupo de Baeza marcan el pulso musical de la semana en España.",
-  "cultural_pulse": "La lista de singles en España arranca con un doblete absoluto de [MVRK](https://es.wikipedia.org/wiki/Mvrk) y [Quevedo](https://es.wikipedia.org/wiki/Francisco_de_Quevedo), quienes se adueñan de las dos primeras posiciones gracias a su colaboración en *Otro Hotel* y el corte *Yes*, confirmando el músculo creativo que se gesta desde los barrios periféricos hasta el centro de la escena urbana actual. En el apartado discográfico de larga duración, De las canciones infinitas se alza directamente con el número uno de Promusicae en un tributo coral que celebra la trayectoria de **Supersubmarina**, un gesto de afecto y memoria colectiva que sacude con fuerza a los seguidores del rock alternativo en el país.\n\nEn los escenarios de música en vivo, la programación de festivales y giras suma nombres de peso internacional y apuestas de la escena independiente. Las confirmaciones para el próximo Primavera Sound sitúan a **Twisted Teens** con paradas confirmadas en Barcelona, Donostia y Madrid durante el mes de junio, mientras que formaciones como **Declive** amplían su itinerario en salas de Valencia, Alicante, Almería y Barcelona para defender en directo el cancionero de *El final de Occidente*.",
+  "updated_at": "2026-12-28T20:26:05.635Z",
+  "edition_week": "2026-W53",
+  "intro": "El balance cultural de 2026 en España deja hitos imborrables como el histórico Premio Nacional de Cómic concedido a Irene Márquez.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Biblioteca_Nacional_de_Espa%C3%B1a_%28Madrid%29_09.jpg/1280px-Biblioteca_Nacional_de_Espa%C3%B1a_%28Madrid%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Fachada de la Biblioteca Nacional de España en Madrid, epicentro de la memoria literaria y artística del país.",
+    "credit": "Foto: Jean-Pierre Dalbéra · CC BY 2.0"
+  },
+  "cultural_pulse": "El cierre de este ciclo anual en el panorama cultural peninsular viene marcado por la consagración de autorías arriesgadas y la renovación de formatos tanto en la viñeta como en la narrativa. La reciente distinción a [Irene Márquez](https://es.wikipedia.org/wiki/Irene_M%C3%A1rquez) por su obra *La muerte de Irene Márquez* confirma que el humor negro más desatado y corrosivo ha ganado por fin un espacio legítimo en la cúspide de la historieta nacional, desafiando los lugares comunes y el debate público sobre los límites de la sátira. Lejos de la condescendencia habitual de los balances institucionales, la autora valdepeñera demuestra que la catarsis sigue funcionando como un motor crítico ineludible en el ecosistema del cómic contemporáneo.\n\nEl sector literario y el circuito de directo ensanchan sus coordenadas geográficas con propuestas que dialogan directamente con el territorio. La puesta en marcha de iniciativas como O Camiño **Da Música** en Galicia, concebida al calor de los nuevos ciclos estacionales vinculados al **Camino de Santiago**, descentraliza la oferta musical y la aleja de los circuitos de masas puramente comerciales. Mientras las librerías españolas hacen balance de los títulos más leídos y reseñados del curso —con la narrativa de largo aliento y los ensayos de no ficción ocupando el centro de la conversación en medios como Cadena SER y [El Periódico](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWF5b3M2WldKQ3hOMkJRajNFVWVXaDc4ZGdGRW1QV3dseC1wNVdleUw4ODN0QnZBRnZVTzdIU3BjQ3JQbjJqV2ZORGZxYTdaNGllRzVaV1pLTHdVNmhvMjdaczhleWI2RkQxb09wUnlkejY2cXVyZ2xfS2lsRERGYk9vMldmMjFrOHlCN3RDZUVmVmt5LVFvZ1NDdXdMd0kwdjJ5bURrSGhzOFHSAasBQVVfeXFMUFZSbXduM3E4Q1htSVdFY21Lb3ZXa2ItUEFzSDMyZm01SFItWkRfNnBMUlEyYmZzbTJUdkRUQ04wdU9wQ3BWWUM4VTRlNC04bjRQckZSVzlnaGN4c250dXdkYk5OMmVqcGJ2LUJvZmxkc2tpWUVaQkZ0bG1ILVZSQXNsMWtycjZ4dUlsQXNmNk5KSGRxZG1ONi1qVThnRGN6akZkNVE2blFLR3d3?oc=5)—, la creación local consolida un tejido donde la osadía formal y el pulso autoral se imponen por encima de cualquier inercia industrial.",
   "topics": [
     {
-      "category": "Música",
-      "title": "El dominio urbano y el tributo guitarrero",
-      "summary": "El cruce entre las ráfagas electrónicas de MVRK y la pegada comercial de Quevedo lidera los singles, mientras el disco homenaje a Supersubmarina reconquista la cima de ventas."
+      "category": "Cómic",
+      "title": "El humor negro asalta el Premio Nacional",
+      "summary": "La dibujante Irene Márquez ha roto moldes en el sector al alzarse con el Premio Nacional de Cómic con una propuesta de humor al límite que dinamita los corsés académicos del género."
     },
     {
-      "category": "Cine",
-      "title": "Goya y la carrera por los galardones",
-      "summary": "La Academia de cine calienta motores con el anuncio oficial de las nominaciones a los 41 Premios Goya, congregando a lo más destacado de la cinematografía española reciente."
+      "category": "Música",
+      "title": "Nuevos circuitos en directo para Galicia",
+      "summary": "Coincidiendo con el horizonte xacobieno, arranca O Camiño Da Música, un ciclo de conciertos en Galicia que busca vertebrar una programación alternativa en salas y espacios singulares."
+    },
+    {
+      "category": "Literatura",
+      "title": "Balances de la narrativa anual",
+      "summary": "Los listados de los mejores libros publicados a lo largo del año, analizados por cabeceras como Cadena SER y El Periódico, confirman la excelente salud de la ficción y la no ficción en castellano."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "De las canciones infinitas",
-    "creator": "Varios artistas",
-    "context": "Un disco homenaje imprescindible que reivindica el legado melódico de Supersubmarina desde la emoción.",
-    "url": "https://jenesaispop.com/2026/12/21/535674/supersubmarina-disco-lista-espana/"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Quevedo2023hh.jpg/960px-Quevedo2023hh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de Quevedo, uno de los nombres clave de la semana en las listas de sencillos en España.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "Libro",
+    "title": "La muerte de Irene Márquez",
+    "creator": "Irene Márquez",
+    "context": "Una obra radical de humor negro publicada en El Jueves que reinventa el cómic español contemporáneo.",
+    "url": "https://www.eldiario.es/cultura/comics/irene-marquez-dibujante-obsesiono-escribio-muerte-irene-marquez_1_13758637.html"
   },
   "sources": [
     {
-      "name": "jenesaispop.com",
-      "url": "https://jenesaispop.com/2026/12/21/535680/mvrk-quevedo-singles-espana/",
-      "paywalled": false
-    },
-    {
-      "name": "jenesaispop.com",
-      "url": "https://jenesaispop.com/2026/12/21/535674/supersubmarina-disco-lista-espana/",
-      "paywalled": false
-    },
-    {
-      "name": "Academia de cine",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnZsdFF5QWw1S1kxQnZSRGVPcmJ3QTNBMnVxcGlGckdrSDVpNWIxNTFQVjhZWC16cWc3NlROSU03cWktcHRZTFhXRmVIdVcyakdnbHR6RWJBLXJ1b3FfTUtPUk1aSFdla3I0RWJsZExvWE83TFVweXpVbEVDd0sxeVZOQVpGSk1jNk4zblB0VQ?oc=5",
+      "name": "elDiario.es - Cultura",
+      "url": "https://www.eldiario.es/cultura/comics/irene-marquez-dibujante-obsesiono-escribio-muerte-irene-marquez_1_13758637.html",
       "paywalled": false
     },
     {
       "name": "MondoSonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/twisted-teens/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/o-camino-da-musica/",
+      "paywalled": false
+    },
+    {
+      "name": "Cadena SER",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUVoSXNhX3ZzMl8xUG9ITjg4Y3NiMXZnYnNZY3ZkVUtJS0sxYjhnaWNON3hhS3NleF91QUdFN0NYM2UxTzU5U284REFHdFl2OTcwZUlVS04tWlM2d0l4M3lsblZuME9tNzFQX3ZPQkEzX2E0bmxyeDI5M2FkNU1hOXFaNmFIb1FqY196YlNn0gGiAUFVX3lxTE9wRlJpNXc2ZUJxN1d0aTEwR1NSSU5rMFVfdkhWaGs4czdLRjNhZEVSSDRzVVh2N3V0dlU5WVpVZmpVdXVMd2VMQWRJS0ROc0ZncUJpR1lYWEJpeVRwa0FfanRYdUVkYTgycFFXck1Eb3VrbWMxTTRMZHhIaFF6bzVmQk1uUFFlZmxTcmtoQmtNY1hKSUhDWHRtQzdhRE9IS3FLUQ?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "El Periódico",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWF5b3M2WldKQ3hOMkJRajNFVWVXaDc4ZGdGRW1QV3dseC1wNVdleUw4ODN0QnZBRnZVTzdIU3BjQ3JQbjJqV2ZORGZxYTdaNGllRzVaV1pLTHdVNmhvMjdaczhleWI2RkQxb09wUnlkejY2cXVyZ2xfS2lsRERGYk9vMldmMjFrOHlCN3RDZUVmVmt5LVFvZ1NDdXdMd0kwdjJ5bURrSGhzOFHSAasBQVVfeXFMUFZSbXduM3E4Q1htSVdFY21Lb3ZXa2ItUEFzSDMyZm01SFItWkRfNnBMUlEyYmZzbTJUdkRUQ04wdU9wQ3BWWUM4VTRlNC04bjRQckZSVzlnaGN4c250dXdkYk5OMmVqcGJ2LUJvZmxkc2tpWUVaQkZ0bG1ILVZSQXNsMWtycjZ4dUlsQXNmNk5KSGRxZG1ONi1qVThnRGN6akZkNVE2blFLR3d3?oc=5",
       "paywalled": false
     }
   ]

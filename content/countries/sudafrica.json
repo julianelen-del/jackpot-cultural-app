@@ -3,64 +3,53 @@
   "country": "Sudáfrica",
   "continent": "África",
   "flag": "🇿🇦",
-  "updated_at": "2026-12-21T19:42:48.117Z",
-  "edition_week": "2026-W52",
-  "intro": "Sudáfrica despide el año con el luto por el kwaito y el despliegue de su circuito indie y cultural.",
+  "updated_at": "2026-12-28T20:55:26.032Z",
+  "edition_week": "2026-W53",
+  "intro": "Bella Kay redefine el pulso del pop alternativo y Ecca Vandal celebra un esperado retorno a Soweto.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/GrootConstantiaHomestead.jpg/960px-GrootConstantiaHomestead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Calles del East City District en Ciudad del Cabo.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Johannesburg_skyline%2C_2006.jpg/1280px-Johannesburg_skyline%2C_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Vista panorámica de Johannesburgo, epicentro de la renovación artística y sonora en Sudáfrica.",
+    "credit": "Foto: Mark Jelley · CC BY-SA 2.5"
   },
-  "cultural_pulse": "El pulso cultural de [Sudáfrica](https://es.wikipedia.org/wiki/Sud%C3%A1frica) se sacude esta semana con la dolorosa pérdida del músico Msawawa, figura clave del kwaito que falleció a los 37 años dejando una huella imborrable en la memoria sonora urbana del país. Su legado resuena con fuerza en un momento donde las nuevas expresiones locales buscan consolidar su propia voz frente a las dificultades de la industria.\n\nEl circuito de directo y festivales se reorganiza de cara al próximo calendario. [El Journey](https://es.wikipedia.org/wiki/Journey) to Jazz confirmó su quinta edición en la localidad de **Prince Albert**, reuniendo a una robusta selección de artistas sudafricanos para abril de 2027, mientras que el emblemático **Mother City Queer Project** anunció su transformación radical hacia el formato MCQP Renaissance, integrándose con el ciclo de activismo de **Ciudad del Cabo**.",
+  "cultural_pulse": "La escena musical de **Sudáfrica** transita un cierre de año marcado por transformaciones profundas y cruces generacionales que redefinen su identidad global. Desde **Orlando**, la compositora [Bella Kay](https://texxandthecity.com/2026/12/bella-kay-breaks-the-cycle-on-new-single-like-a-dog/?utm_source=rss&utm_medium=rss&utm_campaign=bella-kay-breaks-the-cycle-on-new-single-like-a-dog) consolida su proyección internacional tras trascender el formato de los fragmentos digitales para instalar un discurso sónico más filoso y descarnado en su nuevo material. Lejos de las fórmulas complacientes, su obra reciente desarma las inercias afectivas mediante arreglos de guitarras despojadas y texturas que priorizan la tensión por encima de la inmediatez comercial, construyendo un relato honesto sobre el desgaste emocional.\n\nLa llegada de creadores expatriados vuelve a poner sobre la mesa la vitalidad de los vínculos comunitarios con el territorio de origen. El reciente paso de la artista [Ecca Vandal](https://texxandthecity.com/2026/12/ecca-vandals-soweto-homecoming-was-a-celebration-of-culture-and-community/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandals-soweto-homecoming-was-a-celebration-of-culture-and-community) por Soweto funcionó como una celebración colectiva donde confluyeron memorias periféricas y la urgencia del vivo. Este encuentro subraya cómo los músicos formados en la diáspora reconfiguran su raíz al retornar a los escenarios locales, alimentando un circuito independiente que resiste a la estandarización y mantiene intacto su pulso contestatario y experimental.",
   "topics": [
     {
       "category": "Música",
-      "title": "El adiós a Msawawa y el pulso del kwaito",
-      "summary": "La escena musical llora la partida prematura de Msawawa, uno de los nombres fundamentales que definieron la era dorada del kwaito, recordado por su energía incombustible y su impacto en la cultura popular."
+      "title": "El nuevo pulso alternativo de Bella Kay",
+      "summary": "Tras su salto internacional, la compositora [Bella Kay](https://texxandthecity.com/2026/12/bella-kay-breaks-the-cycle-on-new-single-like-a-dog/?utm_source=rss&utm_medium=rss&utm_campaign=bella-kay-breaks-the-cycle-on-new-single-like-a-dog) publica el sencillo Like A Dog, profundizando en un sonido de guitarras angulares y producción contenida junto a Thomas LaRosa."
     },
     {
-      "category": "Festivales",
-      "title": "Nuevas coordenadas para el jazz y la cultura queer",
-      "summary": "El festival Journey to Jazz oficializó su programación con referentes locales para su próxima entrega en el Karoo, al tiempo que el veterano MCQP se reinventa bajo el nombre de MCQP Renaissance en el East City District."
-    },
-    {
-      "category": "Cine",
-      "title": "Desafíos de la pantalla grande local",
-      "summary": "El análisis en torno a la salud de la industria cinematográfica nacional expone la necesidad urgente de conectar de forma más orgánica con las audiencias locales y descentralizar las salas de exhibición."
+      "category": "Festivales y Cultura",
+      "title": "El reencuentro de Ecca Vandal con Soweto",
+      "summary": "La artista [Ecca Vandal](https://texxandthecity.com/2026/12/ecca-vandals-soweto-homecoming-was-a-celebration-of-culture-and-community/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandals-soweto-homecoming-was-a-celebration-of-culture-and-community) concretó un esperado regreso a los escenarios de Soweto, transformando su paso por el barrio en una fiesta comunitaria de intercambio cultural."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Kwaito Classics",
-    "creator": "Msawawa",
-    "context": "Un recordatorio indispensable de la potencia rítmica y la urgencia juvenil que inmortalizó al artista.",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNTVQblVMel94ckVKWUt6MUpkMWpRQlFkNW5GN01xSy1YT1FXWjJSTl9ENWFJVkNpS1JLS3JHenVZdVZ0NFVBOUxVMkgyNGJhV0pFbjNLbVdlTWlVbmdGQ3drc19ualJHQjNKZURRUkpocFh4?oc=5"
+    "title": "My Reckless Abandon",
+    "creator": "Bella Kay",
+    "context": "Un disco debut que disecciona el desamor contemporáneo con elegancia indie y texturas bedroom-pop.",
+    "url": "https://texxandthecity.com/2026/12/bella-kay-breaks-the-cycle-on-new-single-like-a-dog/?utm_source=rss&utm_medium=rss&utm_campaign=bella-kay-breaks-the-cycle-on-new-single-like-a-dog"
   },
   "closing_media": {
-    "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Civic_Center%2C_Cape_Town.jpg/960px-Civic_Center%2C_Cape_Town.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Ciudad del Cabo, epicentro de las transformaciones culturales y los grandes encuentros artísticos del país.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "type": "video",
+    "url": "https://www.youtube-nocookie.com/embed/JU0n-xuj3hA",
+    "caption": "Videoclip oficial y actuaciones en directo de Bella Kay, reflejando su evolución artística actual."
   },
   "sources": [
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/12/mcqp-announces-renaissance-ushering-in-a-new-era-for-the-cape-town-institution/?utm_source=rss&utm_medium=rss&utm_campaign=mcqp-announces-renaissance-ushering-in-a-new-era-for-the-cape-town-institution",
-      "paywalled": false
-    },
-    {
-      "name": "Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNTVQblVMel94ckVKWUt6MUpkMWpRQlFkNW5GN01xSy1YT1FXWjJSTl9ENWFJVkNpS1JLS3JHenVZdVZ0NFVBOUxVMkgyNGJhV0pFbjNLbVdlTWlVbmdGQ3drc19ualJHQjNKZURRUkpocFh4?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RsVnB1VWpyR3QxU1NLbVpjTmdEOFpoX0t4dWZxMTZpaUZSd1MwbnJoZUJaWkZlYjUyUzY2cDZfZlVMM0ZhcjlzejNSZW0teFdzajJSQkh2TFBUNzlGWGkzTFBycG1pb3ltalFzeUxJQlRqU2docVg2bWptM0tjMnRiblo3YnVj?oc=5",
+      "url": "https://texxandthecity.com/2026/12/bella-kay-breaks-the-cycle-on-new-single-like-a-dog/?utm_source=rss&utm_medium=rss&utm_campaign=bella-kay-breaks-the-cycle-on-new-single-like-a-dog",
       "paywalled": false
     },
     {
       "name": "Texx and the City",
-      "url": "https://texxandthecity.com/2026/12/journey-to-jazz-announces-fifth-edition-with-major-south-african-line-up/?utm_source=rss&utm_medium=rss&utm_campaign=journey-to-jazz-announces-fifth-edition-with-major-south-african-line-up",
+      "url": "https://texxandthecity.com/2026/12/ecca-vandals-soweto-homecoming-was-a-celebration-of-culture-and-community/?utm_source=rss&utm_medium=rss&utm_campaign=ecca-vandals-soweto-homecoming-was-a-celebration-of-culture-and-community",
+      "paywalled": false
+    },
+    {
+      "name": "The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTBVSko5azFadUg5QkZJaDFYRVNiSElPNW9kRktubkpUTHhDY2JMWHhjRFJpZGh0MmQ4SGJyUjBSbDNFSTJPOFZYZzRZR3h5TTdqSy11Q0V1M1lvUjZQaFhzWFNqcXExVVNQbThycUFuWU1rVGVudUxUcUNDZDhhOGVuQ1c1Z2JaQXF2RklYc0RBN2RkY0Z6UjdR?oc=5",
       "paywalled": false
     }
   ]

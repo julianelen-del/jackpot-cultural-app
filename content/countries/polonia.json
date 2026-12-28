@@ -3,63 +3,59 @@
   "country": "Polonia",
   "continent": "Europa",
   "flag": "🇵🇱",
-  "updated_at": "2026-12-21T19:40:51.883Z",
-  "edition_week": "2026-W52",
-  "intro": "El cine y la literatura polaca dominan la escena cultural con candidaturas a los Óscar y premios de traducción internacional.",
+  "updated_at": "2026-12-28T20:41:02.361Z",
+  "edition_week": "2026-W53",
+  "intro": "El pulso cultural de Polonia transita entre los debates de la literatura en Varsovia y el impacto global de la música polaca en escenarios internacionales.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pa%C5%82ac_Kultury_i_Nauki_2019.jpg/960px-Pa%C5%82ac_Kultury_i_Nauki_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "El Palacio de la Cultura y la Ciencia, emblema arquitectónico de Varsovia.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vista panorámica de Varsovia, epicentro de la creación literaria y musical contemporánea en Polonia.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "La temporada cultural en **Polonia** confirma el pulso creativo de su cinematografía y su literatura con hitos de resonancia internacional. La película **Fatherland** encabeza las producciones nacionales que brillan en la preselección de los premios Óscar, demostrando una madurez narrativa que consolida el prestigio de sus directores contemporáneos en los circuitos globales. La traducción literaria gana terreno con reconocimientos clave como el otorgado a [Aga Zano](https://en.wikipedia.org/wiki/Roaming_%28graphic_novel%29) en Łódź, poniendo de relieve la vitalidad de sus letras y el constante intercambio con traductores independientes.\n\nA su vez, la escena musical alternativa y folclórica profundiza en sus raíces mediante encuentros singulares. El 36th Mikołajki [Folkowe Festival](https://es.wikipedia.org/wiki/Lublin) premió al trío bielorruso-polaco ValaDar, evidenciando la riqueza de los cruces de tradiciones en la región, mientras los debates sobre la difusión de las bandas independientes locales en los portales especializados como IDIOTEQ analizan los desafíos de su proyección exterior. Lejos de las fórmulas comerciales, la agenda cultural del país prioriza la investigación patrimonial y la experimentación sonora en espacios renovados como el campus de Bydgoszcz.",
+  "cultural_pulse": "La escena musical y literaria de **Polonia** experimenta un dinamismo inusual con cruces entre la memoria histórica y la experimentación contemporánea. En el terreno literario, el análisis de la resistencia durante los tiempos bélicos y los nuevos ensayos sobre figuras históricas marcan la pauta del debate intelectual que difunde **Culture**.pl, mientras los precios editoriales afrontan ligeras variaciones que alteran el consumo de narrativa contemporánea en el país. La proyección exterior de creadores polacos se consolida en templos internacionales como el [Carnegie Hall](https://es.wikipedia.org/wiki/Carnegie_Hall) con recitales de piano y composiciones originales que reinterpretan la tradición clásica desde una mirada actual.\n\nEl circuito festivalesco y sonoro proyecta su mirada hacia el futuro con la confirmación de grandes nombres para las próximas ediciones de eventos clave como el [Open'er Festival](https://es.wikipedia.org/wiki/Taconafide), que continúa atrayendo figuras internacionales en diálogo con la escena local. Las iniciativas de activismo musical y sonoro contra la discriminación registran cifras notables de participación en todo el territorio, consolidando redes de resistencia estética y social que trascienden los circuitos comerciales habituales.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "El cine polaco en la carrera hacia los Óscar",
-      "summary": "La producción Fatherland lidera el desembarco del cine polaco en la preselección de los premios Óscar, ratificando el rigor formal y la hondura temática de las realizaciones locales."
+      "category": "Música",
+      "title": "La proyección internacional del piano polaco",
+      "summary": "La pianista y compositora Julia Kulińska llevó sus composiciones originales al Carnegie Hall, un hito que reafirma la vigencia de la interpretación y la autoría clásica contemporánea de origen polaco en los escenarios globales."
     },
     {
       "category": "Libros",
-      "title": "Reconocimiento a la traducción literaria",
-      "summary": "Aga Zano se alzó con el Irena Tuwim Translation Award en Łódź, un galardón que premia la excelencia y el rigor en el trasvase de obras literarias al panorama contemporáneo."
-    },
-    {
-      "category": "Música",
-      "title": "Diálogos folclóricos en Mikołajki",
-      "summary": "El Mikołajki Folkowe Festival premió al proyecto ValaDar, destacando la confluencia de estéticas musicales entre tradiciones de Europa del Este en la escena en vivo."
+      "title": "Ajustes en el mercado editorial",
+      "summary": "Un informe reciente de Читомо señala que los precios de los libros en Polonia registraron un incremento del 3,8%, superando el índice inflacionario general y reconfigurando el acceso a las novedades de ficción y ensayo."
     }
   ],
   "recommendation": {
-    "type": "Libro",
-    "title": "Sławomir Mrożek",
-    "creator": "Sławomir Mrożek",
-    "context": "Una inmersión fundamental en la obra del dramaturgo y satirista polaco que definió la ironía del siglo XX.",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oLVQ4TjRWd1IyOW9wM1Y3ZkZPTE5lcEtxdUo4VFY2TU5xQ3lWaXRmSkF1RG1mQXdPZmcyVDZiLUlWdFU0dTk5ZFFzVEVYZl9jTFdraDBKZXA2TXdfalIyalln?oc=5"
+    "type": "Álbum",
+    "title": "Durdaraz",
+    "creator": "DimashNews.com",
+    "context": "Una relectura notable del clásico kazajo reinterpretado con sensibilidad polaca.",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV0dBUzNpTU9KSkR5NFhQbF8zbEhFNlA2ZS1KTVpEN0lTb0xLYVFMMFVPMWU4ekxkeFhwLXNtX3RNU093dVJUY0VzTUpfLVVKQ3dZcThzSWR4MnZxQklkUGZnb01hQTkwcThabFpxdmxwUXdqWnBCZGxhZXFIc184cGNIVTPSAYoBQVVfeXFMTjVCU3VmdTdod3pkVjJnc1F0RGktVzhoNXpPdFR2aHZSdXFIZ242eFBoQnNXR3hFRE1TT1Nfbkdoc1lEbmh6VUJFV1N2MUs0MHdRMENTLS10VzJrbF9tMWdNUDNCdU1FT1ZBUU1hbnFDbUx0SFNpSGJONWN5amg5SGJEUklaY19pX293?oc=5"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Carnegie_Hall_-_Full_%2848155558466%29.jpg/960px-Carnegie_Hall_-_Full_%2848155558466%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Carnegie Hall de Nueva York, escenario donde la compositora polaca Julia Kulińska presentó sus obras originales.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia ES)"
   },
   "sources": [
     {
-      "name": "TVP World",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWkp5Um9fNHFvR09wLTRIVFRlRkptaktOZDZKOC1EOEt5SmczdElVMTlRZy0xd3hHNUpyRHZ6VVBsNE9nSFVYWVVSU1E4akVPTWFWM3d3dEpSazlzdmxWUmxaa1JnUnZLWDFXbzZiVW93cm1ZRXdUdU5RRlJvUGRVU25GNG55U3paMXd0ZzFPS1Y0QXE4?oc=5",
+      "name": "Culture.pl",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWxTSTFIRnNhTHE0dWxqMUs5UDlkV0o1TDJWZFdtLThkS3JpQzBtNmlGbEthak9CMnBUOF9VR0tFeUVFdUhhM0loYm9nWXp1UlRBXzhLTHNfbF9nVnlWZDc0YTF0VDY4aVZIRWpkeXJic182ZWVWZjVEdk5tMnBCY2RJTDdaVkhpT25HN2NOVHB1WnBveHZ3NnA4eWZ0ajlLOFFqVk53NXdzQjFfcHRRU3lLQjI1Ujd3X0ZpZE50QQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "IDIOTEQ.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05TUlpQkthUHQwSUhQZGJmc1dOVjhXQ2ZqMGF2NUJUX2d5M3RLV3lKWW9HeUhJX3hKZmUtZVB6ZzZSeW91RGhCYWRIOHRsQlhBSHktT0JPMnhmV2lMOWdvNTV1UnFjaHFjZDIzX0FjeWEwZw?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "REFORM.news",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVFNZFZxckkwdjBkdmFSVzJPbzRfcWhEME9uRVRpcmpnUTdZRnFyQ2pzakJXeDJib2tXZkdBLWtMbUVvLWlEcGQ1SG02VE5OdnpPRF9ZUW56cG5uMUtLWTNMSlFlZFNMekE5R0ZoblBIR2tFcmItbi1ETFJoRk1kSW1veEphd0JYbmFnQ0xsV1Y1R2V0all1NDVZaklTRzJMYVdDUFpDUk1HSFdsb3Q00gG0AUFVX3lxTE5nODBIa1RiYXcwaDZROU9tTlU4LUNkMmsyLV9qOXlBZjRyREM4Ti1DdDRHOGhMUURLTlpCU05WZDVEZEJ5WkRLT0ZNX25YTU5vSkRjWUl6N3J0cGh5RGRDV0RudU14RUZiU2xqOGJWQmhKbHYydHc0ZWxwRjJDcUpWQmd1RFZCczhrc3BBMjE4bF9RXy1JekdXUDhNSTBreHY0SWhoZkl5ZHUwRWxqSmJVU2hDQQ?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oLVQ4TjRWd1IyOW9wM1Y3ZkZPTE5lcEtxdUo4VFY2TU5xQ3lWaXRmSkF1RG1mQXdPZmcyVDZiLUlWdFU0dTk5ZFFzVEVYZl9jTFdraDBKZXA2TXdfalIyalln?oc=5",
+      "name": "Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQjhpNDk3T3AxY0FGZzRNRld5dVdSTk5pc1FLY283UDUycHBXR2FwWUlkbWg2SDRLTXcwZldTd3cwOFItOU1GeVI5b18xVDJVN1NZRTQwX3NDU3owZGhWVlNXb0huRW5CcGFnSGpYS09VVkdYVkZsV1lUUENQQ2VlakFRZEZoeTd0Yk5RVVp5X1YyUlRGNF9KY3JaUHpqM1RxS1VjaTdMaXVNbWYzLW9tMG4wUWNqOVJpUVpGbm1VVU5UbDlKTld5a2hraWVfbExCbTV3UXJsWlFSRTVmb0dkOUJR?oc=5",
       "paywalled": false
     },
     {
       "name": "Читомо",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFc0RnZtLXN1MjZkT0pOT01zUWozRHFEVGVQWXhTVDBnNlY0SVdrYTBHejFNSVZiYWl3YUV6LUJBbFBuTFJwU1BWcTJZYmdDY0VyVWcxLV9leXRrT1ppa2dRdWFRZjBkNG16M3c4elFtblRvV09ldGJWdmphUmg1M25Bd0RRSFp2bXozWlNtZmNZM0I5NllfdGxzR2luSzZLM1AyZUh6S09JVDZ3VHI1UG05RGtBUEg1YVluTWVjSnFwbW1tSVhkc3NGMFBHLTRvaEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlNxdmRVOWlPblpvanJVNjNCUHlHT2Zla0txbzlRS2FKSU05UC1JVXR2OW1DX1RPVHFNQU4wOUwwVlVCak9qSGdQRFFCRXBhXzhlZVprODZaZnE1UU1WczRKZV9jUGl2NjJEYXRuejNoN05BVkd4MDVEVkgxR0owdVVkRG9MakRTdU9ndGVuVEkwRUpJYWxVMW9CUkVtUUZsVlJHOXdzNkNKdw?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjJienYtdHRkVVhfZFRuTlBJUVlPNlE0VExaZHMyZmFScEMzazhCNjFmY195Y1Bac2loUEk5aWlCbWFGS2hidmZZa3VndTRBWXltamtIMHVfM0l2UGlLVDJvQWVZRzd5cGVyRjNkSmtDR29fZFF4eGJfaUdJcVdrRlpiUEd4WjlBQTBtSzRNOU9HM0F6RXVDdHlqUWZxNTJzT29aWVFJRnRLbk05eEx4T1ZCeUxadVk?oc=5",
       "paywalled": false
     }
   ]

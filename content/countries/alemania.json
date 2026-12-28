@@ -3,53 +3,53 @@
   "country": "Alemania",
   "continent": "Europa",
   "flag": "🇩🇪",
-  "updated_at": "2026-12-26T18:07:32.224Z",
-  "edition_week": "2026-W52",
-  "intro": "El director Dani Levy presenta su nuevo filme Kochschule Schwarz mientras la escena musical alemana debate sobre memorias y remixes urgentes.",
+  "updated_at": "2026-12-28T20:31:08.226Z",
+  "edition_week": "2026-W53",
+  "intro": "El pop germano y la memoria cultural se cruzan entre estudios berlineses, salas de cine y debates sobre la salud en la música en vivo.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La Puerta de Brandeburgo en Berlín, epicentro del pulso cultural alemán.",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Doeblin_berlin_alexanderplatz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Perspectiva urbana de Berlín, epicentro de las sesiones de grabación de Harry Styles y el debate cultural germano.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El cineasta [Dani Levy](https://es.wikipedia.org/wiki/Dani_Levy) regresa al centro del debate cultural alemán con su más reciente largometraje, **Kochschule Schwarz**, una obra que disecciona las tensiones contemporáneas a través de la sátira y el pulso social. Lejos de las fórmulas previsibles, el director despliega un entramado donde la gastronomía y el secreto familiar se cruzan con una precisión quirúrgica, consolidando una de las miradas más lúcidas de la pantalla germana actual.\n\nEn el terreno musical, el rap y la memoria histórica confluyen en propuestas de alto voltaje político como el sencillo *Sommermärchen* de [Apsilon](https://en.wikipedia.org/wiki/Blumengarten), que cruza la infancia noventera con la sombra del grupo terrorista NSU en Dortmund. Esta urgencia testimonial también atraviesa iniciativas colectivas como el remix de *ich hab genauso angst wie du* editado por **verifiziert**, un ejercicio de resistencia sonora que canaliza la angustia generacional contemporánea hacia causas sociales tangibles.",
+  "cultural_pulse": "El productor y DJ Tino Piontek, conocido artísticamente como [Purple Disco Machine](https://es.wikipedia.org/wiki/Purple_Disco_Machine), ha anunciado un giro drástico en su carrera debido a problemas persistentes de tinnitus. El músico de Dresde reducirá drásticamente sus actuaciones en clubes nocturnas para priorizar presentaciones al atardecer y en horarios vespertinos, abriendo una discusión necesaria en la escena electrónica europea sobre el desgaste físico y la salud auditiva en las giras internacionales.\n\nEl músico británico [Harry Styles](https://es.wikipedia.org/wiki/Harry_Styles) ha compartido un vistazo inédito de su proceso creativo con el lanzamiento de **Berlin, Berlin**, un mediometraje documental de más de diez minutos. La pieza expone las sesiones de estudio y el trabajo colaborativo en la capital alemana que dieron forma a su próximo material discográfico, titulado **Kiss All the Time. Disco, Occasionally.**, capturando la energía creativa de la ciudad como refugio para artistas de pop global.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "La cocina como territorio de tensiones",
-      "summary": "En su nuevo trabajo cinematográfico titulado *Kochschule Schwarz*, el realizador Dani Levy indaga en los costados más oscuros de la convivencia y la memoria familiar alemana mediante una puesta en escena tan incisiva como rigurosa."
+      "category": "Música",
+      "title": "El pulso del indie germano con Betterov",
+      "summary": "El cantautor Betterov anticipa la edición de su próxima EP titulada *Egal wohin*, prevista para febrero, mediante el lanzamiento del sencillo *Nadelstreifen*, una muestra directa de su propuesta de guitarras y lírica confesional en la escena independiente alemana."
     },
     {
-      "category": "Música",
-      "title": "Crónicas urbanas y memoria colectiva",
-      "summary": "El hip-hop alternativo alemán encuentra en canciones como *Sommermärchen* de **Apsilon** y en el profundo compendio de colaboraciones de verifiziert un canal para interrogar el pasado reciente y el malestar social de las nuevas generaciones."
+      "category": "Cine",
+      "title": "Nuevas miradas en el cine y la televisión",
+      "summary": "El director **Dani Levy** regresa al centro de la conversación cultural con el estreno de su nueva obra cinematográfica, *Kochschule Schwarz*, un trabajo que dialoga con los matices de la comedia dramática y las tensiones contemporáneas."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "Kochschule Schwarz",
-    "creator": "Dani Levy",
-    "context": "Una inmersión aguda en las contradicciones de la sociedad actual firmada por uno de los directores más singulares del cine alemán.",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JSWVPaWphUnJyNWJFai1xbHhWQ2paLS00UW4tM0hGd1ZXMDcxT0R0VURPTHFmam5qRkZUMkJ0OUFPLTZrQW10T21HZzVyWlRiMVpBZ2dyRlhXT0o2YWF0NFpDWmo5NkZRZnV0bGpiZUdRMUZ6T1Bj?oc=5"
+    "type": "Álbum",
+    "title": "Kiss All the Time. Disco, Occasionally.",
+    "creator": "Harry Styles",
+    "context": "Un esperado trabajo discográfico gestado en los estudios de Berlín que redefine el pop bailable contemporáneo.",
+    "url": "https://www.musikexpress.de/harry-styles-berlin-berlin-video-3275635/"
   },
   "closing_media": {
     "type": "video",
-    "url": "https://www.youtube-nocookie.com/embed/SuhtLmBMMJA",
-    "caption": "Videoclip oficial de Apsilon para su tema Sommermärchen, una de las piezas clave del rap político alemán actual."
+    "url": "https://www.youtube-nocookie.com/embed/xAvtA3_GYKw",
+    "caption": "Videoclip oficial y registros de estudio de Harry Styles en Berlín durante la gestación de su nuevo material discográfico."
   },
   "sources": [
     {
       "name": "DIFFUS",
-      "url": "https://diffus.de/p/die-besten-songs-des-jahres-2026/",
+      "url": "https://diffus.de/p/empfehlung-des-tages-betterov-nadelstreifen/",
       "paywalled": false
     },
     {
-      "name": "Jüdische Allgemeine",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JSWVPaWphUnJyNWJFai1xbHhWQ2paLS00UW4tM0hGd1ZXMDcxT0R0VURPTHFmam5qRkZUMkJ0OUFPLTZrQW10T21HZzVyWlRiMVpBZ2dyRlhXT0o2YWF0NFpDWmo5NkZRZnV0bGpiZUdRMUZ6T1Bj?oc=5",
+      "name": "Musikexpress",
+      "url": "https://www.musikexpress.de/purple-disco-machine-tinnitus-konzerte-3275659/",
       "paywalled": false
     },
     {
-      "name": "DIFFUS",
-      "url": "https://diffus.de/p/empfehlung-des-tages-verifiziert-ich-hab-genauso-angst-wie-du-remix/",
+      "name": "Musikexpress",
+      "url": "https://www.musikexpress.de/harry-styles-berlin-berlin-video-3275635/",
       "paywalled": false
     }
   ]

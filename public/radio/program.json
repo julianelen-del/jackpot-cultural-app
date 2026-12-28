@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:34:54.770Z",
+  "generatedAt": "2026-12-28T20:58:35.189Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -34,8 +34,8 @@
         "chile",
         "colombia"
       ],
-      "coverImageUrl": "/podcast-cover.png",
-      "coverCaption": "Lo más destacado de la semana en Canadá, Chile, Colombia.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Downtown_Calgary_2020-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "Vista de Calgary, donde el nuevo recinto Scotia Place proyecta abrir su escenario con una serie de conciertos.",
       "episode": {
         "id": "jackpot-2026-W52-resto-del-mundo",
         "key": "resto-del-mundo",
@@ -65,20 +65,48 @@
         "audioUrl": "/audio/sep-musica-resto-del-mundo.mp3"
       },
       "episodeTrack": {
-        "id": "rec-canada-2026-W52-0",
-        "videoId": "bMAEeXTpkoU",
-        "artist": "August Burns Red Season of Surrender",
-        "title": "The Nameless",
-        "youtubeTitle": "The Nameless",
-        "channelName": "August Burns Red - Topic",
+        "id": "rec-canada-2026-W53-0",
+        "videoId": "aLFP0tqZ0aY",
+        "artist": "Bruce Cockburn Bruce Cockburn",
+        "title": "January In The Halifax Airport Lounge",
+        "youtubeTitle": "January In The Halifax Airport Lounge",
+        "channelName": "Bruce Cockburn - Topic",
         "countrySlug": "canada",
         "countryName": "Canadá",
         "countryFlag": "🇨🇦",
         "role": "episode",
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · En la edición: August Burns Red Season of Surrender"
+        "episodeContext": "2026-W53 · En la edición: Bruce Cockburn Bruce Cockburn"
       },
       "countryTracks": [
+        {
+          "id": "rec-canada-2026-W53-3",
+          "videoId": "5zzN-fV5HJM",
+          "artist": "Alberta",
+          "title": "To Be an Albertan",
+          "youtubeTitle": "To Be an Albertan",
+          "channelName": "Travel Alberta",
+          "countrySlug": "canada",
+          "countryName": "Canadá",
+          "countryFlag": "🇨🇦",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W53 · En la edición: Alberta"
+        },
+        {
+          "id": "rec-canada-2026-W52-0",
+          "videoId": "bMAEeXTpkoU",
+          "artist": "August Burns Red Season of Surrender",
+          "title": "The Nameless",
+          "youtubeTitle": "The Nameless",
+          "channelName": "August Burns Red - Topic",
+          "countrySlug": "canada",
+          "countryName": "Canadá",
+          "countryFlag": "🇨🇦",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · En la edición: August Burns Red Season of Surrender"
+        },
         {
           "id": "rec-canada-2026-W52-2",
           "videoId": "FVXD04Uqwfk",
@@ -566,8 +594,8 @@
       "countries": [
         "alemania"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "La Puerta de Brandeburgo en Berlín, epicentro del pulso cultural alemán.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c6/Doeblin_berlin_alexanderplatz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "Perspectiva urbana de Berlín, epicentro de las sesiones de grabación de Harry Styles y el debate cultural germano.",
       "episode": {
         "id": "jackpot-2026-W52-alemania",
         "key": "alemania",
@@ -594,20 +622,62 @@
         "audioUrl": "/audio/sep-musica-alemania.mp3"
       },
       "episodeTrack": {
-        "id": "ep-alemania-2026-W52-0",
-        "videoId": "SuhtLmBMMJA",
-        "artist": "Apsilon",
-        "title": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
-        "youtubeTitle": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
-        "channelName": "Apsilon",
+        "id": "ep-alemania-2026-W53-0",
+        "videoId": "xAvtA3_GYKw",
+        "artist": "Fred again . .",
+        "title": "Fred again.., Sidhu Moose Wala & Steel Banglez - Lights Burn (Sidhu tour version)",
+        "youtubeTitle": "Fred again.., Sidhu Moose Wala & Steel Banglez - Lights Burn (Sidhu tour version)",
+        "channelName": "Fred again . .",
         "countrySlug": "alemania",
         "countryName": "Alemania",
         "countryFlag": "🇩🇪",
         "role": "episode",
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · Videoclip oficial de Apsilon para su tema Sommermärchen, una de las piezas clave del rap político alemán actual."
+        "episodeContext": "2026-W53 · Videoclip oficial y registros de estudio de Harry Styles en Berlín durante la gestación de su nuevo material discográfico."
       },
       "countryTracks": [
+        {
+          "id": "rec-alemania-2026-W53-0",
+          "videoId": "o6jQo3-iCao",
+          "artist": "Harry Styles Kiss All the Time. Disco, Occasionally.",
+          "title": "Harry Styles - American Girls (Official Video)",
+          "youtubeTitle": "Harry Styles - American Girls (Official Video)",
+          "channelName": "HarryStylesVEVO",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W53 · En la edición: Harry Styles Kiss All the Time. Disco, Occasionally."
+        },
+        {
+          "id": "rec-alemania-2026-W53-1",
+          "videoId": "h8gA1qFyZfs",
+          "artist": "Betterov",
+          "title": "Outro (Siegerehrung)",
+          "youtubeTitle": "Outro (Siegerehrung)",
+          "channelName": "Betterov - Topic",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W53 · En la edición: Betterov"
+        },
+        {
+          "id": "ep-alemania-2026-W52-0",
+          "videoId": "SuhtLmBMMJA",
+          "artist": "Apsilon",
+          "title": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
+          "youtubeTitle": "Apsilon - Sommermärchen (prod. Arman, Bazzazian, Ralph Heidel, Valentin Hansen - Official Video)",
+          "channelName": "Apsilon",
+          "countrySlug": "alemania",
+          "countryName": "Alemania",
+          "countryFlag": "🇩🇪",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · Videoclip oficial de Apsilon para su tema Sommermärchen, una de las piezas clave del rap político alemán actual."
+        },
         {
           "id": "rec-alemania-2026-W52-0",
           "videoId": "aOKLXhVYuzs",
@@ -635,48 +705,6 @@
           "role": "modern",
           "embedV3Verified": true,
           "episodeContext": "2026-W52 · En la edición: Apsilon"
-        },
-        {
-          "id": "rec-alemania-2026-W51-2",
-          "videoId": "-fWw7FE9tTo",
-          "artist": "Iggy Pop",
-          "title": "Iggy Pop - The Passenger (Official Video)",
-          "youtubeTitle": "Iggy Pop - The Passenger (Official Video)",
-          "channelName": "Iggy Pop Official",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W51 · En la edición: Iggy Pop"
-        },
-        {
-          "id": "rec-alemania-2026-W51-3",
-          "videoId": "RcmzBB_K4bs",
-          "artist": "Oklou",
-          "title": "entertnmt - A COLORS ENCORE",
-          "youtubeTitle": "entertnmt - A COLORS ENCORE",
-          "channelName": "Oklou - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W51 · En la edición: Oklou"
-        },
-        {
-          "id": "rec-alemania-2026-W50-0",
-          "videoId": "bjgXwIWM3vQ",
-          "artist": "Blumfeld Testament der Angst",
-          "title": "Testament der Angst",
-          "youtubeTitle": "Testament der Angst",
-          "channelName": "Blumfeld - Topic",
-          "countrySlug": "alemania",
-          "countryName": "Alemania",
-          "countryFlag": "🇩🇪",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Blumfeld Testament der Angst"
         },
         {
           "id": "cat-alemania-0",
@@ -857,8 +885,8 @@
       "countries": [
         "reino-unido"
       ],
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/BFI_Southbank.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "coverCaption": "Sede del BFI en Londres, institución dedicada a la preservación del archivo audiovisual del Reino Unido.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Walker_Art_Gallery_Liverpool_03.jpg/1280px-Walker_Art_Gallery_Liverpool_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Fachada de la Walker Art Gallery en Liverpool, museo evocado en el especial de Front Row sobre el centenario de Monet.",
       "episode": {
         "id": "jackpot-2026-W52-reino-unido",
         "key": "reino-unido",
@@ -886,20 +914,35 @@
         "audioUrl": "/audio/sep-musica-reino-unido.mp3"
       },
       "episodeTrack": {
-        "id": "rec-reino-unido-2026-W52-2",
-        "videoId": "GJvGf_ifiKw",
-        "artist": "Wham",
-        "title": "Last Christmas",
-        "youtubeTitle": "Last Christmas",
-        "channelName": "Wham! - Topic",
+        "id": "ep-fallback-jackpot-2026-W52-reino-unido",
+        "videoId": "hxfGQ2AJHGk",
+        "artist": "Little Simz",
+        "title": "Introvert",
+        "youtubeTitle": "Little Simz - Introvert (Official Video)",
+        "channelName": "Little Simz",
         "countrySlug": "reino-unido",
         "countryName": "Reino Unido",
         "countryFlag": "🇬🇧",
         "role": "episode",
+        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · En la edición: Wham"
+        "episodeContext": "2026-W52 · Selección de escena para Reino Unido"
       },
       "countryTracks": [
+        {
+          "id": "rec-reino-unido-2026-W52-2",
+          "videoId": "GJvGf_ifiKw",
+          "artist": "Wham",
+          "title": "Last Christmas",
+          "youtubeTitle": "Last Christmas",
+          "channelName": "Wham! - Topic",
+          "countrySlug": "reino-unido",
+          "countryName": "Reino Unido",
+          "countryFlag": "🇬🇧",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · En la edición: Wham"
+        },
         {
           "id": "rec-reino-unido-2026-W51-0",
           "videoId": "WyWoX61_pB4",
@@ -967,20 +1010,6 @@
           "countryName": "Reino Unido",
           "countryFlag": "🇬🇧",
           "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-reino-unido-4",
-          "videoId": "hxfGQ2AJHGk",
-          "artist": "Little Simz",
-          "title": "Introvert",
-          "youtubeTitle": "Little Simz - Introvert (Official Video)",
-          "channelName": "Little Simz",
-          "countrySlug": "reino-unido",
-          "countryName": "Reino Unido",
-          "countryFlag": "🇬🇧",
-          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -1093,8 +1122,8 @@
       "countries": [
         "francia"
       ],
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Paris_Hilton_at_WWD_Style_Awards_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "coverCaption": "Una perspectiva de la actividad cultural parisina y sus debates actuales.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg/1280px-Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Panorámica de París, epicentro de los debates culturales y cinematográficos franceses.",
       "episode": {
         "id": "jackpot-2026-W52-francia",
         "key": "francia",
@@ -1121,7 +1150,7 @@
         "audioUrl": "/audio/sep-musica-francia.mp3"
       },
       "episodeTrack": {
-        "id": "rec-francia-2026-W52-0",
+        "id": "rec-francia-2026-W53-2",
         "videoId": "CVGUP7bgFcY",
         "artist": "Lumi",
         "title": "LUMI",
@@ -1132,7 +1161,7 @@
         "countryFlag": "🇫🇷",
         "role": "episode",
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · En la edición: Lumi"
+        "episodeContext": "2026-W53 · En la edición: Lumi"
       },
       "countryTracks": [
         {
@@ -1356,8 +1385,8 @@
       "countries": [
         "estados-unidos"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Yo_La_Tengo_-_Sala_Apolo_2010.jpg/960px-Yo_La_Tengo_-_Sala_Apolo_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "La banda de indie rock Yo La Tengo en una presentación en vivo.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sauer_organ_Thomaskirche_Leipzig_01.JPG/1280px-Sauer_organ_Thomaskirche_Leipzig_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Órgano de la iglesia de San Tomás en Leipzig, espacio histórico donde Kali Malone registró su álbum 'Burning Song'.",
       "episode": {
         "id": "jackpot-2026-W52-estados-unidos",
         "key": "estados-unidos",
@@ -1385,21 +1414,34 @@
         "audioUrl": "/audio/sep-musica-estados-unidos.mp3"
       },
       "episodeTrack": {
-        "id": "ep-fallback-jackpot-2026-W52-estados-unidos",
-        "videoId": "RnatkV_92Bw",
-        "artist": "Big Thief",
-        "title": "Simulation Swarm",
-        "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
-        "channelName": "Big Thief",
+        "id": "rec-estados-unidos-2026-W53-0",
+        "videoId": "3ZVuTCS30hY",
+        "artist": "Kali Malone Burning Song",
+        "title": "Kali Uchis - Melting (Lyrics)",
+        "youtubeTitle": "Kali Uchis - Melting (Lyrics)",
+        "channelName": "Vibe Music",
         "countrySlug": "estados-unidos",
         "countryName": "Estados Unidos",
         "countryFlag": "🇺🇸",
         "role": "episode",
-        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · Selección de escena para Estados Unidos"
+        "episodeContext": "2026-W53 · En la edición: Kali Malone Burning Song"
       },
       "countryTracks": [
+        {
+          "id": "rec-estados-unidos-2026-W53-2",
+          "videoId": "Dwzk-XZxZ4k",
+          "artist": "Kali Malone",
+          "title": "Kali Uchis – telepatía [Official Audio]",
+          "youtubeTitle": "Kali Uchis – telepatía [Official Audio]",
+          "channelName": "KALI UCHIS",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W53 · En la edición: Kali Malone"
+        },
         {
           "id": "rec-estados-unidos-2026-W51-0",
           "videoId": "TP7FTdx-ywA",
@@ -1481,6 +1523,20 @@
           "countryName": "Estados Unidos",
           "countryFlag": "🇺🇸",
           "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-estados-unidos-4",
+          "videoId": "RnatkV_92Bw",
+          "artist": "Big Thief",
+          "title": "Simulation Swarm",
+          "youtubeTitle": "Big Thief - Simulation Swarm (Official Audio)",
+          "channelName": "Big Thief",
+          "countrySlug": "estados-unidos",
+          "countryName": "Estados Unidos",
+          "countryFlag": "🇺🇸",
+          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -1579,8 +1635,8 @@
       "countries": [
         "brasil"
       ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_view_of_the_Rio_de_Janeiro_coastline%2C_Brazil.jpg/960px-Aerial_view_of_the_Rio_de_Janeiro_coastline%2C_Brazil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Vista panorámica de la ciudad de Río de Janeiro, epicentro de producciones musicales recientes.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Greg%C3%B3rio_Duvivier_2016.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "El actor y escritor brasileño Gregorio Duvivier, protagonista del 227.º episodio del podcast 451 MHz de Quatro Cinco Um.",
       "episode": {
         "id": "jackpot-2026-W52-brasil",
         "key": "brasil",
@@ -1608,20 +1664,35 @@
         "audioUrl": "/audio/sep-musica-brasil.mp3"
       },
       "episodeTrack": {
-        "id": "ep-brasil-2026-W52-0",
-        "videoId": "4seHdoVSqHA",
-        "artist": "Bruno Capinan - Topic",
-        "title": "Ilhas Cayman",
-        "youtubeTitle": "Ilhas Cayman",
-        "channelName": "Bruno Capinan - Topic",
+        "id": "ep-fallback-jackpot-2026-W52-brasil",
+        "videoId": "ZzaqnOmV2fw",
+        "artist": "Boogarins",
+        "title": "Foimal",
+        "youtubeTitle": "FOIMAL",
+        "channelName": "Boogarins - Topic",
         "countrySlug": "brasil",
         "countryName": "Brasil",
         "countryFlag": "🇧🇷",
         "role": "episode",
+        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · Video oficial relacionado con la actualidad musical y las presentaciones en vivo en escenarios brasileños."
+        "episodeContext": "2026-W52 · Selección de escena para Brasil"
       },
       "countryTracks": [
+        {
+          "id": "ep-brasil-2026-W52-0",
+          "videoId": "4seHdoVSqHA",
+          "artist": "Bruno Capinan - Topic",
+          "title": "Ilhas Cayman",
+          "youtubeTitle": "Ilhas Cayman",
+          "channelName": "Bruno Capinan - Topic",
+          "countrySlug": "brasil",
+          "countryName": "Brasil",
+          "countryFlag": "🇧🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · Video oficial relacionado con la actualidad musical y las presentaciones en vivo en escenarios brasileños."
+        },
         {
           "id": "rec-brasil-2026-W52-1",
           "videoId": "f-AEAQdj1gs",
@@ -1749,20 +1820,6 @@
           "embedV3Verified": true
         },
         {
-          "id": "cat-brasil-4",
-          "videoId": "ZzaqnOmV2fw",
-          "artist": "Boogarins",
-          "title": "Foimal",
-          "youtubeTitle": "FOIMAL",
-          "channelName": "Boogarins - Topic",
-          "countrySlug": "brasil",
-          "countryName": "Brasil",
-          "countryFlag": "🇧🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
           "id": "cat-brasil-5",
           "videoId": "d4rx08YVZQs",
           "artist": "Liniker",
@@ -1871,8 +1928,8 @@
       "countries": [
         "argentina"
       ],
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Palermo_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "coverCaption": "Calle porteña durante las semanas de cierre de temporada cultural en Buenos Aires.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Biblioteca_Nacional_%22Mariano_Moreno%22.jpg/1280px-Biblioteca_Nacional_%22Mariano_Moreno%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Fachada brutalista de la Biblioteca Nacional en Buenos Aires, epicentro de debates literarios e históricos.",
       "episode": {
         "id": "jackpot-2026-W52-argentina",
         "key": "argentina",
@@ -1899,20 +1956,35 @@
         "audioUrl": "/audio/sep-musica-argentina.mp3"
       },
       "episodeTrack": {
-        "id": "rec-argentina-2026-W52-0",
-        "videoId": "sXR93C_bSVk",
-        "artist": "A.N.I.M.A.L A.N.I.M.A.L en vivo",
-        "title": "Gustavo Cerati - Vivo (Official Audio)",
-        "youtubeTitle": "Gustavo Cerati - Vivo (Official Audio)",
-        "channelName": "GustavoCeratiVEVO",
+        "id": "ep-fallback-jackpot-2026-W52-argentina",
+        "videoId": "ACQ4KEcIRL4",
+        "artist": "Fin del Mundo",
+        "title": "El próximo verano",
+        "youtubeTitle": "Fin del Mundo - El próximo verano [Video Oficial]",
+        "channelName": "Fin del Mundo",
         "countrySlug": "argentina",
         "countryName": "Argentina",
         "countryFlag": "🇦🇷",
         "role": "episode",
+        "isClassic": false,
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · En la edición: A.N.I.M.A.L A.N.I.M.A.L en vivo"
+        "episodeContext": "2026-W52 · Selección de escena para Argentina"
       },
       "countryTracks": [
+        {
+          "id": "rec-argentina-2026-W52-0",
+          "videoId": "sXR93C_bSVk",
+          "artist": "A.N.I.M.A.L A.N.I.M.A.L en vivo",
+          "title": "Gustavo Cerati - Vivo (Official Audio)",
+          "youtubeTitle": "Gustavo Cerati - Vivo (Official Audio)",
+          "channelName": "GustavoCeratiVEVO",
+          "countrySlug": "argentina",
+          "countryName": "Argentina",
+          "countryFlag": "🇦🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W52 · En la edición: A.N.I.M.A.L A.N.I.M.A.L en vivo"
+        },
         {
           "id": "rec-argentina-2026-W52-3",
           "videoId": "VMANP5d3WBY",
@@ -2040,20 +2112,6 @@
           "embedV3Verified": true
         },
         {
-          "id": "cat-argentina-4",
-          "videoId": "ACQ4KEcIRL4",
-          "artist": "Fin del Mundo",
-          "title": "El próximo verano",
-          "youtubeTitle": "Fin del Mundo - El próximo verano [Video Oficial]",
-          "channelName": "Fin del Mundo",
-          "countrySlug": "argentina",
-          "countryName": "Argentina",
-          "countryFlag": "🇦🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
           "id": "cat-argentina-5",
           "videoId": "sclGbndUX_A",
           "artist": "Dillom",
@@ -2159,10 +2217,10 @@
       "key": "mexico",
       "label": "México",
       "flag": "🇲🇽",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "mexico",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Palacio_de_los_Deportes.JPG/1280px-Palacio_de_los_Deportes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El domo de cobre del Palacio de los Deportes, escenario de la celebración por los treinta años de División Minúscula.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Museo_Nacional_de_Antropolog%C3%ADa%2C_Mexico_DF%2C_Marzo_1974_-_Outside.jpg/1280px-Museo_Nacional_de_Antropolog%C3%ADa%2C_Mexico_DF%2C_Marzo_1974_-_Outside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El Museo Nacional de Antropología en Chapultepec, galardonado este año con el Premio Princesa de Asturias de la Concordia.",
       "musicBumper": {
         "id": "sep-musica-mexico",
         "label": "Presentación · Música de México",
@@ -2344,10 +2402,10 @@
       "key": "uruguay",
       "label": "Uruguay",
       "flag": "🇺🇾",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "uruguay",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Teatro_Sol%C3%ADs_01.jpg/960px-Teatro_Sol%C3%ADs_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Fachada del Teatro Solís de Montevideo, sede central de las artes escénicas en Uruguay.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Conferencia_de_prensa_por_obras_en_el_Teatro_de_Verano_-_20241021dicimouysm2799.jpg/960px-Conferencia_de_prensa_por_obras_en_el_Teatro_de_Verano_-_20241021dicimouysm2799.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "El Teatro Circular de Montevideo recibe respaldo de la Dirección Nacional de Cultura para su recuperación.",
       "musicBumper": {
         "id": "sep-musica-uruguay",
         "label": "Presentación · Música de Uruguay",
@@ -2459,16 +2517,29 @@
       "key": "irlanda",
       "label": "Irlanda",
       "flag": "🇮🇪",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "irlanda",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/DublinTheCustomHouse-2014-10.jpg/960px-DublinTheCustomHouse-2014-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Vista panorámica de Dublín junto al río Liffey, epicentro del pulso cultural irlandés.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/3Arena%2C_Dublin_%28geograph_5417559%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "coverCaption": "El 3Arena de Dublín, escenario central de las giras internacionales y las grandes actuaciones en vivo en Irlanda.",
       "musicBumper": {
         "id": "sep-musica-irlanda",
         "label": "Presentación · Música de Irlanda",
         "audioUrl": "/audio/sep-musica-irlanda.mp3"
       },
-      "episodeTrack": null,
+      "episodeTrack": {
+        "id": "ep-irlanda-2026-W53-0",
+        "videoId": "nS8lAum4OYY",
+        "artist": "OtherVoices",
+        "title": "Foo Fighters - Of All People | Live at Other Voices (2026)",
+        "youtubeTitle": "Foo Fighters - Of All People | Live at Other Voices (2026)",
+        "channelName": "OtherVoices",
+        "countrySlug": "irlanda",
+        "countryName": "Irlanda",
+        "countryFlag": "🇮🇪",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · Videoclip de la banda irlandesa Gurriers, referentes de la actual escena de rock alternativo en la isla."
+      },
       "countryTracks": [
         {
           "id": "cat-irlanda-0",
@@ -2644,10 +2715,10 @@
       "key": "espana",
       "label": "España",
       "flag": "🇪🇸",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "espana",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Quevedo2023hh.jpg/960px-Quevedo2023hh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "El pop urbano de MVRK y Quevedo y el homenaje al grupo de Baeza marcan el pulso musical de la semana en España.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Biblioteca_Nacional_de_Espa%C3%B1a_%28Madrid%29_09.jpg/1280px-Biblioteca_Nacional_de_Espa%C3%B1a_%28Madrid%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Fachada de la Biblioteca Nacional de España en Madrid, epicentro de la memoria literaria y artística del país.",
       "musicBumper": {
         "id": "sep-musica-espana",
         "label": "Presentación · Música de España",
@@ -2829,10 +2900,10 @@
       "key": "italia",
       "label": "Italia",
       "flag": "🇮🇹",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "italia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg/960px-9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Retrato de la poeta Amelia Rosselli, cuya faceta pictórica inédita se exhibe en Florencia.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Vicenza_Basilica_Palladiana_14-09-08_f07.jpg/1280px-Vicenza_Basilica_Palladiana_14-09-08_f07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "La Basílica Palladiana en Vicenza, sede de la muestra que confronta el legado de Canova y Kiefer.",
       "musicBumper": {
         "id": "sep-musica-italia",
         "label": "Presentación · Música de Italia",
@@ -3014,10 +3085,10 @@
       "key": "suecia",
       "label": "Suecia",
       "flag": "🇸🇪",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "suecia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Waterfront_2009a.jpg/960px-Waterfront_2009a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Paisaje urbano de Estocolmo durante la temporada invernal de 2026.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/SVT_2016.svg/1280px-SVT_2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Sede principal de Sveriges Television en Estocolmo, epicentro de la producción pública y audiovisual del país.",
       "musicBumper": {
         "id": "sep-musica-suecia",
         "label": "Presentación · Música de Suecia",
@@ -3199,29 +3270,16 @@
       "key": "paises-bajos",
       "label": "Países Bajos",
       "flag": "🇳🇱",
-      "week": "2026-W51",
+      "week": "2026-W53",
       "countrySlug": "paises-bajos",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png/960px-Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Canales de Ámsterdam, epicentro del pulso cultural contemporáneo en los Países Bajos.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Eindhoven_FIlm_Festival.jpg/1280px-Eindhoven_FIlm_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Eindhoven acoge la 10.ª edición del Nederlands Silent Film Festival, dedicada al patrimonio del cine mudo.",
       "musicBumper": {
         "id": "sep-musica-paises-bajos",
         "label": "Presentación · Música de Países Bajos",
         "audioUrl": "/audio/sep-musica-paises-bajos.mp3"
       },
-      "episodeTrack": {
-        "id": "ep-paises-bajos-2026-W51-0",
-        "videoId": "SE7lRQuj6mk",
-        "artist": "I BELIEVE IN MY MESS",
-        "title": "I Believe In My Mess - Wipe Out The 60's",
-        "youtubeTitle": "I Believe In My Mess - Wipe Out The 60's",
-        "channelName": "I BELIEVE IN MY MESS",
-        "countrySlug": "paises-bajos",
-        "countryName": "Países Bajos",
-        "countryFlag": "🇳🇱",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W51 · Videoclip oficial y actuaciones en vivo del proyecto sonoro independiente I Believe In My Mess."
-      },
+      "episodeTrack": null,
       "countryTracks": [
         {
           "id": "cat-paises-bajos-0",
@@ -3369,29 +3427,16 @@
       "key": "portugal",
       "label": "Portugal",
       "flag": "🇵🇹",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "portugal",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/960px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "El rock experimental de MAQUINA. y las guitarras de Gwenifer Raymond marcan el pulso de la semana en Portugal.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Manuel_de_Oliveira_r%C3%A9pondant_%C3%A0_Antonio_Tabucchi_%282008.07.03%29-Romanceor.jpg/1280px-Manuel_de_Oliveira_r%C3%A9pondant_%C3%A0_Antonio_Tabucchi_%282008.07.03%29-Romanceor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El cineasta portugués Manoel de Oliveira, cuya obra Francisca fue destacada por la crítica internacional.",
       "musicBumper": {
         "id": "sep-musica-portugal",
         "label": "Presentación · Música de Portugal",
         "audioUrl": "/audio/sep-musica-portugal.mp3"
       },
-      "episodeTrack": {
-        "id": "rec-portugal-2026-W52-0",
-        "videoId": "VJubkifWbzY",
-        "artist": "MAQUINA. Body Transmission",
-        "title": "MAQUINA. - dança (with Dame Area) (Official Video)",
-        "youtubeTitle": "MAQUINA. - dança (with Dame Area) (Official Video)",
-        "channelName": "Fuzz Club",
-        "countrySlug": "portugal",
-        "countryName": "Portugal",
-        "countryFlag": "🇵🇹",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W52 · En la edición: MAQUINA. Body Transmission"
-      },
+      "episodeTrack": null,
       "countryTracks": [
         {
           "id": "cat-portugal-0",
@@ -3567,10 +3612,10 @@
       "key": "belgica",
       "label": "Bélgica",
       "flag": "🇧🇪",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "belgica",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Brussel_-_Zandstraat_20_-_Belgisch_Stripcentrum_in_het_voormalig_Waucquez-warenhuis_%281903_door_Victor_Horta%29_20230826.jpg/960px-Brussel_-_Zandstraat_20_-_Belgisch_Stripcentrum_in_het_voormalig_Waucquez-warenhuis_%281903_door_Victor_Horta%29_20230826.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Mural de historieta belga en el corazón de Bruselas.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Grand_Place_Bruselas_2.jpg/960px-Grand_Place_Bruselas_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Fachada del emblemático Cinéma Palace en el centro de Bruselas.",
       "musicBumper": {
         "id": "sep-musica-belgica",
         "label": "Presentación · Música de Bélgica",
@@ -3752,10 +3797,10 @@
       "key": "polonia",
       "label": "Polonia",
       "flag": "🇵🇱",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "polonia",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pa%C5%82ac_Kultury_i_Nauki_2019.jpg/960px-Pa%C5%82ac_Kultury_i_Nauki_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "El Palacio de la Cultura y la Ciencia, emblema arquitectónico de Varsovia.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Vista panorámica de Varsovia, epicentro de la creación literaria y musical contemporánea en Polonia.",
       "musicBumper": {
         "id": "sep-musica-polonia",
         "label": "Presentación · Música de Polonia",
@@ -3923,10 +3968,10 @@
       "key": "islandia",
       "label": "Islandia",
       "flag": "🇮🇸",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "islandia",
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Iceland_sat_cleaned.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "coverCaption": "Entre la tradición centenaria de regalar volúmenes en Nochebuena y los debates sobre el folclore invernal, la agenda cultural islandesa se despliega con peso propio.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Reykjavik-42-vom_Hallgrimskirchturm-Harpa-2018-gje.jpg/1280px-Reykjavik-42-vom_Hallgrimskirchturm-Harpa-2018-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "El auditorio y centro cultural Harpa, sede principal de eventos musicales en la capital islandesa.",
       "musicBumper": {
         "id": "sep-musica-islandia",
         "label": "Presentación · Música de Islandia",
@@ -4108,10 +4153,10 @@
       "key": "japon",
       "label": "Japón",
       "flag": "🇯🇵",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "japon",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rainbow_Bridge_%28Tokyo%29_at_night_8.jpg/960px-Rainbow_Bridge_%28Tokyo%29_at_night_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Vista nocturna de Tokio, epicentro de la producción cultural contemporánea en Japón.",
+      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "coverCaption": "Escultura de lunares de la artista Yayoi Kusama exhibida en Tokio.",
       "musicBumper": {
         "id": "sep-musica-japon",
         "label": "Presentación · Música de Japón",
@@ -4293,10 +4338,10 @@
       "key": "corea-del-sur",
       "label": "Corea del Sur",
       "flag": "🇰🇷",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "corea-del-sur",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Seoul_Arts_Center_04.JPG/1280px-Seoul_Arts_Center_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "El Seoul Arts Center, uno de los epicentros de la actividad artística y musical en la capital surcoreana.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nightview_of_the_Gwanghwamun_Square_2024.jpg/960px-Nightview_of_the_Gwanghwamun_Square_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "Plaza Gwanghwamun en Seúl, escenario central de conciertos de fin de año y debates culturales.",
       "musicBumper": {
         "id": "sep-musica-corea-del-sur",
         "label": "Presentación · Música de Corea del Sur",
@@ -4478,10 +4523,10 @@
       "key": "india",
       "label": "India",
       "flag": "🇮🇳",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "india",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MMS17-11-Concert-Bharat_Sundar-L_Ramakrishnan-Sri_Parthasarathy_Swami_Sabha.jpg/1280px-MMS17-11-Concert-Bharat_Sundar-L_Ramakrishnan-Sri_Parthasarathy_Swami_Sabha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Intérpretes en el Chennai Music Season, epicentro anual de la música carnática.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cathedral_Rd%2C_Stella_Maris.jpg/1280px-Cathedral_Rd%2C_Stella_Maris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Interior de la sala de conciertos Madhuradhwani en Chennai durante una actuación clásica.",
       "musicBumper": {
         "id": "sep-musica-india",
         "label": "Presentación · Música de India",
@@ -4663,16 +4708,29 @@
       "key": "sudafrica",
       "label": "Sudáfrica",
       "flag": "🇿🇦",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "sudafrica",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/GrootConstantiaHomestead.jpg/960px-GrootConstantiaHomestead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Calles del East City District en Ciudad del Cabo.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Johannesburg_skyline%2C_2006.jpg/1280px-Johannesburg_skyline%2C_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Vista panorámica de Johannesburgo, epicentro de la renovación artística y sonora en Sudáfrica.",
       "musicBumper": {
         "id": "sep-musica-sudafrica",
         "label": "Presentación · Música de Sudáfrica",
         "audioUrl": "/audio/sep-musica-sudafrica.mp3"
       },
-      "episodeTrack": null,
+      "episodeTrack": {
+        "id": "ep-sudafrica-2026-W53-0",
+        "videoId": "JU0n-xuj3hA",
+        "artist": "Bella Kay",
+        "title": "Bella Kay - Like a Dog (official music video)",
+        "youtubeTitle": "Bella Kay - Like a Dog (official music video)",
+        "channelName": "Bella Kay",
+        "countrySlug": "sudafrica",
+        "countryName": "Sudáfrica",
+        "countryFlag": "🇿🇦",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · Videoclip oficial y actuaciones en directo de Bella Kay, reflejando su evolución artística actual."
+      },
       "countryTracks": [
         {
           "id": "cat-sudafrica-0",
@@ -4848,10 +4906,10 @@
       "key": "nigeria",
       "label": "Nigeria",
       "flag": "🇳🇬",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "countrySlug": "nigeria",
-      "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2009_National_Arts_Theatre_Lagos_Nigeria_6350723082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "coverCaption": "El Teatro Nacional en Lagos, epicentro histórico de la cultura y las artes escénicas en Nigeria.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagos_skyline.jpg/1280px-Lagos_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Panorámica de Lagos durante las celebraciones de fin de año en Nigeria.",
       "musicBumper": {
         "id": "sep-musica-nigeria",
         "label": "Presentación · Música de Nigeria",
@@ -5218,10 +5276,10 @@
       "key": "nueva-zelanda",
       "label": "Nueva Zelanda",
       "flag": "🇳🇿",
-      "week": "2026-W51",
+      "week": "2026-W53",
       "countrySlug": "nueva-zelanda",
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Auckland_skyline_-_May_2024_%282%29.jpg/960px-Auckland_skyline_-_May_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "coverCaption": "Panorámica nocturna de Auckland, epicentro de las principales giras internacionales y del debate cultural en Nueva Zelanda.",
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/20230303_124123_Stebbing_Studios.jpg/960px-20230303_124123_Stebbing_Studios.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coverCaption": "El rock de raíces y la memoria literaria dominan la trastienda cultural neozelandesa al cierre de 2026.",
       "musicBumper": {
         "id": "sep-musica-nueva-zelanda",
         "label": "Presentación · Música de Nueva Zelanda",
@@ -10381,6 +10439,34 @@
     "mexico": [],
     "estados-unidos": [
       {
+        "id": "rec-estados-unidos-2026-W53-0",
+        "videoId": "3ZVuTCS30hY",
+        "artist": "Kali Malone Burning Song",
+        "title": "Kali Uchis - Melting (Lyrics)",
+        "youtubeTitle": "Kali Uchis - Melting (Lyrics)",
+        "channelName": "Vibe Music",
+        "countrySlug": "estados-unidos",
+        "countryName": "Estados Unidos",
+        "countryFlag": "🇺🇸",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Kali Malone Burning Song"
+      },
+      {
+        "id": "rec-estados-unidos-2026-W53-2",
+        "videoId": "Dwzk-XZxZ4k",
+        "artist": "Kali Malone",
+        "title": "Kali Uchis – telepatía [Official Audio]",
+        "youtubeTitle": "Kali Uchis – telepatía [Official Audio]",
+        "channelName": "KALI UCHIS",
+        "countrySlug": "estados-unidos",
+        "countryName": "Estados Unidos",
+        "countryFlag": "🇺🇸",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Kali Malone"
+      },
+      {
         "id": "rec-estados-unidos-2026-W51-0",
         "videoId": "TP7FTdx-ywA",
         "artist": "Able Baker",
@@ -10410,6 +10496,34 @@
       }
     ],
     "canada": [
+      {
+        "id": "rec-canada-2026-W53-0",
+        "videoId": "aLFP0tqZ0aY",
+        "artist": "Bruce Cockburn Bruce Cockburn",
+        "title": "January In The Halifax Airport Lounge",
+        "youtubeTitle": "January In The Halifax Airport Lounge",
+        "channelName": "Bruce Cockburn - Topic",
+        "countrySlug": "canada",
+        "countryName": "Canadá",
+        "countryFlag": "🇨🇦",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Bruce Cockburn Bruce Cockburn"
+      },
+      {
+        "id": "rec-canada-2026-W53-3",
+        "videoId": "5zzN-fV5HJM",
+        "artist": "Alberta",
+        "title": "To Be an Albertan",
+        "youtubeTitle": "To Be an Albertan",
+        "channelName": "Travel Alberta",
+        "countrySlug": "canada",
+        "countryName": "Canadá",
+        "countryFlag": "🇨🇦",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Alberta"
+      },
       {
         "id": "rec-canada-2026-W52-0",
         "videoId": "bMAEeXTpkoU",
@@ -10474,6 +10588,20 @@
     ],
     "irlanda": [
       {
+        "id": "ep-irlanda-2026-W53-0",
+        "videoId": "nS8lAum4OYY",
+        "artist": "OtherVoices",
+        "title": "Foo Fighters - Of All People | Live at Other Voices (2026)",
+        "youtubeTitle": "Foo Fighters - Of All People | Live at Other Voices (2026)",
+        "channelName": "OtherVoices",
+        "countrySlug": "irlanda",
+        "countryName": "Irlanda",
+        "countryFlag": "🇮🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · Videoclip de la banda irlandesa Gurriers, referentes de la actual escena de rock alternativo en la isla."
+      },
+      {
         "id": "rec-irlanda-2026-W51-1",
         "videoId": "sde3peAg2T4",
         "artist": "Bray Florence Road",
@@ -10505,7 +10633,7 @@
     "espana": [],
     "francia": [
       {
-        "id": "rec-francia-2026-W52-0",
+        "id": "rec-francia-2026-W53-2",
         "videoId": "CVGUP7bgFcY",
         "artist": "Lumi",
         "title": "LUMI",
@@ -10516,7 +10644,7 @@
         "countryFlag": "🇫🇷",
         "role": "modern",
         "embedV3Verified": true,
-        "episodeContext": "2026-W52 · En la edición: Lumi"
+        "episodeContext": "2026-W53 · En la edición: Lumi"
       },
       {
         "id": "rec-francia-2026-W51-2",
@@ -10562,6 +10690,48 @@
       }
     ],
     "alemania": [
+      {
+        "id": "ep-alemania-2026-W53-0",
+        "videoId": "xAvtA3_GYKw",
+        "artist": "Fred again . .",
+        "title": "Fred again.., Sidhu Moose Wala & Steel Banglez - Lights Burn (Sidhu tour version)",
+        "youtubeTitle": "Fred again.., Sidhu Moose Wala & Steel Banglez - Lights Burn (Sidhu tour version)",
+        "channelName": "Fred again . .",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · Videoclip oficial y registros de estudio de Harry Styles en Berlín durante la gestación de su nuevo material discográfico."
+      },
+      {
+        "id": "rec-alemania-2026-W53-0",
+        "videoId": "o6jQo3-iCao",
+        "artist": "Harry Styles Kiss All the Time. Disco, Occasionally.",
+        "title": "Harry Styles - American Girls (Official Video)",
+        "youtubeTitle": "Harry Styles - American Girls (Official Video)",
+        "channelName": "HarryStylesVEVO",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Harry Styles Kiss All the Time. Disco, Occasionally."
+      },
+      {
+        "id": "rec-alemania-2026-W53-1",
+        "videoId": "h8gA1qFyZfs",
+        "artist": "Betterov",
+        "title": "Outro (Siegerehrung)",
+        "youtubeTitle": "Outro (Siegerehrung)",
+        "channelName": "Betterov - Topic",
+        "countrySlug": "alemania",
+        "countryName": "Alemania",
+        "countryFlag": "🇩🇪",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Betterov"
+      },
       {
         "id": "ep-alemania-2026-W52-0",
         "videoId": "SuhtLmBMMJA",
@@ -10758,7 +10928,22 @@
     "japon": [],
     "corea-del-sur": [],
     "india": [],
-    "sudafrica": [],
+    "sudafrica": [
+      {
+        "id": "ep-sudafrica-2026-W53-0",
+        "videoId": "JU0n-xuj3hA",
+        "artist": "Bella Kay",
+        "title": "Bella Kay - Like a Dog (official music video)",
+        "youtubeTitle": "Bella Kay - Like a Dog (official music video)",
+        "channelName": "Bella Kay",
+        "countrySlug": "sudafrica",
+        "countryName": "Sudáfrica",
+        "countryFlag": "🇿🇦",
+        "role": "modern",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · Videoclip oficial y actuaciones en directo de Bella Kay, reflejando su evolución artística actual."
+      }
+    ],
     "nigeria": [
       {
         "id": "rec-nigeria-2026-W50-0",

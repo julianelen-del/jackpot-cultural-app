@@ -3,58 +3,74 @@
   "country": "Brasil",
   "continent": "América",
   "flag": "🇧🇷",
-  "updated_at": "2026-12-21T19:14:19.684Z",
-  "edition_week": "2026-W52",
-  "intro": "El productor Lucas Nunes y el álbum Beijo de Bicho de Bruno Capinan marcan la agenda sonora de Brasil.",
+  "updated_at": "2026-12-28T20:12:44.525Z",
+  "edition_week": "2026-W53",
+  "intro": "El podcast 451 MHz recupera a Gregorio Duvivier en A Feira do Livro, la Mostra Egbé abre convocatoria y Ceará impulsa la Coleção Bases.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_view_of_the_Rio_de_Janeiro_coastline%2C_Brazil.jpg/960px-Aerial_view_of_the_Rio_de_Janeiro_coastline%2C_Brazil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Vista panorámica de la ciudad de Río de Janeiro, epicentro de producciones musicales recientes.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Greg%C3%B3rio_Duvivier_2016.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El actor y escritor brasileño Gregorio Duvivier, protagonista del 227.º episodio del podcast 451 MHz de Quatro Cinco Um.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
-  "cultural_pulse": "El panorama cultural brasileño de cierre de temporada transita entre la resistencia analógica en el estudio y los balances editoriales del año. En el terreno musical, el compositor baiano **Bruno Capinan** edita su séptimo álbum de estudio, titulado _Beijo de Bicho_. Grabado en **Río de Janeiro** bajo la producción de [Lucas Nunes](https://es.wikipedia.org/wiki/Lucas_Rangel_Nunes_Goncalves) y [Leo Marquez](https://es.wikipedia.org/wiki/Martha_M%C3%A1rquez_Alvarado), el material funciona como una respuesta directa y artesanal al avance de la inteligencia artificial, priorizando sintetizadores manipulados en tiempo real y percusiones orgánicas frente a la estandarización algorítmica.\n\nLa crítica literaria y los suplementos culturales como Quatro Cinco Um y la cobertura de la Folha de S.Paulo publican sus extensos balances anuales. Los debates se concentran en el impacto de las herramientas automatizadas sobre la **autoría literaria**, un dilema que ya generó polémicas internacionales con la exclusión de textos generados por código en sellos editoriales y que comienza a ser discutido en el mercado editorial brasileño junto con la revisión de los títulos más destacados de la temporada.",
+  "cultural_pulse": "La agenda literaria brasileña cierra diciembre con foco en la palabra hablada y la edición universitaria. El **227.º episodio** de 451 MHz, el podcast de Quatro Cinco Um, ofrece como envío especial la presentación de [Gregorio Duvivier](https://es.wikipedia.org/wiki/Porta_dos_Fundos) en A Feira do Livro 2026, donde el actor y escritor adaptó su teatro a un formato de charla-espectáculo. La misma publicación reunió además a diecisiete escritores y profesionales del libro para detallar sus lecturas de verano. Desde Ceará, la **Universidade Regional do Cariri** lanzó la Coleção Bases para publicar hasta noventa volúmenes firmados por sus profesores, mientras VEJA destacó a Carla Madeira y Tamara Klink entre las autoras clave de la temporada.\n\nEn el circuito cultural fuera del eje Río-São Paulo, el audiovisual y la música mantienen agenda propia. Según informó Agência Brasil, abrieron las inscripciones para la **10.ª Mostra de Cinema Negro Egbé**, una convocatoria centrada en visibilizar el audiovisual afrobrasileño. En Amapá, el sambódromo de Macapá albergó el encuentro gratuito **Noel Rock** en la programación posterior a Navidad. En la prensa musical, Scream & Yell entrevistó a Ana Lua Caiano por *Devagar Que A Vida É Curta*, un segundo disco editado por Glitterbeat Records tras *Vou Ficar Neste Quadrado* donde sus loops y percusiones tradicionales dialogan con el legado de [Chico Buarque](https://es.wikipedia.org/wiki/Chico_Buarque) y Zeca Afonso.",
   "topics": [
     {
-      "category": "Música",
-      "title": "La resistencia orgánica de Bruno Capinan",
-      "summary": "Radicado en Toronto pero de regreso temporal en Río de Janeiro, el músico Bruno Capinan profundiza en los conceptos de instinto vital y presencia humana en su nuevo disco _Beijo de Bicho_, editado en formato físico y digital."
-    },
-    {
       "category": "Cine",
-      "title": "Discusiones sobre blockbusters y franquicias",
-      "summary": "La recepción crítica de estrenos internacionales de gran calibre como _Vingadores: Doutor Destino_ abre espacio en los portales especializados para debatir el agotamiento narrativo y la urgencia de historias menos interconectadas en el cine."
+      "title": "Convocatoria abierta para la 10.ª Mostra Egbé",
+      "summary": "La Mostra de Cinema Negro Egbé habilitó las inscripciones de su décima edición, según difundió Agência Brasil, consolidando una vitrina dedicada a realizadores afrobrasileños."
     },
     {
-      "category": "Literatura",
-      "title": "Balances de la crítica y retrospectivas anuales",
-      "summary": "Medios como Quatro Cinco Um cierran un ciclo de 112 ediciones publicadas y consolidan mesas redondas que evalúan el estado de la narrativa contemporánea en portugués y la salud del mercado de libros en Brasil."
+      "category": "Libros",
+      "title": "Coleção Bases en Ceará y lecturas de Carla Madeira",
+      "summary": "La Universidade Regional do Cariri lanzó la Coleção Bases para editar hasta noventa textos docentes, mientras VEJA destacó a Carla Madeira y Tamara Klink entre los diez mejores libros de 2026."
+    },
+    {
+      "category": "Podcasts",
+      "title": "Gregorio Duvivier lleva su teatro al 451 MHz",
+      "summary": "El 227.º episodio de 451 MHz, el podcast literario de Quatro Cinco Um, recupera la charla-espectáculo que el actor y escritor presentó en A Feira do Livro 2026 a partir de su obra escénica."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Beijo de Bicho",
-    "creator": "Bruno Capinan",
-    "context": "Un disco fundamental de la temporada que cruza la canción brasileña con instrumentación analógica y urgencia política.",
-    "url": "https://screamyell.com.br/site/2026/12/21/entrevista-bruno-capinan-fala-sobre-beijo-de-bicho-disco-surgido-da-necessidade-de-falar-de-ia-politica-e-presenca/"
+    "type": "Autor",
+    "title": "Carla Madeira",
+    "creator": "Brasil",
+    "context": "Seleccionada por VEJA entre las diez lecturas destacadas de 2026, ofrece una entrada sólida a la narrativa brasileña actual.",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalNHOHZfemNzbFgzWEp3cElFTHNHMHk1UTMtVDFXaTFickh5a2xiOERKeTVEc2w4M2hQSUFNSlY3MjNqbWgxREJKTWRnWlZzWWswUFJ1MktubThiRzljRGtQdUxsaDBGMVBZZ1U5TTFtNGtEekFoWE5scms2aDlNN1VNMHlJU1ZVLTY3LWY1WWtPcTJQc0MzdUliREs2UkE?oc=5"
   },
   "closing_media": {
-    "type": "video",
-    "url": "https://www.youtube-nocookie.com/embed/4seHdoVSqHA",
-    "caption": "Video oficial relacionado con la actualidad musical y las presentaciones en vivo en escenarios brasileños."
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/06.12.2023_-_Jantar_na_casa_do_m%C3%BAsico_Chico_Buarque_de_Holanda_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El músico brasileño Chico Buarque, citado por la cantautora portuguesa Ana Lua Caiano como referente directo en su entrevista con Scream & Yell.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "SCREAM & YELL",
-      "url": "https://screamyell.com.br/site/2026/12/21/entrevista-bruno-capinan-fala-sobre-beijo-de-bicho-disco-surgido-da-necessidade-de-falar-de-ia-politica-e-presenca/",
+      "name": "Quatro Cinco Um",
+      "url": "https://quatrocincoum.com.br/podcasts/repertorio-451-mhz/as-palavras-e-as-coisas/",
       "paywalled": false
     },
     {
-      "name": "Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/colunas/joaopereiracoutinho/2026/12/a-questao-nao-e-se-a-ia-sabe-escrever-mas-o-que-sera-literatura-depois-da-ia.shtml",
+      "name": "Scream & Yell",
+      "url": "https://screamyell.com.br/site/2026/12/28/responsavel-por-um-dos-grandes-discos-de-2026-ana-lua-caiano-fala-sobre-portugal-imigracao-tradicao-e-experimentalismo/",
+      "paywalled": false
+    },
+    {
+      "name": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnJLeTVsN0ptYlJOWlF2YTNjd3VLdXZvYVFUYjZWVnM0ZG9UN0sxMzhUVlR4YjRBZ2gxcWticjYwb2doMWVWVm1CeGtFZ0xxbnYwVVIyenlqNlVIeEJFUWhQVUdoQ1hydEphWkJ2WWo2OVRkSmxIaDhMUWxuTmVIOGU2TVJQU25HalhzSDctNVE4YmNEQ1JLUWNmQXNiaWt0OHF3azVSa2VLNlB5LXkycXFkMlVnOXRKLWpXSU0xSnFFSEFKNkp1aFZqWVFFenA5T3RTWGlWcjlFdw?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Governo do Estado do Ceará",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3F0N0IzWGhMUWkxcmZNeGNRU1BYZEl0R2NORXl2aXZkbEJVUUtEdlVwN2RBX01jSzlnZ181WnpWZjJEanFOM1dQYVR1TEVwVG5OLXdFd3k5OUwxNGRsQXE0SXVPUG56Y2NSblJmUW1JdVlYVW1pNWZOdWtRdER6dVpvTjlDLUh0VkNBSXk4T2JMVExSM25kSFZyNGJBNlEyVG5aUW91cVBsdC1tbzJwMDhJNlNFMXE1OTFlUWRjckRERWM?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalNHOHZfemNzbFgzWEp3cElFTHNHMHk1UTMtVDFXaTFickh5a2xiOERKeTVEc2w4M2hQSUFNSlY3MjNqbWgxREJKTWRnWlZzWWswUFJ1MktubThiRzljRGtQdUxsaDBGMVBZZ1U5TTFtNGtEekFoWE5scms2aDlNN1VNMHlJU1ZVLTY3LWY1WWtPcTJQc0MzdUliREs2UkE?oc=5",
       "paywalled": true
     },
     {
-      "name": "Quatro Cinco Um",
-      "url": "https://quatrocincoum.com.br/noticias/451/retrospectiva-o-que-rolou-em-2026-na-quatro-cinco-um/",
+      "name": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakloWmktdjFzZTE2U2xEY05yZ2VnM3ZsSU44eWZsR1pnQkk5ZW8yejlraFRFbWJmVEZFLUZpT0owVE53M2F3d1c5Z1VfRjBKU3dpUHJucTVuQ3lkRzlPWFVELThFcTR0eDN0Uy0tLWRwMXhxQk15QWg0ZDV6Y1p6dzVBVXoyUVEyU010cWdFak9vMjQ4Tzk5RFZ0RDJ4a1VLTVhIS1EwUU0wUXhHM1JjM0J0UlQ3bXJXa0RLUG1lZkVWN01CQlhIUXkySXpqeTBFZWN5M3p30gHkAUFVX3lxTE04XzlMUWt4RllhS0dnQWlQbEtNa012TDJOV1VodWFtbU9Vdi1SMXNRd2tnbE1JMmVWMFZfSVV6cmpoWEgtWHFpYnBlOW5IV3NoekQ3NmxYQ0RSVVhsZXVmTl92OENnN3VFQzZJY2xpbjBOZkI0R2FiRUt6WWN3VUEzSV9kdmdOUzNmZVdFUEllTkdwLUNvbXgzd3BxN2tIVDIxR0tRLVEwN0VDVGxTZXJ2WEFCVXU3aFVFUi1GTF9UaW5YVkFvOW5ucU0tMU13Vy1YSzR0UTVuTFFMVlBzZF81UDNIMA?oc=5",
       "paywalled": false
     }
   ]

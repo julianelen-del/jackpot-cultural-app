@@ -3,59 +3,48 @@
   "country": "India",
   "continent": "Asia",
   "flag": "🇮🇳",
-  "updated_at": "2026-12-21T19:42:35.210Z",
-  "edition_week": "2026-W52",
-  "intro": "Entre la música de cámara del Chennai Music Season y el pulso cinematográfico de Paraak, la agenda cultural india debate su herencia.",
+  "updated_at": "2026-12-28T20:51:47.930Z",
+  "edition_week": "2026-W53",
+  "intro": "El underground sonoro de India despliega texturas visuales y experimentaciones clásicas en el inicio de 2026.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MMS17-11-Concert-Bharat_Sundar-L_Ramakrishnan-Sri_Parthasarathy_Swami_Sabha.jpg/1280px-MMS17-11-Concert-Bharat_Sundar-L_Ramakrishnan-Sri_Parthasarathy_Swami_Sabha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Intérpretes en el Chennai Music Season, epicentro anual de la música carnática.",
-    "credit": "Foto: VasuVR · CC BY 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cathedral_Rd%2C_Stella_Maris.jpg/1280px-Cathedral_Rd%2C_Stella_Maris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Interior de la sala de conciertos Madhuradhwani en Chennai durante una actuación clásica.",
+    "credit": "Foto: Surajram Kumaravel · CC BY 2.0"
   },
-  "cultural_pulse": "El debate sobre la preservación y el traslado geográfico de la tradición inunda la temporada musical. Mientras los **Lalgudi G**.J.R. Krishnan defienden el rigor clásico de su bani violinístico con el respaldo rítmico de **Tiruchi Sankaran**, la [diáspora carnática](https://es.wikipedia.org/wiki/Desi) cuestiona el valor del tradicional peregrinaje a Chennai frente al auge de festivales en el extranjero. Esta tensión generacional altera el ritual anual y desplaza el foco hacia la ejecución foránea.\n\nEl sector audiovisual amplía sus fronteras geográficas con fichajes estelares y adaptaciones literarias muy comentadas. El actor **Randeep Hooda** cruza hacia el sur para debutar en la industria kannada con el filme *Paraak*, compartiendo pantalla con Sriimurali. La llegada de producciones como la serie *Unaccustomed Earth* expone las dificultades estéticas para trasladar la prosa sutil de [Jhumpa Lahiri](https://es.wikipedia.org/wiki/Jhumpa_Lahiri) a la pantalla sin perder el espesor narrativo.",
+  "cultural_pulse": "La escena musical independiente de India deja atrás las fórmulas convencionales con propuestas de profundo vuelo estético. Entre los lanzamientos más destacados del año, los universos visuales concebidos por Aksomaniac y el enfoque gonzo impulsado por **Janisht Joshi** junto a [Unkill Ji](https://en.wikipedia.org/wiki/List_of_video_games_developed_in_the_Czech_Republic) redefinen las narrativas del videoclip local, priorizando la crudeza y el riesgo por encima de la estetización vacía. Al mismo tiempo, el formato de cámara experimenta giros fascinantes en manos de intérpretes consagrados.\n\nEn los circuitos de cámara de Madhuradhwani, el maestro del nagaswaram [Mylai Karthikeyan](https://en.wikipedia.org/wiki/Dragon_%28soundtrack%29) rompió los moldes tradicionales al ensamblar su instrumento de viento con el violín de B. Ananthakrishnan, el mridangam de **Vijay Ganesh** y la kanjira de **Sunil Kumar**. Esta alianza acústica demuestra cómo la música clásica del sur de India dialoga con la improvisación contemporánea sin perder su rigor ancestral. Lejos de los circuitos masivos de Bollywood, estas coordenadas confirman una salud creativa donde la audacia instrumental y la dirección artística convergen sin concesiones.",
   "topics": [
     {
-      "category": "Cine y Series",
-      "title": "El salto al sur y los dilemas literarios",
-      "summary": "El desembarco de Randeep Hooda en la industria cinematográfica de Kannada con la película *Paraak* convive con la fría recepción crítica de la adaptación televisiva de *Unaccustomed Earth*, basada en los relatos de Jhumpa Lahiri y protagonizada por Freida Pinto."
+      "category": "Música",
+      "title": "La vanguardia visual del indie indio",
+      "summary": "El balance de los mejores videoclips y piezas musicales de 2026 en Rolling Stone India consagra las obras de Curtain Blue y los directores visuales que expanden el lenguaje estético del país."
     },
     {
-      "category": "Música",
-      "title": "Herencia clásica y debate diaspórico",
-      "summary": "El Chennai Music Season enfrenta una transformación profunda impulsada por las nuevas generaciones en el exterior, mientras el rigor instrumental mantiene su vigencia a través de recitales de violín tradicionales."
+      "category": "Cine",
+      "title": "Nuevas coordenadas narrativas en Kannada",
+      "summary": "Hombale Films confirmó una nueva alianza creativa con el actor Ganesh bajo la dirección de Santhosh Ananddram, apostando fuerte por la renovación del cine regional."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "The Lalgudi Siblings Violin Concert",
-    "creator": "Lalgudi G.J.R. Krishnan y Vijayalakshmi",
-    "context": "Una clase magistral de violín carnático que honra la tradición compositiva de su estirpe.",
-    "url": "https://www.thehindu.com/entertainment/music/the-lalgudi-siblings-violin-concert-celebrated-a-treasured-musical-inheritance/article71834272.ece"
-  },
-  "closing_media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Carnatic_violinist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "caption": "El violinista Lalgudi G.J.R. Krishnan durante un concierto de música carnática.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "title": "The 15 Best Indian Music Videos and Music Films of 2026",
+    "creator": "Rolling Stone India",
+    "context": "Un recorrido indispensable por los mejores trabajos audiovisuales independientes publicados este año en el país.",
+    "url": "https://rollingstoneindia.com/best-indian-music-videos-2026-aksomaniac-uniyal-asal-kolaar/"
   },
   "sources": [
     {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/entertainment/movies/unaccustomed-earth-series-review-freida-pinto-siddharth-jhumpa-lahiri-netflix-adaptation/article71840993.ece",
+      "name": "Rolling Stone India",
+      "url": "https://rollingstoneindia.com/best-indian-music-videos-2026-aksomaniac-uniyal-asal-kolaar/",
       "paywalled": false
     },
     {
-      "name": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWJVR1pudW1ZQkhuR3RZZEJ5b2dKaGpyT0NCdGU3ZWNGX1VUT0RYTDVRUlpBSDN5MUtrdFY2UGk4Y3JiNkNSZTlzbFFHYUlfTTk1dnpEWkRTRm00XzhNam1UdFBmZHU1S0Q4VkxNeXpSVGJZWEJjYXNnZTlYeHltb3JZWndVb0Z6eWlXei01X3VLblNyRktra1MyU205bVJM?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/entertainment/music/the-lalgudi-siblings-violin-concert-celebrated-a-treasured-musical-inheritance/article71834272.ece",
+      "name": "The Hindu Arts",
+      "url": "https://www.thehindu.com/entertainment/music/mylai-karthikeyan-nagaswaram-experimental-chamber-concert-madhuradhwani/article71864873.ece",
       "paywalled": false
     },
     {
       "name": "The Hindu",
-      "url": "https://www.thehindu.com/entertainment/music/carnatic-music-us-diaspora-chennai-december-season/article71830992.ece",
+      "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
       "paywalled": false
     }
   ]

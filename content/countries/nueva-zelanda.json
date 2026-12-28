@@ -3,59 +3,49 @@
   "country": "Nueva Zelanda",
   "continent": "Oceanía",
   "flag": "🇳🇿",
-  "updated_at": "2026-12-15T07:19:30.862Z",
-  "edition_week": "2026-W51",
-  "intro": "Nueva Zelanda cierra el año cultural con los tramos memorables de Tami Neilson, el desembarco en vivo de A Perfect Circle en Auckland y el orgullo digital por Letterboxd.",
-  "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Auckland_skyline_-_May_2024_%282%29.jpg/960px-Auckland_skyline_-_May_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Panorámica nocturna de Auckland, epicentro de las principales giras internacionales y del debate cultural en Nueva Zelanda.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
-  },
-  "cultural_pulse": "El circuito de conciertos en vivo tuvo uno de sus puntos más altos sobre el cierre del año con el paso de **A Perfect Circle** por la **[Spark Arena](https://13thfloor.co.nz/a-perfect-circle-spark-arena-december-13-2026-13th-floor-concert-review/)** en Auckland. La banda de **Maynard James Keenan** entregó una descarnada performance que marcó su primera visita al país desde 2004, alejándose de los recintos medianos del pasado para ocupar un estadio masivo con un repertorio filoso y de densas texturas instrumentales. La escena de directos también anticipa grandes hitos para los próximos meses con la confirmación de la gira regional que traerá al productor y referente de la electrónica **[Paul van Dyk](https://13thfloor.co.nz/paul-van-dyk-returns-to-australia-new-zealand-in-april-2027-for-five-date-tour/)** en abril de 2027, con paradas programadas en los escenarios neozelandeses más importantes.\n\nEl pulso discográfico y literario local late al ritmo de figuras consolidadas como **[Tami Neilson](https://13thfloor.co.nz/tami-neilson-on-writing-her-memoir-and-singing-with-family-13th-floor-musictalk-interview/)**, quien divide sus semanas entre la composición de su nuevo álbum, colaboraciones internacionales en el circuito de Nashville y la escritura de sus memorias personales. Lejos de los circuitos tradicionales, la vitalidad de la crítica cinematográfica global encuentra en el país una de sus herramientas más influyentes: la plataforma social de cine **[Letterboxd](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5)**, diseñada y desarrollada en el país, consolidándose como la exportación cultural moderna más influyente de la industria audiovisual contemporánea.",
+  "updated_at": "2026-12-28T20:56:35.583Z",
+  "edition_week": "2026-W53",
+  "intro": "El rock de raíces y la memoria literaria dominan la trastienda cultural neozelandesa al cierre de 2026.",
+  "cultural_pulse": "El cierre de año en la escena musical neozelandesa encuentra un cruce notable entre la persistencia artesanal y la memoria de estudio. [The Bobby Holidays](https://es.wikipedia.org/wiki/Bobby_Goldsboro) regresan con su tercer trabajo discográfico grabado íntegramente en las instalaciones históricas de Stebbings en Auckland, un bastión operativo desde mediados del siglo pasado que resiste a las lógicas de la digitalización industrial. En la misma sintonía de arraigo territorial, el músico **Lachie Hayes** expande las coordenadas del country alternativo y el blues fronterizo con su nuevo sencillo *Unkindness*, editado tras la resonancia de su álbum previo producido junto a **Delaney Davidson**.\n\nEl pulso literario y crítico encuentra refugio en las memorias de [Elizabeth Knox](https://es.wikipedia.org/wiki/John_Knox), celebradas por la agudeza con la que abordan los pliegues de la experiencia íntima y la ficción sin concesiones. Lejos de los circuitos masivos de franquicias extranjeras, la conversación artística en el país se sostiene sobre este tipo de rescates memoriales y producciones independientes que priorizan la autenticidad formal antes que el impacto efímero en las plataformas de streaming.",
   "topics": [
     {
-      "category": "Música",
-      "title": "A Perfect Circle en la Spark Arena",
-      "summary": "El influyente proyecto de rock alternativo liderado por Maynard James Keenan desembarcó en Auckland para ofrecer un contundente concierto en la **[Spark Arena](https://13thfloor.co.nz/a-perfect-circle-spark-arena-december-13-2026-13th-floor-concert-review/)**, rompiendo más de dos décadas de ausencia en los escenarios locales desde su lejana presentación de 2004."
+      "category": "Música y Rock",
+      "title": "Raíces en el estudio Stebbings",
+      "summary": "The Bobby Holidays publican su tercer álbum apostando por la grabación en cinta analógica en los estudios históricos de Auckland."
     },
     {
-      "category": "Cultura Digital y Cine",
-      "title": "El fenómeno global de Letterboxd",
-      "summary": "Analizada como la gran plataforma moderna de catalogación y crítica cinematográfica, la herramienta nacida en Nueva Zelanda **[Letterboxd](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5)** redefine el consumo cinéfilo global y las conversaciones sobre la historia del séptimo arte."
+      "category": "Libros y Memoria",
+      "title": "La prosa lúcida de Elizabeth Knox",
+      "summary": "Las memorias de Elizabeth Knox se consolidan como uno de los puntos más altos de la narrativa de no ficción del año."
     }
   ],
   "recommendation": {
     "type": "Álbum",
-    "title": "Catálogo y actuaciones recientes",
-    "creator": "Tami Neilson",
-    "context": "Una de las voces más potentes de la raíz americana y el soul contemporáneo hecho en Nueva Zelanda.",
-    "url": "https://13thfloor.co.nz/tami-neilson-on-writing-her-memoir-and-singing-with-family-13th-floor-musictalk-interview/"
+    "title": "At Stebbings",
+    "creator": "The Bobby Holidays",
+    "context": "Un disco de rock independiente grabado en el estudio más antiguo de Auckland que reivindica el sonido de época.",
+    "url": "https://13thfloor.co.nz/the-bobby-holidays-at-stebbings-13th-floor-album-review/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tami_Neilson.jpg/960px-Tami_Neilson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de Tami Neilson, referente ineludible de la música de raíces en Nueva Zelanda.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/20230303_124123_Stebbing_Studios.jpg/960px-20230303_124123_Stebbing_Studios.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Estudio histórico en Auckland donde se gestó el sonido del nuevo álbum de The Bobby Holidays.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "The 13th Floor",
-      "url": "https://13thfloor.co.nz/paul-van-dyk-returns-to-australia-new-zealand-in-april-2027-for-five-date-tour/",
+      "url": "https://13thfloor.co.nz/the-bobby-holidays-at-stebbings-13th-floor-album-review/",
       "paywalled": false
     },
     {
       "name": "The Spinoff",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUk9EeHlhbUNrWFVxanhiTThMbkRuWjlDSzEzZkR5Q284dC1IR1V1aVVHUHF0aXZGNlVhVXFoNkNHNDRkT3hQTzFmb1FFdm90anFTX1h6WTdmZ2NJbTNXM2JWMmprYWEzTHg0ZHpLVjdjZlRqSXdkaEJ1Ri13VHRYSVFZai1IZFF0QlJPTWZ3UTgzT0FyeDFYQUxkWUczVVdVczRobUJDbkV5Mnk1aVA0Tlg0YWVRR2pFR1E?oc=5",
       "paywalled": false
     },
     {
       "name": "The 13th Floor",
-      "url": "https://13thfloor.co.nz/tami-neilson-on-writing-her-memoir-and-singing-with-family-13th-floor-musictalk-interview/",
-      "paywalled": false
-    },
-    {
-      "name": "The 13th Floor",
-      "url": "https://13thfloor.co.nz/a-perfect-circle-spark-arena-december-13-2026-13th-floor-concert-review/",
+      "url": "https://13thfloor.co.nz/lachie-hayes-unkindness-13th-floor-new-song-of-the-day/",
       "paywalled": false
     }
   ]

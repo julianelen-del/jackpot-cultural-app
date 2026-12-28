@@ -3,64 +3,64 @@
   "country": "Estados Unidos",
   "continent": "América",
   "flag": "🇺🇸",
-  "updated_at": "2026-12-21T19:19:36.075Z",
-  "edition_week": "2026-W52",
-  "intro": "El escritor James Hannaham gana el Premio John Dos Passos y Yo La Tengo anuncia su nueva gira por Norteamérica para 2027.",
+  "updated_at": "2026-12-28T20:15:11.758Z",
+  "edition_week": "2026-W53",
+  "intro": "Kali Malone profundiza en el drone sacro, David Fincher dirige un neo-noir escrito por Quentin Tarantino y reflotan los manuscritos de Nathaniel Hawthorne.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Yo_La_Tengo_-_Sala_Apolo_2010.jpg/960px-Yo_La_Tengo_-_Sala_Apolo_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "La banda de indie rock Yo La Tengo en una presentación en vivo.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sauer_organ_Thomaskirche_Leipzig_01.JPG/1280px-Sauer_organ_Thomaskirche_Leipzig_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Órgano de la iglesia de San Tomás en Leipzig, espacio histórico donde Kali Malone registró su álbum 'Burning Song'.",
+    "credit": "Foto: DerHHO · CC BY-SA 3.0"
   },
-  "cultural_pulse": "El panorama literario estadounidense celebra este cierre de año con el reconocimiento oficial a [James Hannaham](https://es.wikipedia.org/wiki/Nobody_Knows_Me), quien se ha alzado con la 45.ª edición del [Premio John Dos Passos](https://es.wikipedia.org/wiki/John_Dos_Passos) por una obra narrativa que explora con agudeza y sátira los márgenes de la sociedad estadounidense, consolidando trayectorias previas como *Didn’t Nobody Give a Shit What Happened to Carlotta*. La agenda en vivo comienza a perfilar su horizonte para la próxima temporada con el anuncio de la gira norteamericana de **Yo La Tengo**, un recorrido bautizado como An Evening With Yo La Tengo que arrancará en mayo próximo y contará con colaboraciones selectas de David Kilgour en diversos escenarios.\n\nEn el terreno escénico y de adaptaciones, las carteleras de cine preparan el terreno para llevar grandes fenómenos de las tablas directamente a la gran pantalla, destacando el salto cinematográfico que Bleecker Street dará con la captura en vivo de *Titanique* tras su exitoso paso por **Broadway**. Los debates culturales del periodo analizan las tensiones entre la ficción audiovisual y las nuevas tecnologías, examinando cómo la proliferación de imágenes intervenidas por sistemas automatizados redefine el consumo visual contemporáneo en plataformas digitales y espacios expositivos.",
+  "cultural_pulse": "El panorama sonoro norteamericano explora la tensión entre meditación y mística experimental con el trabajo de la compositora [Kali Malone](https://es.wikipedia.org/wiki/Kali_Malone), quien analiza en Aquarium Drunkard su álbum *Burning Song*. Grabado en la iglesia de San Tomás en Leipzig, la obra suma la guitarra de **Stephen O'Malley** (integrante de [Sunn O)))](https://es.wikipedia.org/wiki/Sunn_O%29%29%29)))) y el violonchelo de Lucy Railton para construir un mapa de *drone* austero y profundo. En la escena rockera alternativa, la publicación BrooklynVegan anticipa los escenarios en vivo con el anuncio de giras para bandas clave como **Big Thief**.\n\nEn el ámbito cinematográfico, la atención se concentra en *The Further Mis-Adventures of Cliff Booth*, largometraje reseñado por Pop Culture Happy Hour. Dirigida por **David Fincher** a partir de un libreto de **Quentin Tarantino**, la película retoma al icónico especialista interpretado por Brad Pitt junto a Elizabeth Debicki, explorando los códigos del neo-noir angelino y el ritmo estilizado propio de ambos cineastas.\n\nEn el terreno editorial, Literary Hub examina los cuadernos juveniles de **Nathaniel Hawthorne**, cuyos textos inéditos revelan los conflictos creativos de su etapa formativa. A su vez, la cantante **Googoosh** repasa en sus memorias tituladas *Googoosh: A Sinful Voice* la represión cultural y su posterior exilio, ofreciendo un testimonio indispensable sobre el valor de la voz artística ante la censura.",
   "topics": [
     {
       "category": "Música",
-      "title": "Giras y regresos en el circuito independiente",
-      "summary": "El trío **Yo La Tengo** confirma su regreso aos escenarios para una extensa gira por Norteamérica que comenzará en mayo, sumando al guitarrista David Kilgour en fechas seleccionadas."
+      "title": "Kali Malone y la exploración del drone sacro",
+      "summary": "La compositora **Kali Malone** aborda las minucias de su disco *Burning Song*, grabado junto a Stephen O'Malley en Leipzig bajo una atenta mirada en la resonancia del órgano de tubos."
     },
     {
-      "category": "Literatura",
-      "title": "El galardón John Dos Passos para James Hannaham",
-      "summary": "La Universidad Longwood otorga su prestigioso reconocimiento anual al novelista **James Hannaham** por su aguda experimentación formal y su exploración de las voces marginales en la cultura norteamericana."
+      "category": "Cine y Series",
+      "title": "El regreso de Cliff Booth bajo la mirada de Fincher",
+      "summary": "El director **David Fincher** adapta el guion de Quentin Tarantino en *The Further Mis-Adventures of Cliff Booth*, devolviendo al personaje de Brad Pitt a la atmósfera del noir urbano."
     },
     {
-      "category": "Cine y Teatro",
-      "title": "Del escenario de Broadway a la pantalla grande",
-      "summary": "La productora Bleecker Street anuncia el estreno cinematográfico de la captura en vivo del montaje musical *Titanique*, repitiendo la estrategia de llevar éxitos teatrales masivos al circuito de cines."
+      "category": "Libros",
+      "title": "Los cuadernos de juventud de Nathaniel Hawthorne",
+      "summary": "Un recorrido crítico revelado por Literary Hub repasa los manuscritos del autor de *La letra escarlata*, sacando a la luz su mirada sobre el fracaso antes del reconocimiento literario."
     }
   ],
   "recommendation": {
-    "type": "Libro",
-    "title": "Didn’t Nobody Give a Shit What Happened to Carlotta",
-    "creator": "James Hannaham",
-    "context": "Una novela lúcida y punzante que expone las contradicciones sociales de Estados Unidos desde los márgenes.",
-    "url": "https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/"
+    "type": "Álbum",
+    "title": "Burning Song",
+    "creator": "Kali Malone",
+    "context": "Grabación meditativa y profunda en la iglesia de San Tomás junto al guitarrista Stephen O'Malley y la violonchelista Lucy Railton.",
+    "url": "https://aquariumdrunkard.com/2026/12/28/kali-malone-the-aquarium-drunkard-interview/"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/James_Hannaham.jpg/960px-James_Hannaham.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de James Hannaham, ganador de la 45.ª edición del Premio John Dos Passos.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "El director estadounidense David Fincher en el marco del lanzamiento de 'The Further Mis-Adventures of Cliff Booth'.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "The New Yorker",
-      "url": "https://www.newyorker.com/culture/2026-in-review/the-fake-photos-that-defined-2026",
-      "paywalled": true
-    },
-    {
-      "name": "IndieWire",
-      "url": "https://www.indiewire.com/news/business/titanique-broadway-coming-movie-theaters-1235238228/",
+      "name": "Aquarium Drunkard",
+      "url": "https://aquariumdrunkard.com/2026/12/28/kali-malone-the-aquarium-drunkard-interview/",
       "paywalled": false
     },
     {
-      "name": "BrooklynVegan",
-      "url": "https://www.brooklynvegan.com/yo-la-tengo-announce-2027-north-american-tour/",
+      "name": "Pop Culture Happy Hour",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6090600/brad-pitt-goes-on-further-mis-adventures-with-cliff-booth",
       "paywalled": false
     },
     {
       "name": "Literary Hub",
-      "url": "https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/",
+      "url": "https://lithub.com/lit-hub-weekly-december-21-25-2026/",
+      "paywalled": false
+    },
+    {
+      "name": "BrooklynVegan",
+      "url": "https://www.brooklynvegan.com/25-indie-rock-tours-were-excited-for-in-2027/",
       "paywalled": false
     }
   ]

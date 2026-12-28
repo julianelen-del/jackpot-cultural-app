@@ -3,54 +3,64 @@
   "country": "Italia",
   "continent": "Europa",
   "flag": "🇮🇹",
-  "updated_at": "2026-12-21T19:38:58.448Z",
-  "edition_week": "2026-W52",
-  "intro": "La agenda cultural italiana despide diciembre entre los dibujos de Amelia Rosselli y la memoria teatral del pesebre.",
+  "updated_at": "2026-12-28T20:31:42.209Z",
+  "edition_week": "2026-W53",
+  "intro": "De la confrontación entre Canova y Kiefer en Vicenza a las lecturas críticas de Matteo Di Gesù y la radio fanzine de Gianluca Codeghini y Andrea Inglese.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg/960px-9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de la poeta Amelia Rosselli, cuya faceta pictórica inédita se exhibe en Florencia.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Vicenza_Basilica_Palladiana_14-09-08_f07.jpg/1280px-Vicenza_Basilica_Palladiana_14-09-08_f07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "La Basílica Palladiana en Vicenza, sede de la muestra que confronta el legado de Canova y Kiefer.",
+    "credit": "Foto: Marcok / it.wikipedia.org · CC BY 2.5"
   },
-  "cultural_pulse": "La temporada cultural italiana abre un puente entre la vanguardia poética y la reflexión histórica con la exposición dedicada a [Amelia Rosselli](https://es.wikipedia.org/wiki/Amelia_Rosselli) en Florencia, titulada Improvvisi. La muestra rescata treinta y siete obras pictóricas y dibujos de la autora de Variazioni belliche, revelando una faceta plástica poco transitada de quien se definía como «figlia della guerra». Esta aproximación visual dialoga con el análisis dramatúrgico e histórico que propone [Davide Carnevali](https://es.wikipedia.org/wiki/Davide_Carnevali) al examinar la evolución escénica del pesebre, trazando un recorrido que va desde las raíces devocionales hasta su teatralización moderna en los **Altares de Navidad**.\n\nEl debate intelectual contemporáneo examina los límites de la sociabilidad y el pensamiento político en publicaciones recientes. El ensayo de **Gustavo Gozzi** sobre el pensamiento occidental y la justicia examina las tensiones globales actuales, mientras que los circuitos artísticos redescubren la radicalidad teórica de **Fabio Mauri** y sus instalaciones sobre los mecanismos ideológicos del fascismo expuestas en L'Aquila. Ambos registros confirman una escena atenta tanto a la recuperación de archivos críticos fundamentales como al examen de las nuevas formas de precariedad en el lazo social contemporáneo.",
+  "cultural_pulse": "El diálogo artístico entre el clasicismo y las cicatrices contemporáneas se instala en Vicenza con la exposición Italia Germania. Da Canova a Kiefer. El proyecto traza un puente tenso que arranca en las ensoñaciones itálicas de Goethe y la pureza escultórica de [Antonio Canova](https://es.wikipedia.org/wiki/Antonio_Canova) para desembocar en la materia devastada y telúrica de [Anselm Kiefer](https://es.wikipedia.org/wiki/Anselm_Kiefer). Lejos de la complacencia monumental, el recorrido cuestiona los mitos fundacionales europeos y el peso de la ruina histórica sobre el paisaje visual de ambos países.\n\nEn el terreno literario, la discusión sobre la identidad cultural cobra pulso crítico a partir de la relectura que hace Stefano Jossa del trabajo de **Matteo Di Gesù** y su ensayo Una nazione di carta en Doppiozero. La advertencia apunta a la artificiosidad con la que el poder construyó un canon pedagógico excluyente para apuntalar la idea de nación. Al mismo tiempo, en Il Tascabile, el editor de effequ **Francesco Quatraro** analiza cómo los modelos generativos y la hiperproducción de textos alteran la noción de autoría y desafían la resistencia material de la industria editorial independiente.\n\nEl cruce disciplinario se traslada al formato sonoro con la cuarta entrega de Sondepoetiche en Nazione Indiana, la radio fanzine ideada por **Gianluca Codeghini** y **Andrea Inglese**. El episodio indaga qué le ocurre a la palabra cuando es intervenida por artistas visuales, rescatando experimentos fonéticos y textuales que operan al margen de la visualidad tradicional y la retórica convencional.",
   "topics": [
     {
-      "category": "Exposiciones",
-      "title": "Amelia Rosselli: la faceta oculta de la gran poeta en Florencia",
-      "summary": "La muestra Improvvisi expone treinta y siete pinturas y dibujos de Amelia Rosselli, revelando las obsesiones visuales de una de las voces más singulares de la lírica italiana del siglo XX."
+      "category": "Exhibiciones",
+      "title": "Vicenza: el choque estético entre Canova y Kiefer",
+      "summary": "La muestra Italia Germania. Da Canova a Kiefer reúne obras que van del neoclasicismo y el mito de Goethe a la pintura matérica de Anselm Kiefer, tensionando la relación visual entre el ideal mediterráneo y la memoria del siglo XX."
     },
     {
-      "category": "Teatro y Ensayos",
-      "title": "La genealogía escénica del pesebre y la teoría de Fabio Mauri",
-      "summary": "Un análisis firmado por Davide Carnevali repasa la historia teatral del pesebre, mientras los espacios expositivos italianos redescubren las intervenciones conceptuales de Fabio Mauri en torno a la ideología."
+      "category": "Libros",
+      "title": "La deconstrucción del canon y las grietas de la edición",
+      "summary": "El debate impulsado por Stefano Jossa sobre la obra de Matteo Di Gesù desmonta la invención estatal de la tradición literaria, mientras Francesco Quatraro disecciona en Il Tascabile la saturación textual de la industria del libro."
+    },
+    {
+      "category": "Cómics",
+      "title": "Leo Ortolani y el Antiguo Egipto con el Museo Egizio",
+      "summary": "Leo Ortolani prepara para Feltrinelli Comics una novela gráfica desarrollada en colaboración directa con el Museo Egizio de Turín, combinando rigor arqueológico con su característico pulso satírico."
     }
   ],
   "recommendation": {
     "type": "Exposición",
-    "title": "Amelia Rosselli, Improvvisi",
-    "creator": "Patricia Peterle y Andrea Cortellessa",
-    "context": "Una inmersión imprescindible en el archivo pictórico inédito de una de las grandes poetas italianas del siglo XX.",
-    "url": "https://www.nazioneindiana.com/2026/12/21/amelia-rosselli-improvvisi-una-mostra/"
+    "title": "Italia Germania. Da Canova a Kiefer",
+    "creator": "Basílica Palladiana",
+    "context": "Confronta el idealismo clásico con la memoria material de la posguerra europea.",
+    "url": "https://www.doppiozero.com/vicenza-goethe-canova-kiefer"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg/1280px-9013_-_Roma_-_Cimitero_acattolico_-_Tomba_Amelia_Rosselli_%281930-1996%29_-_Foto_Giovanni_Dall%27Orto%2C_31-March-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "caption": "Fotografía de archivo que evoca el universo literario y visual de Amelia Rosselli.",
-    "credit": "Foto: Giovanni Dall'Orto · Attribution"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Anselm_Kiefer_-_Von_den_Verlorenen_ger%C3%BChrt%2C_die_der_Glaube_nicht_trug...jpg/1280px-Anselm_Kiefer_-_Von_den_Verlorenen_ger%C3%BChrt%2C_die_der_Glaube_nicht_trug...jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Retrato del artista alemán Anselm Kiefer, eje central de la confrontación estética exhibida en Vicenza.",
+    "credit": "Foto: Anselm Kiefer · CC0"
   },
   "sources": [
     {
       "name": "Nazione Indiana",
-      "url": "https://www.nazioneindiana.com/2026/12/21/amelia-rosselli-improvvisi-una-mostra/",
+      "url": "https://www.nazioneindiana.com/2026/12/28/sondepoetiche/",
       "paywalled": false
     },
     {
-      "name": "Articoli Doppiozero",
-      "url": "https://www.doppiozero.com/breve-storia-teatrale-del-presepe",
+      "name": "Doppiozero",
+      "url": "https://www.doppiozero.com/vicenza-goethe-canova-kiefer",
       "paywalled": false
     },
     {
-      "name": "Articoli Doppiozero",
-      "url": "https://www.doppiozero.com/fabio-mauri-gli-anni-dellaquila",
+      "name": "Il Tascabile",
+      "url": "https://www.iltascabile.com/letterature/fantasia-canaglia/",
+      "paywalled": false
+    },
+    {
+      "name": "Fumettologica",
+      "url": "https://fumettologica.it/2026/12/leo-ortolani-antico-egitto-fumetto-copia/",
       "paywalled": false
     }
   ]

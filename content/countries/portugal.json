@@ -3,54 +3,69 @@
   "country": "Portugal",
   "continent": "Europa",
   "flag": "🇵🇹",
-  "updated_at": "2026-12-21T19:40:11.675Z",
-  "edition_week": "2026-W52",
-  "intro": "El rock experimental de MAQUINA. y las guitarras de Gwenifer Raymond marcan el pulso de la semana en Portugal.",
-  "cultural_pulse": "La escena musical portuguesa despide el año con lanzamientos de peso que escapan de las fórmulas comerciales. El trío [MAQUINA.](https://es.wikipedia.org/wiki/Lenguaje_de_m%C3%A1quina) edita **Body Transmission**, un ejercicio de electrónica acelerada y percusión implacable que confirma el excelente estado de salud del underground instrumental. La programación de salas independientes sigue ofreciendo cruces internacionales memorables, como el paso de la guitarrista **Gwenifer Raymond** por la **Galeria Zé** dos Bois, donde su maestría instrumental deslumbró sin necesidad de recurrir a la voz.\n\nEn el terreno editorial y literario, las publicaciones enfocadas en la memoria sonora recuperan protagonismo. La emblemática revista BLITZ articula su propuesta navideña alrededor de un exhaustivo recorrido por el auge del [rock portugués](https://es.wikipedia.org/wiki/Rock_in_Rio), conectando las herencias de los años ochenta con los nuevos nombres de la escena contemporánea. Este balance histórico dialoga con iniciativas institucionales recientes, como la anunciada red de exhibición cinematográfica universitaria impulsada por el gobierno para llevar películas a distritos sin salas comerciales regulares.",
+  "updated_at": "2026-12-28T20:38:19.886Z",
+  "edition_week": "2026-W53",
+  "intro": "El cine y la música en Portugal cerraron el año con el reconocimiento histórico a Manoel de Oliveira y el concierto de PZ en Lisboa.",
+  "cover_image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Manuel_de_Oliveira_r%C3%A9pondant_%C3%A0_Antonio_Tabucchi_%282008.07.03%29-Romanceor.jpg/1280px-Manuel_de_Oliveira_r%C3%A9pondant_%C3%A0_Antonio_Tabucchi_%282008.07.03%29-Romanceor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "El cineasta portugués Manoel de Oliveira, cuya obra Francisca fue destacada por la crítica internacional.",
+    "credit": "Foto: This photo was taken by Roman Bonnefoy ( Romanceor [par · CC BY-SA 4.0"
+  },
+  "cultural_pulse": "El reconocimiento internacional al cine portugués suma un hito con la inclusión del largometraje [Francisca](https://es.wikipedia.org/wiki/Francisca), obra cumbre dirigida por [Manoel de Oliveira](https://es.wikipedia.org/wiki/Manoel_de_Oliveira) en 1981, en la lista de las cien películas que transformaron la historia del cine elaborada por la revista Cahiers du Cinéma. La distinción a este drama adaptado de Agustina Bessa-Luís reaviva el valor del patrimonio fílmico nacional frente al balance del año cinematográfico analizado por el diario Público. En la escena musical lisboeta, el proyecto pop y electrónico de **PZ** reabrió los conciertos en vivo en el espacio Casa Capitão para presentar las canciones de su nuevo álbum junto a sus composiciones más emblemáticas. La actividad escénica de la capital sumó la visita del dúo Ibeyi en el Capitólio con sus cantos afrocubanos, mientras la emisora RTP Antena 3 destacó las novedades de Afonso Rodrigues con el sencillo «Vem Me Salvar». En el plano literario, la edición portuguesa prepara la llegada de nuevos textos del autor **Gonçalo M. Tavares**, confirmando la vitalidad de la narrativa autóctona frente al balance del año editorial reseñado por Comunidade Cultura e Arte. A estas publicaciones se sumarán las traducciones al portugués de figuras internacionales como Anne Carson y Kazuo Ishiguro.",
   "topics": [
     {
-      "category": "Música",
-      "title": "Guitarras y electrónica de vanguardia",
-      "summary": "El álbum Body Transmission de MAQUINA. consolida el sonido industrial y bailable del trío, mientras que el proyecto discográfico de Orca con Apneia examina las tensiones de la vida adulta con texturas densas."
+      "category": "Cine",
+      "title": "Francisca entra en el canon histórico del cine",
+      "summary": "El clásico largometraje *Francisca* (1981), dirigido por [Manoel de Oliveira](https://es.wikipedia.org/wiki/Manoel_de_Oliveira), fue incluido por la revista Cahiers du Cinéma entre los cien filmes que cambiaron la historia del séptimo arte."
     },
     {
-      "category": "Cine y Festivales",
-      "title": "DesCENTRALIZACIÓN de la pantalla grande",
-      "summary": "Nuevas medidas ministeriales coordinadas con instituciones de enseñanza superior buscan reactivar la exhibición de cine en zonas del interior de Portugal que carecen de infraestructura de salas comerciales."
+      "category": "Música",
+      "title": "PZ celebra su nuevo trabajo en Casa Capitão",
+      "summary": "El músico portugués PZ ofreció un directo en la sala lisboeta Casa Capitão para presentar su nuevo repertorio y repasar las canciones clave de su trayectoria."
+    },
+    {
+      "category": "Libros",
+      "title": "Gonçalo M. Tavares encabeza las novedades editoriales",
+      "summary": "Las novedades de ficción para el próximo curso en las librerías portuguesas contarán con la nueva obra del autor Gonçalo M. Tavares."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Body Transmission",
-    "creator": "MAQUINA.",
-    "context": "Una descarga de intensidad rítmica ineludible dentro de la electrónica instrumental contemporánea en Portugal.",
-    "url": "https://altamont.pt/maquina-body-transmission/"
+    "type": "Película",
+    "title": "Francisca",
+    "creator": "Manoel de Oliveira",
+    "context": "Obra cumbre del cine portugués reconocida internacionalmente por su rigor formal y su cuidada adaptación literaria.",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkdXRmlYVUlaTl90YzZMRU56VjVkeTlwdllwZGgxc2NzLTl2V1k5b00wanhzdnVHMUVXRFJSMUR0QVZPRzRPaS1QQ2lFNko5c0JiQ3l0ZWxrSERQUjMwa29RZnhGWFFBcC00TTJUSUtjWG1NcnBWOFl3WWxYaFdubWViV2l3akFpZ0kyRG92cXZreE0tLXN3TXVkazcweEVFb192VEF1Z0E1TDNKQlV0a01sN09oQWFfRFFUbXZaZHJtelh0MzFxU0taTFh3SEU?oc=5"
   },
   "closing_media": {
     "type": "image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/960px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Retrato de MAQUINA., referente actual del rock industrial y experimental en Portugal.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Manoel_de_Oliveira_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Fotografía del director portugués Manoel de Oliveira, realizador de la obra Francisca.",
     "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Altamont",
-      "url": "https://altamont.pt/gwenifer-raymond-galeria-ze-dos-bois-todos-gostam-de-gwenifer-raymond/",
-      "paywalled": false
-    },
-    {
-      "name": "Expresso",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm1lZzBiX3hqbHVOdnpRSFZabFhLSXJrYTZiVmU0Q1RRRlp2bVNDcHA1a2RLZGJFMHNHNlFLSDVSNzg4aU14dUNfV2lHRFRMbXhPTnM2VWt4a0REWmtZZUxfYUpJSGRXOEctWGhVWVY3WlN3a29zM19tX2ZvRHh0cUNGNXpPUHVrckc2WGdzXzh0UjQ5T0pvX3lrcUZQWGVNWHdMZWJHdkNQNnB0dWhUNlN0UGV3TVNncDRLdDBSbHQ?oc=5",
-      "paywalled": false
-    },
-    {
       "name": "Público",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeDhaNlRfZzZpc3ZjMWZzQ2VUcEQxU1A2cEFjRHBpVUxxTzk2RU00TFB0Q3dLZDJzU3UyVmhGSFBybTY0YVJRRG9wanFKU1hPajRuZmJ0MnRqNmN0bGV5NnlDWHBEYmdZejRuMEhIMEZXWG4yZHFFb3RndTJITkdtSnNlanFpZlhmcG44WnprSkJYdF9LZ2lMODZraUpEYWhfRXVYeEFZNkE0V1FDTWtxTll5UGVWV29Tenphd0ExSUo4X2RVQTlMT0NuU1JqZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkdXRmlYVUlaTl90YzZMRU56VjVkeTlwdllwZGgxc2NzLTl2V1k5b00wanhzdnVHMUVXRFJSMUR0QVZPRzRPaS1QQ2lFNko5c0JiQ3l0ZWxrSERQUjMwa29RZnhGWFFBcC00TTJUSUtjWG1NcnBWOFl3WWxYaFdubWViV2l3akFpZ0kyRG92cXZreE0tLXN3TXVkazcweEVFb192VEF1Z0E1TDNKQlV0a01sN09oQWFfRFFUbXZaZHJtelh0MzFxU0taTFh3SEU?oc=5",
       "paywalled": false
     },
     {
       "name": "Altamont",
-      "url": "https://altamont.pt/maquina-body-transmission/",
+      "url": "https://altamont.pt/pz-casa-capitao-ha-familias-assim/",
+      "paywalled": false
+    },
+    {
+      "name": "Comunidade Cultura e Arte",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM1FVUDhjR3BDdjFCdXhGRTc5VjBNV2JsYnV4NEk2ZFJYUzJjZks3ODdHY3l0elhaRVFnRGVLa1RjUWR2TnQ1NVhRUDVsVHRncEJNYndGUXc3Z3pyaERBU0NyalRNVVRqdzFRb1VrWG5KYjJpeDJzbmhEc1MxWWUtRlNqV1pSYkx4enVnN2psNWJnZDgxcEQwTFBWaG9RYXp0UXJWTHUxR1RiZThEVVF1U1NSYVhKWXFCd0FiLXpzMjltcWVkRVhtMXVibWFBN3Z1TXNOMGNSbllXdloxM2gzT3E5U3hRV0xvaUs0WkFJUQ?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "RTP Antena 3",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16SWx0Rzc5M0RIaXB3ZUtpbzU2ckdFX2FqdHR0RTlxeWxUOWNPdkF3aTJNamY3N29ub09TeVFJekNvdFMyRmZVUTVuWTR4bGs1N3pGMGJGR2FrYnRlZ0kyUDdTdGo1a3V0TGtaRV9hSV91VDhxX2otMGFzU016Zw?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "Observador",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlgtUlR2RVIyUHJoTk9DYjRzU2VyeE9QYkJTN0Q0Q0pYMEtrWmRzOUYyN1F5MVkxNndYbFBpSWd0d0p6YXEtRFItLXpjcUZrNUVJZWZwRTB3QU5VSjZHWFJsbUFWQlhhSkthbGlXLTBNZGJxLUZ5MGRpbFdVQUlaTTZaSEl1cXBKbjkxMnIxS3l3M3o3LXVlSDNB?oc=5",
       "paywalled": false
     }
   ]

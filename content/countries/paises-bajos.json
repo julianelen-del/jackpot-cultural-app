@@ -3,53 +3,69 @@
   "country": "Países Bajos",
   "continent": "Europa",
   "flag": "🇳🇱",
-  "updated_at": "2026-12-15T07:15:22.134Z",
-  "edition_week": "2026-W51",
-  "intro": "La escena musical y cinematográfica de los Países Bajos arde esta semana con el nuevo sencillo de I Believe In My Mess y el récord de preventa de Avengers: Doomsday.",
+  "updated_at": "2026-12-28T20:36:05.815Z",
+  "edition_week": "2026-W53",
+  "intro": "La memoria del punk neerlandés conmemora cinco décadas en las salas, mientras Anton Corbijn regresa al cine y la biografía literaria discute sus propios límites.",
   "cover_image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png/960px-Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "caption": "Canales de Ámsterdam, epicentro del pulso cultural contemporáneo en los Países Bajos.",
-    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Eindhoven_FIlm_Festival.jpg/1280px-Eindhoven_FIlm_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Eindhoven acoge la 10.ª edición del Nederlands Silent Film Festival, dedicada al patrimonio del cine mudo.",
+    "credit": "Foto: Frankvdlinden · CC BY-SA 4.0"
   },
-  "cultural_pulse": "La semana cultural en los [Países Bajos](https://es.wikipedia.org/wiki/Pa%C3%ADses_Bajos) arranca con el pulso firme en sus distintas expresiones alternativas y de gran consumo. En el terreno sonoro, la banda [I Believe In My Mess](https://es.wikipedia.org/wiki/Cimorelli) acaba de publicar el sencillo *Wipe Out the 60’s*, un ejercicio de guerrilla sónica que cruza indie, afro-beat y krautrock para responder con ironía al peso incombustible de aquella década frente a los géneros modernos. Conducidos por **Geert de G**, demuestran que la experimentación subterránea sigue viva en los clubes neerlandeses frente a los circuitos más previsiblemente comerciales.\n\nLa cartelera cinematográfica experimenta un terremoto comercial y cultural con el fenómeno de masas que rodea a Avengers: Doomsday, la cual ha pulverizado todas las marcas históricas de preventa en el territorio nacional. El debate institucional y periodístico no da tregua tras el informe de la ombudsman sobre los graves tropiezos éticos y de cobertura de la emisora **Ongehoord Nederland**, poniendo nuevamente sobre la mesa los límites de la responsabilidad informativa en los medios públicos del país.",
+  "cultural_pulse": "La escena musical holandesa revisa sus cimientos con la retrospectiva **50 Jaar Punk In Nederland**, una mirada analizada por la revista OOR que conecta la rabia subterránea de los años setenta con las bandas independientes del presente. A su vez, el debate sobre el canon del rock resuena en las declaraciones del presentador Matthijs van Nieuwkerk en OOR, quien cuestiona el desinterés local por la psicodelia de [Grateful Dead](https://es.wikipedia.org/wiki/Grateful_Dead). Entre tanto, el sello Cold Spring recopila en cinco discos las composiciones de [Viatcheslav Ovchinnikov](https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Ovch%C3%ADnnikov) y Eduard Artemyev para el cine de Tarkovski, reseñadas por Written in Music.\n\nEn el plano cinematográfico, el fotógrafo y director **[Anton Corbijn](https://news.google.com/rss/articles/CBMihwJBVV95cUxNNnJLTXpkM0JLZldkWEVLS3RuV2lmS1loTG5sN0hRNWhQQU9vSVEwQXRNQmxUR1R4OXNfZkZTRTBzTWkwdnNSX2w3amxQZHNodGFfbm90XzhzTl9UdXB2Ri1VUkxPSEp1WDcyYkE0NWszcTBNUkd1REs0RjlwQnk4S0JtdzNiTGpnS2FTLTMxVHYwVmFjZ1o3eW83a2dkeWQ2elcwa2Q0Mkg2N2xJUlFPTWZVNWpBVnVvbEtXdHl6NUlHSXE1cTFkeUtJYzJuSkFhWWJjc0ZLVmNlcHBHUHhIUWI3VEl4Z2tzMTlvZE9FZTczLUEzN0U1RTFkN1JiaUxmMncxcWY2OA?oc=5)** vuelve al thriller psicológico con una producción protagonizada por Helen Mirren, articulando un duelo de tensión sobre la pantalla. La ciudad de Eindhoven acoge la **10.ª edición del Nederlands Silent Film Festival**, cita dedicada a la recuperación de clásicos del cine mudo con acompañamiento en vivo, tal como destaca Studio 040. Mientras la pantalla grande explora la memoria visual, la crítica literaria en de Volkskrant debate el rigor de las biografías sobre **[Joost Zwagerman](https://es.wikipedia.org/wiki/Joost_Zwagerman)** y el cineasta [Theo van Gogh](https://en.wikipedia.org/wiki/Theo_van_Gogh_%28film_director%29), cuestionando la sobreexposición del ámbito privado frente al legado artístico.",
   "topics": [
     {
       "category": "Música",
-      "title": "El pulso ecléctico de I Believe In My Mess",
-      "summary": "El proyecto liderado por Geert de G regresa con el tema *Wipe Out the 60’s*, una descarga de krautrock, dub y electrónica que desafía los moldes convencionales de la radio y consolida el sonido independiente del país."
+      "title": "Medio siglo de punk y revisión de cánones sonoros",
+      "summary": "La escena local repasa 50 años de punk neerlandés con la vista puesta en el circuito actual, mientras la crítica destaca la edición de las partituras cinematográficas de Tarkovski a través de Written in Music."
     },
     {
       "category": "Cine y Series",
-      "title": "Fiebre récord por Avengers: Doomsday",
-      "summary": "El cine comercial acapara las salas neerlandesas con un inédito volumen de anticipación en taquilla, obligando a los espectadores a debatir sobre el estado actual de las grandes franquicias de superhéroes."
+      "title": "Anton Corbijn y el cine mudo en Eindhoven",
+      "summary": "El cineasta Anton Corbijn presenta su nuevo thriller psicológico con Helen Mirren, al tiempo que Eindhoven celebra la 10.ª edición del Nederlands Silent Film Festival."
+    },
+    {
+      "category": "Libros",
+      "title": "Los límites del relato biográfico",
+      "summary": "Un debate promovido por de Volkskrant aborda las fronteras éticas en las biografías de figuras culturales locales como el escritor [Joost Zwagerman](https://es.wikipedia.org/wiki/Joost_Zwagerman)."
     }
   ],
   "recommendation": {
-    "type": "Álbum",
-    "title": "Wipe Out the 60’s",
-    "creator": "I Believe In My Mess",
-    "context": "Una descarga urgente de krautrock e indie firmada por Geert de G que desafía las inercias musicales actuales.",
-    "url": "https://writteninmusic.com/nieuws/eindejaarsbonus-i-believe-in-my-mess-wipe-out-the-60s/"
+    "type": "Película",
+    "title": "Koningin van Papier",
+    "creator": "Documental neerlandés",
+    "context": "Documental que explora un fascinante laberinto bibliográfico oculto de más de cien mil libros.",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWNsSzFGNkpTNEh0YWsweVB6OWhFNzVDaGY2eldqOEZkM3Ixbzd6aTlvZVdXX2R5eWQta1VhNFBodEJKSk9rQ3REanFqb3BGLWdFa0M3ZVhmTTV0MGhmNE9xTE5nN2F5ZDdDMzFfV09GdGowQ3RhTEtJdkFWRmc1ejJhRnZvMWRJTTg3V0Y2UHhQUERfTjFmNkJ0WTNKUnBhUGV6YzFqendUQWJqczVxbEZydDNBNDMzY1BZZ2V2UGlQVHdMWE1tLXhuT1g1UjQ?oc=5"
   },
   "closing_media": {
-    "type": "video",
-    "url": "https://www.youtube-nocookie.com/embed/SE7lRQuj6mk",
-    "caption": "Videoclip oficial y actuaciones en vivo del proyecto sonoro independiente I Believe In My Mess."
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Anton_Corbijn_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg/960px-Anton_Corbijn_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El realizador y fotógrafo neerlandés Anton Corbijn, retratado en el marco de sus recientes proyectos audiovisuales.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
-      "name": "Written in Music",
-      "url": "https://writteninmusic.com/nieuws/eindejaarsbonus-i-believe-in-my-mess-wipe-out-the-60s/",
+      "name": "OOR",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVF1T3F2aHo0aEVIR0xaZjFyRjMyQ1lic2pSVmU2UlZHeEd3S1NxNmJkRUxRYjN3RFV4N212T2tkRXNuWFdPdXZvanNzRHdwSGoyX2thRTVoMTZobHlGLXNyOU1NZEs2OE5qWHJIaWg0bERRLWxjNTRaSlNwc1ZMTWs5NFdJLXc?oc=5",
+      "paywalled": false
+    },
+    {
+      "name": "De Telegraaf",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNnJLTXpkM0JLZldkWEVLS3RuV2lmS1loTG5sN0hRNWhQQU9vSVEwQXRNQmxUR1R4OXNfZkZTRTBzTWkwdnNSX2w3amxQZHNodGFfbm90XzhzTl9UdXB2Ri1VUkxPSEp1WDcyYkE0NWszcTBNUkd1REs0RjlwQnk4S0JtdzNiTGpnS2FTLTMxVHYwVmFjZ1o3eW83a2dkeWQ2elcwa2Q0Mkg2N2xJUlFPTWZVNWpBVnVvbEtXdHl6NUlHSXE1cTFkeUtJYzJuSkFhWWJjc0ZLVmNlcHBHUHhIUWI3VEl4Z2tzMTlvZE9FZTczLUEzN0U1RTFkN1JiaUxmMncxcWY2OA?oc=5",
+      "paywalled": true
+    },
+    {
+      "name": "Studio 040",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1VVWlhCcHpsN3FTbzBVNGxYOGNaalNvMWFJNkhnVklRN0lkUVVycFd2akI1eEJlUzRLMU1zNnlONlBXRldZeEhaY0c4R194b1lHaWR2NmVSb0l2dVU4QlNDSGlQOW54WUg1RVFoV3dxNU00VTktU05nekFGMlF5ZU9TMkdlZ3pxYzEwdEctTTMwRTRQQ3RNXzVocmg0REU2dVJrZkdneUh2bmpBWUF0TU1JVkx3Q0pJdXdiQVlGSmtnenRzVVlHcnln?oc=5",
       "paywalled": false
     },
     {
       "name": "de Volkskrant",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclZyRlBoeTJaOUo2bDgtWHFmVDRsT29UUEtEQ1BlcWxmYlZGVFhCdFFENURkcms3THpCUlk0SnNsUG9wQ3J3MmpaVDNNWU90eEtsTFdXR2tEVlM4bFhlSHdNelBjOUkxWDFVNDZCV3pwV3RCeFJ5dThvQXhNMnpOWmV2WmJCenpoTC02NG1Pdm9kREZRbmlEWGJTZ3ZlSW5yRnRzU0tnbDRrb05WR3drRmN0LUZXVlFfRUUyTUkweGxtc3N2UXNYYUozOHdEeVdic1ZONlVRakxWUnJPSFowVnIzOUJjMXBWVmY1dlBXZE4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOEQ4LWI2Wi1ROWM0aEdUSWFFWko5UmtRTVo0RUJ1T29WLVdwWHpFX1F0MUdpVktfc0xHQVo2TVdqdVQwT0hUcy1NV205dlBZWndRMWttaWs4VTU5VzNBLWdXQUJxNnRrV0podTJ3Y3hpLVVOWmdydEpJczJlNS1YbVFYMXdIZmJRalA3eDltTmI2RERvdTZJdi13LVhSLTBNMWo1QW5IQmpJSmFVbGNBaGd2OE0wbE5wSmlqWXk2bkZreENsVUFocUtLSXRPbEtXUXdsdE1sdUdrRE52QXZCNTFTMHFsb3lGaWlnaU5ZYUxNa0k?oc=5",
       "paywalled": true
     },
     {
-      "name": "AD.nl",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclhoRVYweUNQLVZZTHVlUWR5c1VOa05JRU0yN2NXV2NXaEVWX2FzZWl1VTNqcjhPOTdQUnY0MFpIWDh3Uy1DMy16NUxJbUhPbjk2RDVQak9yVmZvbzJnVFFISWtfVl85bk50TWRXZkpnNV9sbzV3cTJzOXhCNUNlOHRYcVNGeUwxcklCRWpIVDFzQ3piZFZuZWEzVnhLZmhTLUdNdHNOb09sei1ObHZz?oc=5",
+      "name": "Written in Music",
+      "url": "https://writteninmusic.com/albumrecensie/ovchinnikov-artemyev-tarkovski/",
       "paywalled": false
     }
   ]

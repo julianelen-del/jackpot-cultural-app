@@ -3,68 +3,69 @@
   "country": "Nigeria",
   "continent": "África",
   "flag": "🇳🇬",
-  "updated_at": "2026-12-21T19:43:20.754Z",
-  "edition_week": "2026-W52",
-  "intro": "Lagos celebra una temporada vibrante con los 15 años de Davido sobre los escenarios y la consagración internacional de Clarissa.",
+  "updated_at": "2026-12-28T20:55:46.622Z",
+  "edition_week": "2026-W53",
+  "intro": "Lagos arde al ritmo de 'Detty December', la taquilla rompe récords históricos y la crítica consagra a las mejores voces literarias y musicales.",
   "cover_image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2009_National_Arts_Theatre_Lagos_Nigeria_6350723082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "caption": "El Teatro Nacional en Lagos, epicentro histórico de la cultura y las artes escénicas en Nigeria.",
-    "credit": "Foto: crashdburnd · CC BY-SA 2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagos_skyline.jpg/1280px-Lagos_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Panorámica de Lagos durante las celebraciones de fin de año en Nigeria.",
+    "credit": "Foto: Clara Sanchiz · CC BY-SA 2.0"
   },
-  "cultural_pulse": "El pulso cultural de **Nigeria** despide el año con hitos en la música urbana y el cine de autor. Davido celebró sus quince años de trayectoria con una masiva presentación en **Lagos**, consolidando el dominio global del afrobeats en paralelo con los análisis sobre la exportación del catálogo digital nigeriano. La industria cinematográfica local acapara atención internacional tras el éxito del largometraje _Clarissa_ dirigido por los hermanos Esiri, el cual posiciona firmemente a Nollywood en las discusiones de la temporada de premios y abre nuevos puentes de exhibición en el circuito estadounidense.\n\nEn el plano literario y editorial, el ecosistema de creadores mantiene una intensa actividad con la divulgación de listas referenciales como los 100 libros africanos notables del año compilados por [Brittle Paper](https://es.wikipedia.org/wiki/Ani_Kayode_Somtochukwu), abarcando desde ficciones urbanas hasta crónicas contemporáneas. A esto se suma la iniciativa de [Cassava Republic](https://es.wikipedia.org/wiki/Bibi_Bakare-Yusuf) para articular una red federal de reseñadores, booktubers y divulgadores digitales, reforzando la circulación crítica de las letras locales frente al crecimiento de nuevas voces narrativas.",
+  "cultural_pulse": "La temporada festiva en [Lagos](https://es.wikipedia.org/wiki/Lagos) se enciende con el pulso irrefrenre de las celebraciones de [Detty December](https://es.wikipedia.org/wiki/Amal_Fashanu), marcando el ritmo de una metrópolis que combina música urbana y efervescencia política antes de los comicios. La taquilla cinematográfica nacional pulveriza marcas históricas al superar los dos mil millones de nairas en una sola semana de exhibiciones navideñas, impulsada por propuestas de ficción en salas comerciales y el circuito de cortometrajes animados que expanden las fronteras narrativas del país. \n\nLa escena musical independiente consolida su peso global al margen de las grandes corporaciones, tal como lo reflejan los listados de discos y canciones publicados por NotjustOk y NativeMag. Lejos de los circuitos tradicionales de grandes discográficas, los creadores emergentes de la escena underground sostienen la vanguardia sonora del país. Este tejido cultural se completa con el reconocimiento internacional a plataformas críticas como el **African Poetry Book Fund**, con sede en **Brown University**, que lleva catorce años construyendo la infraestructura de archivos y premios que la poesía del continente necesita para perdurar.",
   "topics": [
     {
-      "category": "Cine",
-      "title": "La consolidación internacional de Nollywood",
-      "summary": "El largometraje Clarissa de los hermanos Esiri ingresa en la preselección de los premios Oscar, marcando un nuevo estándar para la producción cinematográfica nigeriana en el exterior."
+      "category": "Música",
+      "title": "Las canciones que definieron el año",
+      "summary": "El portal NotjustOk publicó su selección de los diez temas indispensables que moldearon el sonido nigeriano durante los últimos doce meses, destacando cruces estilísticos entre el Afrobeats y la experimentación underground."
     },
     {
-      "category": "Música",
-      "title": "Celebraciones y economía del Afrobeats",
-      "summary": "El artista Davido conmemoró sus quince años de carrera con un concierto histórico en Lagos, en una temporada donde el mercado digital y las exportaciones sonales continúan expandiendo fronteras."
+      "category": "Cine",
+      "title": "Cifras récord en la taquilla",
+      "summary": "Las salas comerciales de cine en Nigeria registraron su primer tramo semanal de dos mil millones de nairas en venta de entradas, impulsadas por los estrenos de temporada navideña reseñados por Channels Television."
     },
     {
       "category": "Literatura",
-      "title": "Nuevas redes de lectura digital",
-      "summary": "La editorial Cassava Republic convoca a creadores de contenido y reseñadores literarios para consolidar una comunidad activa en torno a la narrativa contemporánea del país."
+      "title": "Reconocimiento a la poesía africana",
+      "summary": "El African Poetry Book Fund fue distinguido como la plataforma literaria del año por su labor sostenida en la edición de libros y la preservación de archivos poéticos."
     }
   ],
   "recommendation": {
-    "type": "Película",
-    "title": "Clarissa",
-    "creator": "Los hermanos Esiri",
-    "context": "Una obra clave que reconfigura las coordenadas narrativas y estéticas del cine nigeriano contemporáneo.",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMkN4eUdVcEFOWUZuOElUWFZtRDBLUWJNcXRGZ095NUZ4Z0U0d2RUTzFZd04tUkdwdEk4VUJMR1VwU1NfZldOZVdKOUlPMHhMWDdrS2tHZzRTc2MwdHN4cUNXT0RnMFJLOUpERFZlaWpvY2I2TE5rNDJnV1dVUGc?oc=5"
+    "type": "Álbum",
+    "title": "NATIVE Mag’s 2026 Albums Of The Year",
+    "creator": "NativeMag",
+    "context": "Un balance imprescindible para comprender los discos que redefinieron la música nigeriana y su impacto global.",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iM0stNU9BRjJXS3YwU2hTenlvSWdheDQ3V3QtSWpUeVV2M0czc01oVTBXUUJpYXFkelVTQThjb3NxMHg4NXpUSmdtd2NWUENYeU5oOEVmRXcydkRoMzMyV2M5SS1wV3NWNVFyWUt3?oc=5"
+  },
+  "closing_media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Lagos-centre-from-executive-lounge-Continental-hotel-2026-IMG_7970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Fotografía editorial de Lagos, epicentro de la cultura urbana y la industria musical en Nigeria.",
+    "credit": "Foto: Wikimedia Commons (vía Wikipedia EN)"
   },
   "sources": [
     {
       "name": "Brittle Paper",
-      "url": "https://brittlepaper.com/2026/12/brittle-paper-announces-the-100-notable-african-books-of-2026/",
+      "url": "https://brittlepaper.com/2026/12/the-african-poetry-book-fund-2026-brittle-paper-literary-platform-of-the-year/",
       "paywalled": false
     },
     {
-      "name": "The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14M2hTUDZadFdoM2NiM3N1UUs3cHRfZkhuek9ERkVvcFNYanhGcjl3Y2tVWWNzU0haWktQUzJqdzBMSnMybFU1TU5pdHFQNDhXTW5BYTJtWUZkRk5veTlxSGhBRWJFVmVHMXRqN042ZjNJOEdoOUE?oc=5",
+      "name": "NotjustOk",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RQUtGbVQ0RXNzT28tRjdaWkVJMVlOMmJ6a0hsb3B1cHFUVDRvMG05SmtONnhFRUE1QklGUmpsWlhLZlNZMjBiY2ZSc1VUWnJoT0VlNlJ5dTM3X3B5ZnFNSUNnN3pqbFFjN3d30gFwQVVfeXFMTTI4azBEV2pBV1FqUlVuem1qMHQ3Z2xrOXdkS1Z3eUJOTEdkQk9ucFFZVThUS2loWFluMHJSNnF5cTJTbUJJeHRiMXc1clBkT2pQNEhiSGlDMHZfREQ2R1kzUUNHNlBPSkEtb1dvRDRnTg?oc=5",
       "paywalled": false
     },
     {
-      "name": "Punch Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMkN4eUdVcEFOWUZuOElUWFZtRDBLUWJNcXRGZ095NUZ4Z0U0d2RUTzFZd04tUkdwdEk4VUJMR1VwU1NfZldOZVdKOUlPMHhMWDdrS2tHZzRTc2MwdHN4cUNXT0RnMFJLOUpERFZlaWpvY2I2TE5rNDJnV1dVUGc?oc=5",
+      "name": "Channels Television",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXlYekZROEZzTUhGWjBjZmxVNmVfclJVRDRZM243a084cXl2MXpPa0x6aUthajc2aUV5OHVrOThCNVlqcTR4eWF0ZWk3V2lJNmtXOUFEMjNERlRlejdfQ0k1Q0ZnNjZOSUJOeWhvN0JmQUwwTFIxYjg4eFA3ZjRSNktISWR6eUhOT1lfZHhB?oc=5",
       "paywalled": false
     },
     {
-      "name": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzNwaVVickd2Y3dLQUo2LWVmRGhidXhIbU9CU09WRnExYUs3WFFucUszR1N0TDFIMWw1RlNBeXdGMHdGd1d5NlpCLUMtSi1aNnVJMDI4NWlMb0VYeFh2djBJdURwaEg4SU5MLUVpdWtDc1V6d3EwYklpYkVLMlg5MTFXVnY5akhqVEtLOEJ0bmpsVEJhTGpKNmdjYnM4Y0R0?oc=5",
+      "name": "NativeMag",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvR09nM2J0TkFoTUw2blBUeVFlUUNyOEVMNVJUcHNJTU5VNTNyWk1tTjVRZmNBNUEtZHZFOTU0U3duSEJIMGhJUjVLWXdkZDBqTVNsdTdxeUtnNGJhc1J0TlAzZGNzQ21KbVAtUkRLZnRoSHBhV09HRQ?oc=5",
       "paywalled": false
     },
     {
-      "name": "TVC News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rcVRYWkJZS1NqZ21rcldmQkZ0LTA2TTZScU9vdUJmMjFqX0REamFxeU10aG1aN1NyMmhNcmllR1hrQjk0U0dQOHRHcEh6MWU3RGhiRzROZW5uU0lOOG43cTJ1WGVoN09XQXQ2ekVwZ3VXdWFJQlYzRFVtbGNHZw?oc=5",
-      "paywalled": false
-    },
-    {
-      "name": "Brittle Paper",
-      "url": "https://brittlepaper.com/2026/12/nigerian-publisher-cassava-republic-invites-book-bloggers-bookstagrammers-booktubers-and-reviewers-to-join-its-blogger-community/",
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjlyUkp5dUVDS3lXMnlrdEdfYXRzZDFXYlNwdkdNZDI5akRHRzRqUWxodlliTzdXWndEbnFqdzNQX0hFc2VPQWQzUEQwUElGb1lMMHhDWUFKYVNrSTJGMENJbWV0VXRyMmlodm9jRVc1WWdTUmplTzFvT2JOVW9LcVE0NkZwWFpvY3k4aTJDay03c0xES2RlRUxJNWtUTUVIQTBDTFVScGE5VUVrYXF5c1oteUNCWlM5N3c?oc=5",
       "paywalled": false
     }
   ]
