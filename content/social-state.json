@@ -112,7 +112,14 @@
       "instagramMediaId": "18011724737795071",
       "instagramMode": "carousel",
       "threadsPostId": "18084477710774205"
+    },
+    "chile": {
+      "publishedAt": "2026-12-28T00:27:05.038Z",
+      "facebookPostId": "1398558576677562_122123161461544924",
+      "instagramMediaId": "18000692097063696",
+      "instagramMode": "carousel",
+      "threadsPostId": "17960922351321704"
     }
   },
-  "countryPostsSinceRadio": 7
+  "countryPostsSinceRadio": 8
 }
