@@ -1,132 +1,13 @@
 {
-  "week": "2026-W52",
+  "week": "2026-W53",
   "published": {
-    "japon": {
-      "publishedAt": "2026-12-21T21:23:28.430Z",
-      "facebookPostId": "1398558576677562_122121571449544924",
-      "instagramMediaId": "18136118284833458",
-      "instagramMode": "carousel",
-      "threadsPostId": "18133778944860456"
-    },
     "sudafrica": {
-      "publishedAt": "2026-12-22T07:12:04.647Z",
-      "facebookPostId": "1398558576677562_122121654117544924",
-      "instagramMediaId": "17951254068162487",
+      "publishedAt": "2026-12-28T23:07:36.402Z",
+      "facebookPostId": "1398558576677562_122123420667544924",
+      "instagramMediaId": "18086552195372654",
       "instagramMode": "carousel",
-      "threadsPostId": "18140300170677588"
-    },
-    "australia": {
-      "publishedAt": "2026-12-22T19:45:53.183Z",
-      "facebookPostId": "1398558576677562_122121821949544924",
-      "instagramMediaId": "18585557560079123",
-      "instagramMode": "carousel",
-      "threadsPostId": "18446160862195922"
-    },
-    "argentina": {
-      "publishedAt": "2026-12-23T00:54:28.861Z",
-      "facebookPostId": "1398558576677562_122121866769544924",
-      "instagramMediaId": "18133794460860138",
-      "instagramMode": "carousel",
-      "threadsPostId": "18425111155093684"
-    },
-    "corea-del-sur": {
-      "publishedAt": "2026-12-23T06:47:12.752Z",
-      "facebookPostId": "1398558576677562_122121917727544924",
-      "instagramMediaId": "18033397169867030",
-      "instagramMode": "carousel",
-      "threadsPostId": "18346389976273664"
-    },
-    "nigeria": {
-      "publishedAt": "2026-12-23T19:24:54.290Z",
-      "facebookPostId": "1398558576677562_122122091727544924",
-      "instagramMediaId": "18135885745871403",
-      "instagramMode": "carousel",
-      "threadsPostId": "18119191868156642"
-    },
-    "brasil": {
-      "publishedAt": "2026-12-24T01:01:45.027Z",
-      "facebookPostId": "1398558576677562_122122139031544924",
-      "instagramMediaId": "18104185535430494",
-      "instagramMode": "carousel",
-      "threadsPostId": "18081096542769500"
-    },
-    "irlanda": {
-      "publishedAt": "2026-12-24T19:20:07.061Z",
-      "facebookPostId": "1398558576677562_122122359345544924",
-      "instagramMediaId": "17984109413924909",
-      "instagramMode": "carousel",
-      "threadsPostId": "18483061162136538"
-    },
-    "india": {
-      "publishedAt": "2026-12-25T00:58:50.419Z",
-      "facebookPostId": "1398558576677562_122122411683544924",
-      "instagramMediaId": "18098917835185606",
-      "instagramMode": "carousel",
-      "threadsPostId": "17965955586257352"
-    },
-    "reino-unido": {
-      "publishedAt": "2026-12-25T19:08:21.986Z",
-      "facebookPostId": "1398558576677562_122122616895544924",
-      "instagramMediaId": "18429615247156011",
-      "instagramMode": "carousel",
-      "threadsPostId": "17987312546914065"
-    },
-    "mexico": {
-      "publishedAt": "2026-12-26T00:46:07.718Z",
-      "facebookPostId": "1398558576677562_122122663479544924",
-      "instagramMediaId": "18139263265670538",
-      "instagramMode": "carousel",
-      "threadsPostId": "17877995736641820"
-    },
-    "espana": {
-      "publishedAt": "2026-12-26T06:53:39.119Z",
-      "facebookPostId": "1398558576677562_122122723701544924",
-      "instagramMediaId": "17891308953505908",
-      "instagramMode": "carousel",
-      "threadsPostId": "18139868095706884"
-    },
-    "estados-unidos": {
-      "publishedAt": "2026-12-26T17:54:02.880Z",
-      "facebookPostId": "1398558576677562_122122855089544924",
-      "instagramMediaId": "18140958523660686",
-      "instagramMode": "carousel",
-      "threadsPostId": "17987700378132283"
-    },
-    "francia": {
-      "publishedAt": "2026-12-27T00:15:29.193Z",
-      "facebookPostId": "1398558576677562_122122914819544924",
-      "instagramMediaId": "18295413379290202",
-      "instagramMode": "carousel",
-      "threadsPostId": "17961550806321270"
-    },
-    "canada": {
-      "publishedAt": "2026-12-27T06:45:43.015Z",
-      "facebookPostId": "1398558576677562_122122965765544924",
-      "instagramMediaId": "18127991506941837",
-      "instagramMode": "carousel",
-      "threadsPostId": "17985575688171370"
-    },
-    "alemania": {
-      "publishedAt": "2026-12-27T18:18:34.942Z",
-      "facebookPostId": "1398558576677562_122123096073544924",
-      "instagramMediaId": "18011724737795071",
-      "instagramMode": "carousel",
-      "threadsPostId": "18084477710774205"
-    },
-    "chile": {
-      "publishedAt": "2026-12-28T00:27:05.038Z",
-      "facebookPostId": "1398558576677562_122123161461544924",
-      "instagramMediaId": "18000692097063696",
-      "instagramMode": "carousel",
-      "threadsPostId": "17960922351321704"
-    },
-    "italia": {
-      "publishedAt": "2026-12-28T07:36:45.675Z",
-      "facebookPostId": "1398558576677562_122123240715544924",
-      "instagramMediaId": "17974937819965378",
-      "instagramMode": "carousel",
-      "threadsPostId": "18653628430029149"
+      "threadsPostId": "17925086685495099"
     }
   },
-  "countryPostsSinceRadio": 9
+  "countryPostsSinceRadio": 10
 }
