@@ -119,7 +119,14 @@
       "instagramMediaId": "18000692097063696",
       "instagramMode": "carousel",
       "threadsPostId": "17960922351321704"
+    },
+    "italia": {
+      "publishedAt": "2026-12-28T07:36:45.675Z",
+      "facebookPostId": "1398558576677562_122123240715544924",
+      "instagramMediaId": "17974937819965378",
+      "instagramMode": "carousel",
+      "threadsPostId": "18653628430029149"
     }
   },
-  "countryPostsSinceRadio": 8
+  "countryPostsSinceRadio": 9
 }
