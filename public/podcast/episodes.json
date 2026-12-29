@@ -1,5 +1,25 @@
 [
   {
+    "id": "jackpot-2026-W53-argentina",
+    "key": "argentina",
+    "week": "2026-W53",
+    "title": "Jackpot Cultural · Argentina (2026-W53)",
+    "subtitle": "Argentina",
+    "description": "El balance cultural argentino de la temporada revela nuevos cruces entre narrativa, crítica audiovisual y el pulso editorial.",
+    "pubDate": "2026-12-29T01:36:34.930Z",
+    "fileName": "episodio-2026-W53-argentina.mp3",
+    "cardFileName": "podcast-argentina.jpg",
+    "bytes": 2857630,
+    "durationSec": 178.53873,
+    "countries": [
+      "argentina"
+    ],
+    "headlines": [
+      "Libros — Ficciones de la deriva y cartografías íntimas",
+      "Cine y Series — Cuestionamientos a la taquilla y persistencia federal"
+    ]
+  },
+  {
     "id": "jackpot-2026-W52-resto-del-mundo",
     "key": "resto-del-mundo",
     "week": "2026-W52",
@@ -271,27 +291,6 @@
       "Música — Heavy metal y hardcore en el interior de Sergipe",
       "Cine y Series — Gonzaguinha y la memoria del cine al aire libre",
       "Libros — Nuevos refugios para el papel en São Paulo"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W51-argentina",
-    "key": "argentina",
-    "week": "2026-W51",
-    "title": "Jackpot Cultural · Argentina (2026-W51)",
-    "subtitle": "Argentina",
-    "description": "Adiós a Vitico y doble fecha de Dillom con \"La nueva violencia\" en La Paternal, junto a Nicolás Francella en \"En nombre de otro\" y los 80 años de Tomás Abraham.",
-    "pubDate": "2026-12-14T04:27:56.520Z",
-    "fileName": "episodio-2026-W51-argentina.mp3",
-    "cardFileName": "podcast-argentina.jpg",
-    "bytes": 3502541,
-    "durationSec": 218.830635,
-    "countries": [
-      "argentina"
-    ],
-    "headlines": [
-      "Música y Rock — Despedida a Vitico y doble fecha de Dillom en La Paternal",
-      "Cine y Series — Nicolás Francella en Netflix y nueva mirada sobre los Andes",
-      "Debates artísticos — Tomás Abraham a los 80 años y los libros elegidos del año"
     ]
   }
 ]
