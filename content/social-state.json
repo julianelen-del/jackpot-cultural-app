@@ -7,7 +7,14 @@
       "instagramMediaId": "18086552195372654",
       "instagramMode": "carousel",
       "threadsPostId": "17925086685495099"
+    },
+    "argentina": {
+      "publishedAt": "2026-12-29T20:34:02.066Z",
+      "facebookPostId": "1398558576677562_122123697975544924",
+      "instagramMediaId": "18125335841595141",
+      "instagramMode": "carousel",
+      "threadsPostId": "18158798047546604"
     }
   },
-  "countryPostsSinceRadio": 0
+  "countryPostsSinceRadio": 1
 }
