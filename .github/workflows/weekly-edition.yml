@@ -16,6 +16,10 @@ on:
         type: boolean
         default: false
 
+concurrency:
+  group: jackpot-content-sync
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -64,6 +68,6 @@ jobs:
             echo "Sin cambios nuevos esta semana."
           else
             git commit -m "chore: edición cultural semanal $(date -u +'%Y-%m-%d')"
-            git pull --rebase --autostash origin main
+            git pull --rebase -X theirs --autostash origin main
             git push
           fi

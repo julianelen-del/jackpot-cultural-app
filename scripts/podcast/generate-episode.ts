@@ -6,7 +6,7 @@ import { GoogleGenAI } from "@google/genai";
 import "dotenv/config";
 import satori from "satori";
 import sharp from "sharp";
-import { CountryEditionSchema, type CountryEdition, type CountrySourceConfig } from "../../src/lib/schema";
+import { CountryEditionSchema, type Continent, type CountryEdition, type CountrySourceConfig } from "../../src/lib/schema";
 import { generateCountryEdition, getCurrentIsoWeek } from "../weekly-update/generate-edition";
 
 const SOURCES_PATH = path.join(process.cwd(), "content", "sources.json");
@@ -56,6 +56,26 @@ const TENS_M: Record<number, string> = { 10: "décimo", 20: "vigésimo", 30: "tr
 const TENS_F: Record<number, string> = { 10: "décima", 20: "vigésima", 30: "trigésima", 40: "cuadragésima", 50: "quincuagésima", 60: "sexagésima", 70: "septuagésima", 80: "octogésima", 90: "nonagésima" };
 const UNITS_M: Record<number, string> = { 1: "primer", 2: "segundo", 3: "tercer", 4: "cuarto", 5: "quinto", 6: "sexto", 7: "séptimo", 8: "octavo", 9: "noveno" };
 const UNITS_F: Record<number, string> = { 1: "primera", 2: "segunda", 3: "tercera", 4: "cuarta", 5: "quinta", 6: "sexta", 7: "séptima", 8: "octava", 9: "novena" };
+
+const SPEECH_PHONETICS: Array<[RegExp, string]> = [
+  [/\bV[ií]tico\b/g, "Vitico"],
+  [/\bFrancella\b/gi, "Franchela"],
+  [/\bPiazzolla\b/gi, "Piazola"],
+  [/\bBotticelli\b/gi, "Boticheli"],
+  [/\bBertolucci\b/gi, "Bertoluchi"],
+  [/\bBellocchio\b/gi, "Beloquio"],
+  [/\bFellini\b/gi, "Felini"],
+  [/\bMastroianni\b/gi, "Mastroyani"],
+  [/\bCaillebotte\b/gi, "Cayebot"],
+];
+
+function applySpeechPhonetics(text: string): string {
+  let out = text;
+  for (const [pattern, replacement] of SPEECH_PHONETICS) {
+    out = out.replace(pattern, replacement);
+  }
+  return out;
+}
 
 function toSpanishOrdinal(num: number, feminine: boolean): string | null {
   if (num < 1 || num > 99) return null;
@@ -112,7 +132,7 @@ function sameText(a: string, b: string): boolean {
 }
 
 function cleanSpeechText(text: string): string {
-  return normalizeEditionOrdinals(cleanPlainText(text));
+  return applySpeechPhonetics(normalizeEditionOrdinals(cleanPlainText(text)));
 }
 
 function truncateText(text: string, maxLen: number): string {
