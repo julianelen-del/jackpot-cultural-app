@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W53-brasil",
+    "key": "brasil",
+    "week": "2026-W53",
+    "title": "Jackpot Cultural · Brasil (2026-W53)",
+    "subtitle": "Brasil",
+    "description": "El podcast 451 MHz recupera a Gregorio Duvivier en A Feira do Livro, la Mostra Egbé abre convocatoria y Ceará impulsa la Coleção Bases.",
+    "pubDate": "2026-12-29T18:02:56.714Z",
+    "fileName": "episodio-2026-W53-brasil.mp3",
+    "cardFileName": "podcast-brasil.jpg",
+    "bytes": 3077058,
+    "durationSec": 192.251905,
+    "countries": [
+      "brasil"
+    ],
+    "headlines": [
+      "Cine — Convocatoria abierta para la 10.ª Mostra Egbé",
+      "Libros — Coleção Bases en Ceará y lecturas de Carla Madeira",
+      "Podcasts — Gregorio Duvivier lleva su teatro al 451 MHz"
+    ]
+  },
+  {
     "id": "jackpot-2026-W53-argentina",
     "key": "argentina",
     "week": "2026-W53",
@@ -270,27 +291,6 @@
       "Música — Guitarras del Medio Oeste y listas de fin de año",
       "Cine y Series — Conservación del patrimonio y sonido en pantalla",
       "Libros — La memoria y el conflicto ético de la tecnología"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W51-brasil",
-    "key": "brasil",
-    "week": "2026-W51",
-    "title": "Jackpot Cultural · Brasil (2026-W51)",
-    "subtitle": "Brasil",
-    "description": "El ensayo sobre Glauber Rocha en Revista Cult, el festival Rock Sertão en Sergipe y las nuevas librerías de São Paulo marcan la pauta cultural.",
-    "pubDate": "2026-12-15T07:47:57.010Z",
-    "fileName": "episodio-2026-W51-brasil.mp3",
-    "cardFileName": "podcast-brasil.jpg",
-    "bytes": 2771948,
-    "durationSec": 173.177664,
-    "countries": [
-      "brasil"
-    ],
-    "headlines": [
-      "Música — Heavy metal y hardcore en el interior de Sergipe",
-      "Cine y Series — Gonzaguinha y la memoria del cine al aire libre",
-      "Libros — Nuevos refugios para el papel en São Paulo"
     ]
   }
 ]
