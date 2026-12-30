@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W53-estados-unidos",
+    "key": "estados-unidos",
+    "week": "2026-W53",
+    "title": "Jackpot Cultural · Estados Unidos (2026-W53)",
+    "subtitle": "Estados Unidos",
+    "description": "Kali Malone profundiza en el drone sacro, David Fincher dirige un neo-noir escrito por Quentin Tarantino y reflotan los manuscritos de Nathaniel Hawthorne.",
+    "pubDate": "2026-12-30T17:43:33.489Z",
+    "fileName": "episodio-2026-W53-estados-unidos.mp3",
+    "cardFileName": "podcast-estados-unidos.jpg",
+    "bytes": 3084581,
+    "durationSec": 192.70941,
+    "countries": [
+      "estados-unidos"
+    ],
+    "headlines": [
+      "Música — Kali Malone y la exploración del drone sacro",
+      "Cine y Series — El regreso de Cliff Booth bajo la mirada de Fincher",
+      "Libros — Los cuadernos de juventud de Nathaniel Hawthorne"
+    ]
+  },
+  {
     "id": "jackpot-2026-W53-brasil",
     "key": "brasil",
     "week": "2026-W53",
@@ -270,27 +291,6 @@
       "Música — El viraje libre de SHIBUUYA!",
       "Libros y Debates — Manifiesto por la firma humana",
       "Cine — Cine-club en el Barrio Latino"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W51-estados-unidos",
-    "key": "estados-unidos",
-    "week": "2026-W51",
-    "title": "Jackpot Cultural · Estados Unidos (2026-W51)",
-    "subtitle": "Estados Unidos",
-    "description": "La literatura de Emma Cline, el debut del grupo Able Baker y la preservación de clásicos del cine en la Biblioteca del Congreso marcan el pulso cultural de la semana en Estados Unidos.",
-    "pubDate": "2026-12-16T19:59:39.606Z",
-    "fileName": "episodio-2026-W51-estados-unidos.mp3",
-    "cardFileName": "podcast-estados-unidos.jpg",
-    "bytes": 3167337,
-    "durationSec": 197.890363,
-    "countries": [
-      "estados-unidos"
-    ],
-    "headlines": [
-      "Música — Guitarras del Medio Oeste y listas de fin de año",
-      "Cine y Series — Conservación del patrimonio y sonido en pantalla",
-      "Libros — La memoria y el conflicto ético de la tecnología"
     ]
   }
 ]
