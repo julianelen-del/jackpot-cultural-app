@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W53-francia",
+    "key": "francia",
+    "week": "2026-W53",
+    "title": "Jackpot Cultural · Francia (2026-W53)",
+    "subtitle": "Francia",
+    "description": "El nuevo cine de Alain Guiraudie suma a François Civil mientras los festivales y críticos afinan sus balances anuales.",
+    "pubDate": "2026-12-31T17:57:31.756Z",
+    "fileName": "episodio-2026-W53-francia.mp3",
+    "cardFileName": "podcast-francia.jpg",
+    "bytes": 2219406,
+    "durationSec": 138.637778,
+    "countries": [
+      "francia"
+    ],
+    "headlines": [
+      "Cine y Series — Nuevos repartos y balances críticos en la pantalla",
+      "Música y Rock — Exploraciones electrónicas y memorias sonoras",
+      "Cómics — La vigencia gráfica de Philippe Druillet"
+    ]
+  },
+  {
     "id": "jackpot-2026-W53-estados-unidos",
     "key": "estados-unidos",
     "week": "2026-W53",
@@ -270,27 +291,6 @@
       "Libros y Crónica — Seis décadas de periodismo pop con Nik Cohn",
       "Teatro y Escena — Ian McKellen reescribe la vejez en 'Lear'",
       "Música y Bandas Sonoras — El pop británico explora la disonancia en el cine"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W51-francia",
-    "key": "francia",
-    "week": "2026-W51",
-    "title": "Jackpot Cultural · Francia (2026-W51)",
-    "subtitle": "Francia",
-    "description": "Del retorno radical del trío SHIBUUYA! a la voz de Virginie Despentes en defensa de la autoría humana, Francia cruza jazz alternativo, debates literarios y proyecciones de culto.",
-    "pubDate": "2026-12-17T16:41:43.705Z",
-    "fileName": "episodio-2026-W51-francia.mp3",
-    "cardFileName": "podcast-francia.jpg",
-    "bytes": 2815416,
-    "durationSec": 175.899909,
-    "countries": [
-      "francia"
-    ],
-    "headlines": [
-      "Música — El viraje libre de SHIBUUYA!",
-      "Libros y Debates — Manifiesto por la firma humana",
-      "Cine — Cine-club en el Barrio Latino"
     ]
   }
 ]

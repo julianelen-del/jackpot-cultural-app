@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:44:25.827Z",
+  "generatedAt": "2026-12-31T17:58:21.633Z",
   "bumpers": [
     {
       "id": "sep-revista",
@@ -23,6 +23,270 @@
     }
   ],
   "blocks": [
+    {
+      "key": "francia",
+      "label": "Francia",
+      "flag": "🇫🇷",
+      "week": "2026-W53",
+      "isWorldRoundup": false,
+      "countries": [
+        "francia"
+      ],
+      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg/1280px-Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "coverCaption": "Panorámica de París, epicentro de los debates culturales y cinematográficos franceses.",
+      "episode": {
+        "id": "jackpot-2026-W53-francia",
+        "key": "francia",
+        "week": "2026-W53",
+        "title": "Jackpot Cultural · Francia (2026-W53)",
+        "subtitle": "Francia",
+        "description": "El nuevo cine de Alain Guiraudie suma a François Civil mientras los festivales y críticos afinan sus balances anuales.",
+        "pubDate": "2026-12-31T17:57:31.756Z",
+        "fileName": "episodio-2026-W53-francia.mp3",
+        "cardFileName": "podcast-francia.jpg",
+        "bytes": 2219406,
+        "durationSec": 138.637778,
+        "countries": [
+          "francia"
+        ],
+        "headlines": [
+          "Cine y Series — Nuevos repartos y balances críticos en la pantalla",
+          "Música y Rock — Exploraciones electrónicas y memorias sonoras",
+          "Cómics — La vigencia gráfica de Philippe Druillet"
+        ]
+      },
+      "musicBumper": {
+        "id": "sep-musica-francia",
+        "label": "Presentación · Música de Francia",
+        "audioUrl": "/audio/sep-musica-francia.mp3"
+      },
+      "episodeTrack": {
+        "id": "rec-francia-2026-W53-2",
+        "videoId": "CVGUP7bgFcY",
+        "artist": "Lumi",
+        "title": "LUMI",
+        "youtubeTitle": "LUMI",
+        "channelName": "UdieNnx - Topic",
+        "countrySlug": "francia",
+        "countryName": "Francia",
+        "countryFlag": "🇫🇷",
+        "role": "episode",
+        "embedV3Verified": true,
+        "episodeContext": "2026-W53 · En la edición: Lumi"
+      },
+      "countryTracks": [
+        {
+          "id": "rec-francia-2026-W51-2",
+          "videoId": "SEMMHPJn8pI",
+          "artist": "Lucas Benedetti",
+          "title": "venti15",
+          "youtubeTitle": "venti15",
+          "channelName": "Luca Benedetti - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W51 · En la edición: Lucas Benedetti"
+        },
+        {
+          "id": "rec-francia-2026-W50-2",
+          "videoId": "cS2OHeq2C2M",
+          "artist": "Promis",
+          "title": "promise",
+          "youtubeTitle": "promise",
+          "channelName": "dualshock - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W50 · En la edición: Promis"
+        },
+        {
+          "id": "rec-francia-2026-W49-0",
+          "videoId": "jb1SkDjaXk8",
+          "artist": "Syd Matters",
+          "title": "Syd Matters - Obstacles",
+          "youtubeTitle": "Syd Matters - Obstacles",
+          "channelName": "Syd matters",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "embedV3Verified": true,
+          "episodeContext": "2026-W49 · En la edición: Syd Matters"
+        },
+        {
+          "id": "cat-francia-0",
+          "videoId": "wvpz6YM2Xc0",
+          "artist": "Serge Gainsbourg",
+          "title": "Initials B.B.",
+          "youtubeTitle": "Serge Gainsbourg - Initials B.B. (1968)",
+          "channelName": "Nostalgies 60'-70'-80'",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-1",
+          "videoId": "R6Yfk-RL_9A",
+          "artist": "Air",
+          "title": "Sexy Boy",
+          "youtubeTitle": "AIR - Sexy Boy (from Moon Safari - Official Audio)",
+          "channelName": "AIRfrenchbandofficial",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "classic",
+          "isClassic": true,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-2",
+          "videoId": "qPU8mENUBXk",
+          "artist": "Édith Piaf",
+          "title": "La Vie en Rose",
+          "youtubeTitle": "La Vie En Rose",
+          "channelName": "Edith Piaf - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-3",
+          "videoId": "1QJI6sPAiOg",
+          "artist": "Charles Aznavour",
+          "title": "La Bohème",
+          "youtubeTitle": "La bohème",
+          "channelName": "Charles Aznavour - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-4",
+          "videoId": "ElGOGTZ6ax8",
+          "artist": "L'Impératrice",
+          "title": "Peur des filles",
+          "youtubeTitle": "Peur des filles",
+          "channelName": "L'Impératrice - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-5",
+          "videoId": "IT5Wlyfsy28",
+          "artist": "La Femme",
+          "title": "Où va le monde",
+          "youtubeTitle": "LA FEMME - \"Óu Va Le Monde\" (Live at Desert Daze in Joshua Tree, CA 2017) #JAMINTHEVAN",
+          "channelName": "Jam In The Van",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-6",
+          "videoId": "zwJji0LBkwY",
+          "artist": "Feu! Chatterton",
+          "title": "Un monde nouveau",
+          "youtubeTitle": "Un Monde Nouveau",
+          "channelName": "Feu! Chatterton - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-7",
+          "videoId": "RNh-6sNxx6A",
+          "artist": "Christine and the Queens",
+          "title": "To be honest",
+          "youtubeTitle": "Christine and the Queens - To be honest (Official Music Video)",
+          "channelName": "Christine and the Queens",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-8",
+          "videoId": "BdPJDKnZ77Q",
+          "artist": "Flavien Berger",
+          "title": "La fête noire",
+          "youtubeTitle": "La fête noire",
+          "channelName": "Flavien Berger - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-9",
+          "videoId": "SMPD9gfBTeQ",
+          "artist": "Zaho de Sagazan",
+          "title": "La symphonie des éclairs",
+          "youtubeTitle": "La symphonie des éclairs (Edit)",
+          "channelName": "Zaho de Sagazan - Topic",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-10",
+          "videoId": "rXF1Si3LEEU",
+          "artist": "Orelsan",
+          "title": "La Quête",
+          "youtubeTitle": "OrelSan - La Quête [CLIP OFFICIEL]",
+          "channelName": "orelsan",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-francia-11",
+          "videoId": "eMKqjO1jyGU",
+          "artist": "Polo & Pan",
+          "title": "Nanã",
+          "youtubeTitle": "Polo & Pan - Nana (official audio)",
+          "channelName": "Ekler",
+          "countrySlug": "francia",
+          "countryName": "Francia",
+          "countryFlag": "🇫🇷",
+          "role": "modern",
+          "isClassic": false,
+          "embedV3Verified": true
+        }
+      ]
+    },
     {
       "key": "estados-unidos",
       "label": "Estados Unidos",
@@ -1947,269 +2211,6 @@
           "embedV3Verified": true
         }
       ]
-    },
-    {
-      "key": "francia",
-      "label": "Francia",
-      "flag": "🇫🇷",
-      "week": "2026-W52",
-      "isWorldRoundup": false,
-      "countries": [
-        "francia"
-      ],
-      "coverImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg/1280px-Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "coverCaption": "Panorámica de París, epicentro de los debates culturales y cinematográficos franceses.",
-      "episode": {
-        "id": "jackpot-2026-W52-francia",
-        "key": "francia",
-        "week": "2026-W52",
-        "title": "Jackpot Cultural · Francia (2026-W52)",
-        "subtitle": "Francia",
-        "description": "El cine coral de Christophe Honoré y las discusiones sobre la crítica cultural en Francia marcan una semana intensa.",
-        "pubDate": "2026-12-24T17:21:26.051Z",
-        "fileName": "episodio-2026-W52-francia.mp3",
-        "cardFileName": "podcast-francia.jpg",
-        "bytes": 2483138,
-        "durationSec": 155.138005,
-        "countries": [
-          "francia"
-        ],
-        "headlines": [
-          "Cine — La mirada íntima de Christophe Honoré",
-          "Música — La persistencia electrónica de Chloé"
-        ]
-      },
-      "musicBumper": {
-        "id": "sep-musica-francia",
-        "label": "Presentación · Música de Francia",
-        "audioUrl": "/audio/sep-musica-francia.mp3"
-      },
-      "episodeTrack": {
-        "id": "rec-francia-2026-W53-2",
-        "videoId": "CVGUP7bgFcY",
-        "artist": "Lumi",
-        "title": "LUMI",
-        "youtubeTitle": "LUMI",
-        "channelName": "UdieNnx - Topic",
-        "countrySlug": "francia",
-        "countryName": "Francia",
-        "countryFlag": "🇫🇷",
-        "role": "episode",
-        "embedV3Verified": true,
-        "episodeContext": "2026-W53 · En la edición: Lumi"
-      },
-      "countryTracks": [
-        {
-          "id": "rec-francia-2026-W51-2",
-          "videoId": "SEMMHPJn8pI",
-          "artist": "Lucas Benedetti",
-          "title": "venti15",
-          "youtubeTitle": "venti15",
-          "channelName": "Luca Benedetti - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W51 · En la edición: Lucas Benedetti"
-        },
-        {
-          "id": "rec-francia-2026-W50-2",
-          "videoId": "cS2OHeq2C2M",
-          "artist": "Promis",
-          "title": "promise",
-          "youtubeTitle": "promise",
-          "channelName": "dualshock - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W50 · En la edición: Promis"
-        },
-        {
-          "id": "rec-francia-2026-W49-0",
-          "videoId": "jb1SkDjaXk8",
-          "artist": "Syd Matters",
-          "title": "Syd Matters - Obstacles",
-          "youtubeTitle": "Syd Matters - Obstacles",
-          "channelName": "Syd matters",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "embedV3Verified": true,
-          "episodeContext": "2026-W49 · En la edición: Syd Matters"
-        },
-        {
-          "id": "cat-francia-0",
-          "videoId": "wvpz6YM2Xc0",
-          "artist": "Serge Gainsbourg",
-          "title": "Initials B.B.",
-          "youtubeTitle": "Serge Gainsbourg - Initials B.B. (1968)",
-          "channelName": "Nostalgies 60'-70'-80'",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-1",
-          "videoId": "R6Yfk-RL_9A",
-          "artist": "Air",
-          "title": "Sexy Boy",
-          "youtubeTitle": "AIR - Sexy Boy (from Moon Safari - Official Audio)",
-          "channelName": "AIRfrenchbandofficial",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "classic",
-          "isClassic": true,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-2",
-          "videoId": "qPU8mENUBXk",
-          "artist": "Édith Piaf",
-          "title": "La Vie en Rose",
-          "youtubeTitle": "La Vie En Rose",
-          "channelName": "Edith Piaf - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-3",
-          "videoId": "1QJI6sPAiOg",
-          "artist": "Charles Aznavour",
-          "title": "La Bohème",
-          "youtubeTitle": "La bohème",
-          "channelName": "Charles Aznavour - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "traditional",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-4",
-          "videoId": "ElGOGTZ6ax8",
-          "artist": "L'Impératrice",
-          "title": "Peur des filles",
-          "youtubeTitle": "Peur des filles",
-          "channelName": "L'Impératrice - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-5",
-          "videoId": "IT5Wlyfsy28",
-          "artist": "La Femme",
-          "title": "Où va le monde",
-          "youtubeTitle": "LA FEMME - \"Óu Va Le Monde\" (Live at Desert Daze in Joshua Tree, CA 2017) #JAMINTHEVAN",
-          "channelName": "Jam In The Van",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-6",
-          "videoId": "zwJji0LBkwY",
-          "artist": "Feu! Chatterton",
-          "title": "Un monde nouveau",
-          "youtubeTitle": "Un Monde Nouveau",
-          "channelName": "Feu! Chatterton - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-7",
-          "videoId": "RNh-6sNxx6A",
-          "artist": "Christine and the Queens",
-          "title": "To be honest",
-          "youtubeTitle": "Christine and the Queens - To be honest (Official Music Video)",
-          "channelName": "Christine and the Queens",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-8",
-          "videoId": "BdPJDKnZ77Q",
-          "artist": "Flavien Berger",
-          "title": "La fête noire",
-          "youtubeTitle": "La fête noire",
-          "channelName": "Flavien Berger - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-9",
-          "videoId": "SMPD9gfBTeQ",
-          "artist": "Zaho de Sagazan",
-          "title": "La symphonie des éclairs",
-          "youtubeTitle": "La symphonie des éclairs (Edit)",
-          "channelName": "Zaho de Sagazan - Topic",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-10",
-          "videoId": "rXF1Si3LEEU",
-          "artist": "Orelsan",
-          "title": "La Quête",
-          "youtubeTitle": "OrelSan - La Quête [CLIP OFFICIEL]",
-          "channelName": "orelsan",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        },
-        {
-          "id": "cat-francia-11",
-          "videoId": "eMKqjO1jyGU",
-          "artist": "Polo & Pan",
-          "title": "Nanã",
-          "youtubeTitle": "Polo & Pan - Nana (official audio)",
-          "channelName": "Ekler",
-          "countrySlug": "francia",
-          "countryName": "Francia",
-          "countryFlag": "🇫🇷",
-          "role": "modern",
-          "isClassic": false,
-          "embedV3Verified": true
-        }
-      ]
     }
   ],
   "musicOnlyBlocks": [
@@ -2466,6 +2467,20 @@
           "countryName": "Uruguay",
           "countryFlag": "🇺🇾",
           "role": "traditional",
+          "isClassic": false,
+          "embedV3Verified": true
+        },
+        {
+          "id": "cat-uruguay-4",
+          "videoId": "utFDbQN6xok",
+          "artist": "Niña Lobo",
+          "title": "Lo que me cuesta",
+          "youtubeTitle": "Por qué siempre puedes con todo tú sola (una niña, dos mamás, una puerta)",
+          "channelName": "Psicología de la Crianza",
+          "countrySlug": "uruguay",
+          "countryName": "Uruguay",
+          "countryFlag": "🇺🇾",
+          "role": "modern",
           "isClassic": false,
           "embedV3Verified": true
         },
@@ -5460,6 +5475,27 @@
   ],
   "allEpisodes": [
     {
+      "id": "jackpot-2026-W53-francia",
+      "key": "francia",
+      "week": "2026-W53",
+      "title": "Jackpot Cultural · Francia (2026-W53)",
+      "subtitle": "Francia",
+      "description": "El nuevo cine de Alain Guiraudie suma a François Civil mientras los festivales y críticos afinan sus balances anuales.",
+      "pubDate": "2026-12-31T17:57:31.756Z",
+      "fileName": "episodio-2026-W53-francia.mp3",
+      "cardFileName": "podcast-francia.jpg",
+      "bytes": 2219406,
+      "durationSec": 138.637778,
+      "countries": [
+        "francia"
+      ],
+      "headlines": [
+        "Cine y Series — Nuevos repartos y balances críticos en la pantalla",
+        "Música y Rock — Exploraciones electrónicas y memorias sonoras",
+        "Cómics — La vigencia gráfica de Philippe Druillet"
+      ]
+    },
+    {
       "id": "jackpot-2026-W53-estados-unidos",
       "key": "estados-unidos",
       "week": "2026-W53",
@@ -5730,27 +5766,6 @@
         "Libros y Crónica — Seis décadas de periodismo pop con Nik Cohn",
         "Teatro y Escena — Ian McKellen reescribe la vejez en 'Lear'",
         "Música y Bandas Sonoras — El pop británico explora la disonancia en el cine"
-      ]
-    },
-    {
-      "id": "jackpot-2026-W51-francia",
-      "key": "francia",
-      "week": "2026-W51",
-      "title": "Jackpot Cultural · Francia (2026-W51)",
-      "subtitle": "Francia",
-      "description": "Del retorno radical del trío SHIBUUYA! a la voz de Virginie Despentes en defensa de la autoría humana, Francia cruza jazz alternativo, debates literarios y proyecciones de culto.",
-      "pubDate": "2026-12-17T16:41:43.705Z",
-      "fileName": "episodio-2026-W51-francia.mp3",
-      "cardFileName": "podcast-francia.jpg",
-      "bytes": 2815416,
-      "durationSec": 175.899909,
-      "countries": [
-        "francia"
-      ],
-      "headlines": [
-        "Música — El viraje libre de SHIBUUYA!",
-        "Libros y Debates — Manifiesto por la firma humana",
-        "Cine — Cine-club en el Barrio Latino"
       ]
     }
   ],
@@ -6943,6 +6958,20 @@
         "countryName": "Uruguay",
         "countryFlag": "🇺🇾",
         "role": "traditional",
+        "isClassic": false,
+        "embedV3Verified": true
+      },
+      {
+        "id": "cat-uruguay-4",
+        "videoId": "utFDbQN6xok",
+        "artist": "Niña Lobo",
+        "title": "Lo que me cuesta",
+        "youtubeTitle": "Por qué siempre puedes con todo tú sola (una niña, dos mamás, una puerta)",
+        "channelName": "Psicología de la Crianza",
+        "countrySlug": "uruguay",
+        "countryName": "Uruguay",
+        "countryFlag": "🇺🇾",
+        "role": "modern",
         "isClassic": false,
         "embedV3Verified": true
       },
