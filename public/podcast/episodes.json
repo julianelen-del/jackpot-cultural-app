@@ -1,5 +1,26 @@
 [
   {
+    "id": "jackpot-2026-W53-reino-unido",
+    "key": "reino-unido",
+    "week": "2026-W53",
+    "title": "Jackpot Cultural · Reino Unido (2026-W53)",
+    "subtitle": "Reino Unido",
+    "description": "Del miniálbum Vote Lacross de Lacross Club al ensayo de Melissa Harrison sobre Ladybird’s Seasons Books y la ruta de Front Row por Liverpool, Hull y Leeds.",
+    "pubDate": "2027-01-01T18:15:37.724Z",
+    "fileName": "episodio-2026-W53-reino-unido.mp3",
+    "cardFileName": "podcast-reino-unido.jpg",
+    "bytes": 2786576,
+    "durationSec": 174.086032,
+    "countries": [
+      "reino-unido"
+    ],
+    "headlines": [
+      "Música — Lacross Club y el rescate escocés de Jesse Rae",
+      "Exhibiciones — La ruta británica tras Monet en Front Row",
+      "Libros — Melissa Harrison y la memoria de Ladybird"
+    ]
+  },
+  {
     "id": "jackpot-2026-W53-francia",
     "key": "francia",
     "week": "2026-W53",
@@ -270,27 +291,6 @@
       "Música — Sonoridades cinemáticas e himnos de estadio",
       "Cine y Series — Documentales de culto en la pantalla pública",
       "Podcasts — El precio real de la página impresa"
-    ]
-  },
-  {
-    "id": "jackpot-2026-W51-reino-unido",
-    "key": "reino-unido",
-    "week": "2026-W51",
-    "title": "Jackpot Cultural · Reino Unido (2026-W51)",
-    "subtitle": "Reino Unido",
-    "description": "Nik Cohn reúne seis décadas de crónica musical en 'Corner Boy', Sir Ian McKellen reinventa 'Lear' en Londres y el pop británico explora giros experimentales en el cine.",
-    "pubDate": "2026-12-18T16:21:09.462Z",
-    "fileName": "episodio-2026-W51-reino-unido.mp3",
-    "cardFileName": "podcast-reino-unido.jpg",
-    "bytes": 2576343,
-    "durationSec": 160.958889,
-    "countries": [
-      "reino-unido"
-    ],
-    "headlines": [
-      "Libros y Crónica — Seis décadas de periodismo pop con Nik Cohn",
-      "Teatro y Escena — Ian McKellen reescribe la vejez en 'Lear'",
-      "Música y Bandas Sonoras — El pop británico explora la disonancia en el cine"
     ]
   }
 ]
